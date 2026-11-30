@@ -520,8 +520,8 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1793625659,
-    "isNew": false,
+    "timestamp": 1795966200,
+    "isNew": true,
     "tmdb_id": 820800,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/alice-im-weihnachtsland-movie-100"
@@ -682,7 +682,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795029359,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 594640,
     "tmdb_type": "movie"
   },
@@ -1669,7 +1669,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795042500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1073,
     "tmdb_type": "movie"
   },
@@ -1730,7 +1730,7 @@
     "original_title": "Assignment - Der Auftrag",
     "year": "1997",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/04/250402_sony_2310_sendung_nsf/2/250402_sony_2310_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/assignment---der-auftrag-movie-100/assignment-der-auftrag-102",
+    "url_website": "https://www.zdf.de/filme/assignment---der-auftrag-movie-100",
     "plot": "Ein FBI-Agent, der Zeuge eines Bombenattentats des Terroristen Carlos wurde, erhält 15 Jahre nach der Tat die Gelegenheit, den Verbrecher dingfest zu machen. Ein US-Marineoffizier, der den Terroristen verblüffend ähnelt, soll diesen aus der Reserve locken. Doch je mehr sich der Offizier seine Rolle aneignet, desto mehr muß er das Böse in sich zulassen.",
     "mediathek_desc": "Ein schrecklicher Terroranschlag erschüttert Paris. Der CIA-Mann Jack Shaw vermutet den weltweit berüchtigten Terroristen Carlos Sanchez als Drahtzieher.",
     "director": "Christian Duguay",
@@ -1747,8 +1747,8 @@
       "Krimi"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1636855800,
-    "isNew": false,
+    "timestamp": 1795308300,
+    "isNew": true,
     "tmdb_id": 18355,
     "tmdb_type": "movie"
   },
@@ -1830,32 +1830,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNS0yNV8xNS0zMC1NRVNa"
   },
   {
-    "title": "Auf der Straße",
-    "search": "Auf der Straße",
-    "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2023/01/13/0b19451d-6ae4-4510-b233-be9e018a2f4b/JOB_521783__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Nach dem überraschenden Tod ihres Mannes trifft Hanna Berger ein weiterer Schicksalsschlag. Ihr Mann hatte ihr die desolaten finanziellen Verhältnisse verschwiegen, und nun steht sie völlig mittellos da. Ohne Geld und ohne Wohnung bleibt ihr nur das Sozialamt und schließlich die Straße. Ihrer Tochter gegenüber kann sie sich nicht offenbaren. Zu tief sind die Gräben zwischen den beiden Frauen. Aber Hanna will nicht aufgeben. Sie ist stolz und fest entschlossen, mit eigener Kraft aus dieser verheerenden Situation wieder herauszufinden.",
-    "mediathek_desc": "Spielfilm Deutschland 2015 \r\n\r\nHanna Berger hätte sich nie träumen lassen, wie schnell man unverschuldet auf der Straße landen kann. Nach dem plötzlichen Tod ihres Mannes steht sie vor einem ungeahnten Schuldenberg. Ihr bleibt nur der Gang zum Sozialamt. \r\n\r\nMit Christiane Hörbiger, Margarita Broich, Nadine Boske, Dirk Borchardt, Gundi Ellert u. a. | Buch: Thorsten Näter | Regie: Florian Baxmeyer",
-    "director": "Florian Baxmeyer",
-    "actors": [
-      "Christiane Hörbiger",
-      "Dirk Borchardt",
-      "Gundi Ellert"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/wbb7CjT65BrBWHtaMyxwXoazba0.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1674609600,
-    "isNew": false,
-    "tmdb_id": 368171,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMS0yNV8wMi0yMC1NRVo"
-  },
-  {
     "title": "Auf einmal war es Liebe",
     "search": "Auf einmal war es Liebe",
     "year": "2019",
@@ -1879,7 +1853,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2005,7 +1979,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795046935,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 614292,
     "tmdb_type": "movie"
   },
@@ -3057,7 +3031,7 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1795589084,
+    "timestamp": 1795929579,
     "isNew": true,
     "tmdb_id": 616803,
     "tmdb_type": "movie"
@@ -3280,7 +3254,7 @@
     "original_title": "Cash Truck - Montagskino Adrenalin",
     "year": "2021",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/23/10/231009_2215_sendung_spf/2/231009_2215_sendung_spf_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/video/filme/cash-truck-movie-100/cash-truck-100",
+    "url_website": "https://www.zdf.de/filme/cash-truck-movie-100",
     "plot": "Er nennt sich einfach nur „H“ und arbeitet bei einer Geldtransportfirma, die jede Woche Hunderte von Millionen Dollar in Los Angeles hin und her transportiert. Überfälle auf die rollenden Safes sind fast schon an der Tagesordnung. H und seine Kollegen dürfen dann nicht zimperlich sein, wenn es darum geht, das ihnen anvertraute Geld zu beschützen. Doch den wahren Grund, warum der so verschlossen wirkende H bei der Firma angeheuert hat, verrät er zunächst niemandem: Er hat eine ganz persönliche Motivation, die Drahtzieher hinter einer Reihe besonders brutaler Raubüberfälle, die zusammenhängen zu scheinen, zu finden. Und so genau, wie die Täter über die Routen der Transporter Bescheid wussten, müssen sie Insider-Infos aus dem Unternehmen bekommen. H nimmt die Sache in die eigene Hand, um die Kriminellen zur Strecke zu bringen. Er schürt mit seinen Alleingängen aber auch das Misstrauen seiner Kollegen …",
     "mediathek_desc": "Ein wortkarger Einzelgänger heuert bei einer jüngst von einem schweren Raub getroffenen Sicherheitsfirma an. Bald vereitelt er mit ungeahnten Fertigkeiten einen neuerlichen Überfall.",
     "director": "Steven Chasman",
@@ -3297,8 +3271,8 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1696882500,
-    "isNew": false,
+    "timestamp": 1795317000,
+    "isNew": true,
     "tmdb_id": 637649,
     "tmdb_type": "movie"
   },
@@ -3379,6 +3353,34 @@
     "tmdb_id": 6005,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/3sat/spielfilm/charleys-tante-102.html"
+  },
+  {
+    "title": "Chinatown",
+    "search": "Chinatown",
+    "original_title": "Chinatown",
+    "year": "1974",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c4cd15e4-1bfa-4acc-b4d9-b7e8eb208c5c/VA-STA/XQ+KS+CHEV1/024207-000-D.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/024207-000-A/chinatown/",
+    "plot": "Los Angeles in den 1930ern: Der Privatdetektiv Jake Gittes wird von Evelyn Mulwray, der Frau einer angesehenen Lokalgröße beauftragt, ihren Mann zu überwachen. Tatsächlich verschafft er ihr Fotos von ihrem Mann Hollis und einer jungen Frau. Die erscheinen bald darauf in einer Zeitung und Gittes muss feststellen, dass seine Auftraggeberin gar nicht die Frau des Opfers war, sondern eine Unbekannte. In seiner Ehre gekränkt macht Gittes weiter und sticht direkt in ein Wespennest rund um ein korruptes Bewässerungsprojekt in der Wüstenregion der Stadt. Als Mulwray ertrunken aufgefunden wird, wird die Angelegenheit immer mysteriöser. Drahtzieher der Affäre scheint ein gewisser Noah Cross zu sein und auch die junge Dame von den Fotos scheint eine große Rolle zu spielen …",
+    "mediathek_desc": "Im Los Angeles der 1930er Jahre kommt Privatdetektiv Gittes bei einem scheinbar banalen Auftrag skandalösen Vorgängen auf die Spur und gerät in einen Sumpf von Korruption und Gewalt. – Roman Polanskis Thriller (1974) erhielt zahlreiche Auszeichnungen, unter anderem vier Golden Globes und einen Oscar. Jack Nicholson und Faye Dunaway brillieren in den Hauptrollen.",
+    "director": "Roman Polanski",
+    "actors": [
+      "Jack Nicholson",
+      "Faye Dunaway",
+      "John Huston"
+    ],
+    "rating": "7.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/fNRwDvUNJtRP66hsC0BnDRrnltT.jpg",
+    "genres_list": [
+      "Krimi",
+      "Mystery",
+      "Thriller"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1796066100,
+    "isNew": true,
+    "tmdb_id": 829,
+    "tmdb_type": "movie"
   },
   {
     "title": "Chuzpe - Klops braucht der Mensch!",
@@ -3855,7 +3857,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795035053,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 295547,
     "tmdb_type": "movie"
   },
@@ -6759,7 +6761,7 @@
     "original_title": "Der Schneider von Panama",
     "year": "2001",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/05/240504_sony_2015_sendung_nsf/1/240504_sony_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-schneider-von-panama-movie-100/der-schneider-von-panama-100",
+    "url_website": "https://www.zdf.de/filme/der-schneider-von-panama-movie-100",
     "plot": "Der High Society-Schneider Harry Pendel ist in Panama gleichermaßen bekannt für gut sitzende Anzüge wie für seine phantasievollen Geschichten. Sein Leben scheint sorgenfrei, bis eines Tages der gewissenlose, britische Spion Andrew Osnard in seinem Laden erscheint und Pendel mittels Erpressung dazu zwingt, das „Beichtgeheimnis“ des Schneiders aller hohen Herren zu brechen. Doch was tun, wenn es nichts zu berichten gibt? In seiner Not beginnt Harry Pendel eine Verschwörung zu erfinden, die sich durch alle Gesellschaftsschichten Panamas zieht und bald die Aufmerksamkeit der ausländischen Geheimdienste erweckt. Doch diese Geschichte des Schneiders von Panama gerät außer Kontrolle.",
     "mediathek_desc": "Harry Pendel ist Schneider der Mächtigen von Panama. Er ist bekannt für sein Geschichtenerzählen und seine Anzüge. Doch schon bald haben seine Geschichten eine tödliche Wirkung.",
     "director": "John Boorman",
@@ -6775,8 +6777,8 @@
       "Thriller"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1692305700,
-    "isNew": false,
+    "timestamp": 1795320002,
+    "isNew": true,
     "tmdb_id": 2575,
     "tmdb_type": "movie"
   },
@@ -8389,35 +8391,6 @@
     "tmdb_id": 185763,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-gottesanbeterin-100.html"
-  },
-  {
-    "title": "Die Heimsuchung",
-    "search": "Die Heimsuchung",
-    "year": "2021",
-    "video_url": "https://pd-videos.daserste.de/int/2023/02/14/3f499411-6e86-41b6-8078-13963a957065/JOB_540573__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Ben wacht nach einem missglückten Einsatz aus dem künstlichen Koma auf. Der Personenschützer muss damit klarkommen, dass er den Tod eines kleinen Mädchens nicht verhindern konnte. Um sich zu erholen, nimmt der BKA-Beamte eine Auszeit vom Polizeidienst und fährt mit seiner Freundin Marion an die Ostsee. Dort verbrachte er als Kind glückliche Tage. Der seit Jahren erste Besuch bei den Eltern ist zugleich die Rückkehr an die Stätte schmerzhafter Erinnerungen, denn damals kam sein bester Freund Timmi bei einem rätselhaften Unfall ums Leben. Zu seinem Erstaunen erfährt er nun, dass der inzwischen erwachsene Timmi lebt und als Wachkomapatient in einem Krankenhaus liegt. Zusammen mit Marion, eine auf dieses Krankheitsbild spezialisierte Ärztin, möchte Ben mithilfe der MRT-Technik zu Timmi vordringen. Vielleicht lässt sich das Trauma lösen, wenn es gelingt, die Ursache ans Licht zu bringen. Anders als Ben scheinen aber weder Timmis Vater noch Dorfpolizist Nolting daran interessiert zu sein.",
-    "mediathek_desc": "Spielfilm Deutschland 2021 In die Abgründe der Psyche begibt sich Kostja Ullmann als Hauptdarsteller in \"Die Heimsuchung\". Als traumatisierter Polizist taucht er in ein seit langem ungeklärtes Verbrechen ein, dessen Lösung sich hinter einem Geheimnis verbirgt. Mit Kostja Ullmann, Kristin Suckow, Michael Witte, Martin Feifel, Deborah Kaufmann u. a. | Regie: Stephan Rick I Buch: Thorsten Wettcke",
-    "director": "Stephan Rick",
-    "actors": [
-      "Kostja Ullmann",
-      "Kristin Suckow",
-      "Michael Witte"
-    ],
-    "rating": "5.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/sJ52OvRzeprYHwyuesSyCVK41CC.jpg",
-    "genres_list": [
-      "Thriller",
-      "Krimi",
-      "Mystery",
-      "Drama",
-      "TV-Film"
-    ],
-    "channel": "ARD",
-    "timestamp": 1677357900,
-    "isNew": false,
-    "tmdb_id": 878057,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMi0yNV8yMS00NS1NRVo"
   },
   {
     "title": "Die Herbstzeitlosen",
@@ -12123,7 +12096,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1794916898,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1824857,
     "tmdb_type": "movie"
   },
@@ -12831,7 +12804,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1794991144,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1580654,
     "tmdb_type": "movie"
   },
@@ -13256,6 +13229,35 @@
     "tmdb_id": 337743,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNi0yNl8xNS0zMC1NRVNa"
+  },
+  {
+    "title": "Eltern allein zu Haus: Die Winters",
+    "search": "Eltern allein zu Haus: Die Winters",
+    "original_title": "Eltern allein zu Haus: Die Winters",
+    "year": "2017",
+    "video_url": "https://ctv-videos.daserste.de/int/2023/03/15/bc2637c5-09cf-4938-a34f-c3b6debc33fa/JOB_564488__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2VsdGVybi1hbGxlaW4tenUtaGF1cy8yMDIzLTAzLTI1XzE1LTMwLU1FWg",
+    "plot": "Der zweite Teil der Reihe beleuchtet die Eheprobleme der Winters. Tanja Winter zieht aus, und geht eine Beziehung mit einem Arbeitskollegen ein, Marie Winter zieht in eine Wohngemeinschaft in Berlin, und während Matthias Winter versucht, seine Ehe zu retten, lernt auch er jemanden kennen.",
+    "mediathek_desc": "Spielfilm Deutschland 2017 „Ihr wart zusammen irgendwo?“ Das fragt die Abiturientin Marie (Sinje Irslinger) ihre Eltern sarkastisch, als diese von einem gemeinsamen Termin erzählen. Tatsächlich haben Tanja (Susanna Simon) und Matthias Winter (Walter Sittler) – sie eine vitale Karrierefrau, er ein etwas schluffiger Ex-Lehrer und Hausmann – schon lange nicht mehr viel gemein....",
+    "director": "Josh Broecker",
+    "actors": [
+      "Walter Sittler",
+      "Susanna Simon",
+      "Sinje Irslinger"
+    ],
+    "rating": "3.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/4ZmonNvxF0ixtq7BvkmrbZS8tTn.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Romanze",
+      "Komödie",
+      "Familie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1792930500,
+    "isNew": false,
+    "tmdb_id": 452744,
+    "tmdb_type": "movie"
   },
   {
     "title": "Eltern und andere Wahrheiten",
@@ -15935,34 +15937,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMS0yNl8wMS01MC1NRVo"
   },
   {
-    "title": "Hafen im Nebel",
-    "search": "Hafen im Nebel",
-    "original_title": "Hafen im Nebel",
-    "year": "1938",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e00e3715-1dbb-4566-b2c7-3e6d1f5eba88/VA-STA/XQ+KS+CHEV1/021416-000-C.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/021416-000-A/hafen-im-nebel/",
-    "plot": "Jean, Deserteur des Indochinakrieges, sucht Zuflucht in der französischen Hafenstadt Le Havre, Treffpunkt zwielichtiger Gestalten. Von hier soll es per Schiff in die Freiheit gehen. Auf der Suche nach einer Unterkunft lernt er die schöne Nelly kennen und verliebt sich in sie. Aber auch der Gauner Lucien buhlt um Nellys Gunst. Und Zabel, Nellys Vormund, hegt mehr als väterliche Gefühle für die junge Frau.",
-    "mediathek_desc": "Normandie, in den 1930er Jahren: Der desertierte Soldat Jean verliebt sich in die schöne Nelly. Doch das junge Liebesglück ist in Gefahr. Der Verbrecher Lucien und seine Leute bedrängen Nelly, die von Jean verteidigt wird, was Lucien rachsüchtig stimmt ... – Marcel Carnés \"Hafen im Nebel\" ist einer der herausragenden Filme des französischen Poetischen Realismus.",
-    "director": "Marcel Carné",
-    "actors": [
-      "Jean Gabin",
-      "Michel Simon",
-      "Michèle Morgan"
-    ],
-    "rating": "7.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/6y4MWjaURzdLjCg7EoVobWpjK8D.jpg",
-    "genres_list": [
-      "Romanze",
-      "Drama",
-      "Krimi"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1794430125,
-    "isNew": false,
-    "tmdb_id": 46326,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Hallo Spencer - Der Film",
     "search": "Hallo Spencer - Der Film",
     "original_title": "Hallo Spencer - Der Film",
@@ -16272,7 +16246,7 @@
       "Krimi"
     ],
     "channel": "ZDF",
-    "timestamp": 1795159684,
+    "timestamp": 1795985545,
     "isNew": true,
     "tmdb_id": 416976,
     "tmdb_type": "movie",
@@ -17154,57 +17128,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMy0xMV8xNC0wMC1NRVo"
   },
   {
-    "title": "Hotel Heidelberg - Kommen und Gehen",
-    "search": "Hotel Heidelberg - Kommen und Gehen",
-    "year": "2016",
-    "video_url": "https://pd-videos.daserste.de/int/2023/01/11/9611de5e-3b59-488b-83a8-cfb92dc18bfb/JOB_526465__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Im idyllisch gelegenen „Hotel Heidelberg“ muss sich Junior-Chefin Annette Kramer  nicht nur mit den wachsenden Ansprüchen der Hotelgäste auseinandersetzen, sondern als alleinerziehende Mutter auch mit den Problemen ihres pubertierenden Sohnes Jeremy. Und auch die charismatische Hotelgründerin Hermine Kramer  macht ihrer Tochter durch ihr ständiges Einmischen in die Geschäfte das Leben nicht gerade leichter. Immerhin ist da noch Annettes Therapeut Ingolf der sich mächtig ins Zeug legt, um sie vor größeren Abstürzen zu bewahren.",
-    "mediathek_desc": "Spielfilm Deutschland 2016 \r\n\r\nAnnette bekommt von Dr. Muthesius einen Heiratsantrag. Für sie gibt es keinen Zweifel: Er ist ein Mann fürs Leben! Doch schon bald knarzt es zwischen den Frischverliebten und auch im Hotel braut sich einiges zusammen.\r\n\r\nMit Hannelore Hoger, Ulrike C. Tscharre, Christoph Maria Herbst, Rüdiger Vogler, Stephan Grossmann | Regie: Michael Rowitz",
-    "director": "",
-    "actors": [
-      "Hannelore Hoger",
-      "Christoph Maria Herbst",
-      "Stephan Grossmann"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/hQjzo3pQs3r7IcMXzDLLMHVBTrN.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1674306000,
-    "isNew": false,
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMS0yMV8xNC0wMC1NRVo",
-    "tmdb_id": 82112,
-    "tmdb_type": "tv"
-  },
-  {
-    "title": "Hotel Heidelberg - Tag für Tag",
-    "search": "Hotel Heidelberg - Tag für Tag",
-    "year": "2016",
-    "video_url": "https://pd-videos.daserste.de/int/2023/01/18/502c874b-8832-4b6b-9d21-0ef059d8a1b0/JOB_529160__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Im idyllisch gelegenen „Hotel Heidelberg“ muss sich Junior-Chefin Annette Kramer  nicht nur mit den wachsenden Ansprüchen der Hotelgäste auseinandersetzen, sondern als alleinerziehende Mutter auch mit den Problemen ihres pubertierenden Sohnes Jeremy. Und auch die charismatische Hotelgründerin Hermine Kramer  macht ihrer Tochter durch ihr ständiges Einmischen in die Geschäfte das Leben nicht gerade leichter. Immerhin ist da noch Annettes Therapeut Ingolf der sich mächtig ins Zeug legt, um sie vor größeren Abstürzen zu bewahren.",
-    "mediathek_desc": "Spielfilm Deutschland 2016 \r\n\r\nAnnette Kramer (Annette Frier) droht alles über den Kopf zu wachsen. Nicht nur soll sie Hausfrau, Mutter und Ehefrau sein, sondern auch noch rund um die Uhr ein Hotel managen.\r\nDa hat ihr gerade noch gefehlt, dass ihr Mann Ingolf (Christoph Maria Herbst) zunehmend genervt ist von den immer kleiner werdenden Zeitfenstern, die sie für ihn übrig hat. Und dass sich Annet\n.....",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Hannelore Hoger",
-      "Christoph Maria Herbst",
-      "Stephan Grossmann"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/hQjzo3pQs3r7IcMXzDLLMHVBTrN.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1674910800,
-    "isNew": false,
-    "tmdb_id": 82112,
-    "tmdb_type": "tv",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMS0yOF8xNC0wMC1NRVo"
-  },
-  {
     "title": "Hüftkreisen mit Nancy",
     "search": "Hüftkreisen mit Nancy",
     "year": "2019",
@@ -17229,34 +17152,6 @@
     "tmdb_id": 566923,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/hueftkreisen-mit-nancy-movie-100"
-  },
-  {
-    "title": "I AM THE GREATEST",
-    "search": "I AM THE GREATEST",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/12/251202_0050_sendung_itg/4/251202_0050_sendung_itg_3360k_p36v17.mp4",
-    "plot": "Daniel wird auf einer überfüllten Straße angerempelt und stellt sich vor, dem Fremden Manieren beizubringen. Ein erstes Date ist für Marie vor allem eins: purer Stress! Was, wenn er merkt, wie gestört sie ist...? Robert sieht die anderen Eltern auf dem Spielplatz und ertrinkt in Selbstzweifeln. Allein nachts in ihrem Zimmer hört Yara seltsame Geräusche – ein Monster oder ihre Mama? Karsten ist auf der Überholspur. Wer bremst, verliert. Agathe sucht nach einer Trennung inneren Frieden, doch die Wut bleibt. Und Lenny träumt von Mo, seinem Idol – und davon, endlich gesehen zu werden.",
-    "mediathek_desc": "Sieben Episoden, sieben Gedankenwelten, sieben Menschen: ihre Ängste und Fantasien zeigen den Kampf ums Überleben in einer Welt, die so oft überfordert.",
-    "director": "Nicolai Zeitler",
-    "actors": [
-      "Katharina Stark",
-      "Mark Waschke",
-      "Christian Erdt"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/IXdLJ0gUPmDQSAh83OwQGTAVLW.jpg",
-    "genres_list": [
-      "Romanze",
-      "Komödie",
-      "Drama",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790843476,
-    "isNew": false,
-    "tmdb_id": 1544039,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/i-am-the-greatest-movie-100"
   },
   {
     "title": "I See You - Das Böse ist näher als du denkst",
@@ -17699,7 +17594,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795002900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 666618,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY3NGYwZjMyLTZiNmMtNGNmMi04MGNmLTMxZmU4YTk4N2ZhY19nYW56ZVNlbmR1bmc"
@@ -22909,32 +22804,6 @@
     "url_website": "https://www.zdf.de/filme/merz-gegen-merz---entscheidungen-movie-100"
   },
   {
-    "title": "Merz gegen Merz - Geheimnisse",
-    "search": "Merz gegen Merz - Geheimnisse",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/24/09/240912_2015_sendung_fis/5/240912_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Die Ex-Eheleute Merz sind wieder da. Anne findet heraus, dass sie eine jahrelang versteckte Halbschwester hat. Und die heißt auch Anne und ist die viel bessere Version von ihr.",
-    "mediathek_desc": "Die Ex-Eheleute Merz sind wieder da. Anne findet heraus, dass sie eine jahrelang versteckte Halbschwester hat. Und die heißt auch Anne und ist die viel bessere Version von ihr.",
-    "director": "Felix Stienz",
-    "actors": [
-      "Annette Frier",
-      "Christoph Maria Herbst",
-      "Claudia Rieschel"
-    ],
-    "rating": "7.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/gR65LajEdzuDvSElyY3p2wTfYaw.jpg",
-    "genres_list": [
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1783594525,
-    "isNew": false,
-    "tmdb_id": 1276842,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/merz-gegen-merz---geheimnisse-movie-100"
-  },
-  {
     "title": "Merz gegen Merz - Geständnisse",
     "search": "Merz gegen Merz - Geständnisse",
     "year": "2026",
@@ -23766,32 +23635,6 @@
     "tmdb_id": 155854,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMS0wOF8xNC0wMC1NRVo"
-  },
-  {
-    "title": "Männer sind zum Abgewöhnen",
-    "search": "Männer sind zum Abgewöhnen",
-    "year": "2001",
-    "video_url": "https://pd-videos.daserste.de/int/2023/02/27/e151f143-5c6f-42c3-8956-aa95b2fd3afc/JOB_571048__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die 36-jährige Musik- und Bewegungstherapeutin Marlene Hagedorn hat nach zwei gescheiterten Partnerschaften mit der Spezies \"Mann\" so ziemlich abgeschlossen. Unglücklich ist sie darum nicht. Denn Marlene fühlt sich von ihrem Beruf und dem manchmal chaotischen häuslichen Leben mit ihren drei Töchtern, der 18-jährigen Nadja, der 13-jährigen Miriam und der kleinen Cilli, vollständig ausgefüllt.",
-    "mediathek_desc": "Spielfilm Deutschland 2000\r\n\r\nDie 36-jährige Bewegungstherapeutin Marlene Hagedorn hat sich mit ihrem Status als alleinerziehende Mutter dreier lebhafter Töchter bestens arrangiert. Bis sie ihren neuen Nachbarn Henri Schaaf kennen lernt. Der sensible Komponist ist Marlene auf den ersten Blick sympathisch. Aber leider steckt Henri in einer akuten Schaffenskrise, für die er das chaotische Treiben de\n.....",
-    "director": "Christian Schumacher",
-    "actors": [
-      "Christine Neubauer",
-      "Stefan Jürgens",
-      "Doris Kunstmann"
-    ],
-    "rating": "7.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/g4Jho2ZZlrI64syGmzXt0fNJTf5.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ARD",
-    "timestamp": 1678237500,
-    "isNew": false,
-    "tmdb_id": 361663,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMy0wOF8wMi0wNS1NRVo"
   },
   {
     "title": "Männer und andere Katastrophen",
@@ -24740,6 +24583,34 @@
     "tmdb_id": 249397,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/nymphomaniac-2-100.html"
+  },
+  {
+    "title": "Obendrüber, da schneit es",
+    "search": "Obendrüber, da schneit es",
+    "original_title": "Obendrüber, da schneit es",
+    "year": "2012",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/16/12/161225_sendung_fdw/18/161225_sendung_fdw_a1a2_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/obendrueber-da-schneit-es-movie-100",
+    "plot": "Miriam hat Bammel vorm ersten Heiligabend ohne Julchens Vater. Nicht nur bei ihr kriselt es: Nachbarin Waldi streikt, weil ihr Gatte die Gans vergessen hat, der Alleinerziehende aus dem Stock darüber wirft den Christbaum raus, weil seine Tochter nicht mitzieht, und das Pärchen von oben hat sich wegen eines zerbrochenen Goldengels verkracht. Derweil bereitet sich \"Ersatzpfarrer\" Gregor auf seine erste Weihnachtspredigt vor…",
+    "mediathek_desc": "Weihnachten! Alle Jahre wieder sind die Erwartungen hoch. Und gerade deshalb wird aus einer kleinen Unzufriedenheit schnell tiefste Verzweiflung.",
+    "director": "Vivian Naefe",
+    "actors": [
+      "Diana Amft",
+      "Wotan Wilke Möhring",
+      "Gisela Schneeberger"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/5ePJGwA3WNW8X9zaAfSKxgmHV34.jpg",
+    "genres_list": [
+      "Drama",
+      "TV-Film",
+      "Romanze"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1795960800,
+    "isNew": true,
+    "tmdb_id": 245481,
+    "tmdb_type": "movie"
   },
   {
     "title": "Offenes Geheimnis",
@@ -28267,32 +28138,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Spiders - Ihr Biss ist der Tod",
-    "search": "Spiders - Ihr Biss ist der Tod",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261012_0105_sendung_spf/1/261012_0105_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "plot": "Kaleb wird bald 30 und war noch nie so einsam wie jetzt. Er streitet mit seiner Schwester um ihr Erbe und hat sich von seinem besten Freund getrennt. Da er sich für exotische Tiere begeistert, kommt er eines Tages mit einer ungewöhnlichen Spinne nach Hause und lässt sie versehentlich entwischen. Bald wird sein unterprivilegierter Vorort ins Chaos gestürzt, als sich die tödlichen Spinnentiere vermehren. Die Bewohner des Projekts werden unter Quarantäne gestellt und sind gezwungen, neben den schrecklichen Spinnen zu leben, die immer größer werden.",
-    "mediathek_desc": "Kaleb lebt in einem sozial schwachen Vorort von Paris und schlägt sich mit Hehlerei durchs Leben. Doch es ist seine Vorliebe für exotische Tiere, die ihn in Schwierigkeiten bringt.",
-    "director": "Sébastien Vaniček",
-    "actors": [
-      "Théo Christine",
-      "Sofia Lesaffre",
-      "Finnegan Oldfield"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/zqyTAYnce20B3Lmiu3wwEzj1TxC.jpg",
-    "genres_list": [
-      "Horror",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1793311887,
-    "isNew": false,
-    "tmdb_id": 1063879,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/spiders---ihr-biss-ist-der-tod-movie-100"
-  },
-  {
     "title": "Spinning Man - Mörderischer Zweifel",
     "search": "Mörderischer Zweifel",
     "year": "2018",
@@ -28652,7 +28497,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1794921765,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1389664,
     "tmdb_type": "movie"
   },
@@ -29261,7 +29106,7 @@
     "original_title": "Teufel in Blau",
     "year": "1995",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/18/12/181230_sony_0110_sendung_spf/1/181230_sony_0110_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/teufel-in-blau-movie-100/teufel-in-blau-102",
+    "url_website": "https://www.zdf.de/filme/teufel-in-blau-movie-100",
     "plot": "Los Angeles: Easy Rawlins - momentan ohne Arbeit - weiß nicht, wie er die nächste Miete bezahlen soll. Da bietet ihm ein undurchsichtiger Typ namens Albright einen lukrativen Job an. Natürlich greift Easy sofort zu: er soll eine geheimnisvolle Lady aufspüren - Daphne Monet, die nach einer Affaire mit einem Politiker spurlos verschwunden ist. Easy taucht ab ins Milieu der neonschrillen Bars und dunklen Clubs und trifft auf Coretta, eine Freundin von Daphne. Eine kurze Romanze mit ihr endet jäh: Coretta wird brutal ermordet! Und schon ist Easy mitten drin im tödlichen Sumpf aus korrupter Politik, brutalen Cops, Erpressung und Mord. Jetzt ruft er seinen Freund Mouse zu Hilfe. Der kann mit dem Schießeisen umgehen wie kein anderer ...",
     "mediathek_desc": "Los Angeles 1948. Der Weltkriegsveteran Easy Rawlins hat schon bessere Tage gesehen. Gerade hat er seine Arbeit in der Flugzeugindustrie verloren und sucht einen neuen Job.",
     "director": "Carl Franklin",
@@ -29279,8 +29124,8 @@
       "Mystery"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1546128600,
-    "isNew": false,
+    "timestamp": 1795314001,
+    "isNew": true,
     "tmdb_id": 8512,
     "tmdb_type": "movie"
   },
@@ -30765,6 +30610,58 @@
     "url_website": "https://www.3sat.de/film/spielfilm/uli-der-knecht-100.html"
   },
   {
+    "title": "Um Himmels Willen - Das Wunder von Fatima",
+    "search": "Um Himmels Willen - Das Wunder von Fatima",
+    "original_title": "Um Himmels Willen - Das Wunder von Fatima",
+    "year": "2014",
+    "video_url": "https://ctv-videos.daserste.de/dach/2022/12/14/20343b8c-cf62-4550-a940-afd00a837708/JOB_511405__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0yNV8wMC00MC1NRVo",
+    "plot": "Das Weihnachtsfest steht vor der Tür und mit ihm die Zeit der guten Taten. So ist der „Engel von Kaltenthal“ zurück und beglückt die Bedürftigen mit anonymem Geldsegen. Für die wohlhabende Witwe Sonja Berger (Bibiana Zeller) bringen die Tage Aufregung pur. In der Zeitung entdeckt sie ein Bild, auf dem sie ihre verschwundene Jugendliebe Thomas (Peter Franke) vermutet: Offenbar arbeitet er als Stadtführer in Fatima. Um das herauszufinden, bittet sie Schwester Hanna (Janina Hartwig), sie in den portugiesischen Wallfahrtsort zu begleiten. Obwohl die Schwester mitten in den Vorbereitungen für die Feier zugunsten der Kriegswaisen steckt, stimmt sie schließlich der ungewöhnlichen Pilgerreise zu – vor allem dank der Überredungskünste von Bürgermeister Wöller (Fritz Wepper), der überraschend seinen Begleitschutz anbietet.",
+    "mediathek_desc": "Spielfilm Deutschland 2014 Weihnachtshektik in Kaltenthal. Während im Kloster die Vorbereitungen zur Feier für die Kriegswaisen auf Hochtouren laufen, plant Bürgermeister Wöller einen Mallorca-Kurztrip. Doch daraus wird nichts. Die vermögende Witwe Sonja Berger bittet Schwester Hanna, sie auf eine Mission zu begleiten: Sie möchte im Wallfahrtsort Fatima ihre Jugendliebe suchen. Auch Wöller hat starkes Interesse zu helfen....",
+    "director": "",
+    "actors": [
+      "Fritz Wepper",
+      "Janina Hartwig",
+      "Gaby Dohm"
+    ],
+    "rating": "N/A",
+    "thumb": "https://image.tmdb.org/t/p/w342/f35EVWcBFSkSLW3gFtAPjviqh8x.jpg",
+    "genres_list": [
+      "Sonstige"
+    ],
+    "channel": "ARD",
+    "timestamp": 1797678900,
+    "isNew": true,
+    "tmdb_id": 1222492,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Um Himmels Willen - Mission unmöglich",
+    "search": "Um Himmels Willen - Mission unmöglich",
+    "original_title": "Um Himmels Willen - Mission unmöglich",
+    "year": "2012",
+    "video_url": "https://ctv-videos.daserste.de/dach/2021/12/14/3ef36a43-33dc-481e-85a1-1dbb93baa3e5/JOB_510176__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL3VtIGhpbW1lbHMgd2lsbGVuLzIwMjEtMTItMjRfMTctMDAtTUVa",
+    "plot": "Nicht das bevorstehende Christfest versetzt Bürgermeister Wöller (Fritz Wepper) in Hochstimmung, sondern die Hoffnung auf einen schwer erwirtschafteten Geldsegen. Er hat nämlich seine klapprigen Gebrauchtwagen nach Nigeria verkauft. Mit einem satten Gewinn – glaubt er. Doch jetzt kommt Wöller dahinter, dass er einem gerissenen Betrüger auf den Leim gegangen ist: Gewinn – null, Kosten – viele. Und das ist noch nicht das Schlimmste, hat er doch, um diverse vermeintliche Gebühren und die Verschiffung der Autos zu bezahlen, in die Gemeindekasse von Kaltenthal gegriffen. Nun muss Wöller schnellstmöglich nach Afrika, um zu retten, was zu retten ist.",
+    "mediathek_desc": "Nicht das bevorstehende Christfest versetzt Bürgermeister Wöller in Hochstimmung, sondern die Hoffnung auf einen schwer erwirtschafteten Geldsegen. Er hat nämlich seine klapprigen Gebrauchtwagen nach Nigeria verkauft. Mit einem satten Gewinn - glaubt er. Doch jetzt kommt Wöller dahinter, dass er einem gerissenen Betrüger auf den Leim gegangen ist: Gewinn - null, Kosten - viele....",
+    "director": "",
+    "actors": [
+      "Fritz Wepper",
+      "Janina Hartwig",
+      "Jutta Speidel"
+    ],
+    "rating": "N/A",
+    "thumb": "https://image.tmdb.org/t/p/w342/hHlt5ifZeYNsbC2OyuwKCk9AAna.jpg",
+    "genres_list": [
+      "Sonstige"
+    ],
+    "channel": "ARD",
+    "timestamp": 1797672600,
+    "isNew": true,
+    "tmdb_id": 1222490,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Um Himmels Willen - Weihnachten in Kaltenthal",
     "search": "Um Himmels Willen - Weihnachten in Kaltenthal",
     "year": "2008",
@@ -30839,7 +30736,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1795004752,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
   },
@@ -32500,6 +32397,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Weihnachten im Olymp",
+    "search": "Weihnachten im Olymp",
+    "original_title": "Weihnachten im Olymp",
+    "year": "2025",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/12/251225_2015_sendung_sof/1/251225_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/weihnachten-im-olymp-movie-100",
+    "plot": "Inmitten des Weihnachtsrummels treffen verschiedene Menschen aufeinander, darunter ein Finanzbuchhalter und eine alleinerziehende Putzfrau. Ein schicksalhafter Heiligabend im Luxus-Kaufhaus Olymp wird für die langjährige Geschäftsführerin Lale zum einschneidenden Erlebnis, als diese nach 40 Jahren ihre erste Liebe wiedersieht.",
+    "mediathek_desc": "Ein schicksalhafter Heiligabend im Luxus-Kaufhaus Olymp wird für die langjährige Geschäftsführerin Lale zum einschneidenden Erlebnis, als diese nach 40 Jahren ihre erste Liebe wiedersieht.",
+    "director": "Felix Fuchssteiner",
+    "actors": [
+      "Mariele Millowitsch",
+      "Joachim Król",
+      "Eric Cordes"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/wcEpLXgXwPwiBHSb0PSykovSh8P.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Romanze",
+      "Komödie"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1795981500,
+    "isNew": true,
+    "tmdb_id": 1580660,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Weihnachten im Schnee",
     "search": "Weihnachten im Schnee",
     "original_title": "Weihnachten im Schnee",
@@ -32689,7 +32614,7 @@
     "title": "Wenn wir uns begegnen",
     "search": "Wenn wir uns begegnen",
     "year": "2008",
-    "video_url": "https://pd-videos.daserste.de/int/2019/12/16/50d4d288-2202-4caf-849d-9cbb6ebd4e4d/JOB_510132__sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2019/12/16/50d4d288-2202-4caf-849d-9cbb6ebd4e4d/JOB_510132__sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Es ist der 24. Dezember: In der Notaufnahme eines Kreisrankenhauses bereitet man sich auf eine turbulente Nacht vor: Chefarzt Professor Singer, der seine Frau verloren hat und sich seither noch mehr in die Arbeit stürzt, und die Chirurgin Hannah Cornelsen, die über die Arbeit vergessen kann, dass sie und ihr Mann sich auseinandergelebt haben. Das Krankenhaus wird an Heiligabend zu einem Mikrokosmos, in dem unterschiedlichste Menschen und Schicksale aufeinandertreffen - und für alle wird am kommenden Morgen das Leben in einem völlig anderen Licht erscheinen.",
     "mediathek_desc": "Spielfilm Deutschland 2008 \r\n\r\nHeiligabend in Deutschland. In der Notaufnahme eines Kreiskrankenhauses herrscht nicht unbedingt besinnliche Stimmung. Vielmehr bereiten die Ärzte und Pfleger sich wie jedes Jahr auf eine ereignisreiche Nacht vor. Dabei plagen einige Mitglieder des Teams erhebliche persönliche Probleme: Der renommierte Chefarzt Professor Dr. Max Singer (Uwe Kockisch) zum Beispiel ver\n.....",
     "director": "Sigi Rothemund",
@@ -32705,8 +32630,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1734694200,
-    "isNew": false,
+    "timestamp": 1797851400,
+    "isNew": true,
     "tmdb_id": 295264,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yMF8xMi0zMC1NRVo"
@@ -32969,7 +32894,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1794916500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 296516,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0wNV8wMi0wMC1NRVNa"
@@ -34452,7 +34377,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795001700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 349801,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzE0M2M4NDVmLTQ0OWItNGQ5ZS1iOWM5LWEwYjY2MzFkMTA5OF9nYW56ZVNlbmR1bmc"
