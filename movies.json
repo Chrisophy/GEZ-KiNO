@@ -388,11 +388,11 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1785953700,
-    "isNew": false,
+    "timestamp": 1795470648,
+    "isNew": true,
     "tmdb_id": 1451030,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/video/filme/acht-movie-100/acht-104"
+    "url_website": "https://www.zdf.de/filme/acht-movie-100"
   },
   {
     "title": "Aber jetzt erst recht",
@@ -1699,60 +1699,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/arrhythmia-100.html"
   },
   {
-    "title": "Arthur der Große",
-    "search": "Arthur der Große",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260801_2335_sendung_spf/1/260801_2335_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "plot": "Im Laufe von zehn Tagen und einer Strecke von 435 Meilen entsteht zwischen dem Profi-Abenteurer Michael Light (Mark Wahlberg) und seinem rauflustigen Straßenhund Arthur ein unzertrennliches Band. Light sucht verzweifelt nach einer letzten Chance für einen Sieg, als er einen Sponsor davon überzeugt, ihn und ein Team von Athleten (Simu Liu, Nathalie Emmanuel und Ali Suliman) bei der Adventure Racing World Championship in der Dominikanischen Republik zu unterstützen. Während das Team bei dem Rennen an die Grenzen der Belastbarkeit geht, definiert Arthur neu, was Sieg, Loyalität und Freundschaft wirklich bedeuten.",
-    "mediathek_desc": "Ein kleiner Fleischball steht am Beginn einer großen Freundschaft. Bei einem Wettbewerb im Regenwald trifft US-Sportler Michael mit seinem Team auf einen verwahrlosten Streuner.",
-    "director": "Dorothy Canton",
-    "actors": [
-      "Mark Wahlberg",
-      "Simu Liu",
-      "Juliet Rylance"
-    ],
-    "rating": "7.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/vXTwXJMwXIL6TZWXqkME5QfLo1o.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1785787801,
-    "isNew": false,
-    "tmdb_id": 618588,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/arthur-der-grosse-movie-100"
-  },
-  {
-    "title": "Assignment - Der Auftrag",
-    "search": "Assignment - Der Auftrag",
-    "original_title": "Assignment - Der Auftrag",
-    "year": "1997",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/04/250402_sony_2310_sendung_nsf/2/250402_sony_2310_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/assignment---der-auftrag-movie-100",
-    "plot": "Ein FBI-Agent, der Zeuge eines Bombenattentats des Terroristen Carlos wurde, erhält 15 Jahre nach der Tat die Gelegenheit, den Verbrecher dingfest zu machen. Ein US-Marineoffizier, der den Terroristen verblüffend ähnelt, soll diesen aus der Reserve locken. Doch je mehr sich der Offizier seine Rolle aneignet, desto mehr muß er das Böse in sich zulassen.",
-    "mediathek_desc": "Ein schrecklicher Terroranschlag erschüttert Paris. Der CIA-Mann Jack Shaw vermutet den weltweit berüchtigten Terroristen Carlos Sanchez als Drahtzieher.",
-    "director": "Christian Duguay",
-    "actors": [
-      "Aidan Quinn",
-      "Donald Sutherland",
-      "Ben Kingsley"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/lhuV5cvxFhUrB6F4smVZGmdSwbT.jpg",
-    "genres_list": [
-      "Thriller",
-      "Action",
-      "Krimi"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1795308300,
-    "isNew": true,
-    "tmdb_id": 18355,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Astrid",
     "search": "Astrid",
     "year": "2018",
@@ -1853,7 +1799,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2347,7 +2293,7 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1795169679,
+    "timestamp": 1796031921,
     "isNew": true,
     "tmdb_id": 243739,
     "tmdb_type": "movie"
@@ -2401,7 +2347,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795607453,
+    "timestamp": 1796027637,
     "isNew": true,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
@@ -4569,32 +4515,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/das-leuchten-der-erinnerung-100.html"
   },
   {
-    "title": "Das Licht in einem dunklen Haus",
-    "search": "Das Licht in einem dunklen Haus",
-    "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/22/11/221128_2015_sendung_fdw/1/221128_2015_sendung_fdw_a1a2_3360k_p36v15.mp4",
-    "plot": "Hauptkommissar Johannes Fischer, seine Chefin Konstanze Satorius und Kommissar Jan Kettle beschäftigt ein rätselhafter Mord, als der Geschäftsmann Kilian Falter von einer Hotelterrasse im 14. Stock heruntergestoßen wird",
-    "mediathek_desc": "Wer bringt eine Komapatientin um und hinterlässt Tränen an deren Bett? Die Kommissare um J. Fischer bearbeiten einen Fall, der das Leben von acht Menschen für immer veränderte.",
-    "director": "Lars-Gunnar Lotz",
-    "actors": [
-      "Henry Hübchen",
-      "Victoria Trauttmansdorff",
-      "Lucas Reiber"
-    ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/iIABJN2txG9LLEuVCzLol1pr9jQ.jpg",
-    "genres_list": [
-      "Krimi",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784119566,
-    "isNew": false,
-    "tmdb_id": 980178,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/das-licht-in-einem-dunklen-haus-movie-100"
-  },
-  {
     "title": "Das Menschlein Matthias",
     "search": "Das Menschlein Matthias",
     "year": "1941",
@@ -6756,33 +6676,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-schatz-im-silbersee-100.html"
   },
   {
-    "title": "Der Schneider von Panama",
-    "search": "Der Schneider von Panama",
-    "original_title": "Der Schneider von Panama",
-    "year": "2001",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/05/240504_sony_2015_sendung_nsf/1/240504_sony_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-schneider-von-panama-movie-100",
-    "plot": "Der High Society-Schneider Harry Pendel ist in Panama gleichermaßen bekannt für gut sitzende Anzüge wie für seine phantasievollen Geschichten. Sein Leben scheint sorgenfrei, bis eines Tages der gewissenlose, britische Spion Andrew Osnard in seinem Laden erscheint und Pendel mittels Erpressung dazu zwingt, das „Beichtgeheimnis“ des Schneiders aller hohen Herren zu brechen. Doch was tun, wenn es nichts zu berichten gibt? In seiner Not beginnt Harry Pendel eine Verschwörung zu erfinden, die sich durch alle Gesellschaftsschichten Panamas zieht und bald die Aufmerksamkeit der ausländischen Geheimdienste erweckt. Doch diese Geschichte des Schneiders von Panama gerät außer Kontrolle.",
-    "mediathek_desc": "Harry Pendel ist Schneider der Mächtigen von Panama. Er ist bekannt für sein Geschichtenerzählen und seine Anzüge. Doch schon bald haben seine Geschichten eine tödliche Wirkung.",
-    "director": "John Boorman",
-    "actors": [
-      "Pierce Brosnan",
-      "Geoffrey Rush",
-      "Jamie Lee Curtis"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/uetsWnectyibOsjkL2BwhdLoPma.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1795320002,
-    "isNew": true,
-    "tmdb_id": 2575,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der Schut",
     "search": "Der Schut",
     "year": "1964",
@@ -7547,7 +7440,7 @@
       "Horror"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1795643065,
+    "timestamp": 1795643761,
     "isNew": true,
     "tmdb_id": 931944,
     "tmdb_type": "movie"
@@ -7945,7 +7838,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795095000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 73899,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxMy0xMi0zMV8xNy0wMC1NRVo"
@@ -9974,6 +9867,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzllNzM5YjZhLWNmYjEtNDI0NC05MDVjLWMzNDAzMzQxY2IwN19nYW56ZVNlbmR1bmc"
   },
   {
+    "title": "Die Verachtung",
+    "search": "Die Verachtung",
+    "original_title": "Die Verachtung",
+    "year": "1963",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/5b97f83c-e489-461e-9114-0d6ed3bfa5ce/VA-STA/XQ+KS+CHEV1/018170-000-C.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/018170-000-A/die-verachtung/",
+    "plot": "Der Regisseur Fritz Lang dreht für den Produzenten Jeremy Prokosch einen Film über den griechischen Helden Odysseus. Paul Javal, ein junger Autor, wird engagiert, um das Drehbuch umzuschreiben. Nach einer ersten Besprechung lädt Prokosch Javal und dessen Frau Camille in seine Villa ein. Prokosch ist an Camille sehr interessiert und lässt nichts unversucht, um sie nach Hause zu fahren. Ihr Mann Paul hat nichts dagegen, im Gegenteil: Er besteht darauf, dass Camille Prokoschs Angebot annimmt. Camille ist überzeugt, dass Paul nur seine Karriere im Kopf hat und sie deshalb mit Prokosch verkuppeln will. Sie schreibt an Paul einen Brief, in dem sie ihre Verachtung für sein Handeln unmissverständlich darlegt. Doch zu einer Aussprache soll es nicht mehr kommen.",
+    "mediathek_desc": "Die Ehe zwischen Drehbuchautor Paul (Michel Piccoli) und seiner schönen Frau Camille (Brigitte Bardot) zerbricht während der Dreharbeiten zu dem \"Odysseus\"-Film von Regisseur Fritz Lang (gespielt von Fritz Lang selbst). Als Paul die Annäherungsversuche des Produzenten an Camille nicht unterbindet, glaubt sie, ihr Mann verkaufe sie für seine Karriere ...",
+    "director": "Jean-Luc Godard",
+    "actors": [
+      "Brigitte Bardot",
+      "Michel Piccoli",
+      "Jack Palance"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/qAdVrQjg2YuIopsSMxSUe41b0cH.jpg",
+    "genres_list": [
+      "Drama",
+      "Romanze"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1764561600,
+    "isNew": false,
+    "tmdb_id": 266,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Vergesslichkeit der Eichhörnchen",
     "search": "Die Vergesslichkeit der Eichhörnchen",
     "year": "2020",
@@ -11573,31 +11493,6 @@
     "tmdb_id": 375113,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzNjZjEwMzZlLTcxNWUtNGQ2Ni1iMTRlLWM4ODJlZGM2NThkZF9nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "Ein Dorf rockt ab",
-    "search": "Ein Dorf rockt ab",
-    "year": "2017",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/17/05/170518_sendung_dof/6/170518_sendung_dof_a1a2_3360k_p36v15.mp4",
-    "plot": "Der Hof der resoluten Landwirtin Caro Leonhard ist hochverschuldet und schon seit einiger Zeit machen ihr die Banken ziemlich großen Druck. Rettung scheint jedoch in Form eines großen Heavy-Metal-Festivals zu nahen, auf das ihre 15-jährige Tochter Antonia aufmerksam macht. Denn wenn sie ihre Wiese zu diesem Zwecke vermietet, könnten die Geldsorgen mit einem Mal der Vergangenheit angehören. Dumm nur, dass Caro sich so gar nicht mit der Musikrichtung und der dazugehörigen Kultur anfreunden kann. Trotzdem willigt sie ein und stößt damit ihren Mann Paul gehörig vor den Kopf, da sie ihm vorher nichts davon erzählt hat. Und auch die Dorfgemeinschaft steht alles andere als vereint hinter dem Vorhaben. Dabei ist doch noch kein Gast da – und als Mike und seine Metalfreunde auftauchen, wird es erst so richtig chaotisch…",
-    "mediathek_desc": "Die resolute Landwirtin Caro hat die Hosen in ihrer Familie an. Dennoch weiß selbst sie keinen Ausweg mehr: Der Hof ist rettungslos verschuldet.",
-    "director": "Holger Haase",
-    "actors": [
-      "Hannes Jaenicke",
-      "Christina Große",
-      "Roman Knižka"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/mfyqMnVHEo8JJPgF44GXxhuPlrT.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784189632,
-    "isNew": false,
-    "tmdb_id": 458377,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/ein-dorf-rockt-ab-movie-100"
   },
   {
     "title": "Ein Drilling kommt selten allein",
@@ -13608,31 +13503,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/es-ist-nur-eine-phase-hase-100.html"
   },
   {
-    "title": "Es kommt noch besser",
-    "search": "Es kommt noch besser",
-    "year": "2015",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/18/09/180916_2146_sendung_fis/3/180916_2146_sendung_fis_3360k_p36v15.mp4",
-    "plot": "Die Firma \"Mode Pirsch\" hat alle Trends verschlafen, der Onlineauftritt kommt Jahre zu spät. Leidtragende sind die Mitarbeiter. Es trifft nach dreißig Jahren Betriebszugehörigkeit auch Chefsekretärin Ina Becker. Der Gang ins Jobcenter ist für die nicht sehr selbstbewusste Fünzigjährige demütigend. Vom Mann für eine Jüngere verlassen und hoch verschuldet, muss sie Geld verdienen. Im Kurs \"B.1.3.\" bei Sven Selig soll sie lernen, wie man sich bewirbt, neu orientiert und den Marktwert steigert. Hier prallt sie auf \"Hartzer\" wie Enno die weder etwas zu verlieren, noch etwas zu gewinnen haben - und auf ihren Exchef Walter, der rechtzeitig seine Schäfchen ins Trockene gebracht hat und nur mal schauen will, wie man Zeit sinnvoller totschlägt…",
-    "mediathek_desc": "Die 55-jährige Chefsekretärin Ina Becker verliert durch Insolvenz ihres Unternehmens ihren langjährigen Job und muss sich beruflich neu orientieren. Alles scheint aussichtslos.",
-    "director": "Florian Froschmayer",
-    "actors": [
-      "Andrea Sawatzki",
-      "Florence Kasumba",
-      "Maximilian Brückner"
-    ],
-    "rating": "10.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/judGx1sL4h2rQPrb2r1D0DM35qQ.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794831132,
-    "isNew": false,
-    "tmdb_id": 339633,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/es-kommt-noch-besser-movie-100"
-  },
-  {
     "title": "Eureka",
     "search": "Eureka",
     "original_title": "Eureka",
@@ -13663,7 +13533,7 @@
     "title": "Eva Zacharias",
     "search": "Eva Zacharias",
     "year": "2006",
-    "video_url": "https://pd-videos.daserste.de/int/2023/05/25/00f2ee7e-d911-4f3c-9d61-d3e71e7dfd4d/JOB_518870__sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2023/05/25/00f2ee7e-d911-4f3c-9d61-d3e71e7dfd4d/JOB_518870__sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Eva Zacharias zieht mit ihrer Familie in den kleinen Alpenort Moosbach, wo ihr Mann Peter einen verantwortungsvollen Job im Labor eines Chemieunternehmens bekommen hat. Eva und ihre Kinder Martin und Laura fühlen sich in der Kleinstadt pudelwohl - bis es in der ländlichen Idylle zu merkwürdigen Zwischenfällen kommt. Ingo, der asthmakranke Freund ihres Sohnes Martin, wird beim schwimmen im Fluss ohnmächtig. Eva spürt, dass es sich hier um weit mehr handelt, als um einen harmlosen Badeunfall...",
     "mediathek_desc": "Spielfilm Deutschland 2006\r\n\r\nDie selbstbewusste Eva Zacharias ist mit ihrer Familie in die beschauliche Kleinstadt Moosbach gezogen, wo ihr Ehemann Peter einen verantwortungsvollen Posten bei einem Chemieunternehmen bekommen hat. Doch die Idylle trügt. \r\n\r\nMit Christine Neubauer, Dominic Raacke, Peter Davor, Gabriel Barylli u. a. | Buch: Saskia Lechtenbrink, Susanne Zanke I Regie: Susanne Zanke",
     "director": "Susanne Zanke",
@@ -13678,8 +13548,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1753576500,
-    "isNew": false,
+    "timestamp": 1796650200,
+    "isNew": true,
     "tmdb_id": 332073,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNy0yN18wMi0zNS1NRVNa"
@@ -13710,57 +13580,6 @@
     "tmdb_id": 433681,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMC0yN18wMS01NS1NRVNa"
-  },
-  {
-    "title": "Ewig Dein",
-    "search": "Ewig Dein",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/04/250414_2015_sendung_fdw/1/250414_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Die anfangs sehr harmonische Beziehung von Lampendesignerin Judith mit Supermarkt-Bekanntschaft Hannes bekommt schnell tiefe Risse - Entkommen unmöglich? Mit ihrem neuen Freund, den Architekten Hannes, macht Judith einen wahren Glücksgriff. Er ist attraktiv, höflich und sehr großzügig. Genau der Richtige, um in stillen Momenten gemeinsam zu entspannen. Liebevoll umgarnt er Judith und schickt ihr täglich frische Rosen. Auch Judiths Familie und Freunde sind auf Anhieb von Hannes angetan. Doch die anfängliche Unbeschwertheit schlägt in Beklemmung um, als Hannes' obsessive Zuwendung Judith zunehmend erdrückt. Da ändert eine Venedig-Reise alles.",
-    "mediathek_desc": "Judith führt ein erfolgreiches Singleleben, bis sie Hannes trifft, ohne zu wissen, dass sich hinter dem charmanten Mann ein gefährlicher, obsessiver Stalker verbirgt.",
-    "director": "Johanna Moder",
-    "actors": [
-      "Julia Koschitz",
-      "Manuel Rubey",
-      "Mara Romei"
-    ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/vN2AK1KPzrQ0sWPkVEJq8BygroA.jpg",
-    "genres_list": [
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795387004,
-    "isNew": true,
-    "tmdb_id": 1409383,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/ewig-dein-movie-100"
-  },
-  {
-    "title": "Extraklasse 2+",
-    "search": "Extraklasse 2+",
-    "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/05/210503_2015_sendung_fdw/4/210503_2015_sendung_fdw_a1a2_3360k_p36v15.mp4",
-    "plot": "Gemeinsam mit seinen Schülern wird Ralph vor eine unliebsame Aufgabe gestellt: Die Abendschule zieht in ein innovatives Bildungszentrum um. Ralph hält das für einen schlechten Scherz.",
-    "mediathek_desc": "Gemeinsam mit seinen Schülern wird Ralph vor eine unliebsame Aufgabe gestellt: Die Abendschule zieht in ein innovatives Bildungszentrum um. Ralph hält das für einen schlechten Scherz.",
-    "director": "Matthias Tiefenbacher",
-    "actors": [
-      "Axel Prahl",
-      "Aglaia Szyszkowitz",
-      "Katharina Thalbach"
-    ],
-    "rating": "3.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/8UDZZGF5PaOlZgaayACvFcfwWA9.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784140103,
-    "isNew": false,
-    "tmdb_id": 822980,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/extraklasse-2-movie-100"
   },
   {
     "title": "Eyjafjallajökull - Der unaussprechliche Vulkanfilm",
@@ -14494,6 +14313,32 @@
     "tmdb_id": 1788,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/footloose-104.html"
+  },
+  {
+    "title": "Franky Five Star",
+    "search": "Franky Five Star",
+    "original_title": "Franky Five Star",
+    "year": "2023",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/12/241231_0015_sendung_dks/3/241231_0015_sendung_dks_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/franky-five-star-movie-100",
+    "plot": "Franky ist irgendwie anders. Ihr Kopf ist ein \"Hotel\", in dem vier Persönlichkeiten leben, die immer wieder ihr Leben in der realen Welt durcheinanderbringen.",
+    "mediathek_desc": "Franky ist irgendwie anders. Ihr Kopf ist ein \"Hotel\", in dem vier Persönlichkeiten leben, die immer wieder ihr Leben in der realen Welt durcheinanderbringen.",
+    "director": "Birgit Möller",
+    "actors": [
+      "Lena Urzendowsky",
+      "Cino Djavid",
+      "Meryem Öz"
+    ],
+    "rating": "5.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/3c7aNO4krTdc1gs7laaTEVyp02V.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1785129044,
+    "isNew": false,
+    "tmdb_id": 716936,
+    "tmdb_type": "movie"
   },
   {
     "title": "Frau Holles Garten",
@@ -16246,7 +16091,7 @@
       "Krimi"
     ],
     "channel": "ZDF",
-    "timestamp": 1795985545,
+    "timestamp": 1796073221,
     "isNew": true,
     "tmdb_id": 416976,
     "tmdb_type": "movie",
@@ -17101,31 +16946,6 @@
     "tmdb_id": 347866,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/hot-summer-nights-100.html"
-  },
-  {
-    "title": "Hotel Heidelberg - ... wer sich ewig bindet",
-    "search": "Hotel Heidelberg - ... wer sich ewig bindet",
-    "year": "2019",
-    "video_url": "https://pd-videos.daserste.de/int/2023/03/01/bedd00aa-65c4-4d07-88ad-c43fdfecce0a/JOB_535154__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Spielfilm Deutschland 2019\r\n\r\nAnnette Kramer steckt als Alleinherrscherin im Hotel Heidelberg bis zum Hals in Arbeit. Darunter leidet nicht nur ihr Adoptivsohn Ole, dessen Probleme in der Schule bereits das Jugendamt auf den Plan rufen, sondern auch ihr Ehemann Ingolf. Als Annette auch noch eine Anfrage aus der Lokalpolitik annimmt, platzt Ingolf der Kragen: Er möchte seine Frau zwingen, endlich k\n.....",
-    "mediathek_desc": "Spielfilm Deutschland 2019\r\n\r\nAnnette Kramer steckt als Alleinherrscherin im Hotel Heidelberg bis zum Hals in Arbeit. Darunter leidet nicht nur ihr Adoptivsohn Ole, dessen Probleme in der Schule bereits das Jugendamt auf den Plan rufen, sondern auch ihr Ehemann Ingolf. Als Annette auch noch eine Anfrage aus der Lokalpolitik annimmt, platzt Ingolf der Kragen: Er möchte seine Frau zwingen, endlich k\n.....",
-    "director": "Edzard Onneken",
-    "actors": [
-      "Annette Frier",
-      "Christoph Maria Herbst",
-      "Hannelore Hoger",
-      "Kathrin Ackermann"
-    ],
-    "rating": "6.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/hQjzo3pQs3r7IcMXzDLLMHVBTrN.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1678539600,
-    "isNew": false,
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMy0xMV8xNC0wMC1NRVo"
   },
   {
     "title": "Hüftkreisen mit Nancy",
@@ -18516,6 +18336,482 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - Casino Royale",
+    "search": "James Bond 007 - Casino Royale",
+    "original_title": "James Bond 007 - Casino Royale",
+    "year": "2006",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_casino_royale_spf/1/261201_1000_007_casino_royale_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---casino-royale-movie-102/james-bond-007---casino-royale-104",
+    "plot": "Sein erster Auftrag, nachdem er die Lizenz zum Töten erhalten hat, führt den MI6-Agenten James Bond nach Madagaskar, wo er auf den Terroristen Mollaka angesetzt wird. Zwar verläuft nicht alles nach Plan, doch als Bond auf eigene Faust weiter ermittelt, kommt er auf die Spur von Le Chiffre, dem Bankier einer weltweit operierenden Terror-Organisation. Dieser plant, das Vermögen seiner Organisation durch ein illegales Pokerspiel im „Casino Royale“ in Montenegro um ein Vielfaches zu erhöhen, wofür natürlich auch ein hoher Einsatz nötig ist. Der MI6 sieht daher die Chance, die Terroristen in den finanziellen Ruin zu treiben und beauftragt James Bond, die Pläne von Le Chiffre zunichte zu machen.",
+    "mediathek_desc": "Nachdem James Bond den Status eines 00-Agenten erhalten hat, führen ihn seine Ermittlungen von einem Bombenbauer in Madagaskar zu einem geplanten Anschlag auf ein Skyfleet-Flugzeug in Miami.",
+    "director": "Martin Campbell",
+    "actors": [
+      "Daniel Craig",
+      "Eva Green",
+      "Mads Mikkelsen"
+    ],
+    "rating": "7.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/uvigE215SzXdsEFPN0XRFR9RPiA.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1459800900,
+    "isNew": false,
+    "tmdb_id": 36557,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Der Hauch des Todes",
+    "search": "James Bond 007 - Der Hauch des Todes",
+    "original_title": "James Bond 007 - Der Hauch des Todes",
+    "year": "1987",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_hauch_des_todes_spf/4/261201_1000_007_der_hauch_des_todes_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---der-hauch-des-todes-movie-100/james-bond-007---der-hauch-des-todes-100",
+    "plot": "James Bond verhilft einem russischen General zur Flucht in den Westen. Von ihm erfährt er, dass der KGB in einer groß angelegten Aktion alle feindlichen Agenten töten will. Wenig später wird der General vor den Augen des Secret Service entführt. 007 schöpft einen Verdacht.",
+    "mediathek_desc": "James Bond soll den sowjetischen General Georgi Koskov bei seiner Flucht in den Westen unterstützen. Während der Operation in Bratislava entdeckt er eine Scharfschützin, die Koskov töten soll.",
+    "director": "John Glen",
+    "actors": [
+      "Timothy Dalton",
+      "Maryam D'Abo",
+      "Joe Don Baker"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/10Od1LGlmBbz4EVjPTyTtDV8zuU.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1474758600,
+    "isNew": false,
+    "tmdb_id": 708,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Diamantenfieber",
+    "search": "James Bond 007 - Diamantenfieber",
+    "original_title": "James Bond 007 - Diamantenfieber",
+    "year": "1971",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_diamantenfieber_spf/1/261201_1000_007_diamantenfieber_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---diamantenfieber-movie-100/james-bond-007---diamantenfieber-102",
+    "plot": "Große Mengen Diamanten verschwinden, ohne auf dem internationalen Markt wieder aufzutauchen. James Bond wird in einen Schmugglerring infiltriert, um der Sache nachzugehen. Die Spur führt nach Las Vegas und zu keinem Geringeren als Bonds Erzfeind Ernst Stavro Blofeld.",
+    "mediathek_desc": "Der MI6 beauftragt James Bond herauszufinden, wer große Teile der weltweiten Diamantenvorräte hortet.",
+    "director": "Guy Hamilton",
+    "actors": [
+      "Sean Connery",
+      "Jill St. John",
+      "Charles Gray"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/2HJYuNpFZG5YGaZGNV4vAJM8mop.jpg",
+    "genres_list": [
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1472940300,
+    "isNew": false,
+    "tmdb_id": 681,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Ein Quantum Trost",
+    "search": "James Bond 007 - Ein Quantum Trost",
+    "original_title": "James Bond 007 - Ein Quantum Trost",
+    "year": "2008",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_ein_quantum_trost_spf/1/261201_1000_007_ein_quantum_trost_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---ein-quantum-trost-movie-100/james-bond-007---ein-quantum-trost-102",
+    "plot": "Nach dem Tod von Vesper Lynd versucht James Bond an die Hintermänner des Komplotts gegen Lynd zu kommen. Beim MI6 wird dazu Mr. White verhört, dem durch einen internen Verrat während des Verhörs die Flucht gelingt. Die Spur führt Bond nach Haiti. Dort gelangt er durch die attraktive Camille an den zwielichtigen Dominic Greene, der mit dem Komplott in Verbindung zu stehen scheint. Bond muss fortan nicht nur einmal um sein Leben bangen...",
+    "mediathek_desc": "Die Handlung setzt nur wenige Minuten nach den Ereignissen von \"Casino Royale\" ein.",
+    "director": "Callum McDougall",
+    "actors": [
+      "Daniel Craig",
+      "Olga Kurylenko",
+      "Mathieu Amalric"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/5aFAFIQrB4uHfuEByUknFGRvLOE.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1483996500,
+    "isNew": false,
+    "tmdb_id": 10764,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Feuerball",
+    "search": "James Bond 007 - Feuerball",
+    "original_title": "James Bond 007 - Feuerball",
+    "year": "1965",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_feuerball_spf/1/261201_1000_007_feuerball_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---feuerball-movie-100/james-bond-007---feuerball-102",
+    "plot": "Die Verbrecherorganisation Phantom bringt zwei Atombomben in ihre Gewalt und verlangt nun innerhalb von sieben Tagen 100 Millionen Pfund in Form lupenreiner Diamanten als Lösegeld. Der Secret Service schickt James Bond auf die Bahamas, um wieder einmal die Welt zu retten.",
+    "mediathek_desc": "Die Verbrecherorganisation Spectre entführt einen NATO-Bomber mit zwei Atomsprengköpfen und fordert von der NATO 100 Millionen Pfund Lösegeld.",
+    "director": "Terence Young",
+    "actors": [
+      "Sean Connery",
+      "Claudine Auger",
+      "Adolfo Celi"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/re3zKpNdDDRnaT1YkqMBo8N5tlF.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1472337000,
+    "isNew": false,
+    "tmdb_id": 660,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Goldfinger",
+    "search": "James Bond 007 - Goldfinger",
+    "original_title": "James Bond 007 - Goldfinger",
+    "year": "1964",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_100_007_goldfinger_spf/1/261201_100_007_goldfinger_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---goldfinger-movie-100/james-bond-007---goldfinger-102",
+    "plot": "Die teuerste Art zu töten. James Bond, der Superagent seiner Majestät, wird auf die Fährte eines verbrecherischen Genies gesetzt, das die Goldreserven von Fort Knox in seinen Besitz bringen will. Bonds Gegner Goldfinger ist der Mann, der seine abtrünnig gewordene Geliebte einem tödlichen Veredelungsprozeß aussetzte, indem er sie mit Gold überzog. Männliche Rivalen barbiert Odd-Job, der Leibwächter des exzentrischen Mulitmillionärs, mit seiner rasiermesserscharfen Hutkrempe aus Metall. Mit Hilfe von Pussy Galore will Bond den Raub des Goldes vereiteln...",
+    "mediathek_desc": "James Bond erhält den Auftrag, den milliardenschweren Geschäftsmann Auric Goldfinger zu überwachen, der im Verdacht steht, in großem Stil Gold zu schmuggeln.",
+    "director": "Guy Hamilton",
+    "actors": [
+      "Sean Connery",
+      "Gert Fröbe",
+      "Honor Blackman"
+    ],
+    "rating": "7.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/okCBHoGLpyvZq8WRUZo9cKtox2I.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1471726800,
+    "isNew": false,
+    "tmdb_id": 658,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Im Angesicht des Todes",
+    "search": "James Bond 007 - Im Angesicht des Todes",
+    "original_title": "James Bond 007 - Im Angesicht des Todes",
+    "year": "1985",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_angesicht_des_todes_spf/1/261201_1000_007_im_angesicht_des_todes_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---im-angesicht-des-todes-movie-100/james-bond-007---im-angesicht-des-todes-102",
+    "plot": "Ein im Westen entwickelter Mikrochip, der unempfindlich gegen elektromagnetische Strahlung durch Nuklearexplosionen ist, fällt dem KGB in die Hände. James Bond soll die undichte Stelle finden. Schnell fällt sein Verdacht auf den Großindustriellen Max Zorin.",
+    "mediathek_desc": "Ein Mikrochip, den James Bond bei einem in Sibirien getöteten Agenten sicherstellt, führt ihn auf die Spur des Industriellen Max Zorin.",
+    "director": "John Glen",
+    "actors": [
+      "Roger Moore",
+      "Tanya Roberts",
+      "Christopher Walken"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/1q95oXKELFwEpqkPkNdKpY40BKN.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1483567200,
+    "isNew": false,
+    "tmdb_id": 707,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Leben und sterben lassen",
+    "search": "James Bond 007 - Leben und sterben lassen",
+    "original_title": "James Bond 007 - Leben und sterben lassen",
+    "year": "1973",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_leben_und_sterben_lassen_spf/1/261201_1000_007_leben_und_sterben_lassen_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---leben-und-sterben-lassen-movie-100/james-bond-007---leben-und-sterben-lassen-100",
+    "plot": "An drei verschiedenen Orten der Erde werden gleichzeitig drei Agenten des britischen Geheimdienstes umgebracht. James Bond wird mit dem brisanten Fall beauftragt, der ihn nach New York führt. Dort stößt er auf den mysteriösen Unterweltboss Mr. Big, der ihn bereits als nächstes Ziel auserkoren hat. Bond kann jedoch entkommen und findet bald eine Verbindung zwischen Mr. Big und dem Diplomaten Katanga. Doch seine Spur führt noch viel weiter in die Unterwelt New Yorks.",
+    "mediathek_desc": "Während James Bond die Morde an drei britischen Agenten untersucht, stößt er auf den Gangster Mr. Big und dessen Verbindung zu Dr. Kananga, dem Präsidenten des Karibikstaates San Monique.",
+    "director": "Guy Hamilton",
+    "actors": [
+      "Roger Moore",
+      "Yaphet Kotto",
+      "Jane Seymour"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/suFU9xpyZYtJaTjUyOHbgELuqj7.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1452204600,
+    "isNew": false,
+    "tmdb_id": 253,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Liebesgrüße aus Moskau",
+    "search": "James Bond 007 - Liebesgrüße aus Moskau",
+    "original_title": "James Bond 007 - Liebesgrüße aus Moskau",
+    "year": "1963",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_liebesgruesse_aus_moskau_spf/1/261201_1000_007_liebesgruesse_aus_moskau_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---liebesgruesse-aus-moskau-movie-100/james-bond-007---liebesgruesse-aus-moskau-102",
+    "plot": "James Bond soll in Istanbul eine russische Dechiffriermaschine von einer übergelaufenen Agentin erhalten. Das verlockende Angebot entpuppt sich jedoch als tödliche Falle.",
+    "mediathek_desc": "James Bond erhält den Auftrag, der jungen Russin Tatiana Romanova bei ihrer angeblichen Flucht in den Westen zu helfen.",
+    "director": "Terence Young",
+    "actors": [
+      "Sean Connery",
+      "Daniela Bianchi",
+      "Pedro Armendáriz"
+    ],
+    "rating": "7.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/vmrQOory7HiGII0cZqZLMGpbsUD.jpg",
+    "genres_list": [
+      "Action",
+      "Thriller",
+      "Abenteuer"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1464473700,
+    "isNew": false,
+    "tmdb_id": 657,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Lizenz zum Töten",
+    "search": "James Bond 007 - Lizenz zum Töten",
+    "original_title": "James Bond 007 - Lizenz zum Töten",
+    "year": "1989",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_lizenz_zum_toeten_spf/4/261201_1000_007_lizenz_zum_toeten_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---lizenz-zum-toeten-movie-100/james-bond-007---lizenz-zum-toeten-100",
+    "plot": "James Bond und sein amerikanischer Kollege Felix Leiter verhaften den Drogenbaron Sanchez. Als diesem die Flucht gelingt, rächt er sich auf furchtbare Weise an Leiter und seiner Frau. Bond kennt nur noch ein Ziel: Rache.",
+    "mediathek_desc": "Auf dem Weg zur Hochzeit seines Freundes Felix Leiter in Florida machen James Bond und Leiter einen Zwischenstopp, um den Drogenbaron Franz Sanchez festzunehmen.",
+    "director": "John Glen",
+    "actors": [
+      "Timothy Dalton",
+      "Carey Lowell",
+      "Robert Davi"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/rTGkZ0E69mmBCKVZpNSONlRBA6I.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1475962200,
+    "isNew": false,
+    "tmdb_id": 709,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Man lebt nur zweimal",
+    "search": "James Bond 007 - Man lebt nur zweimal",
+    "original_title": "James Bond 007 - Man lebt nur zweimal",
+    "year": "1967",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_man_lebt_nur_zweimal_spf/1/261201_1000_007_man_lebt_nur_zweimal_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---man-lebt-nur-zweimal-movie-100/james-bond-007---man-lebt-nur-zweimal-102",
+    "plot": "Ein mysteriöses Raumschiff entführt eine russische und eine amerikanische Raumkapsel und bringt die Welt an den Rand eines Weltkrieges. James Bond ermittelt in Japan, trifft auf seinen Erzfeind Blofeld und die raffinierte Helga Brandt.",
+    "mediathek_desc": "James Bond wird in Hongkong scheinbar von chinesischen Agenten ermordet.",
+    "director": "Lewis Gilbert",
+    "actors": [
+      "Sean Connery",
+      "Akiko Wakabayashi",
+      "Mie Hama"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/ytGRF5H5A5VNBUZqUv6rsVPqqpm.jpg",
+    "genres_list": [
+      "Action",
+      "Thriller",
+      "Abenteuer"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1452033600,
+    "isNew": false,
+    "tmdb_id": 667,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Moonraker - Streng geheim",
+    "search": "James Bond 007 - Moonraker - Streng geheim",
+    "original_title": "James Bond 007 - Moonraker - Streng geheim",
+    "year": "1979",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_moonraker/1/261201_1000_007_moonraker_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---moonraker---streng-geheim-movie-100/james-bond-007---moonraker---streng-geheim-100",
+    "plot": "Während des Transportes auf dem Rücken einer Boeing 747 wird ein Space Shuttle entführt und das Flugzeug vernichtet. Seine Nachforschungen führen James Bond zu der Herstellerfirma des Shuttles. Schon bald merkt er, dass deren Besitzer Hugo Drax die gesamte Menschheit vernichten will. Es kommt zum Showdown im Weltall.",
+    "mediathek_desc": "Als ein Moonraker-Raumschiff während eines Transports entführt wird, beauftragt M James Bond mit den Ermittlungen.",
+    "director": "Lewis Gilbert",
+    "actors": [
+      "Roger Moore",
+      "Lois Chiles",
+      "Michael Lonsdale"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/6eLKYWcFWhtCTdaI2ErY60Z5uui.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Thriller",
+      "Sci-Fi"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1483653600,
+    "isNew": false,
+    "tmdb_id": 698,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Octopussy",
+    "search": "James Bond 007 - Octopussy",
+    "original_title": "James Bond 007 - Octopussy",
+    "year": "1983",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_octopussy_spf/1/261201_1000_007_octopussy_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---octopussy-movie-100/james-bond-007---octopussy-102",
+    "plot": "Um die wahren Hintergründe einer gigantischen Juwelenschieberei aufzuspüren, ist James Bond der geheimnisvollen Octopussy auf den Fersen. Sie ahnt nicht, dass sie von einem Wahnsinnigen hinters Licht geführt wird. Der russische General Orlov benutzt ihren Octopussy-Zirkus vorgeblich, mit ihm den geraubten Kreml-Schatz durch Europa zu schmuggeln. Tatsächlich dient er ihm nur als trojanisches Pferd für einen atomaren Sprengkörper, der auf dem Gelände der US-Airforce in Feldberg detonieren soll.",
+    "mediathek_desc": "Als der britische Agent 009 tot in der Residenz des britischen Botschafters in Ost-Berlin aufgefunden wird, trägt er ein Clownskostüm und bei sich ein gefälschtes Fabergé-Ei.",
+    "director": "Michael G. Wilson",
+    "actors": [
+      "Roger Moore",
+      "Maud Adams",
+      "Louis Jourdan"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/ezfTabPy2lhS2qZA6pByq4Hz8To.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1467408300,
+    "isNew": false,
+    "tmdb_id": 700,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Sag niemals nie",
+    "search": "James Bond 007 - Sag niemals nie",
+    "original_title": "James Bond 007 - Sag niemals nie",
+    "year": "1983",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_sag_niemals_nie_spf/1/261201_1000_007_sag_niemals_nie_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---sag-niemals-nie-movie-100/james-bond-007---sag-niemals-nie-100",
+    "plot": "Von einem Nato-Stützpunkt in England werden auf spektakuläre Weise zwei Atomraketen gestohlen. Als die Nato damit erpresst werden soll, schicken die Briten ihren Topagenten James Bond, um die nukleare Bedrohung abzuwenden, und die Gangster dingfest zu machen.",
+    "mediathek_desc": "Blofeld und sein Komplize Largo erpressen die Weltgemeinschaft. Sie haben zwei Atomsprengköpfe entführt. James Bond verfolgt die Spur von Largo über die Bahamas nach Südfrankreich.",
+    "director": "Irvin Kershner",
+    "actors": [
+      "Sean Connery",
+      "Klaus Maria Brandauer",
+      "Max von Sydow"
+    ],
+    "rating": "6.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/im3FnMct3LKIqzYdQqKMR3tkKKX.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796116500,
+    "isNew": true,
+    "tmdb_id": 36670,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Skyfall",
+    "search": "James Bond 007 - Skyfall",
+    "original_title": "James Bond 007 - Skyfall",
+    "year": "2012",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_skyfall_spf/3/261201_1000_007_skyfall_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---skyfall-movie-100/james-bond-007---skyfall-102",
+    "plot": "Auf der Jagd nach einer Liste von Undercoveragenten, die mit diesem Dokument enttarnt und in den sicheren Tod geschickt werden könnten, stürzt James Bond, von einer Kugel getroffen, in eine tiefe Schlucht. Von Freund und Feind für tot gehalten, hält sich 007 versteckt, bis ihn ein Bombenanschlag auf seinen Geheimdienst zum Handeln zwingt. So kehrt Bond zum MI6 zurück, kämpft gegen einen unbekannten Gegner, der nur ein Ziel kennt: Dem britischen Geheimdienst empfindlich zu schaden und dessen Chefin M zu töten.",
+    "mediathek_desc": "James Bond verfolgt den Auftragsmörder Patrice durch Istanbul, um einen Speicherstick mit den Namen eingeschleuster MI6- und NATO-Agenten zurückzuholen.",
+    "director": "Sam Mendes",
+    "actors": [
+      "Daniel Craig",
+      "Judi Dench",
+      "Javier Bardem"
+    ],
+    "rating": "7.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/AkpcDSA2NQb0tlNyOs2h00qX0K0.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1515525300,
+    "isNew": false,
+    "tmdb_id": 37724,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Spectre",
+    "search": "James Bond 007 - Spectre",
+    "original_title": "James Bond 007 - Spectre",
+    "year": "2015",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_spectre_spf/1/261201_1000_007_spectre_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---spectre-movie-100/james-bond-007---spectre-102",
+    "plot": "James Bond erhält eine kryptische Nachricht aus seiner Vergangenheit, die ihn auf die Spur einer finsteren Organisation bringt. Bond muss immer mehr entdecken, dass es viele Täuschungen und Lügen gibt, die er entschlüsseln muss. Während sein Boss M mit anderen Problemen kämpft, mit politischen Kräften konfrontiert ist, die den ganzen Geheimdienst gefährden, erkennt Bond erst nach und nach die schreckliche Wahrheit hinter Spectre.",
+    "mediathek_desc": "Während einer eigenmächtigen Mission in Mexiko-Stadt tötet Bond einen Auftragsmörder und wird daraufhin in London von M suspendiert.",
+    "director": "Sam Mendes",
+    "actors": [
+      "Daniel Craig",
+      "Christoph Waltz",
+      "Léa Seydoux"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/zmSO6LBHJdVAnlgRHlBmIyVfm6L.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1516216500,
+    "isNew": false,
+    "tmdb_id": 206647,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - jagt Dr. No",
+    "search": "James Bond 007 - jagt Dr. No",
+    "original_title": "James Bond 007 - jagt Dr. No",
+    "year": "1962",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_jagt_dr_no_spf/1/261201_1000_007_jagt_dr_no_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---jagt-dr-no-movie-100/james-bond-007---jagt-dr-no-102",
+    "plot": "Der mysteriöse Wissenschaftler Dr. No sabotiert von seiner geheimen Basis auf Jamaica aus das amerikanische Raumfahrtprogramm. Der Secret Service setzt seinen besten Agenten auf den Wissenschaftler an.",
+    "mediathek_desc": "James Bond reist nach Jamaika, um den mysteriösen Tod eines britischen Geheimagenten und dessen Sekretärin zu untersuchen.",
+    "director": "Terence Young",
+    "actors": [
+      "Sean Connery",
+      "Ursula Andress",
+      "Joseph Wiseman"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/1NN9uwOnZiw4rj3drWHo0JVGZuq.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1463864400,
+    "isNew": false,
+    "tmdb_id": 646,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Januar",
     "search": "Januar",
     "year": "2022",
@@ -19028,7 +19324,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795089300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 927132,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMC0wM18xNy0wMC1NRVNa"
@@ -21640,32 +21936,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/match-point-100.html"
   },
   {
-    "title": "Matze, Kebab und Sauerkraut",
-    "search": "Matze, Kebab und Sauerkraut",
-    "year": "2020",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/20/10/201029_2015_sendung_fis/5/201029_2015_sendung_fis_a1a2_3360k_p36v15.mp4",
-    "plot": "Die langjährigen Freunde Noah und Hakim verlieben sich in dieselbe Frau. Charlotte ist Fotografin aus Bayern, blond, blauäugig, deutsch und katholisch. Noah ist Jude und Hakim Muslim. Das Spannungsfeld zwischen den beiden Freunden, den Religionen und den bis dato befreundeten Familien ist damit aufgebaut",
-    "mediathek_desc": "Seit ihrer Kindheit sind Noah und Akim beste Freunde. Sie haben sich geschworen, dass nichts zwischen sie kommt. Doch damals wussten sie noch nichts von Charlotte.",
-    "director": "Christoph Schnee",
-    "actors": [
-      "Franz Dinda",
-      "Omar El-Saeidi",
-      "Christine Eixenberger"
-    ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/rORkHXJspjGjJV1GOxHzgRKvcxv.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784101496,
-    "isNew": false,
-    "tmdb_id": 733685,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/matze-kebab-und-sauerkraut-movie-100"
-  },
-  {
     "title": "McLenBurger - 100% Heimat",
     "search": "McLenBurger - 100% Heimat",
     "year": "2022",
@@ -21792,32 +22062,6 @@
     "tmdb_id": 386155,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/mein-fleisch-und-blut-100.html"
-  },
-  {
-    "title": "Mein Freund, das Ekel - der Film",
-    "search": "Mein Freund, das Ekel - der Film",
-    "year": "2019",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/19/05/190509_2015_sendung_fis/8/190509_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Der pensionierte Lehrer Olaf ist ein richtiges Ekel. Seit dem Tod seiner Frau mäkelt er an allen und allem herum. Besonders seine Schwester Elfie hat es schwer. Durch einem Schlaganfall ist er weitgehend an den Rollstuhl gebunden und tyrannisiert sie. Irgendwann reicht es ihr und sie bucht eine mehrmonatige Kreuzfahrt, allerdings nicht ohne Ersatz zu besorgen. Die resolute, alleinerziehende Trixie, die ständig pleite ist, darf mit ihren drei Kindern mietfrei wohnen, wenn für Olaf gesorgt wird.",
-    "mediathek_desc": "Olaf Hintz ist ein Ekel und Misanthrop. Nach Jahren des Kümmerns hat seine Schwester Elfie genug. Sie geht und vermietet ihren Teil der gemeinsamen Wohnung an die alleinerziehende Trixie.",
-    "director": "Marco Petry",
-    "actors": [
-      "Dieter Hallervorden",
-      "Alwara Höfels",
-      "Julius Göze"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/lYTZWPXZoTHqx14S0L595mrzBKY.jpg",
-    "genres_list": [
-      "Komödie",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784189711,
-    "isNew": false,
-    "tmdb_id": 601490,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/mein-freund-das-ekel---der-film-movie-100"
   },
   {
     "title": "Mein Gott, Anna!",
@@ -22879,34 +23123,6 @@
     "tmdb_id": 4566,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/michael-clayton-102.html"
-  },
-  {
-    "title": "Midsommar",
-    "search": "Midsommar",
-    "original_title": "Midsommar",
-    "year": "2019",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/10/251003_0235_sendung_spf/1/251003_0235_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/midsommar-movie-100",
-    "plot": "Obwohl ihre Beziehung kriselt, schließt sich Dani ihrem Freund Christian auf einen Sommertrip in einen kleinen Ort in Schweden an. Gemeinsam mit Christians Clique sind sie zu einem einmaligen Mittsommer-Festival eingeladen. Doch der anfänglich idyllische Eindruck der abgelegenen Gemeinschaft trügt und die freundlichen Dorfbewohner verhalten sich nach und nach merkwürdiger: Sie bereiten sich auf ein besonderes Mittsommer-Ritual vor, das nur alle 90 Jahre zelebriert wird. Was als puritanisches Fest der Liebe und Glückseligkeit beginnt, nimmt eine unheimliche Wendung, die das sonnengeflutete Paradies bis in die Eingeweide erschüttert.",
-    "mediathek_desc": "Nach einem tragischen Familienvorfall schließt sich Dani ihrem insgeheim trennungswilligen Freund Christian und seiner Clique zu einer Reise nach Schweden an. Diese wird zum Horrortrip.",
-    "director": "Ari Aster",
-    "actors": [
-      "Florence Pugh",
-      "Jack Reynor",
-      "William Jackson Harper"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/53p7M8w35cGCjQVsgVLpPIYEck0.jpg",
-    "genres_list": [
-      "Horror",
-      "Drama",
-      "Mystery"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1793315700,
-    "isNew": false,
-    "tmdb_id": 530385,
-    "tmdb_type": "movie"
   },
   {
     "title": "Missbrauch",
@@ -24607,7 +24823,7 @@
       "Romanze"
     ],
     "channel": "ZDF",
-    "timestamp": 1795960800,
+    "timestamp": 1796031924,
     "isNew": true,
     "tmdb_id": 245481,
     "tmdb_type": "movie"
@@ -26794,32 +27010,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMC0wMl8wMS01MC1NRVNa"
   },
   {
-    "title": "Schlaflos in Portugal",
-    "search": "Schlaflos in Portugal",
-    "year": "2021",
-    "video_url": "https://pd-videos.daserste.de/int/2023/03/29/bf5454d3-1dff-45ec-b6eb-fc9ce24d430c/JOB_543023__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die Ehepaare Livia und Richard sowie Amira und Martin sind Nachbarn und Freunde, ihre Kinder sind \"best buddies\". Einmal im Jahr fahren sie gemeinsam in Urlaub. Doch dieses Jahr ist plötzlich alles anders: Architektin Amira ist beruflich verhindert, Livia entdeckt, dass ihr Mann Richard fremdgeht. Ein gemeinsamer Urlaub unter diesen Umständen - undenkbar! Andererseits: Warum sollen alle verzichten und auch den pubertierenden Kindern den Spaß verderben? So argumentiert durchaus zwingend die pragmatische Amira. Also packen Livia und Martin die Kinder ein und fahren gemeinsam in das liebgewonnene Ferienhaus an der Algarve.",
-    "mediathek_desc": "Spielfilm Deutschland 2021\r\n\r\nDie Ehepaare Livia (Ulrike C. Tscharre) und Richard (Barry Atsma) sowie Amira (Melika Foroutan) und Martin (Oliver Mommsen) sind Nachbarn und Freunde, ihre Kinder (Julius Gause, Kya-Celina Barucki) sind „best buddies“. Einmal im Jahr fahren sie gemeinsam in Urlaub. Doch dieses Jahr ist plötzlich alles anders: Architektin Amira ist beruflich verhindert, Livia entdeckt,\n.....",
-    "director": "Florian Froschmayer",
-    "actors": [
-      "Ulrike C. Tscharre",
-      "Oliver Mommsen",
-      "Melika Foroutan"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/4TZlqNDO32nY5aXOT7EGFBYhqnR.jpg",
-    "genres_list": [
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ARD",
-    "timestamp": 1680977700,
-    "isNew": false,
-    "tmdb_id": 983247,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0wOF8yMC0xNS1NRVNa"
-  },
-  {
     "title": "Schlaflos in Schwabing",
     "search": "Schlaflos in Schwabing",
     "year": "2012",
@@ -28894,32 +29084,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0xNl8xNS0zMC1NRVNa"
   },
   {
-    "title": "Süßer die Lügen nie klingen",
-    "search": "Süßer die Lügen nie klingen",
-    "original_title": "Süßer die Lügen nie klingen",
-    "year": "2026",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261206_2015_sendung_sof/3/261206_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/suesser-die-luegen-nie-klingen-movie-100",
-    "plot": "Ein gemeinsames Weihnachtsfest in den Bergen bringt mehr als nur festliche Stimmung: Als Andrea mit ihrer Familie und den Eltern des Freundes ihrer Tochter zusammenkommt, prallen unterschiedliche Vorstellungen von Weihnachten aufeinander. Doch die wahre Herausforderung liegt in der Vergangenheit, denn einer der Gäste verbindet Andrea mit einem schmerzhaften Geheimnis aus ihrer Jugend. Während alle versuchen, das Fest harmonisch zu gestalten, drohen alte Gefühle und lange verdrängte Wahrheiten ans Licht zu kommen – und Weihnachten gerät aus den Fugen.",
-    "mediathek_desc": "Zwei völlig gegensätzliche Familien wollen gemeinsam das schönste Weihnachten feiern. Doch schon bald fliegen nicht nur die Fetzen, sondern auch ihre bestgehüteten Geheimnisse auf.",
-    "director": "Alex Schmidt",
-    "actors": [
-      "Barbara Philipp",
-      "Simone Thomalla",
-      "Thomas Sarbacher"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/k0EZqdsX0kdzD1IXMUUvc0y2FTl.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796580900,
-    "isNew": true,
-    "tmdb_id": 1588939,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Tage am Strand",
     "search": "Tage am Strand",
     "year": "2013",
@@ -28943,32 +29107,6 @@
     "tmdb_id": 111190,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/tage-am-strand-100.html"
-  },
-  {
-    "title": "Tage des letzten Schnees",
-    "search": "Tage des letzten Schnees",
-    "year": "2019",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/20/02/200203_2015_sendung_fdw/6/200203_2015_sendung_fdw_a1a2_3328k_p36v14.mp4",
-    "plot": "Als Lars Eckert seine Tochter vom Eishockeytraining abholt, kommt es im dichten Schneetreiben zu einem tragischen Unfall – die Elfjährige stirbt noch am Unfallort. Kommissar Johannes Fischer, der kürzlich seine Frau verloren hat, kennt die Eckerts und kümmert sich um den Fall.",
-    "mediathek_desc": "Lars und Kirsten Eckert führen ein glückliches Familienleben in Hamburg. Doch dann kommt es zu einem schrecklichen Unfall.",
-    "director": "Lars-Gunnar Lotz",
-    "actors": [
-      "Henry Hübchen",
-      "Bjarne Mädel",
-      "Barnaby Metschurat"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/eX6UehaWsi9om4WWxsb5OwCqIJE.jpg",
-    "genres_list": [
-      "Krimi",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784119452,
-    "isNew": false,
-    "tmdb_id": 628957,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/tage-des-letzten-schnees-movie-100"
   },
   {
     "title": "Tagundnachtgleiche",
@@ -30735,8 +30873,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795004752,
-    "isNew": false,
+    "timestamp": 1796032612,
+    "isNew": true,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
   },
@@ -30843,6 +30981,32 @@
     "tmdb_id": 606786,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0zMV8xNS0xNS1NRVo"
+  },
+  {
+    "title": "Ungeduld des Herzens",
+    "search": "Ungeduld des Herzens",
+    "original_title": "Ungeduld des Herzens",
+    "year": "2026",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/2eea167d-30bc-49a2-a88b-d2f24bfecb3c/VOA-STA/XQ+KS+CHEV1/133134-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/133134-000-A/ungeduld-des-herzens/",
+    "plot": "Ein harmloser Flirt auf einer Bowlingbahn endet in einem chaotischen Handgemenge, denn der junge Soldat Isaac hat in seinem Übermut nicht bemerkt, dass die junge Frau, mit der er flirtete, im Rollstuhl sitzt und nicht eigenständig aufstehen kann. Am nächsten Morgen schämt er sich für den Vorfall und ist fest entschlossen, Ediths Bild von ihm zu korrigieren. Zwischen den beiden entwickelt sich eine unerwartete Freundschaft – doch als Edith sich schlussendlich in Isaac verliebt, nimmt das Unglück seinen Lauf.",
+    "mediathek_desc": "Was als Geste des Mitgefühls beginnt, wird zur gefährlichen Versuchung, sich als Retter zu fühlen. In \"Ungeduld des Herzens\" verlegt Regisseur Lauro Cress Stefan Zweigs zeitlose Geschichte von Mitleid und moralischer Überforderung in die Gegenwart – ein intensives Psychodrama über die Sehnsucht nach Nähe, die Grenzen von Empathie und die Unmöglichkeit, für andere zu leben.",
+    "director": "Lauro Cress",
+    "actors": [
+      "Giulio Brizzi",
+      "Livia Matthes",
+      "Ladina von Frisching"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/eYSvP9FGoSb18pmdp9VVYkzCCuU.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1795766609,
+    "isNew": true,
+    "tmdb_id": 1412182,
+    "tmdb_type": "movie"
   },
   {
     "title": "Unheimliche Begegnung der dritten Art",
@@ -33888,6 +34052,34 @@
     "timestamp": 1795202152,
     "isNew": true,
     "tmdb_id": 1339234,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Zimmer mit Tante",
+    "search": "Zimmer mit Tante",
+    "original_title": "Zimmer mit Tante",
+    "year": "2010",
+    "video_url": "https://ctv-videos.daserste.de/int/2026/11/10/DEGSM536999/DEGSM536999_31772_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJiYjA4NmJiLTcwOTctNDFiZS1iMzMwLTc0MGIxNmZlNTA1MV9nYW56ZVNlbmR1bmc",
+    "plot": "Seit ihrer Kindheit lebt die exzentrische Künstlerin Johanna Seelig in ihrem Elternhaus, einer alten Pension an einem malerischen See. Gästezimmer vermietet sie schon lange nicht mehr, ihr einziger Dauergast ist der schrullige Germanistik-Professor Franz Gmeiner. Als Johanna eines Tages ihre straffällig gewordene Nichte Malu bei sich aufnimmt, wird ihr beschauliches Leben gehörig durcheinandergewirbelt.",
+    "mediathek_desc": "Spielfilm Deutschland 2010 Jugendarrest oder Altersheim: Das ist die Wahl, vor der die 17-jährige Malu (Nadia Hilker) gestellt wird, nachdem sie erneut beim Klauen erwischt wurde. Um das Mädchen vor einer Haftstrafe zu bewahren, erklärt ihre Tante Johanna (Jutta Speidel) sich bereit, Malu bei sich aufzunehmen, bis diese ihren Sozialdienst in einem Altersheim abgeleistet hat....",
+    "director": "Thomas Kronthaler",
+    "actors": [
+      "Jutta Speidel",
+      "Nadia Hilker",
+      "Ingo Naujoks"
+    ],
+    "rating": "5.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/suePEs1hNJjNtGuYNocEV3VE5Mj.jpg",
+    "genres_list": [
+      "Komödie",
+      "TV-Film",
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1796126100,
+    "isNew": true,
+    "tmdb_id": 318862,
     "tmdb_type": "movie"
   },
   {
