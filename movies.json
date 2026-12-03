@@ -548,8 +548,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1734044400,
-    "isNew": false,
+    "timestamp": 1797119400,
+    "isNew": true,
     "tmdb_id": 331467,
     "tmdb_type": "movie"
   },
@@ -603,7 +603,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795163681,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 770409,
     "tmdb_type": "movie"
   },
@@ -1502,8 +1502,8 @@
       "Familie"
     ],
     "channel": "ARD",
-    "timestamp": 1796218200,
-    "isNew": true,
+    "timestamp": 1786440000,
+    "isNew": false,
     "tmdb_id": 335861,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0zMV8xNS0zMC1NRVNa"
@@ -1799,7 +1799,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2347,7 +2347,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796027637,
+    "timestamp": 1796102783,
     "isNew": true,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
@@ -2876,6 +2876,33 @@
     "tmdb_id": 993234,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/3sat/spielfilm/borders-of-love-104.html"
+  },
+  {
+    "title": "Bram Stoker's Dracula",
+    "search": "Bram Stoker's Dracula",
+    "original_title": "Bram Stoker's Dracula",
+    "year": "1992",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/10/251025_sony_sendung_2355_nsf/1/251025_sony_sendung_2355_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/bram-stokers-dracula-movie-100/bram-stokers-dracula-100",
+    "plot": "In den Wirren des Krieges mit den Türken verliert der rumänische Prinz Vlad Dracula seine Geliebte und verschwört sich mit den Mächten des Bösen. 400 Jahre später entdeckt der Untote beim Besuch seines Maklers Jonathan Harker ein Bild von dessen Verlobter Mina, das dem seiner Geliebten gleicht. Dracula setzt über nach London, um diese Lucy für sich zu gewinnen. Obwohl ihm die Vampirjäger unter der Führung von Professor Van Helsing auf den Fersen sind, ver- und entführt der Graf die Schöne.",
+    "mediathek_desc": "Opulente Verfilmung des Klassikers von Bram Stoker. Graf Dracula, der Fürst der Finsternis, reist von Osteuropa nach London auf der Suche nach menschlicher Liebe.",
+    "director": "Francis Ford Coppola",
+    "actors": [
+      "Gary Oldman",
+      "Winona Ryder",
+      "Anthony Hopkins"
+    ],
+    "rating": "7.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/5jkixIm1Tm2lRMkkZHW8Dr5envx.jpg",
+    "genres_list": [
+      "Romanze",
+      "Horror"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1607898300,
+    "isNew": false,
+    "tmdb_id": 6114,
+    "tmdb_type": "movie"
   },
   {
     "title": "Brand",
@@ -4564,32 +4591,6 @@
     "isNew": true,
     "tmdb_id": 4889,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Das Mädchen aus dem Regenwald",
-    "search": "Das Mädchen aus dem Regenwald",
-    "year": "2011",
-    "video_url": "https://pd-videos.daserste.de/int/2023/04/18/6edfb5d0-bf53-46b9-b6b4-60c427902c1f/JOB_519119__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Ein verwildertes, etwa achtjähriges Mädchen gibt den thailändischen Behörden Rätsel auf. Sie wurde in einer Stadt am Rande des Regenwaldes aufgegriffen. Der Polizeipräfekt bittet die renommierte deutsche Kinderpsychologin Dr. Julia Wagner, die in einer internationalen Privatklinik in Bangkok arbeitet, um Hilfe. Rührend nimmt sie sich des Kindes an. Als sich alles zum Guten zu wenden scheint, kommt der Vater des Mädchens ins Spiel: Ist dieser zu Unrecht der Entführung seiner Frau und seines Kindes beschuldigt worden?",
-    "mediathek_desc": "Spielfilm Deutschland 2011 \r\n\r\nEigentlich will Dr. Julia Wagner sich für eine Weile zurückziehen, um ein Buch zu schreiben. Doch Polizeipräsident Lin Thanapat bittet die in Bangkok praktizierende Kindertherapeutin dringend um Hilfe. \r\n\r\nMit Christine Neubauer, Hardy Krüger Junior, Alexandra Wallis, Dirk Martens, Nirut Sirichanya u. a. | Regie: Wolf Gremm",
-    "director": "Wolf Gremm",
-    "actors": [
-      "Christine Neubauer",
-      "Hardy Krüger Jr.",
-      "Alexandra Wallis"
-    ],
-    "rating": "3.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/9vEzhLi5oGCH5Oym31xMMttUbXX.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1682856180,
-    "isNew": false,
-    "tmdb_id": 276862,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0zMF8xNC0wMy1NRVNa"
   },
   {
     "title": "Das Mädchen deiner Träume",
@@ -7104,6 +7105,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0wNC0wNF8xNC0zMC1NRVNa"
   },
   {
+    "title": "Der Zinker",
+    "search": "Der Zinker",
+    "original_title": "Der Zinker",
+    "year": "1963",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200413_derzinker_ewa/10/200413_derzinker_ewa_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/der-zinker-movie-100",
+    "plot": "Unter Londons Dieben greifen Schlangengiftmorde um sich. Dahinter steckt „Der Zinker“, der von jedem Raubzug in der Stadt seinen Anteil fordert und keine Zeugen duldet. Inspektor Elford will ihm den Giftzahn ziehen.",
+    "mediathek_desc": "Dem \"Lord\" gelingt es, den \"Zinker\" zu stellen.",
+    "director": "Alfred Vohrer",
+    "actors": [
+      "Heinz Drache",
+      "Barbara Rütting",
+      "Günter Pfitzmann"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/vktJzwdCk5bpfUfAuoL6cuey2x7.jpg",
+    "genres_list": [
+      "Krimi",
+      "Mystery"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198568,
+    "isNew": true,
+    "tmdb_id": 1663,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der andere Liebhaber",
     "search": "Der andere Liebhaber",
     "year": "2017",
@@ -7233,6 +7261,32 @@
     "tmdb_id": 304395,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/der-glaeserne-turm-100.html"
+  },
+  {
+    "title": "Der grüne Bogenschütze",
+    "search": "Der grüne Bogenschütze",
+    "original_title": "Der grüne Bogenschütze",
+    "year": "1961",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200412_dergruenebogenschuetze_ewa/10/200412_dergruenebogenschuetze_ewa_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/der-gruene-bogenschuetze-movie-100",
+    "plot": "Auf dem alten Schloss Garre Castle in der Nähe Londons ist der Amerikaner Abel Bellamy eingezogen, der eine dunkle Vergangenheit hat. Das Gerücht geht um, dass ein grüner Bogenschütze dort sein Unwesen treibt. Tatsächlich fallen einige Menschen seinen tödlichen Pfeilen zum Opfer. Nicht nur Featherstone von Scotland Yard untersucht den Fall, auch Bellamys hübsche Nichte Valerie stellt Nachforschungen an. Sie ist auf der Suche nach ihrer verschwundenen Mutter, von der Bellamy behauptet, sie sei tot. In Wirklichkeit hält er sie auf seinem Schloss gefangen. Da Bellamy die Anwesenheit von Valerie lästig wird, lässt er sie von einem seiner Handlanger kidnappen. Auch Featherstone tappt in die Falle …",
+    "mediathek_desc": "Inspektor Featherstone untersucht die Vorgänge auf einem Schloss.",
+    "director": "Jürgen Roland",
+    "actors": [
+      "Klausjürgen Wussow",
+      "Karin Dor",
+      "Gert Fröbe"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/a7LGyh9fAMyjlE7H3yTEYJXj6Ur.jpg",
+    "genres_list": [
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198505,
+    "isNew": true,
+    "tmdb_id": 5631,
+    "tmdb_type": "movie"
   },
   {
     "title": "Der gute Hirte",
@@ -8255,7 +8309,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795160325,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 422154,
     "tmdb_type": "movie"
   },
@@ -9681,33 +9735,6 @@
     "tmdb_id": 16003,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-spur-der-jaeger-100.html"
-  },
-  {
-    "title": "Die Standesbeamtin",
-    "search": "Die Standesbeamtin",
-    "year": "2008",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/18/12/181211_standesbeamtin_online/5/181211_standesbeamtin_online_3328k_p36v13.mp4",
-    "plot": "Rahel ist verheiratet, arbeitet als Standesbeamtin in einem Schweizer Städtchen und hat den Glauben an die große Liebe verloren. Als ihr Jugendfreund Ben auftaucht, erinnert sie sich wie es war, verliebt zu sein - doch Ben ist verlobt und will heiraten. Rahels Freunde sehen in ihrer wieder aufgeblühten Liebe eine Zukunft. Als Rahel's Mann sie bei einem Seitensprung ertappt, ist das Chaos perfekt.",
-    "mediathek_desc": "Rahel ist längst verheiratet und Mutter. Sie hat sich mit ihrem wenig spektakulären Alltag als Gemeindemitarbeiterin und durchschnittliche Standesbeamtin abgefunden.",
-    "director": "Micha Lewinsky",
-    "actors": [
-      "Marie Leuenberger",
-      "Dominique Jann",
-      "Oriana Schrage"
-    ],
-    "rating": "4.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/oHkNy1ATeNX48I88J3mZmIqWaEq.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze",
-      "Drama"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1766993760,
-    "isNew": false,
-    "tmdb_id": 23405,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/die-standesbeamtin-102.html"
   },
   {
     "title": "Die Stunde des Killers",
@@ -11340,6 +11367,90 @@
     "url_website": "https://www.3sat.de/film/spielfilm/edgar-wallace-das-indische-tuch-106.html"
   },
   {
+    "title": "Edgar Wallace: Der Frosch mit der Maske",
+    "search": "Edgar Wallace: Der Frosch mit der Maske",
+    "original_title": "Edgar Wallace: Der Frosch mit der Maske",
+    "year": "1959",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200412_derfroschmitdermaske_ewa/10/200412_derfroschmitdermaske_ewa_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/der-frosch-mit-der-maske-movie-100",
+    "plot": "Seit Jahren versetzt der unheimlich maskierte Chef einer Verbrecherbande, der sogenannte „Frosch mit der Maske“, London in Angst und Schrecken. Weder Inspektor Elk noch seinem Assistenten Sergeant Balder ist es bisher gelungen, den furchterregenden Verbrecher und seine Bande zu fassen. Nach einem erneuten Juwelenraub und der Ermordung eines Kriminalbeamten, der versucht hatte, sich in die Froschbande einzuschleichen, interessiert sich auch Richard Gordon, der Neffe von Scotland-Yard-Chef Sir Archibald, für den Fall.",
+    "mediathek_desc": "\"Der Frosch mit der Maske\" ist Anführer einer Verbrecherorganisation.",
+    "director": "Harald Reinl",
+    "actors": [
+      "Joachim Fuchsberger",
+      "Siegfried Lowitz",
+      "Eddi Arent"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/vrf942VxNkcJPZoXWfH474IKELE.jpg",
+    "genres_list": [
+      "Krimi",
+      "Thriller",
+      "Mystery"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198629,
+    "isNew": true,
+    "tmdb_id": 6699,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "search": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "original_title": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "year": "1969",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250103_0435_sendung_ewa/1/250103_0435_sendung_ewa_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/der-mann-mit-dem-glasauge-movie-100",
+    "plot": "In einem Londoner Hotel wird ein Mann tot aufgefunden. Das Messer steckt noch fest in der Brust des Opfers, in der Jackentasche findet Inspektor Perkins merkwürdigerweise ein Glasauge. Kurt darauf geschieht ein zweiter, rätselhafter Mord: Eine stadtbekannte Tänzerin des Las Vegas Girls, die im Londoner Odeon-Theater auftreten, wird vergiftet. Gibt es einen Zusammenhang zwischen der hübschen Tänzerin und dem Hotelgast? Inspektor Perkins und seine Kollegen stehen unter Zeitdruck. Der \"Mann mit dem Glasauge\" schlägt immer wieder tödlich zu. Eine erste Spur führt Scotland Yard in einen Billardclub, wo man als Eintrittsberechtigung ein Glasauge vorweisen muss...",
+    "mediathek_desc": "Die Tänzerin Leila stirbt im Theater durch eine giftige Maske. Inspektor Perkins schaltet sich ein.",
+    "director": "Alfred Vohrer",
+    "actors": [
+      "Horst Tappert",
+      "Karin Hübner",
+      "Hubert von Meyerinck"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/oXPCqvQQRlNwwsqQGBI0qBzLm0Y.jpg",
+    "genres_list": [
+      "Krimi",
+      "Drama",
+      "Horror"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198535,
+    "isNew": true,
+    "tmdb_id": 100124,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Edgar Wallace: Der Mönch mit der Peitsche",
+    "search": "Edgar Wallace: Der Mönch mit der Peitsche",
+    "original_title": "Edgar Wallace: Der Mönch mit der Peitsche",
+    "year": "1967",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250102_0220_sendung_ewa/1/250102_0220_sendung_ewa_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/der-moench-mit-der-peitsche-movie-100",
+    "plot": "Ein unheimlicher Mönch befördert mit gezielten Hieben diverse Herren ins Jenseits, im Mädcheninternat fallen Schülerinnen Giftgasattacken zum Opfer. Inspektor Higgins tappt im Dunkeln, bis er ein mögliches Mordmotiv findet: Schülerin Ann wird bald volljährig und erbt ein beträchtliches Vermögen.",
+    "mediathek_desc": "Ein Mönch mit einer Peitsche ermordet Dr. Cabble, den Erfinder eines Giftgases.",
+    "director": "Alfred Vohrer",
+    "actors": [
+      "Joachim Fuchsberger",
+      "Uschi Glas",
+      "Grit Boettcher"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/vsbc2lvijiWDdjfpFgeIAMSQvxg.jpg",
+    "genres_list": [
+      "Krimi",
+      "Thriller",
+      "Mystery"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198553,
+    "isNew": true,
+    "tmdb_id": 9632,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Edgar Wallace: Der Zinker",
     "search": "Edgar Wallace: Der Zinker",
     "year": "1983",
@@ -11417,6 +11528,32 @@
     "tmdb_id": 9633,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/edgar-wallace-die-toten-augen-von-london-100.html"
+  },
+  {
+    "title": "Edgar Wallace: Im Banne des Unheimlichen",
+    "search": "Edgar Wallace: Im Banne des Unheimlichen",
+    "original_title": "Edgar Wallace: Im Banne des Unheimlichen",
+    "year": "1968",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250103_0600_sendung_ewa/1/250103_0600_sendung_ewa_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/im-banne-des-unheimlichen-movie-100",
+    "plot": "Der bei einem Flugzeugabsturz verstorbene Sir Oliver Ramsey wird zu Grabe getragen, als ein unheimliches Lachen aus dem Sarg ertönt. Sein Bruder, Sir Cecil, glaubt nicht, dass sein Bruder wirklich tot ist, sondern hält ihn vielmehr für den Mörder des Familienanwalts Dr. Merryl und fürchtet um das eigene Leben. Inspektor Higgins und die Journalistin Peggy Ward entdecken einige Intrigen um Sir Cecil, der dem Wahnsinn immer näher ist.",
+    "mediathek_desc": "Als Sir Oliver Ramsey beerdigt wird, ertönt aus dem Sarg ein unheimliches Lachen.",
+    "director": "Alfred Vohrer",
+    "actors": [
+      "Joachim Fuchsberger",
+      "Siw Mattson",
+      "Hubert von Meyerinck"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/uXdlXaaRvMkyZKnbAcPfJMPsG4g.jpg",
+    "genres_list": [
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1796198589,
+    "isNew": true,
+    "tmdb_id": 70538,
+    "tmdb_type": "movie"
   },
   {
     "title": "Ehrbare Ganoven",
@@ -12488,7 +12625,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795253400,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 304251,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0yNl8wMi0xNS1NRVo"
@@ -13525,7 +13662,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795128565,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 37943,
     "tmdb_type": "movie"
   },
@@ -14315,32 +14452,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/footloose-104.html"
   },
   {
-    "title": "Franky Five Star",
-    "search": "Franky Five Star",
-    "original_title": "Franky Five Star",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/12/241231_0015_sendung_dks/3/241231_0015_sendung_dks_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/franky-five-star-movie-100",
-    "plot": "Franky ist irgendwie anders. Ihr Kopf ist ein \"Hotel\", in dem vier Persönlichkeiten leben, die immer wieder ihr Leben in der realen Welt durcheinanderbringen.",
-    "mediathek_desc": "Franky ist irgendwie anders. Ihr Kopf ist ein \"Hotel\", in dem vier Persönlichkeiten leben, die immer wieder ihr Leben in der realen Welt durcheinanderbringen.",
-    "director": "Birgit Möller",
-    "actors": [
-      "Lena Urzendowsky",
-      "Cino Djavid",
-      "Meryem Öz"
-    ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/3c7aNO4krTdc1gs7laaTEVyp02V.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1785129044,
-    "isNew": false,
-    "tmdb_id": 716936,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Frau Holles Garten",
     "search": "Frau Holles Garten",
     "original_title": "Frau Holles Garten",
@@ -15105,32 +15216,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/geheimnis-eines-lebens-100.html"
   },
   {
-    "title": "Geheimsache Malta",
-    "search": "Geheimsache Malta",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/02/250203_geheimsache_malta_spf/4/250203_geheimsache_malta_spf_a1a2_3360k_p36v17.mp4",
-    "plot": "Ein ehemaliger CIA-Agent, der inzwischen als Auftragskiller für eine Sondersektion arbeitet, muss lernen: Er tötet nicht für sein Land, sondern im Auftrag obskurer Hintermänner.",
-    "mediathek_desc": "Ein ehemaliger CIA-Agent, der inzwischen als Auftragskiller für eine Sondersektion arbeitet, muss lernen: Er tötet nicht für sein Land, sondern im Auftrag obskurer Hintermänner.",
-    "director": "Roel Reiné",
-    "actors": [
-      "Aaron Eckhart",
-      "Tim Roth",
-      "Abigail Breslin"
-    ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/bRXqcVdQzt7oo5dK8YJc19zXgVV.jpg",
-    "genres_list": [
-      "Action",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1784712724,
-    "isNew": false,
-    "tmdb_id": 1124641,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/geheimsache-malta-movie-100"
-  },
-  {
     "title": "Gelübde des Herzens",
     "search": "Gelübde des Herzens",
     "year": "2003",
@@ -15280,7 +15365,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795128300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 491473,
     "tmdb_type": "movie"
   },
@@ -16464,7 +16549,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17795,7 +17880,7 @@
     "search": "Immaculate",
     "original_title": "Immaculate",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261031_0315_sendung_spf/1/261031_0315_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261031_0315_sendung_spf/1/261031_0315_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/immaculate-movie-100",
     "plot": "Die gläubige amerikanische Nonne Cecilia begibt sich auf eine neue Reise in ein abgelegenes Kloster in der pittoresken Landschaft Italiens. Der herzliche Empfang Cecilias entwickelt sich schnell zu einem Albtraum, als klar wird, dass ihr neues Zuhause ein düsteres Geheimnis und unaussprechliche Schrecken birgt.",
     "mediathek_desc": "Die junge Amerikanerin Cecilia zieht in ein abgelegenes, italienisches Kloster. Als sich dort beunruhigende Vorfälle ereignen, beginnt die Nonne nicht nur an ihrem Glauben zu zweifeln.",
@@ -18392,6 +18477,90 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "search": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "original_title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "year": "1974",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_mann_mit_dem_goldenen_colt_spf/1/261201_1000_007_mann_mit_dem_goldenen_colt_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---der-mann-mit-dem-goldenen-colt-movie-100",
+    "plot": "Eine goldene Pistolenkugel, auf der 007 eingraviert ist, trifft im Hauptquartier des Secret Service ein. Absender ist der Profikiller Scaramanga, und Scaramanga hat noch nie ein Ziel verfehlt. James Bond versucht den Killer rechtzeitig zu stoppen.",
+    "mediathek_desc": "James Bond erhält eine goldene Kugel mit der Gravur \"007\" – eine Warnung des berüchtigten Auftragsmörders Francisco Scaramanga, bekannt als \"Der Mann mit dem goldenen Colt\".",
+    "director": "Guy Hamilton",
+    "actors": [
+      "Roger Moore",
+      "Christopher Lee",
+      "Britt Ekland"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/pBS0mJTBAFmdzn0UNV4uNe9M4u5.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798327200,
+    "isNew": true,
+    "tmdb_id": 682,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Der Morgen stirbt nie",
+    "search": "James Bond 007 - Der Morgen stirbt nie",
+    "original_title": "James Bond 007 - Der Morgen stirbt nie",
+    "year": "1997",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_morgen_stirbt_nie_spf/1/261201_1000_007_der_morgen_stirbt_nie_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---der-morgen-stirbt-nie-movie-100",
+    "plot": "Der britische Medienmogul Carver will durch Manipulation und Intrigen England in einen Krieg mit China stürzen, denn schlechte Nachrichten bringen Geld. Nur James Bond kann ihn davon abhalten, durch seine Medienpräsenz einer der mächtigsten Männer der Welt zu werden.",
+    "mediathek_desc": "Während James Bond einen illegalen Waffenbasar von Terroristen überwacht, identifiziert er den sogenannten Techno-Terroristen Henry Gupta, der einen gestohlenen amerikanischen GPS-Encoder kauft.",
+    "director": "Roger Spottiswoode",
+    "actors": [
+      "Pierce Brosnan",
+      "Jonathan Pryce",
+      "Michelle Yeoh"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/tDfR8AXJO1MglZm1o1BewO22Y7u.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798239000,
+    "isNew": true,
+    "tmdb_id": 714,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Der Spion, der mich liebte",
+    "search": "James Bond 007 - Der Spion, der mich liebte",
+    "original_title": "James Bond 007 - Der Spion, der mich liebte",
+    "year": "1977",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_spion_der_mich_liebte_spf/10/261201_1000_007_der_spion_der_mich_liebte_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---der-spion-der-mich-liebte-movie-100",
+    "plot": "Ein russisches und ein amerikanisches U-Boot mit Atomraketen an Bord verschwinden spurlos von der Bildfläche. Amerikaner und Russen beschuldigen sich gegenseitig. James Bond soll das Rätsel der verschwundenen U-Boote lösen. Aber auch der KGB hat schon einen Agenten losgeschickt.",
+    "mediathek_desc": "Nachdem britische und sowjetische U-Boote mit Nuklearraketen spurlos verschwunden sind, wird James Bond nach Ägypten entsandt.",
+    "director": "Lewis Gilbert",
+    "actors": [
+      "Roger Moore",
+      "Barbara Bach",
+      "Curd Jürgens"
+    ],
+    "rating": "6.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/3z50Zw7ryke1e8BZOoCqTmlfsLt.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798227600,
+    "isNew": true,
+    "tmdb_id": 691,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "James Bond 007 - Diamantenfieber",
     "search": "James Bond 007 - Diamantenfieber",
     "original_title": "James Bond 007 - Diamantenfieber",
@@ -18416,6 +18585,34 @@
     "timestamp": 1472940300,
     "isNew": false,
     "tmdb_id": 681,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Die Welt ist nicht genug",
+    "search": "James Bond 007 - Die Welt ist nicht genug",
+    "original_title": "James Bond 007 - Die Welt ist nicht genug",
+    "year": "1999",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_die_welt_ist_nicht_genug_spf/1/261201_007_die_welt_ist_nicht_genug_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---die-welt-ist-nicht-genug-movie-100",
+    "plot": "Im Hauptquartier des britischen Geheimdienstes kommt Öl-Multi Sir Robert King bei einem Bombenanschlag ums Leben. Agent 007 soll den Mörder entlarven und gleichzeitig Elektra, die bildhübsche Erbin des Milliarden-Imperiums, vor berüchtigten internationalen Terroristen beschützen.",
+    "mediathek_desc": "Nach der Ermordung ihres Vaters, des Ölmagnaten Sir Robert King, wird Elektra King unter den Schutz von James Bond gestellt.",
+    "director": "Michael Apted",
+    "actors": [
+      "Pierce Brosnan",
+      "Sophie Marceau",
+      "Robert Carlyle"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/fdWolbQxwloXsoAlTpn9NlbwrO3.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798320000,
+    "isNew": true,
+    "tmdb_id": 36643,
     "tmdb_type": "movie"
   },
   {
@@ -18475,6 +18672,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - GoldenEye",
+    "search": "James Bond 007 - GoldenEye",
+    "original_title": "James Bond 007 - GoldenEye",
+    "year": "1995",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_goldeneye_spf/1/261201_1000_007_goldeneye_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---goldeneye-movie-100",
+    "plot": "Die russische Mafia-Gruppe Janus hat “Goldeneye”, zwei Satelliten, deren elektromagnetische Strahlen alle elektrischen Geräte im Umkreis eines anvisierten Ziels zerstören, in ihre Kontrolle gebracht. Der Chef dieser kriminellen Bande ist Ex-”006″ Alec Trevelyan, James Bonds ehemaliger Kollege. Zusammen mit der Computerspezialistin Natalya Simonova setzt sich 007 auf die Spuren des Verräters.",
+    "mediathek_desc": "Im Jahr 1986 infiltrieren James Bond und sein Partner 006, Alec Trevelyan, eine sowjetische Waffenfabrik.",
+    "director": "Martin Campbell",
+    "actors": [
+      "Pierce Brosnan",
+      "Sean Bean",
+      "Izabella Scorupco"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/dlim5SqnaPVuTAinwc4mhLLRyxR.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798152600,
+    "isNew": true,
+    "tmdb_id": 710,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "James Bond 007 - Goldfinger",
     "search": "James Bond 007 - Goldfinger",
     "original_title": "James Bond 007 - Goldfinger",
@@ -18528,6 +18753,62 @@
     "timestamp": 1483567200,
     "isNew": false,
     "tmdb_id": 707,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "search": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "original_title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "year": "1969",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_geheimdienst_spf/11/261201_1000_007_im_geheimdienst_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---im-geheimdienst-ihrer-majestaet-movie-100/james-bond-007---im-geheimdienst-ihrer-majestaet-102",
+    "plot": "Im Urlaub kann James Bond die junge Tracy Draco gerade noch davon abbringen, sich umzubringen. Ihr Vater, ein mächtiger Gangsterboss macht daraufhin 007 ein Angebot. Er erhält wichtige Informationen über seinen Erzfeind Blofeld, sollte er Tracy heiraten.",
+    "mediathek_desc": "Während James Bond seinen Erzfeind Ernst Stavro Blofeld, den Anführer von Spectre, verfolgt, rettet er die junge Tracy vor dem Ertrinken.",
+    "director": "Peter R. Hunt",
+    "actors": [
+      "George Lazenby",
+      "Diana Rigg",
+      "Telly Savalas"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/6DBLzErXDrPSqUEXSUDk0IQslLv.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1452117600,
+    "isNew": false,
+    "tmdb_id": 668,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - In tödlicher Mission",
+    "search": "James Bond 007 - In tödlicher Mission",
+    "original_title": "James Bond 007 - In tödlicher Mission",
+    "year": "1981",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_in_toedlicher_mission_spf/1/261201_007_in_toedlicher_mission_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---in-toedlicher-mission-movie-100/james-bond-007---in-toedlicher-mission-100",
+    "plot": "Ein als Fischkutter getarntes Spionageschiff der Engländer sinkt im ionischen Meer. An Bord befindet sich ein strenggeheimes Steuer- und Verschlüsselungsgerät ATAC. In feindlichen Händen könnte es zum Abschuss von Atomraketen auf westliche Städte verwendet werden. James Bond muss das Gerät finden, bevor es dem Feind in die Hände gerät.",
+    "mediathek_desc": "James Bond soll den \"Automatic Targeting Attack Communicator\" (ATAC) sicherstellen, ein modernes Raketensteuerungssystem an Bord des gesunkenen britischen Spionageschiffs St. Georges.",
+    "director": "John Glen",
+    "actors": [
+      "Roger Moore",
+      "Carole Bouquet",
+      "Chaim Topol"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/d1oag1lJECK8GYellrjyDeOHyHh.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1482284700,
+    "isNew": false,
+    "tmdb_id": 699,
     "tmdb_type": "movie"
   },
   {
@@ -18704,7 +18985,7 @@
     "search": "James Bond 007 - Sag niemals nie",
     "original_title": "James Bond 007 - Sag niemals nie",
     "year": "1983",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_sag_niemals_nie_spf/1/261201_1000_007_sag_niemals_nie_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_sag_niemals_nie_spf/4/261201_1000_007_sag_niemals_nie_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---sag-niemals-nie-movie-100/james-bond-007---sag-niemals-nie-100",
     "plot": "Von einem Nato-Stützpunkt in England werden auf spektakuläre Weise zwei Atomraketen gestohlen. Als die Nato damit erpresst werden soll, schicken die Briten ihren Topagenten James Bond, um die nukleare Bedrohung abzuwenden, und die Gangster dingfest zu machen.",
     "mediathek_desc": "Blofeld und sein Komplize Largo erpressen die Weltgemeinschaft. Sie haben zwei Atomsprengköpfe entführt. James Bond verfolgt die Spur von Largo über die Bahamas nach Südfrankreich.",
@@ -18781,6 +19062,34 @@
     "timestamp": 1516216500,
     "isNew": false,
     "tmdb_id": 206647,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Stirb an einem anderen Tag",
+    "search": "James Bond 007 - Stirb an einem anderen Tag",
+    "original_title": "James Bond 007 - Stirb an einem anderen Tag",
+    "year": "2002",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_stirb_an_einem_anderen_tag_spf/1/261201_1000_007_stirb_an_einem_anderen_tag_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---stirb-an-einem-anderen-tag-movie-100",
+    "plot": "Auf der Jagd nach dem größenwahnsinnigen Schurken Gustav Graves und seinem gnadenlosen Erfüllungsgehilfen Zao reist Bond in die Höhle des Löwen bis nach Island. In einem fantastischen, vollkommen aus Eis erbauten Palast muss er am eigenen Leib die durchschlagende Wirkung einer neuen Superwaffe kennen lernen. Das Geschehen spitzt sich zu, bis es schließlich, wieder am Ausgangsort Korea angelangt, zu einem explosiven Showdown – und einem unvergesslichen Schlussakt – kommt.",
+    "mediathek_desc": "In Nordkorea tötet James Bond Oberst Moon, der Waffen gegen afrikanische Blutdiamanten tauscht, und verletzt dessen Handlanger Zao schwer.",
+    "director": "Lee Tamahori",
+    "actors": [
+      "Pierce Brosnan",
+      "Halle Berry",
+      "Toby Stephens"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/tAWx4Ju69rzDTMkntblMRhuCy.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798578000,
+    "isNew": true,
+    "tmdb_id": 36669,
     "tmdb_type": "movie"
   },
   {
@@ -22379,7 +22688,7 @@
     "original_title": "Meine Braut, ihr Vater und ich",
     "year": "2000",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/03/260307_2150_sendung_nsf/1/260307_2150_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/meine-braut-ihr-vater-und-ich-movie-100/meine-braut-ihr-vater-und-ich-100",
+    "url_website": "https://www.zdf.de/filme/meine-braut-ihr-vater-und-ich-movie-100",
     "plot": "Der Krankenpfleger Greg und seine Freundin Pam sind auf dem Weg nach Long Island, um ihre Eltern zu besuchen und Greg vorzustellen. Greg plant bei dieser Gelegenheit um Pams Hand anzuhalten. Doch ihr Vater Jack entpuppt sich als autoritärer Ex-CIA-Agent, für den Greg alles darstellt, was er an einem künftigen Schwiegersohn hassenswert findet.",
     "mediathek_desc": "Greg Focker möchte seiner Freundin Pamela einen Heiratsantrag machen. Beim Kennenlernen ihrer Eltern läuft jedoch nichts wie geplant.",
     "director": "Jay Roach",
@@ -22395,8 +22704,8 @@
       "Romanze"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1772916600,
-    "isNew": false,
+    "timestamp": 1795555800,
+    "isNew": true,
     "tmdb_id": 1597,
     "tmdb_type": "movie"
   },
@@ -23882,7 +24191,7 @@
     "title": "Nach all den Jahren",
     "search": "Nach all den Jahren",
     "year": "2013",
-    "video_url": "https://pd-videos.daserste.de/int/2023/08/11/a076685c-1a62-447e-b1f2-64c8cf2659ef/JOB_506617__sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2023/08/11/a076685c-1a62-447e-b1f2-64c8cf2659ef/JOB_506617__sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Die Schriftstellerin Sofie lebt mit ihrer Tochter, ihrem Sohn und ihrer mütterlichen Freundin Rosa in einer hübschen Leipziger Stadtvilla. Ihr Leben scheint die alleinerziehende Frau fest im Griff zu haben – wenn da nicht diese Schreibblockade wäre, die sie an der Fertigstellung ihres neuen Liebesromans hindert. Zu allem Überfluss taucht völlig überraschend ihre Jugendliebe Vincent auf: Vor 15 Jahren hatte der sie über Nacht verlassen und ihr damit das Herz gebrochen. Nun fürchtet sie, dass der unstete Abenteurer erneut ihr Leben durcheinanderwirbeln könnte. Trotzdem kann Sofie sich nicht dagegen wehren, dass allmählich die alten Gefühle wiedererwachen.",
     "mediathek_desc": "Spielfilm Deutschland 2013 \r\n\r\nDie Schriftstellerin Sofie lebt mit ihrer Tochter, ihrem Sohn und ihrer mütterlichen Freundin Rosa zusammen. Ihr Leben scheint die alleinerziehende Frau fest im Griff zu haben. Doch dann taucht ein Mann aus ihrer Vergangenheit auf. \r\n\r\nMit Simone Thomalla, Sven Martinek, Jutta Wachowiak, Alea Sophia Boudodimos, Lukas Schust u. a. | Buch: Rainer Berg und Thomas Schwan\n.....",
     "director": "Michael Rowitz",
@@ -23898,8 +24207,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1693656000,
-    "isNew": false,
+    "timestamp": 1796730900,
+    "isNew": true,
     "tmdb_id": 337732,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0wMl8xNC0wMC1NRVNa"
@@ -24060,7 +24369,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795158666,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 408828,
     "tmdb_type": "movie"
   },
@@ -25110,7 +25419,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795186514,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 574704,
     "tmdb_type": "movie"
   },
@@ -25589,32 +25898,6 @@
     "tmdb_id": 976893,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY4NDY3YzA1LWUwZjEtNDIyMS1hMjViLTk5MTUzZTljZTc3Y19nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "Peter von Kant",
-    "search": "Peter von Kant",
-    "year": "2022",
-    "video_url": "https://arteptweb-a.akamaihd.net/am/ptweb/129000/129800/129843-000-A_EQ_0_VA-STA_11484495_MP4-1500_AMM-PTWEB-60781170395318_zBLYK.mp4",
-    "plot": "Peter von Kant (D. Ménochet), einst ein großer Regisseur, mittlerweile über seinem Zenit, wankt liebend, leidend, schreiend, saufend und singend durch sein Kölner Atelier. Durch Sidonie (I. Adjani), ein Filmstar und viele Jahre seine Muse, lernt Peter den jungen, schönen Amir (K. B. Gharbia) kennen und verliebt sich auf der Stelle in den Schauspieler. Genauso schnell, wie die leidenschaftliche Affäre zwischen den beiden entsteht, endet sie auch wieder, als Amir durch Peter berühmt geworden ist. Amir verspottet, demütigt und betrügt Peter, wodurch dieser einer Zerstörungssucht verfällt, die nicht zuletzt seine Mutter Rosemarie von Kant (H. Schygulla) und seinen letzten treuen Begleiter Karl (S. Crepon) trifft...",
-    "mediathek_desc": "Der erfolgreiche Regisseur Peter von Kant verliebt sich in den jungen Amir und verhilft ihm zur Leinwandkarriere. Doch aus Begehren wird Abhängigkeit, aus Nähe ein Machtkampf. François Ozon variiert Fassbinders \"Die bitteren Tränen der Petra von Kant\" als bissige Geschichte über Liebe, Eifersucht und Selbstzerstörung. Ein Comedy-Drama von 2022.",
-    "director": "François Ozon",
-    "actors": [
-      "Denis Ménochet",
-      "Isabelle Adjani",
-      "Khalil Ben Gharbia"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/dT0MLzPSAZfCqEsiszxjKPt3vkn.jpg",
-    "genres_list": [
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1792615506,
-    "isNew": false,
-    "tmdb_id": 807862,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/129843-000-A/peter-von-kant/"
   },
   {
     "title": "Pfarrer Braun: Schwein gehabt!",
@@ -26639,7 +26922,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795213928,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1174023,
     "tmdb_type": "movie"
   },
@@ -27935,6 +28218,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/slow-west-100.html"
   },
   {
+    "title": "Slumdog Millionär",
+    "search": "Slumdog Millionär",
+    "original_title": "Slumdog Millionär",
+    "year": "2008",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/8344a10f-7287-4a72-8511-5eeea372e53c/VA-STA/XQ+KS+CHEV1/084645-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/084645-000-A/slumdog-millionaer/",
+    "plot": "Glauben Sie an das Schicksal? Für Jamal Malik ist es der größte Tag seines bisherigen Lebens. Nur noch eine Frage trennt ihn vom 20-Millionen-Rupien-Hauptgewinn in Indiens TV-Show \"Wer wird Millionär?\". Doch was in aller Welt hat ein mittelloser Youngster aus den Slums von Mumbai in dieser Sendung verloren? Und wie kommt es, dass er auf alle Fragen eine Antwort weiß? Dabei geht es Jamal nicht um das Geld, sondern einzig und allein um die Liebe. Für ihn ist die Sendung nur ein Mittel zum Zweck, eine letzte Chance, seine verlorene, große Liebe Latika in der flirrenden Millionenmetropole Mumbai wiederzufinden.",
+    "mediathek_desc": "Für Jamal Malik ist es der größte Tag seines Lebens: Nur noch eine Frage trennt ihn vom 20-Millionen-Rupien-Hauptgewinn in Indiens TV-Show \"Wer wird Millionär?\". Doch was in aller Welt hat einen mittellosen jungen Erwachsenen aus den Slums von Mumbai in die Sendung verschlagen? – Danny Boyles Film (2008) erhielt vier Golden Globes, sieben Baftas und acht Oscars.",
+    "director": "Danny Boyle",
+    "actors": [
+      "Dev Patel",
+      "Freida Pinto",
+      "Madhur Mittal"
+    ],
+    "rating": "7.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/o82qnDqvlnXwMPh22YO7rXZGVJv.jpg",
+    "genres_list": [
+      "Drama",
+      "Romanze"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1796238900,
+    "isNew": true,
+    "tmdb_id": 12405,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Snowpiercer",
     "search": "Snowpiercer",
     "year": "2013",
@@ -28484,33 +28794,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/starve-acre-100.html"
   },
   {
-    "title": "Staying Alive",
-    "search": "Staying Alive",
-    "year": "1983",
-    "video_url": "https://arteptweb-a.akamaihd.net/am/ptweb/130000/130300/130330-000-A_EQ_0_VA-STA_11267349_MP4-1500_AMM-PTWEB-60781439544848_2DF84ZgMtXH.mp4",
-    "plot": "Disco-Startänzer Tony Manero, vor fünf Jahren von Brooklyn nach Manhattan gezogen, jobbt als Kellner und Tanzlehrer, wartet auf die Chance am Broadway. Tänzerin Jackie ermuntert ihn. Als er bei einer ihrer Shows Tänzerin Laura, Star des Ensembles. kennenlernt, beginnen die beiden eine Affäre. Jackie ist verletzt. Als Laura Tony fallen lässt, trainiert er härter, versöhnt sich mit Jackie, ersetzt den überforderten männlichen Star und liefert trotz Feindseligkeit mit Tanzpartnerin Laura eine brillante Leistung ab, die zum sensationellen Broadway-Triumph wird.",
-    "mediathek_desc": "Tony Manero, der aus den Armenvierteln von Brooklyn stammt und eine Leidenschaft fürs Tanzen hat, träumt davon, in eine Tanztruppe aufgenommen zu werden. Er erhält aber nur Absagen. Eines Abends verliebt er sich in Laura, den Star einer Show, und lässt seine Freundin Jackie links liegen. Er bekommt eine Stelle als Tänzer an ihrer Seite, ohne ihren verheerenden Egoismus zu erkennen.",
-    "director": "Sylvester Stallone",
-    "actors": [
-      "John Travolta",
-      "Cynthia Rhodes",
-      "Finola Hughes"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/kn25XhFoAmQRUBka42cyiwOszzQ.jpg",
-    "genres_list": [
-      "Drama",
-      "Musik",
-      "Romanze"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1782398879,
-    "isNew": false,
-    "tmdb_id": 10805,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/130330-000-A/staying-alive/"
-  },
-  {
     "title": "Steig.Nicht.Aus!",
     "search": "Steig.Nicht.Aus!",
     "year": "2018",
@@ -29004,32 +29287,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMi0yNF8wMS00NS1NRVo"
   },
   {
-    "title": "Sugar",
-    "search": "Sugar",
-    "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/23/08/230807_2215_sendung_spf/1/230807_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "plot": "Inspiriert von der dramatischen wahren Geschichte der Cocaine Cowgirls folgt „Sugar“ zwei jungen kanadischen Frauen - einer bekannten Influencerin und eine junge Verkäuferin, die es ihr an Berühmtheit nachmachen will. Beide finden sich an Bord eines Luxuskreuzfahrtschiffs durch die Karibik und den Südpazifik wieder. Doch die Illusion ihrer Online-Persönlichkeiten beginnt mit ihren Ambitionen im echten Leben zu kollidieren und sie in einen großen Drogenschmuggel zu verwickeln.",
-    "mediathek_desc": "Für Melanie geht ein Traum in Erfüllung, als die bekannte Influencerin Chloe sie zu einer Kreuzfahrt mit Ziel Australien einlädt. Doch der Urlaubstrip geht furchtbar schief.",
-    "director": "Vic Sarin",
-    "actors": [
-      "Katherine McNamara",
-      "Jasmine Sky Sarin",
-      "Éric Bruneau"
-    ],
-    "rating": "4.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/6mfoCfAR2yh0rt0W9k7ZWxLU48Z.jpg",
-    "genres_list": [
-      "Krimi",
-      "Drama"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1795440224,
-    "isNew": true,
-    "tmdb_id": 1041623,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/sugar-movie-100"
-  },
-  {
     "title": "Swimming Pool",
     "search": "Swimming Pool",
     "year": "2003",
@@ -29156,7 +29413,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795207760,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 803690,
     "tmdb_type": "movie"
   },
@@ -29237,35 +29494,6 @@
     "tmdb_id": 489430,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/terrified-102.html"
-  },
-  {
-    "title": "Teufel in Blau",
-    "search": "Teufel in Blau",
-    "original_title": "Teufel in Blau",
-    "year": "1995",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/18/12/181230_sony_0110_sendung_spf/1/181230_sony_0110_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/teufel-in-blau-movie-100",
-    "plot": "Los Angeles: Easy Rawlins - momentan ohne Arbeit - weiß nicht, wie er die nächste Miete bezahlen soll. Da bietet ihm ein undurchsichtiger Typ namens Albright einen lukrativen Job an. Natürlich greift Easy sofort zu: er soll eine geheimnisvolle Lady aufspüren - Daphne Monet, die nach einer Affaire mit einem Politiker spurlos verschwunden ist. Easy taucht ab ins Milieu der neonschrillen Bars und dunklen Clubs und trifft auf Coretta, eine Freundin von Daphne. Eine kurze Romanze mit ihr endet jäh: Coretta wird brutal ermordet! Und schon ist Easy mitten drin im tödlichen Sumpf aus korrupter Politik, brutalen Cops, Erpressung und Mord. Jetzt ruft er seinen Freund Mouse zu Hilfe. Der kann mit dem Schießeisen umgehen wie kein anderer ...",
-    "mediathek_desc": "Los Angeles 1948. Der Weltkriegsveteran Easy Rawlins hat schon bessere Tage gesehen. Gerade hat er seine Arbeit in der Flugzeugindustrie verloren und sucht einen neuen Job.",
-    "director": "Carl Franklin",
-    "actors": [
-      "Denzel Washington",
-      "Tom Sizemore",
-      "Jennifer Beals"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/950iJcN4hmenOFsWoJu9pOad2yB.jpg",
-    "genres_list": [
-      "Thriller",
-      "Krimi",
-      "Drama",
-      "Mystery"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1795314001,
-    "isNew": true,
-    "tmdb_id": 8512,
-    "tmdb_type": "movie"
   },
   {
     "title": "The Card Counter",
@@ -30925,7 +31153,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795175700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 982389,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0wN18yMC0xNS1NRVNa"
@@ -31713,7 +31941,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1795161313,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 15472,
     "tmdb_type": "movie"
   },
@@ -32056,7 +32284,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795162842,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 750253,
     "tmdb_type": "movie"
   },
@@ -32583,7 +32811,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1795981500,
+    "timestamp": 1796112762,
     "isNew": true,
     "tmdb_id": 1580660,
     "tmdb_type": "movie"
@@ -32614,6 +32842,34 @@
     "timestamp": 1794380191,
     "isNew": false,
     "tmdb_id": 652617,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Weihnachtspäckchen ... haben alle zu tragen",
+    "search": "Weihnachtspäckchen ... haben alle zu tragen",
+    "original_title": "Weihnachtspäckchen ... haben alle zu tragen",
+    "year": "2023",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/23/12/231203_2015_sendung_sof/1/231203_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/weihnachtspaeckchen--haben-alle-zu-tragen-movie-100",
+    "plot": "Paketbote Adika, der über die Feiertage als Paketfahrer jobbt, verliert trotz des Stresses und der vielen auszuliefernden Sendungen selten seine gute Laune. Nur wenn er sich mit Tessa um dieselben Parkplätze streiten muss, geht ihm das ein bisschen gegen den Strich. Dabei findet er die Pflegerin ganz interessant, traut sich nur nicht, sie anzusprechen",
+    "mediathek_desc": "Das erste Weihnachtsfest als Witwe, eine kurzfristige Adoption, die Annäherung zweier Fremder - Dieser Heiligabend hält viele Überraschungen bereit.",
+    "director": "Stefan Bühling",
+    "actors": [
+      "Pasquale Aleardi",
+      "Proschat Madani",
+      "Yann Mbiene"
+    ],
+    "rating": "5.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/v9YEe0MoojUapJ1pqS7eeqqipvN.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Komödie",
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1795526102,
+    "isNew": true,
+    "tmdb_id": 1105789,
     "tmdb_type": "movie"
   },
   {
@@ -34050,7 +34306,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795202152,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1339234,
     "tmdb_type": "movie"
   },
@@ -34130,7 +34386,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795169565,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1390285,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/zitronenherzen-movie-100"
