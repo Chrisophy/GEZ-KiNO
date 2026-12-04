@@ -2319,7 +2319,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795349700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 381168,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0wNy0wMl8xMy0wMC1NRVNa"
@@ -3245,7 +3245,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795317000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 637649,
     "tmdb_type": "movie"
   },
@@ -3642,7 +3642,7 @@
       "Krimi"
     ],
     "channel": "ZDF",
-    "timestamp": 1795693130,
+    "timestamp": 1796194784,
     "isNew": true,
     "tmdb_id": 1476281,
     "tmdb_type": "movie"
@@ -4067,6 +4067,33 @@
     "url_website": "https://www.arte.tv/de/videos/033130-000-A/das-gestaendnis/"
   },
   {
+    "title": "Das Gewinnerlos",
+    "search": "Das Gewinnerlos",
+    "original_title": "Das Gewinnerlos",
+    "year": "2015",
+    "video_url": "https://ctv-videos.daserste.de/int/2020/04/02/016c76fd-1856-4289-a9f0-8e6d605bdc83/JOB_515710__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0wNC0xMV8xMi0xNS1NRVNa",
+    "plot": "Witwer Georg hat sich mit seiner Trauer im Haus eingeigelt und verwahrlost allmählich. Seine Tochter Judith möchte ihn ins Heim schicken. Doch dann haben Georg und Schwager Heinrich gemeinsam einen Sechser im Lotto! Alle Sorgen futsch? Denkste: Die Quittung ist weg! Vielleicht genügt es ja, wenn alle an den Gewinn glauben. Um die Täuschung perfekt zu machen, mimt die Ex-schauspielerin Sylva Georgs neue Freundin…",
+    "mediathek_desc": "Spielfilm Deutschland 2015\r\n\r\nSeit seine Frau gestorben ist, verkriecht sich Georg in seinem Haus. Tochter Judith würde ihn lieber in ein betreutes Wohnen integrieren. Doch Georg bleibt stur. Bis er gemeinsam mit Heinrich das große Los zieht: sechs Richtige im Lotto!\r\n\r\nMit Matthias Habich, Angela Winkler, Peter Franke, Dietrich Mattausch u.a. | Buch: Edda Leesch | Regie: Patrick Winczewski",
+    "director": "Patrick Winczewski",
+    "actors": [
+      "Angela Winkler",
+      "Matthias Habich",
+      "Lisa Kreuzer"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/kPESa0r4B7cKISLQPzkNgHw9xc7.jpg",
+    "genres_list": [
+      "Komödie",
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1736596800,
+    "isNew": false,
+    "tmdb_id": 338432,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Das Glaszimmer",
     "search": "Das Glaszimmer",
     "year": "2020",
@@ -4165,8 +4192,8 @@
       "Romanze"
     ],
     "channel": "ZDF",
-    "timestamp": 1794750019,
-    "isNew": false,
+    "timestamp": 1796194921,
+    "isNew": true,
     "tmdb_id": 284061,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/das-glueck-der-anderen-movie-100"
@@ -4588,7 +4615,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795351164,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 4889,
     "tmdb_type": "movie"
   },
@@ -6731,35 +6758,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMC0wNl8xNC0wMy1NRVNa"
   },
   {
-    "title": "Der Seelenfänger",
-    "search": "Der Seelenfänger",
-    "original_title": "Der Seelenfänger",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/11/261102_2215_sendung_spf/1/261102_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-seelenfaenger-movie-100",
-    "plot": "Hauptkommissarin Elisabeth Guardiano (Virginie Ledoyen) wird in das abgelegene Bergdorf Roquenoir geschickt, um dort in einem grausamen Doppelmordfall zu ermitteln. Zeitgleich trifft auch Gendarmeriehauptmann Franck de Rolan (Paul Hamy) in der kleinen Gemeinde ein, um die Entführung mehrerer Kinder aus der Gegend aufzuklären. Nichts deutet auf einen Zusammenhang zwischen den Fällen hin. Doch dann stoßen Guardiano und de Rolan auf die uralte Legende des Seelenfängers.",
-    "mediathek_desc": "Polizist Franck de Roland sucht nach sechs vermissten Kindern. Seine einzige Spur ist ein weißer Van. Das Auto wurde immer dann gesehen, wenn ein Kind verschwand.",
-    "director": "Olivier Lambert",
-    "actors": [
-      "Virginie Ledoyen",
-      "Paul Hamy",
-      "Sandrine Bonnaire"
-    ],
-    "rating": "6.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/ckhpwTUHMAzlV0LqU2FDiAd124s.jpg",
-    "genres_list": [
-      "Krimi",
-      "Horror",
-      "Mystery",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1793916563,
-    "isNew": false,
-    "tmdb_id": 1084863,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der Sonnenhof",
     "search": "Der Sonnenhof",
     "year": "2007",
@@ -7190,7 +7188,7 @@
     "original_title": "Der eisige Tod",
     "year": "2007",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251122_sony_2355_sendung_nsf/1/251122_sony_2355_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-eisige-tod-movie-100/der-eisige-tod-100",
+    "url_website": "https://www.zdf.de/filme/der-eisige-tod-movie-100",
     "plot": "Sie hat ein schlechtes Gefühl, als sie zu dem fremden Kommilitonen ins Auto steigt - und soll Recht behalten. Das, was ihr der Unbekannte so erzählt, ergibt keinen rechten Sinn. Richtig unheimlich wird er ihr allerdings erst, als sie nach einem Beinahe-Unfall auf einer abgelegenen Route, die er als Abkürzung bezeichnet hat, liegen bleiben. Und es kommt noch schlimmer: Bald sehen beide unheimliche Gestalten vor ihrem Auto vorbeihuschen...",
     "mediathek_desc": "Eine junge Studentin möchte Weihnachten zuhause in Delaware sein. Sie nimmt eine Mitfahrgelegenheit vom Schwarzen Brett wahr, doch der unbekannte Kommilitone wird ihr zunehmend unheimlich.",
     "director": "Gregory Jacobs",
@@ -7207,8 +7205,8 @@
       "Thriller"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1701645300,
-    "isNew": false,
+    "timestamp": 1796041603,
+    "isNew": true,
     "tmdb_id": 14223,
     "tmdb_type": "movie"
   },
@@ -10135,8 +10133,8 @@
     "search": "Die drei Musketiere - Milady",
     "original_title": "Die drei Musketiere - Milady",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/12/251229_2215_sendung_spf/4/251229_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/die-drei-musketiere---milady-movie-100/die-drei-musketiere---milady-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/12/251229_2215_sendung_spf/4/251229_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/die-drei-musketiere---milady-movie-100",
     "plot": "Das französische Königreich ist in zwei Lager gespalten, als sich zwischen den katholischen Royalisten und den protestantischen Republikanern ein Bürgerkrieg abzeichnet. Die royalen Musketiere Athos, Aramis und Porthos müssen mitsamt ihres neuen Rekruten D'Artagnan inmitten dieses Tumults besonders auf der Hut sein und jederzeit mit einem Anschlag auf Ludwig XIII. rechnen. Zudem werden vom machthungrigen Kardinal Richelieu und seiner Spionin Milady de Winter jede Menge Intrigen am Hofe des Monarchen gesponnen. So arbeitet das Duo an einem Komplott, das das alles andere als kampfbereite Land in einen Krieg mit England stürzen soll ...",
     "mediathek_desc": "D'Artagnan wird entführt und wacht in einem Versteck auf. Doch er gibt nicht auf und macht sich auf die Suche nach Constance - dabei trifft er überraschend auf die geheimnisvolle Milady.",
     "director": "Martin Bourboulon",
@@ -10153,7 +10151,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1767042900,
+    "timestamp": 1794988802,
     "isNew": false,
     "tmdb_id": 845111,
     "tmdb_type": "movie"
@@ -11263,6 +11261,32 @@
     "tmdb_id": 470114,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/du-lebst-noch-24-stunden-100.html"
+  },
+  {
+    "title": "Du sollst hören",
+    "search": "Du sollst hören",
+    "original_title": "Du sollst hören",
+    "year": "2022",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/22/09/220919_2015_sendung_fdw/9/220919_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/du-sollst-hoeren-movie-100",
+    "plot": "Liegt Kindeswohlgefährdung vor, wenn einem Mädchen die Möglichkeit verwehrt wird, hören zu lernen? Oder sollten Eltern frei entscheiden dürfen, welches Leben das beste für ihr Kind ist? Ein schwieriger Fall – selbst für eine erfahrene Richterin wie Jolanda Helbig.",
+    "mediathek_desc": "Die zweijährige Mila ist taub. Bei einer Untersuchung wird festgestellt, dass sie mit einem Implantat hören könnte. Doch ihre Eltern sind dagegen. Eine Richterin muss entscheiden.",
+    "director": "Petra Katharina Wagner",
+    "actors": [
+      "Claudia Michelsen",
+      "Anna Zander",
+      "Benjamin Piwko"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/cgkTXXj6ayKG4uNODrth1ed98X4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1795129206,
+    "isNew": false,
+    "tmdb_id": 1023150,
+    "tmdb_type": "movie"
   },
   {
     "title": "Durchs wilde Kurdistan",
@@ -12543,8 +12567,8 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1767796200,
-    "isNew": false,
+    "timestamp": 1796817300,
+    "isNew": true,
     "tmdb_id": 34149,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzVmNjY5OWVhLTMxNWQtNGVhOC05ODE3LTZkZGFiMTc1MGYxN19nYW56ZVNlbmR1bmc"
@@ -14003,32 +14027,6 @@
     "tmdb_id": 399733,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yOF8xNS0xNS1NRVo"
-  },
-  {
-    "title": "Fast perfekte Frauen",
-    "search": "Fast perfekte Frauen",
-    "year": "2026",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/04/260403_2115_sendung_fdw/1/260403_2115_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Ausgebrannt an die Nordsee: Sechs Frauen suchen Ruhe und Perspektiven und so bringt eine Kur am Meer die unterschiedlichen Frauen zusammen, darunter Journalistin Suse und Fleischfachverkäuferin Christine  Zwischen Strandkörben und Gesprächen entstehen Freundschaften – bis ein Geheimnis alles verändert.",
-    "mediathek_desc": "Ausgebrannt an die Nordsee: Sechs Frauen suchen Ruhe und Perspektiven. Zwischen Strandkörben und Gesprächen entstehen Freundschaften – bis ein Geheimnis alles verändert.",
-    "director": "Gabriela Zerhau",
-    "actors": [
-      "Silke Bodenbender",
-      "Anne Roemeth",
-      "Ilse Neubauer"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6SIODMChXp9j0BjpoQRaOxpxPFD.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1785149409,
-    "isNew": false,
-    "tmdb_id": 1649854,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/fast-perfekte-frauen-movie-100"
   },
   {
     "title": "Fast perfekte Weihnachten",
@@ -16549,7 +16547,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17267,7 +17265,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795258800,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 265464,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0wOC0yMV8xMy0wMC1NRVNa"
@@ -17874,34 +17872,6 @@
     "tmdb_id": 330267,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0wMV8xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Immaculate",
-    "search": "Immaculate",
-    "original_title": "Immaculate",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261031_0315_sendung_spf/1/261031_0315_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/immaculate-movie-100",
-    "plot": "Die gläubige amerikanische Nonne Cecilia begibt sich auf eine neue Reise in ein abgelegenes Kloster in der pittoresken Landschaft Italiens. Der herzliche Empfang Cecilias entwickelt sich schnell zu einem Albtraum, als klar wird, dass ihr neues Zuhause ein düsteres Geheimnis und unaussprechliche Schrecken birgt.",
-    "mediathek_desc": "Die junge Amerikanerin Cecilia zieht in ein abgelegenes, italienisches Kloster. Als sich dort beunruhigende Vorfälle ereignen, beginnt die Nonne nicht nur an ihrem Glauben zu zweifeln.",
-    "director": "Michael Mohan",
-    "actors": [
-      "Sydney Sweeney",
-      "Álvaro Morte",
-      "Simona Tabasco"
-    ],
-    "rating": "6.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/vNMKPTDyJDdv2zBFtd4NF3ZJCsO.jpg",
-    "genres_list": [
-      "Horror",
-      "Mystery",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1793606025,
-    "isNew": false,
-    "tmdb_id": 1041613,
-    "tmdb_type": "movie"
   },
   {
     "title": "Immenhof - Das Abenteuer eines Sommers",
@@ -18761,7 +18731,7 @@
     "original_title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
     "year": "1969",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_geheimdienst_spf/11/261201_1000_007_im_geheimdienst_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/james-bond-007---im-geheimdienst-ihrer-majestaet-movie-100/james-bond-007---im-geheimdienst-ihrer-majestaet-102",
+    "url_website": "https://www.zdf.de/filme/james-bond-007---im-geheimdienst-ihrer-majestaet-movie-100",
     "plot": "Im Urlaub kann James Bond die junge Tracy Draco gerade noch davon abbringen, sich umzubringen. Ihr Vater, ein mächtiger Gangsterboss macht daraufhin 007 ein Angebot. Er erhält wichtige Informationen über seinen Erzfeind Blofeld, sollte er Tracy heiraten.",
     "mediathek_desc": "Während James Bond seinen Erzfeind Ernst Stavro Blofeld, den Anführer von Spectre, verfolgt, rettet er die junge Tracy vor dem Ertrinken.",
     "director": "Peter R. Hunt",
@@ -18778,37 +18748,9 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1452117600,
-    "isNew": false,
+    "timestamp": 1798314300,
+    "isNew": true,
     "tmdb_id": 668,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "James Bond 007 - In tödlicher Mission",
-    "search": "James Bond 007 - In tödlicher Mission",
-    "original_title": "James Bond 007 - In tödlicher Mission",
-    "year": "1981",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_in_toedlicher_mission_spf/1/261201_007_in_toedlicher_mission_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/james-bond-007---in-toedlicher-mission-movie-100/james-bond-007---in-toedlicher-mission-100",
-    "plot": "Ein als Fischkutter getarntes Spionageschiff der Engländer sinkt im ionischen Meer. An Bord befindet sich ein strenggeheimes Steuer- und Verschlüsselungsgerät ATAC. In feindlichen Händen könnte es zum Abschuss von Atomraketen auf westliche Städte verwendet werden. James Bond muss das Gerät finden, bevor es dem Feind in die Hände gerät.",
-    "mediathek_desc": "James Bond soll den \"Automatic Targeting Attack Communicator\" (ATAC) sicherstellen, ein modernes Raketensteuerungssystem an Bord des gesunkenen britischen Spionageschiffs St. Georges.",
-    "director": "John Glen",
-    "actors": [
-      "Roger Moore",
-      "Carole Bouquet",
-      "Chaim Topol"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/d1oag1lJECK8GYellrjyDeOHyHh.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1482284700,
-    "isNew": false,
-    "tmdb_id": 699,
     "tmdb_type": "movie"
   },
   {
@@ -24739,7 +24681,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795266000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 943319,
     "tmdb_type": "movie"
   },
@@ -25268,6 +25210,33 @@
     "tmdb_id": 9627,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/old-surehand-100.html"
+  },
+  {
+    "title": "Olivia",
+    "search": "Olivia",
+    "original_title": "Olivia",
+    "year": "2025",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/05/260513_2015_sendung_fis/1/260513_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/olivia-movie-100",
+    "plot": "Springe, eine spießige Kleinstadt in Niedersachsen in den 1970er- und 1980er-Jahren. Evelin ringt zwischen Scham, Sorge und gesellschaftlichem Druck mit dem Anderssein ihres Sohnes Oliver, der schließlich nach Hamburg auf den Kiez flieht. Durch sein großes Herz, seinen nicht zu bezwingenden Humor und die Fähigkeit, nach jedem Sturz wieder aufzustehen, gelingt Oliver die Transformation zu Olivia Jones, der erfolgreichen Travestie-Ikone, Entertainerin und Kiez-Gastronomin.",
+    "mediathek_desc": "Mit unerschütterlichem Mut, Durchhaltevermögen und Humor bricht Oliver aus der Provinz auf, um in Hamburg St. Pauli zur schillernden Travestie-Ikone Olivia Jones aufzusteigen.",
+    "director": "Till Endemann",
+    "actors": [
+      "Johannes Hegemann",
+      "Annette Frier",
+      "Angelina Häntsch"
+    ],
+    "rating": "7.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/njLeFen5DO62pBk6yCmvpc0ROa7.jpg",
+    "genres_list": [
+      "Drama",
+      "TV-Film"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1795608570,
+    "isNew": true,
+    "tmdb_id": 1447875,
+    "tmdb_type": "movie"
   },
   {
     "title": "Oma ist verknallt",
@@ -26008,7 +25977,7 @@
     "title": "Plan A - Was würdest du tun?",
     "search": "Plan A - Was würdest du tun?",
     "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/03/260313_plan_a_mit_ad_spielfilm/1/260313_plan_a_mit_ad_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/0668ce50-daa1-49b2-8276-1037f3f54fea/VOA/XQ+KS+CHEV1/083853-000-A.m3u8",
     "plot": "Deutschland, 1945: Max hat das Konzentrationslager überlebt, aber seine Frau und seinen Sohn verloren. In seiner Verzweiflung schließt er sich einer jüdischen Brigade an, die Nazi-Verbrecher jagt und tötet. Bald landet er in Nürnberg bei einer Gruppe von Holocaust-Überlebenden um die trauernde Anna und den charismatischen Anführer Abba. Max findet heraus, dass diese die größte Racheaktion der Geschichte planen: Mit einem Giftanschlag soll für jeden ermordeten Juden ein Deutscher sterben. Max muss sich fragen, ob er Teil dieses mörderischen Racheplans werden will …",
     "mediathek_desc": "Deutschland, 1945: Max hat das Konzentrationslager überlebt, aber seine Frau und seinen Sohn verloren. In seiner Verzweiflung schließt er sich einer jüdischen Brigade an, die Nazi-Verbrecher jagt und tötet. Bald landet er in Nürnberg bei einer Gruppe von Holocaust-Überlebenden um die trauernde Anna und den charismatischen Anführer Abba. Max findet heraus, dass diese die größte Racheaktion der Geschichte planen: Mit einem Giftanschlag soll für jeden ermordeten Juden ein Deutscher sterben. Max muss sich fragen, ob er Teil dieses mörderischen Racheplans werden will …",
     "director": "Doron Paz",
@@ -26025,11 +25994,11 @@
       "Historie"
     ],
     "channel": "3Sat",
-    "timestamp": 1773429300,
-    "isNew": false,
+    "timestamp": 1796341868,
+    "isNew": true,
     "tmdb_id": 1009248,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/plan-a-was-wuerdest-du-tun-100.html"
+    "url_website": "https://www.arte.tv/de/videos/083853-000-A/plan-a/"
   },
   {
     "title": "Platoon",
@@ -26237,33 +26206,6 @@
     "tmdb_id": 764659,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0xNl8xNC0wMC1NRVo"
-  },
-  {
-    "title": "Police Python 357",
-    "search": "Police Python 357",
-    "year": "1976",
-    "video_url": "https://arteptweb-a.akamaihd.net/am/ptweb/046000/046900/046965-000-B_EQ_0_VA-STA_11465597_MP4-1500_AMM-PTWEB-60782066413820_uAoyH.mp4",
-    "plot": "Der erfahrene und einsame Polizei-Kommissar Marc Ferrot lernt die schöne Fotografin Sylvia Leopardi kennen und verliebt sich in sie. Die beiden beginnen eine Affäre. Leopardi wiederum hat außerdem eine Affäre mit Ferrots Vorgesetztem Kommissar Ganay. Ganay will allerdings demnächst die behinderteThérèse, die an den Rollstuhl gefesselt ist, heiraten. Plötzlich wird Sylvia Leopardi ermordet aufgefunden und ausgerechnet Ferrot soll den Fall aufklären...",
-    "mediathek_desc": "Marc Ferrot, Polizist in der französischen Stadt Orléans, lässt sich auf eine leidenschaftliche Affäre mit einer jungen Frau namens Sylvia ein. Als sie ermordet wird, betraut man ausgerechnet Ferrot mit der Aufklärung des Falls. Und alle Indizien sprechen gegen ihn ... - Außergewöhnlicher Thriller von Alain Corneau aus dem Jahr 1975 mit Yves Montand.",
-    "director": "Alain Corneau",
-    "actors": [
-      "Yves Montand",
-      "François Périer",
-      "Simone Signoret"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/mkDOXb0Bm8og5x4ukMOWrqG3x73.jpg",
-    "genres_list": [
-      "Krimi",
-      "Thriller",
-      "Drama"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1791224100,
-    "isNew": false,
-    "tmdb_id": 37455,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/046965-000-A/police-python-357/"
   },
   {
     "title": "Polizeiruf 110: Bei Klingelzeichen Mord",
@@ -26925,33 +26867,6 @@
     "isNew": false,
     "tmdb_id": 1174023,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Roter Himmel",
-    "search": "Roter Himmel",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/12/251204_roter_himmel_spielfilm/1/251204_roter_himmel_spielfilm_a1a2_3360k_p36v17.mp4",
-    "plot": "Während eines heißen Sommers kommen vier junge Freunde in einem abgelegenen idyllischen Ferienhaus an der Ostsee zusammen. Nachdem sie sich eingerichtet haben und einen unvergesslichen Urlaub planen, kommt plötzlich alles anders. Die schöne gemeinsame Zeit ist nicht auf Dauer, da wütende Waldbrände um sie herum eintreten, die schnell außer Kontrolle geraten. Nach und nach werden sie von den Flammen eingekesselt, was eine Flucht unmöglich macht. Doch die Hoffnung stirbt zuletzt. Innerhalb des Hauses kommen sich die Menschen ebenfalls näher. Ihre Leidenschaft und Liebe zueinander können die Angst und Zweifel eine lange Zeit aufhalten, zumindest bis zu einem gewissen Punkt. So gehen die scheinbar letzten Stunden ihres Lebens ins Land, bis die unaufhaltsamen Flammenwände das Feriendomizil erreichen und der Tod vor der Tür steht.",
-    "mediathek_desc": "Ein Sommer an der Ostsee: In einem abgelegenen Ferienhaus zwischen Wald und Meer treffen vier junge Menschen aufeinander.",
-    "director": "Christian Petzold",
-    "actors": [
-      "Thomas Schubert",
-      "Paula Beer",
-      "Langston Uibel"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/picBpqTKRMKsxWNoLRTIU8nc0OT.jpg",
-    "genres_list": [
-      "Drama",
-      "Romanze",
-      "Komödie"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1764880920,
-    "isNew": false,
-    "tmdb_id": 900379,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/roter-himmel-100.html"
   },
   {
     "title": "Rotzbub - Willkommen in Siegheilkirchen",
@@ -28736,7 +28651,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795258200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 864912,
     "tmdb_type": "movie"
   },
@@ -28762,7 +28677,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795263600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 950681,
     "tmdb_type": "movie"
   },
@@ -31101,7 +31016,7 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796032612,
+    "timestamp": 1796188434,
     "isNew": true,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
@@ -32319,8 +32234,8 @@
     "search": "Vesper Chronicles",
     "original_title": "Vesper Chronicles",
     "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260826_0015_sendung_spf/1/260826_0015_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/vesper-chronicles-movie-100/vesper-chronicles-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260826_0015_sendung_spf/1/260826_0015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/vesper-chronicles-movie-100",
     "plot": "Nach dem Zusammenbruch des Ökosystems der Erde trifft Vesper, ein 13-jähriges Mädchen, das mit ihrem gelähmten Vater ums Überleben kämpft, auf eine mysteriöse Frau mit einem Geheimnis, das Vesper dazu zwingt, ihren Verstand, ihre Kraft und ihre Bio-Hacking-Fähigkeiten einzusetzen, um für die Möglichkeit einer Zukunft zu kämpfen.",
     "mediathek_desc": "Nachdem das Ökosystem der Erde fast vollständig zerstört wurde, leben eine Jugendliche und ihr gelähmter Vater in katastrophalen Verhältnissen. Doch plötzlich scheint Rettung in Sicht.",
     "director": "Kristina Buožytė",
@@ -32338,8 +32253,8 @@
       "Fantasy"
     ],
     "channel": "ZDF",
-    "timestamp": 1787696400,
-    "isNew": false,
+    "timestamp": 1795569300,
+    "isNew": true,
     "tmdb_id": 976720,
     "tmdb_type": "movie"
   },
