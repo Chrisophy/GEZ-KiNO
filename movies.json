@@ -389,7 +389,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795470648,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1451030,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/acht-movie-100"
@@ -1131,8 +1131,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1794142980,
-    "isNew": false,
+    "timestamp": 1797120900,
+    "isNew": true,
     "tmdb_id": 377338,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0wN18xNC0wMy1NRVNa"
@@ -1649,8 +1649,8 @@
     "search": "Arlington Road",
     "original_title": "Arlington Road",
     "year": "1999",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/11/10/1285/1285_31778_sendeton_1280x720-50p-3200kbit.mp4",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgxNjQ5MWNiLTM3MTUtNDM0My05NGIwLWY1ZWFjNzJmMmIwNl9nYW56ZVNlbmR1bmc",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261204_arlington_road_mit_ad_spielfilm/1/261204_arlington_road_mit_ad_spielfilm_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/arlington-road-100.html",
     "plot": "Michael Faraday führt ein mehr oder weniger beschauliches Leben in einem Vorort von Washington. Umgeben von “normalen” Menschen und netten Nachbarn. Einer davon ist Oliver Lang. Aber irgendwann kommen Michael Zweifel an dem dreifachen Familienvater. Ist Oliver ein wahnsinniger Killer? Ein Terrorist? Ein Agent? Oder ist es Michael selbst, der die Realität nicht mehr von seiner paranoiden Phantasie unterscheiden kann? Ein mörderischer Wettlauf beginnt, an dessen Ende eins klar ist: In der Arlington Road wird das Leben nie mehr so sein, wie es einmal war. Oder war es nie so?",
     "mediathek_desc": "Spielfilm USA 1999 Oliver Lang hat eine Frau und drei Kinder, ein Haus und einen Minivan, also alles, was einen Durchschnittsamerikaner ausmacht. Und dennoch: Etwas scheint mit dieser Familie nicht zu stimmen. Das denkt sich jedenfalls der Nachbar Michael Faraday. Faradays Recherchen ergeben: Lang ist wegen eines Bombenattentats schon einmal rechtskräftig verurteilt worden und hat seinen Namen erst vor einigen Jahren angenommen....",
     "director": "Sigurjón Sighvatsson",
@@ -1668,8 +1668,8 @@
       "Mystery"
     ],
     "channel": "ARD",
-    "timestamp": 1795042500,
-    "isNew": false,
+    "timestamp": 1796419620,
+    "isNew": true,
     "tmdb_id": 1073,
     "tmdb_type": "movie"
   },
@@ -1795,11 +1795,11 @@
       "Romanze"
     ],
     "channel": "RBB",
-    "timestamp": 1798076700,
+    "timestamp": 1798075800,
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2347,7 +2347,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796102783,
+    "timestamp": 1796295420,
     "isNew": true,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
@@ -5320,7 +5320,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795431900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 381187,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOS0yNV8wMS01MC1NRVNa"
@@ -5564,7 +5564,7 @@
     "director": "Olaf Kreinsen",
     "actors": [
       "Heiner Lauterbach",
-      "Sonsee Neu",
+      "Sonsee Flöthmann",
       "Deborah Kaufmann"
     ],
     "rating": "5.1",
@@ -5922,33 +5922,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/hamster-102.html"
   },
   {
-    "title": "Der Hauptmann von Köpenick",
-    "search": "Der Hauptmann von Köpenick",
-    "year": "1960",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/12/251227_der_hauptmann_von_koepenick_mit_ad_spielfilm/1/251227_der_hauptmann_von_koepenick_mit_ad_spielfilm_a1a2_3360k_p36v17.mp4",
-    "plot": "Die Versuche des vorbestraften Schusters Wilhelm Voigt, ein ehrliches Leben zu führen, scheitern vor allem daran, dass er keinen Pass besitzt. Als wieder einmal ein Versuch, einen solchen ausgestellt zu bekommen, ergebnislos verlaufen ist, entdeckt er in einem Laden eine alte Hauptmanns-Uniform. Solchermaßen verkleidet begibt er sich mit einer Garde im Schlepptau auf das Rathaus von Köpenick, wo er den Bürgermeister und den Stadtkämmerer festnehmen lässt. Doch auch so kann er sich nicht zu einem Pass verhelfen. Also greift er sich die Stadtkasse und flieht...",
-    "mediathek_desc": "Dem vorbestraften Dokumentenfälscher  Wilhelm Voigt stehen in der gebrauchten Uniform eines Hauptmanns plötzlich alle Türen offen. Er wittert die Chance, endlich einen neuen Pass zu erlangen.",
-    "director": "Rainer Wolffhardt",
-    "actors": [
-      "Rudolf Platte",
-      "Alexander Kerst",
-      "Joachim Teege"
-    ],
-    "rating": "7.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/eqBueZ6ntxDNOKhYW27rKSP8T6Q.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama",
-      "TV-Film"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1766857560,
-    "isNew": false,
-    "tmdb_id": 524185,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-hauptmann-von-koepenick-102.html"
-  },
-  {
     "title": "Der Himmel über Berlin",
     "search": "Der Himmel über Berlin",
     "year": "1987",
@@ -6178,7 +6151,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795440600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 330105,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0wNV8xNC0wMy1NRVNa"
@@ -6530,7 +6503,7 @@
     "original_title": "Der Pfau",
     "year": "2023",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/06/250605_2015_sendung_spf/1/250605_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-pfau-movie-100/der-pfau-100",
+    "url_website": "https://www.zdf.de/filme/der-pfau-movie-100",
     "plot": "Investmentbankerin Linda Bachmann macht sich mit ihrem Team auf den Weg in die schottischen Highlands, um dort gemeinsam an einem Teambuilding-Seminar teilzunehmen. Angesichts der schlechten Jahresbilanz und drohender Umstrukturierungen steht es allerdings schlecht um das entspannte Wochenende. Dazu kommen das wenig gemütliche Anwesen und die eigenwilligen Methoden der Seminarleiterin. Als dann auch noch der Lieblingspfau des Lords verschwindet, nimmt das Geschehen absurde Züge an.",
     "mediathek_desc": "Eine Gruppe deutscher Investmentbanker macht einen Teambuilding-Workshop in den schottischen Highlands. Viele haben Angst um ihren Job. Und ein Pfau sieht blau.",
     "director": "Lutz Heineking",
@@ -6546,8 +6519,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1749752100,
-    "isNew": false,
+    "timestamp": 1795764176,
+    "isNew": true,
     "tmdb_id": 1073045,
     "tmdb_type": "movie"
   },
@@ -6971,33 +6944,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-untertan-100.html"
   },
   {
-    "title": "Der Vamp im Schlafrock",
-    "search": "Der Vamp im Schlafrock",
-    "year": "2001",
-    "video_url": "https://pd-videos.daserste.de/de/2023/05/18/8281b8a8-a324-4843-976d-21ff123d27df/JOB_535157__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die Mehrfachbelastung als Mutter, Ehefrau und Autorin erfolgreicher historischer Liebesromane hat Ellen Schweizer stets bravourös bewältigt. Eigentlich könnte die attraktive Endvierzigerin mit ihrem Leben zufrieden sein. Aber während es in ihren Büchern vor Erotik nur so knistert, scheint sie für ihren Mann nur noch als Hausfrau und Mutter zu existieren.",
-    "mediathek_desc": "Spielfilm Deutschland 2000\r\n\r\nDie Mehrfachbelastung als Mutter, Ehefrau und Autorin hat Ellen Schweizer stets bravourös bewältigt. Aber während es in ihren Büchern vor Erotik nur so knistert, scheint sie für ihren Mann nur noch als Hausfrau und Mutter zu existieren.\r\n\r\nMit Gudrun Landgrebe, Eleonore Weisgerber, Walter Kreye, Kaya Kürten u. a. | Regie: Berno Kürten",
-    "director": "Berno Kürten",
-    "actors": [
-      "Gudrun Landgrebe",
-      "Eleonore Weisgerber",
-      "Walter Kreye"
-    ],
-    "rating": "5.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/9eniF3sfr9mnUlydI8lap9ci5Aq.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ARD",
-    "timestamp": 1685490600,
-    "isNew": false,
-    "tmdb_id": 382939,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0zMV8wMS01MC1NRVNa"
-  },
-  {
     "title": "Der Verlust",
     "search": "Der Verlust",
     "year": "2014",
@@ -7183,31 +7129,31 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-brave-soldat-schwejk-104.html"
   },
   {
-    "title": "Der eisige Tod",
-    "search": "Der eisige Tod",
-    "original_title": "Der eisige Tod",
-    "year": "2007",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251122_sony_2355_sendung_nsf/1/251122_sony_2355_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-eisige-tod-movie-100",
-    "plot": "Sie hat ein schlechtes Gefühl, als sie zu dem fremden Kommilitonen ins Auto steigt - und soll Recht behalten. Das, was ihr der Unbekannte so erzählt, ergibt keinen rechten Sinn. Richtig unheimlich wird er ihr allerdings erst, als sie nach einem Beinahe-Unfall auf einer abgelegenen Route, die er als Abkürzung bezeichnet hat, liegen bleiben. Und es kommt noch schlimmer: Bald sehen beide unheimliche Gestalten vor ihrem Auto vorbeihuschen...",
-    "mediathek_desc": "Eine junge Studentin möchte Weihnachten zuhause in Delaware sein. Sie nimmt eine Mitfahrgelegenheit vom Schwarzen Brett wahr, doch der unbekannte Kommilitone wird ihr zunehmend unheimlich.",
-    "director": "Gregory Jacobs",
+    "title": "Der einzige Zeuge",
+    "search": "Der einzige Zeuge",
+    "original_title": "Der einzige Zeuge",
+    "year": "1985",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/10/DEGSM522364/DEGSM522364_31785_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2ZiMTI3M2QzLWVlNTItNGI0Ny05NmM3LTgxYTNhYTMxZjllZV9nYW56ZVNlbmR1bmc",
+    "plot": "Inspector John Book soll einen Mord an einem Kollegen aufklären, den ein zehnjähriger Amish- Junge als einziger Zeuge beobachtet hat. Als er merkt, daß er mit dem Fall in ein Wespennest sticht, taucht Book in der ländlichen Sicherheit der Amish-People unter. Diese Nachfahren einer altdeutschen Reformsekte führen ein Leben mit den Mitteln des 16. Jahrhunderts, was für den überzeugten Großstädter Book eine Menge neuer Erfahrungen bedeutet. Auf die Bösewichte braucht er trotzdem nicht lange zu warten.",
+    "mediathek_desc": "Spielfilm USA 1985 Am Bahnhof von Cincinnati beobachtet der achtjährige Samuel Lapp einen kaltblütigen Mord. Ihn und seine Mutter Rachel, die der Glaubensgemeinschaft der Amischen angehören, nimmt Chefermittler John Book zur Zeugenaussage mit aufs Polizeirevier....",
+    "director": "Peter Weir",
     "actors": [
-      "Emily Blunt",
-      "Ashton Holmes",
-      "Martin Donovan"
+      "Harrison Ford",
+      "Kelly McGillis",
+      "Josef Sommer"
     ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/icn6f76rs3CPbO5tjIkV4Pg4vvx.jpg",
+    "rating": "7.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/z7wsx8TP0IkYt6aY8ELXNqyatQN.jpg",
     "genres_list": [
+      "Krimi",
       "Drama",
-      "Horror",
       "Thriller"
     ],
-    "channel": "ZDFneo",
-    "timestamp": 1796041603,
-    "isNew": true,
-    "tmdb_id": 14223,
+    "channel": "ARD",
+    "timestamp": 1788642900,
+    "isNew": false,
+    "tmdb_id": 9281,
     "tmdb_type": "movie"
   },
   {
@@ -8547,32 +8493,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS8wMmE4YWEzMi04NDc0LTQzYTUtOWZlNy1iYjc2ODQ5NmNmMGNfZ2FuemVTZW5kdW5n"
   },
   {
-    "title": "Die Kinder aus der Silberstraße 2 - Die Marzipan-Verschwörung",
-    "search": "Die Kinder aus der Silberstraße 2 - Die Marzipan-Verschwörung",
-    "original_title": "Die Kinder aus der Silberstraße 2 - Die Marzipan-Verschwörung",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/tivi/26/11/261111_kinder_silberstrasse_2_kfi/2/261111_kinder_silberstrasse_2_kfi_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/die-kinder-aus-der-silberstrasse-2-movie-100/die-kinder-aus-der-silberstrasse-2-die-marzipanverschwoerung-100",
-    "plot": "Tristan, Katinka, Kirk und Petra haben bei Miss Nelly und Brian ihr Glück gefunden. Doch kurz vor Weihnachten droht die Familie auseinandergerissen zu werden. Die Geschwister sollen zu ihren lange unbekannten Großeltern ziehen. Während Katinka einen mutigen Plan schmiedet, versucht Miss Nelly, die Kinder nicht zu verlieren. Ein spannender, humorvoller und gleichsam berührender Familienfilm über Zusammenhalt, Vergebung und die Bedeutung eines echten Zuhauses. Tristan (16), Katinka (12), Kirk (10) und Petra (7) haben bei Miss Nelly, Brian und dessen Mutter Gerda endlich ein neues Zuhause gefunden.",
-    "mediathek_desc": "Tristan, Katinka, Kirk und Petra haben bei Miss Nelly und Brian ihr Glück gefunden. Doch kurz vor Weihnachten droht die Familie auseinandergerissen zu werden.",
-    "director": "Mehdi Avaz",
-    "actors": [
-      "Jakob Fauerby",
-      "Anders W. Berthelsen",
-      "Søren Pilmark"
-    ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/NfdEVRfoCEQ1kMIhoTDZq6XO7s.jpg",
-    "genres_list": [
-      "Familie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795868400,
-    "isNew": true,
-    "tmdb_id": 1453545,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Die Kinder der Seidenstraße",
     "search": "Die Kinder der Seidenstraße",
     "year": "2008",
@@ -8624,33 +8544,6 @@
     "tmdb_id": 432646,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0yNF8wMS0zMC1NRVo"
-  },
-  {
-    "title": "Die Kinder der anderen",
-    "search": "Die Kinder der anderen",
-    "original_title": "Die Kinder der anderen",
-    "year": "2022",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/cee0259d-a3da-4cb6-81ea-3513cf49dd6c/VA-STA/XQ+KS+CHEV1/130949-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/130949-000-A/die-kinder-der-anderen/",
-    "plot": "Rachel liebt ihr Leben – ihre Schüler, ihre Freunde, ihren Ex und ihren Gitarrenunterricht. Als sie sich in Ali verliebt, wächst ihr dessen vierjährige Tochter Leila sehr ans Herz. Sie bringt sie ins Bett, kümmert sich um sie und liebt sie wie eine Mutter … was sie jedoch nicht ist. Noch nicht. Rachel ist 40. Der Wunsch nach einer eigenen Familie wird immer stärker – und die Uhr tickt. Ist es zu spät?",
-    "mediathek_desc": "Rachel ist 40, kinderlos und glücklich verliebt in Ali. Mit ihm tritt auch seine kleine Tochter Leïla in ihr Leben, zu der sie eine enge Verbindung aufbaut. Je mehr Rachel Teil dieser Familie wird, desto bewusster wird ihr der eigene Kinderwunsch sowie ihre fragile Rolle in Leïlas Leben. \"Die Kinder der anderen\", ein Drama von Rebecca Zlotowski mit Virginie Efira",
-    "director": "Rebecca Zlotowski",
-    "actors": [
-      "Virginie Efira",
-      "Roschdy Zem",
-      "Chiara Mastroianni"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/bZk6lws4uhKjcvpTisNVfulGBNS.jpg",
-    "genres_list": [
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1793819757,
-    "isNew": false,
-    "tmdb_id": 803694,
-    "tmdb_type": "movie"
   },
   {
     "title": "Die Kinder meiner Braut",
@@ -9022,6 +8915,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0xN18wMi0zMC1NRVo"
   },
   {
+    "title": "Die Liebe ein Traum",
+    "search": "Die Liebe ein Traum",
+    "original_title": "Die Liebe ein Traum",
+    "year": "2008",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/12/DEGSM523844/DEGSM523844_31995_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU0ODRhZjlmLTllMTAtNDk4NS1hMWJkLTM4ZDVmYzFiYmNlYV9nYW56ZVNlbmR1bmc",
+    "plot": "In der Unibibliothek lernen Anna und Max sich kennen. Es ist Liebe auf den ersten Blick, doch die beiden sind wie Hund und Katz: Anna will frei sein, Max sucht die Bindung. Sie liebt das Chaos, er die Ordnung. Während ihre besten Freunde Tillmann und Clarissa heiraten und Kinder bekommen, gehen Anna und Max ihre eigenen Wege. Schließlich erhält Max eine Einladung zu Annas Hochzeit. Sie will den smarten Geschäftsmann Charles ehelichen und hat keine Ahnung, dass Max zur Trauung erscheinen wird. Annas Mutter Shirley, die nach wie vor von der schicksalhaften Verbindung der beiden überzeugt ist, hat das Wiedersehen arrangiert...",
+    "mediathek_desc": "Spielfilm Deutschland 2008 Anna (Stefanie Dvorak) und Max (Florian David Fitz) sind ein Traumpaar - und doch klappt es nicht mit den beiden. Als Anna heiraten will, spielt ihre Mutter Schicksal und lädt Max heimlich zur Hochzeit nach Venedig ein. Episodenhaft erzählte romantische Komödie. Mit Florian David Fitz, Stefanie Dvorak, Johann von Bülow, Aglaia Szyszkowitz, Maresa Hörbiger u. a....",
+    "director": "Xaver Schwarzenberger",
+    "actors": [
+      "Florian David Fitz",
+      "Johann von Bülow",
+      "Stefanie Dvorak"
+    ],
+    "rating": "2.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/6gz5Z2oLy5pgD2BNnuWmkuva8cI.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1796463000,
+    "isNew": true,
+    "tmdb_id": 297406,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Liebe kommt selten allein",
     "search": "Die Liebe kommt selten allein",
     "year": "2006",
@@ -9128,6 +9048,33 @@
     "tmdb_id": 567965,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-misswahl-100.html"
+  },
+  {
+    "title": "Die Mutigen",
+    "search": "Die Mutigen",
+    "original_title": "Die Mutigen",
+    "year": "1974",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/26291317-93d4-4cac-916b-a281e8fa2601/VA-STA/XQ+KS+CHEV1/132603-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/132603-000-A/die-mutigen/",
+    "plot": "Kaiserreich China zur Zeit der Ming-Dynastie. Sogenannte Wokou, japanische Piraten- und Seeräuberbanden, machen Chinas Küstenregionen unsicher. Wo die Banden auftauchen, tragen sie Tod und Zerstörung ins Land. Grausame Raubzüge lassen die Bewohner vor Angst erstarren. Begleitet werden die Räuber von einem abtrünnigen Shaolin-Mönch. Der Kaiser schickt seinen ergebensten General, mit einer Schar todesmutiger und hervorragender Kämpfer, um gegen die Mörderbande in den Kampf zu ziehen. Es kommt zum erbitterten Duell zwischen dem Anführer der Helden Wu Jiyuan und dem japanischen Heerführer der Piraten.",
+    "mediathek_desc": "Im China des 16. Jahrhunderts wird ein Staatsanwalt zum Gouverneur zweier Küstenprovinzen ernannt. Seine Aufgabe ist äußerst schwierig: Er muss nicht nur die Clans japanischer Piraten und Ronin ausrotten sondern gleichzeitig die Korruption bekämpfen, die sich bis in die höchsten Ränge des Reiches ausgebreitet hat. Dafür wendet er sich an einen Freund aus Kindheitstagen.",
+    "director": "King Hu",
+    "actors": [
+      "Roy Chiao",
+      "Bai Ying",
+      "Hsu Feng"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/p5ekzJSq4leuruwUkzbVSadULnv.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1802126949,
+    "isNew": true,
+    "tmdb_id": 76293,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Mädels vom Immenhof",
@@ -11057,56 +11004,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/drei-schraege-voegel-100.html"
   },
   {
-    "title": "Drei teuflisch starke Frauen",
-    "search": "Drei teuflisch starke Frauen",
-    "year": "2005",
-    "video_url": "https://ctv-videos.daserste.de/int/2023/04/12/de145e01-3bb8-4c1d-ac91-cba0f3e67f02/JOB_544922__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die Karrierefrau Dana Weber arbeitet seit 15 Jahren als Chefredakteurin eines Hochglanzmagazins. Ihr unerschütterliches Selbstvertrauen erleidet den ersten Knacks, als ihr schnöseliger Chef sie aus Altersgründen vor die Türe setzt. Weil sie nie Geld zurück gelegt hat und ihr Ex-Lover Martin ihr keines leihen will, muss Dana ihre luxuriöse Wohnung räumen. So fällt es ihr auf der Geburtstagsfeier der älteren Schwester Maria nicht leicht, so zu tun, als sei wie immer alles in Butter. Witwe Maria, die in der geerbten Villa der Eltern lebt, ist dagegen die Ruhe selbst. Die praktizierende Esoterikerin arbeitet ganz entspannt alte Möbel auf und versteht sich blendend mit ihrem Sonnyboy-Sprössling Robert - bis sich herausstellt, dass er sich von einem berüchtigten Immobilienhai übers Ohr hauen ließ und dabei mit Mutters Villa gebürgt hat.",
-    "mediathek_desc": "Spielfilm Deutschland 2005 Die drei Schwestern Dana, Julie und Maria führen höchst unterschiedliche Lebensstile. Dana, ledig und kinderlos, hat sich auf ihre Karriere und Affären kapriziert. Julie geht ganz in ihren Pflichten als Ehefrau und Mutter auf. Maria schließlich führt seit dem Tod ihres Mannes ein esoterisches Leben und restauriert entspannt im Hier und Jetzt Antiquitäten....",
-    "director": "Ariane Zeller",
-    "actors": [
-      "Ruth-Maria Kubitschek",
-      "Gaby Dohm",
-      "Gila von Weitershausen"
-    ],
-    "rating": "4.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/iJX9t8NDF8vdkzVGFwOPIR94jDe.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1689343467,
-    "isNew": false,
-    "tmdb_id": 291176,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0yMl8xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Drei teuflisch starke Frauen - Die Zerreißprobe",
-    "search": "Drei teuflisch starke Frauen - Die Zerreißprobe",
-    "year": "2007",
-    "video_url": "https://ctv-videos.daserste.de/int/2023/04/24/5146b0e1-193f-4704-a91b-85af29078c04/JOB_548554__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Aus dem Tagebuch ihrer Mutter erfahren Maria, Dana und Julie dass eine von ihnen adoptiert wurde",
-    "mediathek_desc": "Spielfilm Deutschland 2007 Kaum haben Maria (Ruth Maria Kubitschek), Dana (Gaby Dohm) und Julie (Gila von Weitershausen) sich wieder versöhnt, da ziehen in der Frauen-WG erneut dunkle Wolken auf. Im Tagebuch ihrer Mutter stoßen die drei auf einen Hinweis, nach dem eine von ihnen adoptiert wurde. Aber welche? Der Zweifel über ihre Identität setzt den Schwestern mehr zu, als sie wahrhaben wollen....",
-    "director": "Ariane Zeller",
-    "actors": [
-      "Ruth-Maria Kubitschek",
-      "Gaby Dohm",
-      "Gila von Weitershausen"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/bwvoQCCSEtTEpEFDqCq2oj6JluQ.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1689350918,
-    "isNew": false,
-    "tmdb_id": 291178,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0xM18xNC0wMC1NRVNa"
-  },
-  {
     "title": "Drei teuflisch starke Frauen - Eine für alle",
     "search": "Drei teuflisch starke Frauen - Eine für alle",
     "year": "2007",
@@ -11922,6 +11819,34 @@
     "tmdb_id": 370403,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2I3MjVmYjI3LWFjMTctNGZmNy1hMGY2LThhOTFhOWY3NjMzM19nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Ein Lächeln nachts um vier",
+    "search": "Ein Lächeln nachts um vier",
+    "original_title": "Ein Lächeln nachts um vier",
+    "year": "2017",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/19/12/191226_1645_sendung_sof/7/191226_1645_sendung_sof_a1a2_3328k_p36v14.mp4",
+    "url_website": "https://www.zdf.de/filme/ein-laecheln-nachts-um-vier-movie-100",
+    "plot": "Dezember in Hamburg: Die Stadt erstrahlt im Lichterglanz. Jule hat ihr Jura-Examen endlich in der Tasche und einen genauen Plan für ihr Leben. Die charmante Zufallsbegegnung mit Max passt da so gar nicht rein.",
+    "mediathek_desc": "Dezember in Hamburg: Die Stadt erstrahlt im Lichterglanz. Jule hat ihr Jura-Examen endlich in der Tasche und einen genauen Plan für ihr Leben. Da passt der charmante Max so gar nicht rein.",
+    "director": "Jan Ruzicka",
+    "actors": [
+      "Natalia Belitski",
+      "August Wittgenstein",
+      "Cornelia Froboess"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/hnWSdKwRSHP9SfvDlohktB6aIcf.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze",
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796320600,
+    "isNew": true,
+    "tmdb_id": 492390,
+    "tmdb_type": "movie"
   },
   {
     "title": "Ein Mann namens Ove",
@@ -13768,32 +13693,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/eyjafjallajoekull---der-unaussprechliche-vulkanfilm-100.html"
   },
   {
-    "title": "Fabian",
-    "search": "Fabian",
-    "original_title": "Fabian",
-    "year": "1980",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/11/261103_0015_sendung_spf/1/261103_0015_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/fabian-movie-100",
-    "plot": "Fabian verdient seinen Lebensunterhalt mehr schlecht als recht als Reklametexter einer Zigarettenfirma. Ansonsten lebt er unbekümmert in den Tag hinein. Die Nächte verbringt er gemeinsam mit seinem besten Freund Labude in Berlins Clubs und Bars. Er lernt die Studentin Cornelia kennen und die beiden verlieben sich ineinander. Umso größer die Ernüchterung, als Fabian unerwartet seine Arbeit verliert. Bisher hat er die Arbeitslosen auf den Straßen von Berlin kaum wahrgenommen, jetzt zählt er selbst dazu. Cornelia bekommt ein großzügiges Angebot von einem Filmproduzenten und verlässt Fabian, um Karriere zu machen. Dann nimmt sich auch noch Labude, bei den Nazis als Linker verschrien, das Leben. Fabian verlässt Berlin und kehrt zu seiner Mutter in seine Heimatstadt zurück. Dort geht er - der Nichtschwimmer - bei dem Versuch, ein Kind vor dem Ertrinken zu retten, buchstäblich unter...",
-    "mediathek_desc": "Berlin, um 1930. Fabian arbeitet als Reklametexter für eine Zigarrenfirma und lebt ansonsten unbekümmert in den Tag hinein.",
-    "director": "Wolf Gremm",
-    "actors": [
-      "Hans Peter Hallwachs",
-      "Brigitte Mira",
-      "Hermann Lause"
-    ],
-    "rating": "5.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/lYWwyu47RrYeBIu4qq2p71irLYN.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794218590,
-    "isNew": false,
-    "tmdb_id": 197973,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Familie Lotzmann auf den Barrikaden",
     "search": "Familie Lotzmann auf den Barrikaden",
     "year": "2016",
@@ -14944,7 +14843,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795461292,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1000837,
     "tmdb_type": "movie"
   },
@@ -15886,8 +15785,8 @@
       "Familie"
     ],
     "channel": "ZDF",
-    "timestamp": 1794055345,
-    "isNew": false,
+    "timestamp": 1796408100,
+    "isNew": true,
     "tmdb_id": 1371536,
     "tmdb_type": "movie"
   },
@@ -16547,7 +16446,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17187,8 +17086,8 @@
       "Romanze"
     ],
     "channel": "ZDF",
-    "timestamp": 1794221975,
-    "isNew": false,
+    "timestamp": 1796380500,
+    "isNew": true,
     "tmdb_id": 1390619,
     "tmdb_type": "movie"
   },
@@ -18451,7 +18350,7 @@
     "search": "James Bond 007 - Der Mann mit dem goldenen Colt",
     "original_title": "James Bond 007 - Der Mann mit dem goldenen Colt",
     "year": "1974",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_mann_mit_dem_goldenen_colt_spf/1/261201_1000_007_mann_mit_dem_goldenen_colt_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_mann_mit_dem_goldenen_colt_spf/4/261201_1000_007_mann_mit_dem_goldenen_colt_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/james-bond-007---der-mann-mit-dem-goldenen-colt-movie-100",
     "plot": "Eine goldene Pistolenkugel, auf der 007 eingraviert ist, trifft im Hauptquartier des Secret Service ein. Absender ist der Profikiller Scaramanga, und Scaramanga hat noch nie ein Ziel verfehlt. James Bond versucht den Killer rechtzeitig zu stoppen.",
     "mediathek_desc": "James Bond erhält eine goldene Kugel mit der Gravur \"007\" – eine Warnung des berüchtigten Auftragsmörders Francisco Scaramanga, bekannt als \"Der Mann mit dem goldenen Colt\".",
@@ -18503,34 +18402,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "James Bond 007 - Der Spion, der mich liebte",
-    "search": "James Bond 007 - Der Spion, der mich liebte",
-    "original_title": "James Bond 007 - Der Spion, der mich liebte",
-    "year": "1977",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_spion_der_mich_liebte_spf/10/261201_1000_007_der_spion_der_mich_liebte_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/james-bond-007---der-spion-der-mich-liebte-movie-100",
-    "plot": "Ein russisches und ein amerikanisches U-Boot mit Atomraketen an Bord verschwinden spurlos von der Bildfläche. Amerikaner und Russen beschuldigen sich gegenseitig. James Bond soll das Rätsel der verschwundenen U-Boote lösen. Aber auch der KGB hat schon einen Agenten losgeschickt.",
-    "mediathek_desc": "Nachdem britische und sowjetische U-Boote mit Nuklearraketen spurlos verschwunden sind, wird James Bond nach Ägypten entsandt.",
-    "director": "Lewis Gilbert",
-    "actors": [
-      "Roger Moore",
-      "Barbara Bach",
-      "Curd Jürgens"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/3z50Zw7ryke1e8BZOoCqTmlfsLt.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1798227600,
-    "isNew": true,
-    "tmdb_id": 691,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "James Bond 007 - Diamantenfieber",
     "search": "James Bond 007 - Diamantenfieber",
     "original_title": "James Bond 007 - Diamantenfieber",
@@ -18562,7 +18433,7 @@
     "search": "James Bond 007 - Die Welt ist nicht genug",
     "original_title": "James Bond 007 - Die Welt ist nicht genug",
     "year": "1999",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_die_welt_ist_nicht_genug_spf/1/261201_007_die_welt_ist_nicht_genug_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_die_welt_ist_nicht_genug_spf/4/261201_007_die_welt_ist_nicht_genug_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/james-bond-007---die-welt-ist-nicht-genug-movie-100",
     "plot": "Im Hauptquartier des britischen Geheimdienstes kommt Öl-Multi Sir Robert King bei einem Bombenanschlag ums Leben. Agent 007 soll den Mörder entlarven und gleichzeitig Elektra, die bildhübsche Erbin des Milliarden-Imperiums, vor berüchtigten internationalen Terroristen beschützen.",
     "mediathek_desc": "Nach der Ermordung ihres Vaters, des Ölmagnaten Sir Robert King, wird Elektra King unter den Schutz von James Bond gestellt.",
@@ -18642,39 +18513,11 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "James Bond 007 - GoldenEye",
-    "search": "James Bond 007 - GoldenEye",
-    "original_title": "James Bond 007 - GoldenEye",
-    "year": "1995",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_goldeneye_spf/1/261201_1000_007_goldeneye_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/james-bond-007---goldeneye-movie-100",
-    "plot": "Die russische Mafia-Gruppe Janus hat “Goldeneye”, zwei Satelliten, deren elektromagnetische Strahlen alle elektrischen Geräte im Umkreis eines anvisierten Ziels zerstören, in ihre Kontrolle gebracht. Der Chef dieser kriminellen Bande ist Ex-”006″ Alec Trevelyan, James Bonds ehemaliger Kollege. Zusammen mit der Computerspezialistin Natalya Simonova setzt sich 007 auf die Spuren des Verräters.",
-    "mediathek_desc": "Im Jahr 1986 infiltrieren James Bond und sein Partner 006, Alec Trevelyan, eine sowjetische Waffenfabrik.",
-    "director": "Martin Campbell",
-    "actors": [
-      "Pierce Brosnan",
-      "Sean Bean",
-      "Izabella Scorupco"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/dlim5SqnaPVuTAinwc4mhLLRyxR.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1798152600,
-    "isNew": true,
-    "tmdb_id": 710,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "James Bond 007 - Goldfinger",
     "search": "James Bond 007 - Goldfinger",
     "original_title": "James Bond 007 - Goldfinger",
     "year": "1964",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_100_007_goldfinger_spf/1/261201_100_007_goldfinger_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_100_007_goldfinger_spf/4/261201_100_007_goldfinger_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---goldfinger-movie-100/james-bond-007---goldfinger-102",
     "plot": "Die teuerste Art zu töten. James Bond, der Superagent seiner Majestät, wird auf die Fährte eines verbrecherischen Genies gesetzt, das die Goldreserven von Fort Knox in seinen Besitz bringen will. Bonds Gegner Goldfinger ist der Mann, der seine abtrünnig gewordene Geliebte einem tödlichen Veredelungsprozeß aussetzte, indem er sie mit Gold überzog. Männliche Rivalen barbiert Odd-Job, der Leibwächter des exzentrischen Mulitmillionärs, mit seiner rasiermesserscharfen Hutkrempe aus Metall. Mit Hilfe von Pussy Galore will Bond den Raub des Goldes vereiteln...",
     "mediathek_desc": "James Bond erhält den Auftrag, den milliardenschweren Geschäftsmann Auric Goldfinger zu überwachen, der im Verdacht steht, in großem Stil Gold zu schmuggeln.",
@@ -18786,7 +18629,7 @@
     "search": "James Bond 007 - Liebesgrüße aus Moskau",
     "original_title": "James Bond 007 - Liebesgrüße aus Moskau",
     "year": "1963",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_liebesgruesse_aus_moskau_spf/1/261201_1000_007_liebesgruesse_aus_moskau_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_liebesgruesse_aus_moskau_spf/4/261201_1000_007_liebesgruesse_aus_moskau_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---liebesgruesse-aus-moskau-movie-100/james-bond-007---liebesgruesse-aus-moskau-102",
     "plot": "James Bond soll in Istanbul eine russische Dechiffriermaschine von einer übergelaufenen Agentin erhalten. Das verlockende Angebot entpuppt sich jedoch als tödliche Falle.",
     "mediathek_desc": "James Bond erhält den Auftrag, der jungen Russin Tatiana Romanova bei ihrer angeblichen Flucht in den Westen zu helfen.",
@@ -20762,7 +20605,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795469212,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1207627,
     "tmdb_type": "movie"
   },
@@ -21582,8 +21425,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1771496400,
-    "isNew": false,
+    "timestamp": 1796903700,
+    "isNew": true,
     "tmdb_id": 290278,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0xMi0yN18xMy00MC1NRVo"
@@ -21635,7 +21478,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795395600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 287942,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxNy0wNC0xN18xNS0yMC1NRVNa"
@@ -22187,31 +22030,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/match-point-100.html"
   },
   {
-    "title": "McLenBurger - 100% Heimat",
-    "search": "McLenBurger - 100% Heimat",
-    "year": "2022",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/dach/2024/06/29/DEGSM684026/DEGSM684026_3002893_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die 57-jährige Hilde gibt gerne die Richtung vor – in ihrer Familie ebenso wie im Beruf. Deshalb geht es ihr nach, vor Jahren mit ihrem eigenen Restaurant gescheitert zu sein. Jetzt macht sie in der Burgerkette Quincy‘s zwar ihren x-ten Neuanfang, bleibt sich dabei jedoch treu: Sie hält sich nur an Regeln, die sie sinnvoll findet! Als Hilde von dem Filialleiter, ihrem eigenen Sohn Tommie, gekündigt wird, setzt sie alles auf eine Karte: Zusammen mit ihren beiden Freundinnen, die sie schon zu DDR-Zeiten als Kantinenchefin im Team hatte, möchte Hilde das Sportheim übernehmen und dort hausgemachte Buletten anbieten – keine gewöhnlichen Hamburger, sondern \"McLenBurger\"!",
-    "mediathek_desc": "Spielfilm Deutschland 2022\r\n\r\nDie 57-jährige Hilde (Steffi Kühnert) gibt gerne die Richtung vor – in ihrer Familie ebenso wie im Beruf. Deshalb geht es ihr nach, vor Jahren mit ihrem eigenen Restaurant gescheitert zu sein. Jetzt macht sie in der Burgerkette Quincy's zwar ihren x-ten Neuanfang, bleibt sich dabei jedoch treu: Sie hält sich nur an Regeln, die sie sinnvoll findet! Als Hilde von dem Fi\n.....",
-    "director": "Markus Herling",
-    "actors": [
-      "Steffi Kühnert",
-      "Martin Brambach",
-      "Anne-Kathrin Gummich"
-    ],
-    "rating": "5.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/ngLdPOep0XHNrXPGxDBOjywzPnd.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1719765000,
-    "isNew": false,
-    "tmdb_id": 1044586,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNi0zMF8xOC0zMC1NRVNa"
-  },
-  {
     "title": "McLintock - Ein liebenswertes Raubein!",
     "search": "McLintock - Ein liebenswertes Raubein!",
     "year": "1963",
@@ -22438,7 +22256,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795357800,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 372286,
     "tmdb_type": "movie"
   },
@@ -22883,31 +22701,6 @@
     "tmdb_id": 692669,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzBlZjJkY2VkLTYzYzYtNDYyNy1hZmQyLTE0MmFlYmIwNGVjYl9nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "Meine Mutter, meine Männer",
-    "search": "Meine Mutter, meine Männer",
-    "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2023/05/10/097afe28-c5f8-4818-a4e7-54d18eaf7640/JOB_506436__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Für Jenny, Mitte 30, läuft alles prima: Ihre Karriere am Münchner Opernhaus geht steil bergauf und in ihrem Freund Tobias hat sie scheinbar den idealen Mann gefunden. Dann aber überstürzen sich die Ereignisse: Der neue Bühnenbildner an der Oper erweist sich als ihr Exfreund Erik und ein Schwangerschaftstest fällt positiv aus. Damit nicht genug, quartiert sich Jennys freigeistige Mutter Jutta auf unbestimmte Zeit bei ihr und Tobias ein. Die lässige Hippiedame wirbelt das geordnete Leben des Paares schon bald durcheinander. Zugleich verdreht Erik Jenny gewaltig den Kopf.",
-    "mediathek_desc": "Spielfilm Deutschland 2014\r\n\r\nEine Neuigkeit kommt selten allein: Erst erfährt Jenny (Marie Zielcke), technische Direktorin eines Münchner Opernhauses, dass ausgerechnet ihr Ex-Freund Erik (Roman Knizka) als Bühnenbildner einer wichtigen Inszenierung engagiert wurde. Und kaum hat sie diesen Schreck verwunden, stellt sich heraus, dass sie schwanger ist. Aber das ist längst nicht alles. Noch hin- un\n.....",
-    "director": "Karola Hattop",
-    "actors": [
-      "Marie Zielcke",
-      "Anna Stieblich",
-      "Roman Knižka"
-    ],
-    "rating": "3.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/pHNqpBfol8dVYsMsBZbyxtLxRT4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1684589400,
-    "isNew": false,
-    "tmdb_id": 349395,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0yMF8xNS0zMC1NRVNa"
   },
   {
     "title": "Meine Nachbarn mit dem dicken Hund",
@@ -23811,7 +23604,7 @@
       "Thriller"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795768119,
+    "timestamp": 1796307677,
     "isNew": true,
     "tmdb_id": 3432,
     "tmdb_type": "movie"
@@ -25158,6 +24951,33 @@
     "tmdb_id": 6335,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0xN18xMy0zMC1NRVo"
+  },
+  {
+    "title": "Old Henry",
+    "search": "Old Henry",
+    "original_title": "Old Henry",
+    "year": "2021",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/10/DEGFK100002/DEGFK100002_31786_originalversion_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzAzNzk1MzJkLTY3NjEtNGVlYS04MmYyLWE0NGViZjVkNDRhNV9nYW56ZVNlbmR1bmc",
+    "plot": "Ein verwitweter Farmer und sein Sohn nehmen vorsichtig einen mysteriösen, verletzten Mann mit einer Tasche voller Geld auf. Als eine Gruppe von Männern, die sich als Gesetzeshüter ausgeben, hinter dem Geld her ist, muss der Farmer entscheiden, wem er vertrauen kann. Bei der Verteidigung einer Belagerung seines Gehöfts offenbart der Farmer ein Talent für den Umgang mit Waffen, das alle überrascht und seine wahre Identität in Frage stellt.",
+    "mediathek_desc": "Spielfilm USA 2021 Oklahoma, 1906. Der verwitwete Farmer Henry McCarty (Tim Blake Nelson) führt ein einfaches Leben. Zum Ärger seines 15-jährigen Sohns Wyatt (Gavin Lewis), der von Abenteuern träumt, schwört er auf die Bibel und hält wenig von Schießkünsten. Als Henry auf seinem Land den schwer verletzten Curry (Scott Haze) und eine Ledertasche voller Dollarnoten findet, bringt er den bewusstlosen Unbekannten auf seine abgelegene Farm....",
+    "director": "Richard Foos",
+    "actors": [
+      "Tim Blake Nelson",
+      "Scott Haze",
+      "Gavin Lewis"
+    ],
+    "rating": "7.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/kDbddIharjSbrc4KZJlrMxt5K4s.jpg",
+    "genres_list": [
+      "Western",
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1796429100,
+    "isNew": true,
+    "tmdb_id": 785663,
+    "tmdb_type": "movie"
   },
   {
     "title": "Old Shatterhand",
@@ -26993,8 +26813,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1781611380,
-    "isNew": false,
+    "timestamp": 1796909400,
+    "isNew": true,
     "tmdb_id": 326843,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0wOV8xMS0xNS1NRVNa"
@@ -29355,7 +29175,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795385448,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1084066,
     "tmdb_type": "movie"
   },
@@ -32544,6 +32364,34 @@
     "tmdb_id": 268611,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzRjYzRjNTgwLTVkNzEtNDdhNC05ODllLTM4YmM3ODc4ZWRiMl9nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Vulkanherzen",
+    "search": "Vulkanherzen",
+    "original_title": "Vulkanherzen",
+    "year": "2026",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261227_2015_sendung_sof/1/261227_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/vulkanherzen-movie-100",
+    "plot": "Auf Teneriffa begegnet der Vulkanologe Marc Steinhauer nach 20 Jahren seiner Ex-Freundin Stella wieder. Damals hatte sie ihm das Herz gebrochen, jetzt bittet sie ihn um Hilfe, denn ihre Tochter Mia ist verschwunden. Offenbar wurden Mia und ihr Freund Alejandro an einer Ausgrabungsstätte von der Großgrundbesitzerin Carmen Salazar entführt. Um sie zu retten, müssen Marc und Stella einen Piratenschatz finden.",
+    "mediathek_desc": "Als seine frühere große Liebe Stella ihn um Hilfe bittet, erfährt Vulkanforscher Marc Steinhauer, dass die verschwundene Mia nicht nur ihre, sondern auch seine Tochter ist.",
+    "director": "Holger Haase",
+    "actors": [
+      "Sebastian Ströbel",
+      "Laura Osswald",
+      "Josie Hermer"
+    ],
+    "rating": "N/A",
+    "thumb": "https://image.tmdb.org/t/p/w342/3ajmdNPMFzvcBhzasZBVRCv3Knz.jpg",
+    "genres_list": [
+      "Romanze",
+      "TV-Film",
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798395300,
+    "isNew": true,
+    "tmdb_id": 1589108,
+    "tmdb_type": "movie"
   },
   {
     "title": "W. E. - Die Romanze des Jahrhunderts",
