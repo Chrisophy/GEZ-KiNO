@@ -1482,6 +1482,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMS0xNV8wMy0yNS1NRVo"
   },
   {
+    "title": "Anna und die Apokalypse",
+    "search": "Anna und die Apokalypse",
+    "original_title": "Anna und die Apokalypse",
+    "year": "2018",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/10/241004_0025_sendung_spf/3/241004_0025_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/anna-und-die-apokalypse-movie-100/anna-und-die-apokalypse-100",
+    "plot": "Anna kann es gar nicht erwarten, dass sie endlich mit der Schule fertig ist, denn sie will unbedingt aus ihrer kleinen Heimatstadt Little Haven weg. Sie möchte die Welt sehen und etwas erleben, gerade auch weil ihr Vater andere Plänen für seine Tochter hat. Ihr bester Freund John hat indes andere Probleme, denn er ist in Anna verliebt und weiß nicht, wie er ihr das sagen soll. Doch all das rückt auf einmal in den Hintergrund, als ihr Leben durch eine Zombie-Invasion auf den Kopf gestellt wird.",
+    "mediathek_desc": "Ausgerechnet am Weihnachtsvorabend bricht weltweit eine Zombie-Epidemie aus. Teenager Anna und ihre Freunde müssen um ihr Leben kämpfen – und zwar mit äußerst ungewöhnlichen Mitteln.",
+    "director": "John McPhail",
+    "actors": [
+      "Ella Hunt",
+      "Sarah Swire",
+      "Malcolm Cumming"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/7Tk15Xm2VAHsUbxGk4U6N7VB9NZ.jpg",
+    "genres_list": [
+      "Horror",
+      "Komödie",
+      "Fantasy"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1727994600,
+    "isNew": false,
+    "tmdb_id": 461928,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Annas Erbe",
     "search": "Annas Erbe",
     "year": "2011",
@@ -3377,7 +3405,7 @@
       "Thriller"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796066100,
+    "timestamp": 1796066075,
     "isNew": true,
     "tmdb_id": 829,
     "tmdb_type": "movie"
@@ -7389,35 +7417,6 @@
     "tmdb_id": 300643,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0wNl8xMy0wMC1NRVo"
-  },
-  {
-    "title": "Des Teufels Bad",
-    "search": "Des Teufels Bad",
-    "original_title": "Des Teufels Bad",
-    "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/553ed651-5342-4806-98ed-abcee89b3b8f/VOA-STA/XQ+KS+CHEV1/089931-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/089931-000-A/des-teufels-bad/",
-    "plot": "Im 18. Jahrhundert gibt Agnes zu, ein Kind getötet zu haben und stellt sich freiwillig. Als Strafe wünscht die depressive Frau sich, hingerichtet zu werden, gilt ein Selbstmord doch als schlimmstes Verbrechen von allen. Denn seit langem schon fühlt sich die junge, verheiratete Frau isoliert von ihrem tief religiösen Mann, der keinen Platz für sie in seinem Leben zu haben scheint. Daher sieht sie den Akt der Gewalt als ihren einzigen Ausweg.",
-    "mediathek_desc": "Österreich, Mitte des 18. Jahrhunderts: Agnes verlässt ihr Heimatdorf und zieht zu ihrem Mann, dem Bauer Wolf. Der jungen Frau fällt es jedoch schwer, in der neuen Umgebung heimisch zu werden. Auch in ihrer Ehe fühlt sie sich unter Druck gesetzt, als die herbeigewünschte Schwangerschaft ausbleibt. Zunehmend verliert Agnes die Kontrolle über ihr Leben ...",
-    "director": "Veronika Franz",
-    "actors": [
-      "Anja Plaschg",
-      "Maria Hofstätter",
-      "David Scheid"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/pKXDD5LXPtWpXEBVTjWHi4x1eTQ.jpg",
-    "genres_list": [
-      "Drama",
-      "Mystery",
-      "Historie",
-      "Horror"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1795643761,
-    "isNew": true,
-    "tmdb_id": 931944,
-    "tmdb_type": "movie"
   },
   {
     "title": "Die Abräumer",
@@ -12111,6 +12110,32 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Ein Ticket für zwei",
+    "search": "Ein Ticket für zwei",
+    "original_title": "Ein Ticket für zwei",
+    "year": "1987",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/08/210820_2135_sendung_nsf/1/210820_2135_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/ein-ticket-fuer-zwei-movie-100/ein-ticket-fuer-zwei-100",
+    "plot": "Manch ein Reisender verspätet sich. Wieder andere müssen Umleitungen in Kauf nehmen. Die Unglücklichsten unter den Reisenden allerdings treffen auf Del Griffith, einem Verkäufer für Duschvorhangringe. So auch der Geschäftsmann Neal Page auf seinem Nachhauseweg von New York nach Chicago. Eigentlich wollte er mit seiner Familie Thanksgiving feiern. Doch ein Schneesturm sorgt dafür, daß das Flugzeug umgeleitet wird. Griffith bietet sich Page als Reisehelfer an, was die beiden von einem Desaster in's andere treibt. Ob im Flugzeug, per Anhalter auf einem Kühlschranktransporter, in einem Taxi mit einem verrückten Chauffeur, im Zug oder im Motel, in dem sie schließlich auch noch das Bett teilen müssen - das Chaos scheint perfekt...",
+    "mediathek_desc": "Der New Yorker Manager Neal Page möchte Thanksgiving bei seiner Familie in Chicago verbringen. Doch die Reise steht von Anfang an unter einem schlechten Stern.",
+    "director": "John Hughes",
+    "actors": [
+      "Steve Martin",
+      "John Candy",
+      "Laila Robins"
+    ],
+    "rating": "7.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/bPhbVppeGjY77xMlCynLWE8oZDl.jpg",
+    "genres_list": [
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1629488100,
+    "isNew": false,
+    "tmdb_id": 2609,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Ein Ticket zur Bescherung",
     "search": "Ein Ticket zur Bescherung",
     "original_title": "Ein Ticket zur Bescherung",
@@ -15791,7 +15816,7 @@
       "Familie"
     ],
     "channel": "ZDF",
-    "timestamp": 1796408100,
+    "timestamp": 1796546665,
     "isNew": true,
     "tmdb_id": 1371536,
     "tmdb_type": "movie"
@@ -17009,35 +17034,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/i-see-you-das-boese-ist-naeher-als-du-denkst-100.html"
   },
   {
-    "title": "I Spy",
-    "search": "I Spy",
-    "original_title": "I Spy",
-    "year": "2002",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/08/240803_sony_2015_sendung_nsf/1/240803_sony_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/i-spy-movie-100",
-    "plot": "Sie können sich absolut nicht leiden, doch sie müssen zusammenarbeiten, um die Welt vor einer Katastrophe zu retten: Der leicht trottelige CIA-Agent Alex Scott und der großmäulige Boxchampion Kelly Robinson sind die Einzigen, die dem ungarischen Supergangster Gundars das Handwerk legen können. Der eiskalte Gundars hat aus einer streng geheimen Waffenschmiede der USA den Prototyp eines völlig neuartigen Spionageflugzeugs gestohlen. In wenigen Tagen will der Schurke den Superflieger meistbietend unter den Terroristen und Diktatoren dieser Welt versteigern. Das muss unbedingt verhindert werden! Und so schleust Kelly, der vom boxbegeisterten Gundars auf eine Party in seiner Budapester Stadtvilla eingeladen wurde, den CIA-Mann Alex undercover bei Gundars ein. Doch bevor Alex den Aufenthaltsort des Flugzeugs herausfinden kann, fliegt seine Tarnung auf - woran der chaotische Kelly nicht ganz unschuldig ist.",
-    "mediathek_desc": "Der tollpatschige Agent Alex Scott und der eingebildete Boxer Kelly Robinson müssen gemeinsam im Auftrag der US-Regierung eine geheime und gefährliche Mission antreten.",
-    "director": "Betty Thomas",
-    "actors": [
-      "Eddie Murphy",
-      "Owen Wilson",
-      "Famke Janssen"
-    ],
-    "rating": "5.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/vroiR7bjEOW8eKZJQvc8uRdFM7w.jpg",
-    "genres_list": [
-      "Action",
-      "Abenteuer",
-      "Komödie",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1795895100,
-    "isNew": true,
-    "tmdb_id": 8427,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Ich Ich Ich",
     "search": "Ich Ich Ich",
     "original_title": "Ich Ich Ich",
@@ -18163,6 +18159,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0xM18xNC0xMC1NRVNa"
   },
   {
+    "title": "Incarnate - Teuflische Besessenheit",
+    "search": "Incarnate - Teuflische Besessenheit",
+    "original_title": "Incarnate - Teuflische Besessenheit",
+    "year": "2016",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/10/211030_2220_sendung_nsf/1/211030_2220_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/incarnate---teuflische-besessenheit-movie-100/incarnate---teuflische-besessenheit-100",
+    "plot": "Der unkonventionelle Exorzist Dr. Ember (Aaron Eckhart) hat die Fähigkeit, in die unbewusste Gedankenwelt von Menschen einzutauchen, die von Dämonen besessen sind. So kann er die finsteren Mächte von innen heraus bekämpfen und austreiben, ohne sich kirchlicher Rituale zu bedienen. Doch als er sich um den elfjährigen Jungen Cameron (David Mazouz) kümmern und ihn aus den Fängen der Besessenheit befreien muss, droht er an seine Grenzen zu stoßen: Er wird mit dem Dämon Maggie aus seiner Vergangenheit konfrontiert, der ihn schon damals vor einer großen Herausforderung stellte, indem er seineFrau und seinen Sohn bei einem Autounfall getötet hat. Das teuflische Wesen ist mit Kräften ausgestattet, die alles bisher Gesehene übertreffen und mit denen er droht, den Teufelsaustreiber ins Verderben zu stürzen.",
+    "mediathek_desc": "Seit seine Frau und sein Sohn bei einem Autounfall durch die von einem Dämon besessene Maggie Grant getötet wurden, ist Dr. Ember auf der Jagd nach diesem von ihm \"Maggie\" getauften Dämon.",
+    "director": "Brad Peyton",
+    "actors": [
+      "Aaron Eckhart",
+      "Natalija Nogulich",
+      "Keir O'Donnell"
+    ],
+    "rating": "5.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/hNbxrU9CkcmBA9bKUeKpEsXSKgF.jpg",
+    "genres_list": [
+      "Horror",
+      "Thriller"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1635625200,
+    "isNew": false,
+    "tmdb_id": 241258,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Inferno der Flammen",
     "search": "Inferno der Flammen",
     "year": "1998",
@@ -18369,34 +18392,6 @@
     "timestamp": 1474758600,
     "isNew": false,
     "tmdb_id": 708,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "James Bond 007 - Der Mann mit dem goldenen Colt",
-    "search": "James Bond 007 - Der Mann mit dem goldenen Colt",
-    "original_title": "James Bond 007 - Der Mann mit dem goldenen Colt",
-    "year": "1974",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_mann_mit_dem_goldenen_colt_spf/4/261201_1000_007_mann_mit_dem_goldenen_colt_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/james-bond-007---der-mann-mit-dem-goldenen-colt-movie-100",
-    "plot": "Eine goldene Pistolenkugel, auf der 007 eingraviert ist, trifft im Hauptquartier des Secret Service ein. Absender ist der Profikiller Scaramanga, und Scaramanga hat noch nie ein Ziel verfehlt. James Bond versucht den Killer rechtzeitig zu stoppen.",
-    "mediathek_desc": "James Bond erhält eine goldene Kugel mit der Gravur \"007\" – eine Warnung des berüchtigten Auftragsmörders Francisco Scaramanga, bekannt als \"Der Mann mit dem goldenen Colt\".",
-    "director": "Guy Hamilton",
-    "actors": [
-      "Roger Moore",
-      "Christopher Lee",
-      "Britt Ekland"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/pBS0mJTBAFmdzn0UNV4uNe9M4u5.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Action",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1798327200,
-    "isNew": true,
-    "tmdb_id": 682,
     "tmdb_type": "movie"
   },
   {
@@ -20099,34 +20094,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/la-confidential-100.html"
   },
   {
-    "title": "La Chimera - Die Grabräuber",
-    "search": "La Chimera - Die Grabräuber",
-    "original_title": "La Chimera - Die Grabräuber",
-    "year": "2023",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/03f96576-40c8-4c1f-ba4a-965dcb4b9377/de/XQ+KS+CHEV1/120361-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/120361-000-A/la-chimera-die-grabraeuber/",
-    "plot": "Gerade aus dem Gefängnis entlassen und immer noch auf der Suche nach seiner verstorbenen Geliebten Beniamina, trifft der zerknitterte englische Archäologe Arthur wieder auf seine unberechenbare Bande von Tombaroli-Komplizen - ein fröhliches Kollektiv von umherziehenden Grabräubern, die damit überleben, etruskische Gräber zu plündern und die ausgegrabenen antiken Schätze einzuzäunen. Arthur ist jedoch nicht an den Artefakten interessiert; er sucht nach einem legendären Tor zur Unterwelt und zu Beniamina.",
-    "mediathek_desc": "Der Archäologe Arthur kehrt in die Toskana zurück und schließt sich Grabräubern an, die etruskische Schätze aufspüren. Doch Arthur sucht weniger nach Reichtum als nach einer Verbindung zu seiner verstorbenen Geliebten. Alice Rohrwacher verbindet in \"La Chimera\" Abenteuerfilm, Liebesgeschichte und poetisches Märchen zu einer melancholischen Suche nach dem, was verloren scheint.",
-    "director": "Alice Rohrwacher",
-    "actors": [
-      "Josh O'Connor",
-      "Carol Duarte",
-      "Alba Rohrwacher"
-    ],
-    "rating": "7.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/mqACe6rkkV9uxjTzNHfRTyABOID.jpg",
-    "genres_list": [
-      "Drama",
-      "Fantasy",
-      "Komödie"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1793829078,
-    "isNew": false,
-    "tmdb_id": 837335,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "La Dolce Rita",
     "search": "La Dolce Rita",
     "year": "2005",
@@ -21552,6 +21519,34 @@
     "url_website": "https://www.zdf.de/video/filme/mackie-messer---brechts-dreigroschenfilm-movie-100/mackie-messer-brechts-dreigroschenfilm-102"
   },
   {
+    "title": "Madame",
+    "search": "Madame",
+    "original_title": "Madame",
+    "year": "2016",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/22/04/220410_madame_spielfilm/1/220410_madame_spielfilm_3360k_p36v15.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/madame-110.html",
+    "plot": "Alles muss immer pikobello sein bei der Gesellschaftslöwin Anne und ihrem Ehemann Paul. Speziell wenn sie die High Society zum Dinner einladen. Diesmal passiert jedoch ein Malheur, als unangekündigt der Stiefsohn seine Aufwartung macht und ein 13. Gedeck von Nöten ist. Unglückszahl! Zum Ausgleich wird die Hausangestellte Maria als Überraschungsgast mit dazu gesetzt, was wiederum weitere Probleme bereitet, als sich der Kunsthändler David Hals über Kopf in sie verliebt. Der Schrecken nimmt seinen Lauf.",
+    "mediathek_desc": "Paris: Society-Lady Anne gibt eine Dinnerparty. Ein Überraschungsgast bringt die Tischordnung durcheinander. Anne setzt ihre Hausangestellte Maria als falsche Prinzessin mit an den Tisch.",
+    "director": "Amanda Sthers",
+    "actors": [
+      "Toni Collette",
+      "Harvey Keitel",
+      "Rossy de Palma"
+    ],
+    "rating": "5.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/nFVeIukefD6n4Ner82MRWsDiC4x.jpg",
+    "genres_list": [
+      "Romanze",
+      "Komödie",
+      "Drama"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1589115900,
+    "isNew": false,
+    "tmdb_id": 446131,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Maigret und das tote Mädchen",
     "search": "Maigret und das tote Mädchen",
     "year": "2021",
@@ -22307,6 +22302,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS80MTUzODVkNy1hOTk5LTQ3YzEtYjM1YS1kOTNkNDI3ZjA5NDVfZ2FuemVTZW5kdW5n"
   },
   {
+    "title": "Mein gebrauchter Mann",
+    "search": "Mein gebrauchter Mann",
+    "original_title": "Mein gebrauchter Mann",
+    "year": "2015",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/15/10/151029_2015_sendung_fis/1/151029_2015_sendung_fis_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/mein-gebrauchter-mann-movie-100",
+    "plot": "Die 30-jährige, erfolgreiche Lektorin Sophie ist scheinbar eine überzeugte Singledame, die kein Bedürfnis nach einem Mann und einer eigenen Familie hat. Doch tief in ihr sieht es anders aus. Insgeheim wünscht sie sich genau das, was sie nach außen hin so verabscheut: eine eigene kleine Familie. Das wird besonders deutlich, als sie sich in den frisch geschiedenen Zahnarzt Fritz Mertens verliebt. Der hat mit Anfang 40 die Nase voll vom Familienleben und ist nur noch offen für eine kinderlose Beziehung mit Sophie. Zudem hat er schon einen Sohn. Der zwölfjährige Vincent verbringt die Wochenenden seit der Scheidung seiner Eltern immer bei seinem Vater und lebt unter der Woche bei seiner Mutter Nina. Hat die Beziehung trotz der unterschiedlichen Zukunftsvorstellungen eine Chance oder zerbricht sie an Sophies Traum von eigenen Kindern?",
+    "mediathek_desc": "Sophie, Anfang 40, erfolgreiche Lektorin eines Hamburger Verlags, lernt Fritz kennen: Zahnarzt, ebenfalls Anfang 40, frisch geschieden und offen für eine neue Beziehung. Alles erscheint perfekt.",
+    "director": "Lars Jessen",
+    "actors": [
+      "Christiane Paul",
+      "Fritz Karl",
+      "Ursula Strauss"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/iXnUsjGohLrEOBD2uWyLg4kY3YI.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Familie"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796559600,
+    "isNew": true,
+    "tmdb_id": 375297,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Mein süßes Geheimnis",
     "search": "Mein süßes Geheimnis",
     "year": "2006",
@@ -23006,31 +23028,6 @@
     "tmdb_id": 1698898,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/merz-gegen-merz---entscheidungen-movie-100"
-  },
-  {
-    "title": "Merz gegen Merz - Geständnisse",
-    "search": "Merz gegen Merz - Geständnisse",
-    "year": "2026",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/05/260521_2015_sendung_fis/4/260521_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Als Erik Merz überraschend einen großen Ehrenpreis erhalten soll, nimmt er seine Patchwork-Familie mit zu der Gala. Dabei löst er, in typischer Merz-Manier, ein Wochenend voller Chaos aus.",
-    "mediathek_desc": "Als Erik Merz überraschend einen großen Ehrenpreis erhalten soll, nimmt er seine Patchwork-Familie mit zu der Gala. Dabei löst er, in typischer Merz-Manier, ein Wochenende voller Chaos aus.",
-    "director": "Felix Stienz",
-    "actors": [
-      "Annette Frier",
-      "Christoph Maria Herbst",
-      "Claudia Rieschel"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/v4e2mZ9BLFq9WPEaXohMl5HgSUJ.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1786095351,
-    "isNew": false,
-    "tmdb_id": 1686946,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/merz-gegen-merz---gestaendnisse-movie-100"
   },
   {
     "title": "Merz gegen Merz - Hochzeiten",
@@ -24970,7 +24967,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795608570,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1447875,
     "tmdb_type": "movie"
   },
@@ -25150,8 +25147,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1786357800,
-    "isNew": false,
+    "timestamp": 1797160500,
+    "isNew": true,
     "tmdb_id": 1174931,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJiNmFkY2YzLTUzODItNGE4NC1iMGE0LTIzMWEyM2Q1YzdlNV9nYW56ZVNlbmR1bmc"
@@ -29016,7 +29013,7 @@
       "Abenteuer"
     ],
     "channel": "3Sat",
-    "timestamp": 1796596080,
+    "timestamp": 1796596140,
     "isNew": true,
     "tmdb_id": 347031,
     "tmdb_type": "movie"
@@ -30810,7 +30807,7 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796188434,
+    "timestamp": 1796534361,
     "isNew": true,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
@@ -30914,7 +30911,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795607700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 606786,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0zMV8xNS0xNS1NRVo"
@@ -31703,7 +31700,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795606200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 15908,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0wN18wMi0yNS1NRVo"
@@ -32369,6 +32366,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/w-e---die-romanze-des-jahrhunderts-100.html"
   },
   {
+    "title": "Wahl der Waffen",
+    "search": "Wahl der Waffen",
+    "original_title": "Wahl der Waffen",
+    "year": "1981",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/12eb13bf-9239-4120-b991-5edb2d6cb8bd/VA-STA/XQ+KS+CHEV1/044534-000-C.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/044534-000-A/wahl-der-waffen/",
+    "plot": "Ein entflohener Sträfling trifft auf einen ehemaligen Ganoven, der sich mittlerweile zum gesetzestreuen Bürger gewandelt hat, und löst damit eine Kette von dramatischen Ereignissen aus, die zum Tod der Frau des einstigen Gangsters und schließlich auch des Verbrechers führen. Der Ehemann, der zwischen dem Verlangen nach Rache und Solidarität mit dem Gejagten schwankt, verzichtet schließlich auf seine Rache.",
+    "mediathek_desc": "Mickey und Serge brechen gemeinsam aus dem Gefängnis aus und flüchten zu Serges Bruder Noël, einem früheren Profikiller. Noël und seine Frau Nicole haben sich zu braven Bürgern entwickelt und sind über die Ankunft von Mickey und Serge alles andere als erfreut ... – Gangsterfilm von 1981 von Alain Corneau, vorzüglich besetzt mit Yves Montand, Gérard Depardieu und Catherine Deneuve",
+    "director": "Alain Corneau",
+    "actors": [
+      "Yves Montand",
+      "Gérard Depardieu",
+      "Catherine Deneuve"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/xJFxYGoPyo3R1Tg5BXiurb7EHws.jpg",
+    "genres_list": [
+      "Krimi",
+      "Thriller",
+      "Drama"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1796670900,
+    "isNew": true,
+    "tmdb_id": 42145,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Wann ist der Mann ein Mann?",
     "search": "Wann ist der Mann ein Mann?",
     "year": "2002",
@@ -32554,6 +32579,34 @@
     "timestamp": 1794380191,
     "isNew": false,
     "tmdb_id": 652617,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Weihnachts-Männer",
+    "search": "Weihnachts-Männer",
+    "original_title": "Weihnachts-Männer",
+    "year": "2015",
+    "video_url": "https://ctv-videos.daserste.de/int/2020/12/04/eb065c44-3568-481d-9ae1-030e5e0fa2e6/JOB_392891_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0xMV8xNC0wMy1NRVo",
+    "plot": "Auf frischer Tat werden Fritz, Walter und Andi bei einem Wohnungseinbruch erwischt. Aber bilden die drei Freunde im Weihnachtsmann-Kostüm wirklich eine gesuchte Verbrecherbande? Das soll Kommissarin Bremer ausgerechnet an Heiligabend herausfinden. Während ihre Familie bereits zu Hause wartet, muss sie sich mehr ungewöhnliche Geständnisse anhören, als ihr lieb ist. Aber das Verhör abgeben geht nicht, denn ihr intriganter Kollege wartet nur darauf, den prestigeträchtigen Fall zu übernehmen.",
+    "mediathek_desc": "Spielfilm Deutschland 2015 Auf frischer Tat werden Fritz, Walter und Andi bei einem Wohnungseinbruch erwischt. Aber bilden die drei Freunde im Weihnachtsmann-Kostüm wirklich eine gesuchte Verbrecherbande? Das soll Kommissarin Bremer ausgerechnet an Heiligabend herausfinden. Während ihre Familie bereits zu Hause wartet, muss sie sich mehr ungewöhnliche Geständnisse anhören, als ihr lieb ist....",
+    "director": "Franziska Meyer Price",
+    "actors": [
+      "Heiner Lauterbach",
+      "Oliver Korittke",
+      "Wolfgang Stumph"
+    ],
+    "rating": "3.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/gn4SZS2bWD3mwcRPMdsDEqkcFCF.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Familie",
+      "Komödie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798124400,
+    "isNew": true,
+    "tmdb_id": 374364,
     "tmdb_type": "movie"
   },
   {
@@ -34029,8 +34082,8 @@
     "search": "Zikaden",
     "original_title": "Zikaden",
     "year": "2025",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/1d9258e2-c41d-4bf5-8c5a-6b9950703bd6/VOA-STA/XQ+KS+CHEV1/117142-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/117142-000-A/zikaden/",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261209_zikaden_psf/1/261209_zikaden_psf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/zikaden-102.html",
     "plot": "Als Isabell erkennt, dass ihre alten Eltern nicht länger alleine für sich sorgen können, nimmt ihr Leben eine Wendung. Die Suche nach Pflegepersonal gestaltet sich schwierig und auch in ihrer Ehe gibt es Probleme; sie pendelt zwischen Berlin und dem Wochenendhaus ihrer Eltern, einem eindrucksvollen modernistischen Bau, den ihr prominenter Vater in seinen besseren Zeiten selbst entworfen hat. Hier trifft sie mehrmals auf die geheimnisvolle Anja, eine alleinerziehende Mutter, die gerade so über die Runden kommt. Eine unerwartete Beziehung entsteht. Je mehr Anja und ihre Tochter Greta Teil von Isabells Leben werden, desto unsicherer wird sie in Bezug auf alles vermeintlich Bekannte, das sie sich so sorgfältig aufgebaut hat. Isabell spürt, wie sich der Boden unter ihr auftut, während sie zunehmend die Kontrolle verliert.\"",
     "mediathek_desc": "Isabell pflegt ihre kranken Eltern und kämpft gleichzeitig um ihre Ehe. Da lernt sie die rätselhafte Anja kennen, eine alleinerziehende Mutter, die sich mühsam durchschlägt. Eine unerwartete Freundschaft entsteht. Doch je näher sich die Frauen kommen, desto mehr gerät Isabells Leben aus den Fugen. Spielfilm unter der Regie von Ina Weisse mit Nina Hoss und Saskia Rosendahl",
     "director": "Ina Weisse",
@@ -34045,8 +34098,8 @@
       "Drama"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1795202152,
-    "isNew": false,
+    "timestamp": 1796851500,
+    "isNew": true,
     "tmdb_id": 1339234,
     "tmdb_type": "movie"
   },
@@ -34569,6 +34622,34 @@
     "tmdb_id": 349801,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzE0M2M4NDVmLTQ0OWItNGQ5ZS1iOWM5LWEwYjY2MzFkMTA5OF9nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Zwei an Weihnachten",
+    "search": "Zwei an Weihnachten",
+    "original_title": "Zwei an Weihnachten",
+    "year": "2026",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/11/261129_2015_sendung_sof/1/261129_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/zwei-an-weihnachten-movie-100",
+    "plot": "Als Kinder haben sie sich versprochen, einander zu heiraten. Doch über drei Jahrzehnte finden Toni und Selma nicht zusammen. Bis Weihnachten ihnen eine letzte Chance bietet. An Heiligabend glaubt Toni, seine Jugendliebe Selma am Flughafen wiederzusehen und landet nach einem folgenschweren Eklat im Verhörraum der Bundespolizei. Dort erzählt er die Geschichte einer außergewöhnlichen Liebe, die vor 30 Jahren begann.",
+    "mediathek_desc": "Als Kinder versprechen sie sich, zu heiraten. Doch über drei Jahrzehnte finden Toni und Selma nicht zusammen. Bis Weihnachten ihnen eine letzte Chance bietet.",
+    "director": "Thorsten Schmidt",
+    "actors": [
+      "Merlin Rose",
+      "Dominique Devenport",
+      "Julia Brendler"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/fdyeUjPu5Z1ndHKoKqgXYlDaIRn.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Drama",
+      "Romanze"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796163210,
+    "isNew": true,
+    "tmdb_id": 1824823,
+    "tmdb_type": "movie"
   },
   {
     "title": "Zwei auf der Flucht",
