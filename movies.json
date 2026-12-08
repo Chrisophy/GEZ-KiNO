@@ -176,8 +176,8 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1777630500,
-    "isNew": false,
+    "timestamp": 1797246600,
+    "isNew": true,
     "tmdb_id": 198330,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yN18xNC0wMy1NRVo"
@@ -818,7 +818,7 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1796382600,
+    "timestamp": 1798928100,
     "isNew": true,
     "tmdb_id": 256665,
     "tmdb_type": "movie"
@@ -1559,7 +1559,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795613400,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 328454,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0zMV8xNC0wMy1NRVNa"
@@ -2358,7 +2358,7 @@
     "original_title": "Better Watch Out",
     "year": "2017",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251110_0000_sendung_nsf/1/251110_0000_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/better-watch-out-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/better-watch-out-movie-100/better-watch-out-100",
     "plot": "Weihnachten steht vor der Tür und auch in einem kleinen, ruhigen Vorort stimmt man sich schon mal auf die Festzeit ein. Die beiden Jungs Luke und Garrett haben jedoch anderes im Sinn: Die möchten am liebsten gruselige Horrorfilme mit ihrer Babysitterin Ashley schauen, als sie für einen Abend allein gelassen werden. Und alles deutet darauf hin, dass der Abend tatsächlich so verläuft, wie sie es sich vorgestellt haben. Doch dann verschafft sich ein ungebetener Gast Zugang zum Haus und droht damit, für Chaos zu sorgen. Der Eindringling hat allerdings die Rechnung ohne Luke und Garrett gemacht – die zwei Knirpse drehen nämlich den Spieß kurzerhand um und nehmen ihn gefangen. Kurz darauf verwandelt sich das festlich dekorierte Heim in ein blutiges Schlachtfeld voll tückischer Fallen…",
     "mediathek_desc": "Luke ist heimlich in seine Babysitterin Ashley verliebt, die am Abend vor Weihnachten auf ihn aufpassen soll. Doch die Nacht verläuft alles andere als friedlich.",
     "director": "Chris Peckover",
@@ -2375,8 +2375,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796295420,
-    "isNew": true,
+    "timestamp": 1762729500,
+    "isNew": false,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
   },
@@ -2717,35 +2717,6 @@
     "timestamp": 1794009300,
     "isNew": false,
     "tmdb_id": 1105906,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Blutsauger",
-    "search": "Blutsauger",
-    "original_title": "Blutsauger",
-    "year": "2022",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/1faef4e3-f033-4ebf-90c8-ee57ae76242b/VOA-STA/XQ+KS+CHEV1/088384-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/088384-000-A/blutsauger/",
-    "plot": "Ein mittelloser sowjetischer Flüchtling verliebt sich in eine junge, wohlhabende deutsche Vampirin, die mit ihrer ungeschickten Assistentin den Sommer am Meer verbringt.",
-    "mediathek_desc": "1928: Der in Russland in Ungnade gefallene Schauspieler Ljowuschka trifft an der Ostsee auf die Fabrik-Erbin Octavia. Die blutsaugende Kapitalistin und der Proletarier haben Interesse aneinander, doch während es für Ljowuschka um wahre Liebe geht, scheint sich Octavia vor allem nach Zerstreuung zu sehnen ... – Eine \"marxistische Vampirkomödie\" (2020) von Julian Radlmaier",
-    "director": "Julian Radlmaier",
-    "actors": [
-      "Alexandre Koberidze",
-      "Lilith Stangenberg",
-      "Alexander Herbst"
-    ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/vVZLIshg9t8aIllvW8iarFBqdTG.jpg",
-    "genres_list": [
-      "Drama",
-      "Fantasy",
-      "Historie",
-      "Horror"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1793665839,
-    "isNew": false,
-    "tmdb_id": 633811,
     "tmdb_type": "movie"
   },
   {
@@ -4089,8 +4060,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1793194200,
-    "isNew": false,
+    "timestamp": 1797241200,
+    "isNew": true,
     "tmdb_id": 333838,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOC0yMF8xMS00NS1NRVNa"
@@ -5603,7 +5574,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795691100,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 310915,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMS0wNV8xMi0xNS1NRVo"
@@ -6549,7 +6520,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1795764176,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1073045,
     "tmdb_type": "movie"
   },
@@ -8175,7 +8146,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1795634135,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1102938,
     "tmdb_type": "movie"
   },
@@ -8336,32 +8307,6 @@
     "tmdb_id": 375632,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNi0xMF8xNS0zMC1NRVNa"
-  },
-  {
-    "title": "Die Holzbaronin",
-    "search": "Die Holzbaronin",
-    "original_title": "Die Holzbaronin",
-    "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/20/04/200410_1600_sendung_fis/5/200410_1600_sendung_fis_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/die-holzbaronin-movie-100",
-    "plot": "Die Holzbaronin ist ein deutsch-österreichischer Fernsehfilm aus dem Jahr 2012. Christine Neubauer und Henriette Confurius spielen die Hauptrolle einer Schwarzwälder Holzindustriellen, die sich in der ersten Hälfte des 20. Jahrhunderts gegen die Vorherrschaft der Männer sowie wirtschaftliche Schwierigkeiten behaupten muss.",
-    "mediathek_desc": "Schwarzwald 1953: Elly Seitz hat endlich ihr Ziel erreicht. Viele Jahre hat sie darauf hingearbeitet, den traditionsreichen Betrieb ihrer Familie zu leiten.",
-    "director": "Marcus O. Rosenmüller",
-    "actors": [
-      "Christine Neubauer",
-      "Henriette Confurius",
-      "Simon Schwarz"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/pLnCADfXsuVvgom2OhpMBhZkHkt.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794232002,
-    "isNew": false,
-    "tmdb_id": 265401,
-    "tmdb_type": "movie"
   },
   {
     "title": "Die Hölle - Inferno",
@@ -9941,7 +9886,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1795790599,
+    "timestamp": 1796643627,
     "isNew": true,
     "tmdb_id": 910365,
     "tmdb_type": "movie",
@@ -11603,8 +11548,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1780311300,
-    "isNew": false,
+    "timestamp": 1797255000,
+    "isNew": true,
     "tmdb_id": 264347,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0zMF8xNC0wMy1NRVNa"
@@ -12158,8 +12103,8 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1794916898,
-    "isNew": false,
+    "timestamp": 1796659277,
+    "isNew": true,
     "tmdb_id": 1824857,
     "tmdb_type": "movie"
   },
@@ -12998,8 +12943,8 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1791801985,
-    "isNew": false,
+    "timestamp": 1796642641,
+    "isNew": true,
     "tmdb_id": 339655,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/eine-wie-diese-movie-100"
@@ -17296,6 +17241,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/ich-war-zuhause-aber-104.html"
   },
   {
+    "title": "Ich werde nicht schweigen",
+    "search": "Ich werde nicht schweigen",
+    "original_title": "Ich werde nicht schweigen",
+    "year": "2017",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/18/05/180507_2015_sendung_fdw/8/180507_2015_sendung_fdw_a1a2_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/ich-werde-nicht-schweigen-movie-100",
+    "plot": "1948 kämpft die junge Mutter Margarete Oelkers in Oldenburg um ihre Kriegswitwenrente. Dafür benötigt sie Papiere über die Dienstzeit ihres Mannes im Gesundheitsamt. Doch die junge Frau stößt überall auf verschlossene Türen. Als ihr auf dem Fürsorgeamt der Geduldsfaden reißt und sie randaliert, wird sie mit der Diagnose Schizophrenie in die Heil- und Pflegeanstalt in Wehnen eingewiesen. Nach ihrer Entlassung kämpft sie um das Sorgerecht für ihre beiden Söhne und ihre Rehabilitierung. Dabei stößt sie auf ein ungeheuerliches Geheimnis. Das Nachkriegsdrama \"Ich werde nicht schweigen\", beruht auf wahren Tatsachen.",
+    "mediathek_desc": "Oldenburg, 50er-Jahre: Die Kriegswitwe Margarete versucht, für sich und ihre Söhne eine Rente zu erhalten. Scheinbar ohne Grund wird sie vom Amtsarzt Dr. Ahrens in die Psychiatrie eingewiesen.",
+    "director": "Esther Gronenborn",
+    "actors": [
+      "Nadja Uhl",
+      "Martin Wuttke",
+      "Rudolf Kowalski"
+    ],
+    "rating": "5.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/tU1HFu7Qeos715stgGl2SvMozay.jpg",
+    "genres_list": [
+      "Historie",
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796642125,
+    "isNew": true,
+    "tmdb_id": 433272,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Ich will ein Kind von Dir",
     "search": "Ich will ein Kind von Dir",
     "year": "2016",
@@ -18482,7 +18454,7 @@
     "search": "James Bond 007 - Goldfinger",
     "original_title": "James Bond 007 - Goldfinger",
     "year": "1964",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_100_007_goldfinger_spf/4/261201_100_007_goldfinger_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_100_007_goldfinger_spf/5/261201_100_007_goldfinger_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---goldfinger-movie-100/james-bond-007---goldfinger-102",
     "plot": "Die teuerste Art zu töten. James Bond, der Superagent seiner Majestät, wird auf die Fährte eines verbrecherischen Genies gesetzt, das die Goldreserven von Fort Knox in seinen Besitz bringen will. Bonds Gegner Goldfinger ist der Mann, der seine abtrünnig gewordene Geliebte einem tödlichen Veredelungsprozeß aussetzte, indem er sie mit Gold überzog. Männliche Rivalen barbiert Odd-Job, der Leibwächter des exzentrischen Mulitmillionärs, mit seiner rasiermesserscharfen Hutkrempe aus Metall. Mit Hilfe von Pussy Galore will Bond den Raub des Goldes vereiteln...",
     "mediathek_desc": "James Bond erhält den Auftrag, den milliardenschweren Geschäftsmann Auric Goldfinger zu überwachen, der im Verdacht steht, in großem Stil Gold zu schmuggeln.",
@@ -18510,7 +18482,7 @@
     "search": "James Bond 007 - Im Angesicht des Todes",
     "original_title": "James Bond 007 - Im Angesicht des Todes",
     "year": "1985",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_angesicht_des_todes_spf/1/261201_1000_007_im_angesicht_des_todes_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_angesicht_des_todes_spf/4/261201_1000_007_im_angesicht_des_todes_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---im-angesicht-des-todes-movie-100/james-bond-007---im-angesicht-des-todes-102",
     "plot": "Ein im Westen entwickelter Mikrochip, der unempfindlich gegen elektromagnetische Strahlung durch Nuklearexplosionen ist, fällt dem KGB in die Hände. James Bond soll die undichte Stelle finden. Schnell fällt sein Verdacht auf den Großindustriellen Max Zorin.",
     "mediathek_desc": "Ein Mikrochip, den James Bond bei einem in Sibirien getöteten Agenten sicherstellt, führt ihn auf die Spur des Industriellen Max Zorin.",
@@ -18622,7 +18594,7 @@
     "search": "James Bond 007 - Man lebt nur zweimal",
     "original_title": "James Bond 007 - Man lebt nur zweimal",
     "year": "1967",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_man_lebt_nur_zweimal_spf/1/261201_1000_007_man_lebt_nur_zweimal_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_man_lebt_nur_zweimal_spf/4/261201_1000_007_man_lebt_nur_zweimal_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---man-lebt-nur-zweimal-movie-100/james-bond-007---man-lebt-nur-zweimal-102",
     "plot": "Ein mysteriöses Raumschiff entführt eine russische und eine amerikanische Raumkapsel und bringt die Welt an den Rand eines Weltkrieges. James Bond ermittelt in Japan, trifft auf seinen Erzfeind Blofeld und die raffinierte Helga Brandt.",
     "mediathek_desc": "James Bond wird in Hongkong scheinbar von chinesischen Agenten ermordet.",
@@ -18679,7 +18651,7 @@
     "search": "James Bond 007 - Octopussy",
     "original_title": "James Bond 007 - Octopussy",
     "year": "1983",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_octopussy_spf/1/261201_1000_007_octopussy_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_octopussy_spf/4/261201_1000_007_octopussy_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---octopussy-movie-100/james-bond-007---octopussy-102",
     "plot": "Um die wahren Hintergründe einer gigantischen Juwelenschieberei aufzuspüren, ist James Bond der geheimnisvollen Octopussy auf den Fersen. Sie ahnt nicht, dass sie von einem Wahnsinnigen hinters Licht geführt wird. Der russische General Orlov benutzt ihren Octopussy-Zirkus vorgeblich, mit ihm den geraubten Kreml-Schatz durch Europa zu schmuggeln. Tatsächlich dient er ihm nur als trojanisches Pferd für einen atomaren Sprengkörper, der auf dem Gelände der US-Airforce in Feldberg detonieren soll.",
     "mediathek_desc": "Als der britische Agent 009 tot in der Residenz des britischen Botschafters in Ost-Berlin aufgefunden wird, trägt er ein Clownskostüm und bei sich ein gefälschtes Fabergé-Ei.",
@@ -20253,32 +20225,6 @@
     "tmdb_id": 920232,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/last-dance-100.html"
-  },
-  {
-    "title": "Late Night with the Devil",
-    "search": "Late Night with the Devil",
-    "original_title": "Late Night with the Devil",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/11/261106_0120_sendung_spf/1/261106_0120_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/late-night-with-the-devil-movie-100",
-    "plot": "Die Zuschauerzahlen befinden sich schon seit Langem im freien Fall: Die Sendung der Halloween-Nacht von 1977 ist für die Late-Night-Talkshow „Night Owls“ und ihren Moderator Jack Delroy die letzte Chance, sich beim Publikum zu bewähren. Demgemäß plant er mit seinen Gästen die spektakulärste Horror-Show des Jahres: Ein Hellseher nimmt Kontakt zu toten Verwandten auf, bevor er auf offener Bühne einen gewaltigen Schleimstrahl erbricht. Ein Zweifler versucht sich an der Aufdeckung der unerklärlichen Phänomene, die diesen Abend heimsuchen. Und dann ist da noch eine Parapsychologin in Begleitung der 13-jährigen Lilly, die als einzige den Massenselbstmord einer satanischen Sekte überlebt hat und vom mysteriösen Mr. Wiggles besessen sein will. Während sich hinter den Kulissen zunehmend Panik über die beängstigenden Vorkommnisse und die gefährdete Quote breitmacht, nimmt die Show ihren verhängnisvollen Verlauf. Der letzte Mitschnitt wurde nie gesendet … bis heute.",
-    "mediathek_desc": "Halloween 1977: In die Live-TV-Sendung \"Night Owls\" wurden Gäste zum Thema Okkultismus eingeladen. Auch ein angeblich besessenes Mädchen soll auftreten – mit ungeahnten Folgen.",
-    "director": "Joel Anderson",
-    "actors": [
-      "David Dastmalchian",
-      "Laura Gordon",
-      "Ian Bliss"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/bLRBF0fmROM859jbq47qZRGxIEI.jpg",
-    "genres_list": [
-      "Horror"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794089479,
-    "isNew": false,
-    "tmdb_id": 938614,
-    "tmdb_type": "movie"
   },
   {
     "title": "Lauf Junge lauf",
@@ -25755,7 +25701,7 @@
       "Historie"
     ],
     "channel": "3Sat",
-    "timestamp": 1796341868,
+    "timestamp": 1796342282,
     "isNew": true,
     "tmdb_id": 1009248,
     "tmdb_type": "movie",
@@ -27386,7 +27332,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795699800,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 289013,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0wMV8xNi01NS1NRVNa"
@@ -27413,7 +27359,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795654200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 370105,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMS0yM18wMS01MC1NRVo"
@@ -27915,7 +27861,7 @@
       "Romanze"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796238900,
+    "timestamp": 1796238948,
     "isNew": true,
     "tmdb_id": 12405,
     "tmdb_type": "movie"
@@ -28309,7 +28255,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795649700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 716612,
     "tmdb_type": "movie"
   },
@@ -32497,6 +32443,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/was-vom-tage-uebrig-blieb-100.html"
   },
   {
+    "title": "Weekend in Taipei",
+    "search": "Weekend in Taipei",
+    "original_title": "Weekend in Taipei",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/weekend-in-taipei-movie-100/weekend-in-taipei-100",
+    "plot": "John Lawlor ist ein engagierter DEA-Agent, der keinen Verbrecher ungestraft lassen und nichts für einen Fall ungeschehen lassen würde. Joey Kwang, eine Top-Transporterin aus Taipeh, die schnell handelt und denkt, ist schwer zu stoppen und unmöglich einzufangen. Eine Liebesbeziehung zwischen ihnen sollte nicht bestehen, aber das Schicksal führt sie zusammen, bevor sie von kriminellen und korrupten Mächten getrennt werden. Nun, 15 Jahre später, führt das Schicksal Joey und John während eines Wochenendes in Taipeh wieder in eine Konfrontation. Sie werden erkennen, dass es schwieriger ist, sich erneut zu verlieben als das erste Mal...",
+    "mediathek_desc": "DEA-Agent John Lawlor reist auf eigene Faust nach Taipeh. Sein Ziel ist es, endlich den von dort aus operierenden Drogenbaron Kwang hochzunehmen.",
+    "director": "George Huang",
+    "actors": [
+      "Luke Evans",
+      "桂綸鎂",
+      "Sung Kang"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/nL0eiiNwPzSg5a2UrJpzNMcWM09.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796678100,
+    "isNew": true,
+    "tmdb_id": 1167271,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Weihnachten für Einsteiger",
     "search": "Weihnachten für Einsteiger",
     "original_title": "Weihnachten für Einsteiger",
@@ -33273,7 +33247,7 @@
     "original_title": "Wild Christmas",
     "year": "2000",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/18/12/181229_2335_sendung_nsf/1/181229_2335_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/wild-christmas-movie-100/wild-christmas-106",
+    "url_website": "https://www.zdf.de/filme/wild-christmas-movie-100",
     "plot": "Nick Mason freut sich. Nicht, weil Weihnachten vor der Tür steht, sondern weil er und sein Knastkumpel Rudy in drei Tagen wieder freie Männer sind. Nick kann es kaum erwarten: Er hatte vor einigen Monaten eine Brieffreundschaft mit der schönen Ashley begonnen – nun wird er sie endlich kennenlernen. Doch kurz vor der Entlassung stirbt er. Rudy kann der Versuchung nicht widerstehen und nimmt kurzerhand Nicks Identität an. Der Ärger ist vorprogrammiert. Er verbringt zwar einige schöne Tage mit Ashley, doch dann taucht plötzlich ihr Bruder auf. Er plant einen Überfall auf das Casino, in dem Nick früher arbeitete und setzt nun auf dessen Hilfe. Für wen Rudy sich jetzt auch ausgibt, er sitzt in der Falle.",
     "mediathek_desc": "Nach seiner Haftentlassung wechselt der Autodieb Rudy Duncan seine Identität, um an die hübsche Brieffreundin seines verstorbenen Zellengenossen heranzukommen.",
     "director": "John Frankenheimer",
@@ -33290,8 +33264,8 @@
       "Krimi"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1543717500,
-    "isNew": false,
+    "timestamp": 1796681384,
+    "isNew": true,
     "tmdb_id": 2155,
     "tmdb_type": "movie"
   },
@@ -34932,7 +34906,7 @@
       "Drama"
     ],
     "channel": "3Sat",
-    "timestamp": 1796258264,
+    "timestamp": 1796258737,
     "isNew": true,
     "tmdb_id": 1187092,
     "tmdb_type": "movie",
