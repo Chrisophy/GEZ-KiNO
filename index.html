@@ -535,6 +535,9 @@
                     <div class="relative w-full">
                         <input type="text" id="searchBar" oninput="debouncedFilter()" placeholder="Film | Regie | Schauspieler..." class="bg-gray-900/90 text-white pl-4 pr-10 py-2.5 rounded-2xl w-full focus:outline-none focus:ring-2 focus:ring-blue-500 border border-gray-800 shadow-inner text-xs sm:text-sm transition-all placeholder:text-gray-500">
                     </div>
+                    <button id="btnBackup" onclick="openBackupModal()" type="button" aria-label="Backup" title="Backup erstellen oder wiederherstellen" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-emerald-400 hover:text-emerald-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
+                        <span class="text-base sm:text-lg select-none">💾</span>
+                    </button>
                     <button id="btnThemeToggle" onclick="toggleTheme()" type="button" aria-label="Design-Modus wechseln" title="Tag / Nacht Modus umschalten" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-yellow-400 hover:text-yellow-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
                         <span id="themeToggleIcon" class="text-base sm:text-lg select-none">☀️</span>
                     </button>
@@ -674,6 +677,30 @@
                     <button id="btnNewsFontUp" type="button" onclick="changeNewsFont(10)" aria-label="Schrift größer" class="bg-gray-800/80 hover:bg-gray-700 text-gray-100 px-3.5 py-2 rounded-xl text-base leading-none font-bold cursor-pointer">A+</button>
                 </div>
                 <button onclick="closeNewsModal()" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-xl text-xs font-bold transition-all shadow-md cursor-pointer">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="backupModal" class="fixed inset-0 bg-black/80 hidden z-50 justify-center items-center p-4 backdrop-blur-md">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-sm w-full p-6 flex flex-col shadow-2xl">
+            <h2 class="text-lg font-bold mb-1 text-center text-gray-100 tracking-wide">💾 Backup</h2>
+            <p id="backupStatus" class="text-gray-400 text-[11px] text-center mb-4 leading-relaxed"></p>
+            <div class="flex flex-col gap-2">
+                <button tabindex="0" onclick="createBackup()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">⬇️  Backup erstellen</button>
+                <button tabindex="0" onclick="document.getElementById('backupFileInput').click()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">📂  Backup wiederherstellen</button>
+                <input type="file" id="backupFileInput" accept=".json,application/json,.backup,.txt" style="display:none" onchange="handleBackupFileSelected(event)">
+            </div>
+            <button tabindex="0" onclick="closeBackupModal()" class="w-full mt-3 bg-gray-800 hover:bg-gray-700 text-gray-300 font-bold py-2.5 rounded-xl transition-colors text-xs border border-gray-700">ZURÜCK</button>
+        </div>
+    </div>
+
+    <div id="backupConfirmModal" class="fixed inset-0 bg-black/85 hidden z-[60] justify-center items-center p-4 backdrop-blur-md">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-xs w-full p-6 flex flex-col shadow-2xl text-center">
+            <h2 class="text-lg font-bold text-gray-100 mb-1">Backup wiederherstellen?</h2>
+            <p id="backupConfirmText" class="text-gray-400 text-xs mb-5 leading-relaxed"></p>
+            <div class="flex flex-col gap-2">
+                <button tabindex="0" id="btnBackupConfirmYes" type="button" onclick="confirmRestoreBackup()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">WIEDERHERSTELLEN</button>
+                <button tabindex="0" type="button" onclick="closeBackupConfirmModal()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">ABBRECHEN</button>
             </div>
         </div>
     </div>
@@ -844,6 +871,128 @@
             if (themeMeta) {
                 themeMeta.setAttribute('content', isDark ? '#0b0f17' : '#f1f5f9');
             }
+        }
+
+        // Backup / Wiederherstellen: alle Nutzerdaten (Favoriten, Gesehen, eigene
+        // Bewertungen, Weiterschauen-Fortschritt) und Einstellungen landen in EINER
+        // Datei "[GEZ]KINO.Backup", die man immer wieder neu erstellen kann (fortlaufend
+        // dieselbe Datei, kein Wust an Einzeldateien). Beim Wiederherstellen wird vorher
+        // immer gefragt, inkl. Datum des Backups, damit nicht aus Versehen etwas Altes
+        // über neuere Daten drübergespielt wird.
+        const BACKUP_KEYS = [
+            'gez_kino_favs', 'gez_kino_watched', 'gez_kino_ratings', 'gez_kino_progress',
+            'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_zoom',
+            'gez_kino_card_size', 'gez_kino_news_font'
+        ];
+        const LAST_BACKUP_KEY = 'gez_kino_last_backup';
+        let pendingRestoreData = null;
+
+        function formatBackupDate(iso) {
+            if (!iso) return null;
+            const d = new Date(iso);
+            if (isNaN(d.getTime())) return null;
+            return d.toLocaleDateString('de-DE') + ', ' + d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' });
+        }
+
+        function updateBackupStatus() {
+            const el = document.getElementById('backupStatus');
+            if (!el) return;
+            const last = formatBackupDate(localStorage.getItem(LAST_BACKUP_KEY));
+            el.innerText = last
+                ? `Letztes Backup: ${last}`
+                : 'Noch kein Backup erstellt.';
+        }
+
+        function openBackupModal() {
+            updateBackupStatus();
+            document.getElementById('backupModal').style.display = 'flex';
+        }
+
+        function closeBackupModal() {
+            document.getElementById('backupModal').style.display = 'none';
+        }
+
+        function createBackup() {
+            const savedAt = new Date().toISOString();
+            const data = {};
+            BACKUP_KEYS.forEach(k => {
+                const v = localStorage.getItem(k);
+                if (v !== null) data[k] = v;
+            });
+            const payload = { app: '[GEZ] KiNO', version: 1, savedAt, data };
+
+            try {
+                const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = '[GEZ]KINO.Backup';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 4000);
+                try { localStorage.setItem(LAST_BACKUP_KEY, savedAt); } catch (e) {}
+                updateBackupStatus();
+            } catch (e) {
+                alert('Backup konnte nicht erstellt werden.');
+            }
+        }
+
+        function handleBackupFileSelected(e) {
+            const file = e.target.files && e.target.files[0];
+            e.target.value = ''; // damit dieselbe Datei erneut ausgewählt werden kann
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = () => {
+                let parsed;
+                try {
+                    parsed = JSON.parse(reader.result);
+                } catch (err) {
+                    alert('Diese Datei ist kein gültiges [GEZ] KiNO-Backup.');
+                    return;
+                }
+                if (!parsed || typeof parsed.data !== 'object') {
+                    alert('Diese Datei ist kein gültiges [GEZ] KiNO-Backup.');
+                    return;
+                }
+                pendingRestoreData = parsed;
+
+                const dateText = formatBackupDate(parsed.savedAt) || 'unbekanntem Datum';
+                document.getElementById('backupConfirmText').innerText =
+                    `Backup vom ${dateText} wiederherstellen? Deine aktuellen Favoriten, Bewertungen, Gesehen-Markierungen und Weiterschauen-Fortschritte werden dabei überschrieben.`;
+
+                closeBackupModal();
+                document.getElementById('backupConfirmModal').style.display = 'flex';
+                setTimeout(() => {
+                    const yes = document.getElementById('btnBackupConfirmYes');
+                    if (yes) yes.focus();
+                }, 30);
+            };
+            reader.onerror = () => alert('Datei konnte nicht gelesen werden.');
+            reader.readAsText(file);
+        }
+
+        function closeBackupConfirmModal() {
+            document.getElementById('backupConfirmModal').style.display = 'none';
+            pendingRestoreData = null;
+            openBackupModal();
+        }
+
+        function confirmRestoreBackup() {
+            if (!pendingRestoreData || typeof pendingRestoreData.data !== 'object') {
+                closeBackupConfirmModal();
+                return;
+            }
+            BACKUP_KEYS.forEach(k => {
+                const v = pendingRestoreData.data[k];
+                if (v !== undefined) {
+                    try { localStorage.setItem(k, v); } catch (e) {}
+                }
+            });
+            document.getElementById('backupConfirmModal').style.display = 'none';
+            pendingRestoreData = null;
+            location.reload();
         }
 
         function toggleTvMoviesFilter() {
@@ -3002,7 +3151,7 @@
         window.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowDown' && !isPlayerOpen) {
                 const activeElement = document.activeElement;
-                const headerElements = ['searchBar', 'btnThemeToggle', 'btnMediathek', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'btnRouletteSmall'];
+                const headerElements = ['searchBar', 'btnThemeToggle', 'btnBackup', 'btnMediathek', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'btnRouletteSmall'];
         
                 if (headerElements.includes(activeElement.id) || activeElement.tagName === 'BODY') {
                     e.preventDefault();
@@ -3025,7 +3174,9 @@
             ['rouletteModal', () => closeRouletteModal()],
             ['newsModal', () => closeNewsModal()],
             ['yearsModal', () => closeYearsModal()],
-            ['ratingModal', () => closeRatingModal()]
+            ['ratingModal', () => closeRatingModal()],
+            ['backupConfirmModal', () => closeBackupConfirmModal()],
+            ['backupModal', () => closeBackupModal()]
         ];
 
         function isExitOpen() {
