@@ -288,10 +288,24 @@
             transition: color 0.2s ease !important;
         }
         html body button.credit-link:hover { text-decoration: underline; }
+        html body button.credit-link:focus,
         html body button.credit-link:focus-visible {
-            outline: 2px solid #3b82f6 !important;
+            outline: 3px solid var(--focus-ring);
             outline-offset: 2px;
             border-radius: 4px;
+            background: var(--focus-fill) !important;
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+        #rouletteModalScroll:focus {
+            outline: 3px solid var(--focus-ring);
+            outline-offset: 2px;
+        }
+        #rouletteModal button:not(.credit-link):focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
         }
 
         #movieGrid button {
@@ -504,7 +518,7 @@
     </div>
 
     <div id="rouletteModal" class="fixed inset-0 bg-black/80 hidden z-50 justify-center items-center p-4 backdrop-blur-md">
-        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-md w-full p-6 flex flex-col shadow-2xl relative">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-md w-full max-h-[94vh] p-6 flex flex-col shadow-2xl relative">
             <button onclick="closeRouletteModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white p-2 z-50 bg-gray-950/80 rounded-full border border-gray-800 transition-colors cursor-pointer">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
@@ -520,9 +534,9 @@
                 </div> 
             </div> 
             <hr class="border-gray-800/80 mb-3">
-            <div class="max-h-48 overflow-y-auto space-y-3 pr-1 mb-5">
+            <div id="rouletteModalCredits" class="text-[11px] sm:text-xs bg-gray-950 p-2.5 rounded-xl border border-gray-800/60 space-y-1 font-medium mb-3 max-h-[28vh] overflow-y-auto"></div>
+            <div id="rouletteModalScroll" tabindex="0" aria-label="Beschreibung, mit Hoch und Runter scrollen" class="flex-1 min-h-[4rem] max-h-[34vh] overflow-y-auto pr-1 mb-4 rounded-lg">
                 <p id="rouletteModalPlot" class="text-gray-300 text-xs sm:text-sm leading-relaxed font-normal whitespace-pre-line"></p>
-                <div id="rouletteModalCredits" class="text-[11px] bg-gray-950 p-2.5 rounded-xl border border-gray-800/60 space-y-1 font-medium"></div>
             </div>
             <div class="flex gap-2.5">
                 <button id="rouletteAgainBtn" onclick="closeRouletteModal(); playMovieRoulette();" class="flex-1 bg-gray-800 hover:bg-gray-700 text-gray-200 font-bold py-3 rounded-xl transition-colors text-xs cursor-pointer border border-gray-700">🔄 NOCHMAL</button>
@@ -1681,6 +1695,7 @@
             document.getElementById('rouletteModalRating').innerText = `★ ${movie.rating}`;
             document.getElementById('rouletteModalMeta').innerText = `${movie.channel} · ${movie.year}`;
             document.getElementById('rouletteModalPlot').innerText = movie.plot || 'Keine Beschreibung verfügbar.';
+            document.getElementById('rouletteModalScroll').scrollTop = 0;
 
             const creditsContainer = document.getElementById('rouletteModalCredits');
             if (movie.director || (movie.actors && movie.actors.length > 0)) {
@@ -2089,6 +2104,24 @@
             if (open) { open[1](); return; }
             showExitDialog();
         });
+
+        (function setupInfoScroll() {
+            const sc = document.getElementById('rouletteModalScroll');
+            if (!sc) return;
+            sc.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') {
+                    if (sc.scrollTop + sc.clientHeight < sc.scrollHeight - 2) {
+                        e.preventDefault();
+                        sc.scrollBy({ top: 90, behavior: 'smooth' });
+                    }
+                } else if (e.key === 'ArrowUp') {
+                    if (sc.scrollTop > 2) {
+                        e.preventDefault();
+                        sc.scrollBy({ top: -90, behavior: 'smooth' });
+                    }
+                }
+            });
+        })();
 
         const CARD_SIZE_KEY = 'gez_kino_card_size';
         const CARD_SIZE_MIN = 80;
