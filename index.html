@@ -1089,9 +1089,24 @@
             }
         }
 
+        // Bewertungs-Buckets dürfen sich an der Grenze nicht überschneiden: eine 9.0
+        // soll nur in "9-10" landen, nicht zusätzlich in "8-9". Nur der oberste Bucket
+        // (bis 10) ist auch nach oben inklusiv, alle anderen sind nach oben offen.
+        function inRatingBucket(rat, min, max) {
+            return !isNaN(rat) && rat >= min && (max >= 10 ? rat <= max : rat < max);
+        }
+
         function getGenreCounts() {
-            const counts = { "Alle": 0, "Neu hinzugefügt": 0, "Sonstige": 0, "Nach Jahren": 0, "Nach Bewertung": 0, "⭐ Favoriten": 0, "👁 Gesehen": 0, "⏯ Weiterschauen": 0, "🌟 Meine Bewertung": 0 };
+            const counts = { "Alle": 0, "Neu hinzugefügt": 0, "Sonstige": 0, "Nach Jahren": 0, "Nach Bewertung": 0, "⭐ Favoriten": 0, "👁 Gesehen": 0, "⏯ Weiterschauen": 0, "🌟 Meine Bewertung": 0, "_ratingBucket": 0 };
             Object.values(GENRES_MAP).forEach(g => counts[g] = 0);
+
+            const isRatingBucket = currentGenre.startsWith('Rating: ');
+            let bucketMin = 0, bucketMax = 10;
+            if (isRatingBucket) {
+                const range = currentGenre.replace('Rating: ', '').split('-');
+                bucketMin = parseFloat(range[0]);
+                bucketMax = parseFloat(range[1]);
+            }
 
             let currentSet = allMovies;
             if (currentView === 'livetv') currentSet = liveTvChannels;
@@ -1128,6 +1143,9 @@
                         }
                         if (m.rating && m.rating !== 'N/A' && parseFloat(m.rating) > 0) {
                             counts["Nach Bewertung"]++;
+                            if (isRatingBucket && inRatingBucket(parseFloat(m.rating), bucketMin, bucketMax)) {
+                                counts["_ratingBucket"]++;
+                            }
                         }
                         if (isWatched(m.video_url)) {
                             counts["👁 Gesehen"]++;
@@ -1234,12 +1252,14 @@
                     }`;
         
                     let displayLabel = g;
-                    if (g === 'Nach Bewertung' && currentGenre.startsWith('Rating: ')) displayLabel = currentGenre;
+                    const isRatingBucketBtn = g === 'Nach Bewertung' && currentGenre.startsWith('Rating: ');
+                    if (isRatingBucketBtn) displayLabel = currentGenre;
                     if (g === 'Nach Jahren' && currentGenre.startsWith('Jahr: ')) displayLabel = currentGenre.replace('Jahr: ', 'Jahr ');
-        
+                    const displayCount = isRatingBucketBtn ? counts["_ratingBucket"] : counts[g];
+
                     btn.innerHTML = `
                         <span class="text-xs tracking-wide font-bold">${displayLabel}</span>
-                        <span class="text-[9px] opacity-60 font-medium genre-count">${counts[g] !== undefined ? '(' + counts[g] + ')' : '(0)'}</span>
+                        <span class="text-[9px] opacity-60 font-medium genre-count">${displayCount !== undefined ? '(' + displayCount + ')' : '(0)'}</span>
                     `;
         
                     btn.onclick = () => {
@@ -1296,7 +1316,9 @@
                 const span = btn.querySelector('.genre-count');
                 if (!span) return;
                 const g = btn.getAttribute('data-genre');
-                span.innerText = `(${counts[g] !== undefined ? counts[g] : 0})`;
+                const isRatingBucketBtn = g === 'Nach Bewertung' && currentGenre.startsWith('Rating: ');
+                const displayCount = isRatingBucketBtn ? counts["_ratingBucket"] : counts[g];
+                span.innerText = `(${displayCount !== undefined ? displayCount : 0})`;
             });
         }
 
@@ -1529,8 +1551,7 @@
                 if (currentGenre === 'Alle') return true;
 
                 if (isRating) {
-                    const rat = parseFloat(m.rating);
-                    return !isNaN(rat) && rat >= ratingMin && rat <= ratingMax;
+                    return inRatingBucket(parseFloat(m.rating), ratingMin, ratingMax);
                 }
 
                 if (currentGenre === '⭐ Favoriten') return favoriteUrls.includes(m.video_url);
