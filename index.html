@@ -99,6 +99,18 @@
         #azBar::-webkit-scrollbar-track { background: #111827; }
         #azBar::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 9999px; }
 
+        /* Leichtgewichtige Buttons: ohne Blur/Schatten, da 27 Stück auf einmal
+           gerendert werden und das auf dem Fernseher spürbar Leistung kostet. */
+        #azBar button {
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+            box-shadow: none !important;
+            transition: background-color 0.15s ease, color 0.15s ease !important;
+        }
+        #azBar button:hover {
+            transform: none !important;
+        }
+
         #genreLeiste::-webkit-scrollbar { height: 4px; }
         #genreLeiste::-webkit-scrollbar-track { background: #111827; }
         #genreLeiste::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 9999px; }
@@ -1986,14 +1998,14 @@
                 const iconAttrs = `src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';"`;
                 return `
             <div data-i="${i}" data-action="menu" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen"
-                 class="movie-card news-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col hover:border-blue-500/80 hover:shadow-blue-500/10 transition-all duration-300 group h-full cursor-pointer">
+                 class="movie-card news-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col transition-all duration-300 h-full cursor-pointer">
                 <div class="news-head">
                     <img ${iconAttrs} class="news-icon">
                     <p class="news-meta"><span class="news-src">${esc(m.channel)}</span> <span class="text-gray-600">·</span> <span>${esc(m.year)}</span></p>
                     <span class="fav-mark ${isFav ? '' : 'hidden'} text-yellow-400 font-bold flex-shrink-0">★</span>
                     <span class="news-badge">${esc(m.source || m.channel || 'News')}</span>
                 </div>
-                <h3 class="news-title text-gray-100 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
+                <h3 class="news-title text-gray-100" title="${esc(m.title)}">${esc(m.title)}</h3>
                 <p class="card-plot news-plot text-gray-300 font-normal">${esc(m.plot || '')}</p>
             </div>`;
             }
@@ -2022,17 +2034,17 @@
                         ${favMark}
                         ${watchedMark}
                         ${ownRatingMark}
-                        <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'} group-hover:scale-105 transition-transform duration-500 ease-out">
+                        <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'}">
                         <span class="card-badge absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
                         ${progressBarHtml}
                     </div>`;
 
             return `
             <div data-i="${i}" data-action="menu" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen"
-                 class="movie-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col hover:border-blue-500/80 hover:shadow-blue-500/10 transition-all duration-300 group h-full cursor-pointer">
+                 class="movie-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col transition-all duration-300 h-full cursor-pointer">
                 ${imageContainerHtml}
                 <div class="p-2.5 sm:p-3 flex-1 flex flex-col">
-                    <h3 class="font-bold text-xs sm:text-sm text-gray-100 line-clamp-2 mb-1 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
+                    <h3 class="font-bold text-xs sm:text-sm text-gray-100 line-clamp-2 mb-1" title="${esc(m.title)}">${esc(m.title)}</h3>
                     <p class="card-meta text-gray-400 text-[10px] sm:text-[11px] font-medium flex items-center gap-1.5">
                         <span class="text-blue-400 font-semibold">${esc(m.channel)}</span>
                         <span class="text-gray-600">·</span>
@@ -3361,7 +3373,10 @@
             }
             const card = e.target.closest ? e.target.closest('.movie-card') : null;
             if (card) {
-                card.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+                // Sofort (nicht smooth) korrigieren: der Fernseher scrollt beim
+                // Fokuswechsel oft schon selbst ein Stück. Eine zweite, animierte
+                // Scroll-Bewegung obendrauf fühlt sich doppelt/träge an.
+                card.scrollIntoView({ behavior: 'auto', block: 'center', inline: 'nearest' });
             }
         });
         document.getElementById('movieGrid').addEventListener('focusout', (e) => {
