@@ -175,11 +175,6 @@
             box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4), 0 0 20px rgba(59, 130, 246, 0.45) !important;
         }
 
-        #btnRouletteSmall:hover, #btnRouletteSmall:focus-visible {
-            border-color: rgba(96, 165, 250, 0.8);
-            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.35), 0 0 14px rgba(59, 130, 246, 0.45);
-        }
-
         html:not(.dark) body {
             background-color: #f1f5f9;
             color: #0f172a;
@@ -539,16 +534,10 @@
                 <img src="banner.png" alt="[GEZ] Kino Banner" class="w-full h-auto block select-none pointer-events-none object-cover max-h-48 sm:max-h-64 md:max-h-80">
             </div>
 
-            <div class="flex justify-center -mt-2">
-                <button type="button" id="btnRouletteSmall" onclick="playMovieRoulette()" class="flex items-center gap-2.5 pl-2 pr-4 py-1.5 rounded-full bg-gray-900/90 border border-blue-500/25 text-gray-200 text-[11px] sm:text-xs font-semibold cursor-pointer backdrop-blur-md shadow-md transition-all">
-                    <span class="flex items-center justify-center w-6 h-6 rounded-full bg-blue-600/90 text-sm shadow-inner flex-shrink-0" aria-hidden="true">🎲</span>
-                    Zufallsauswahl aus den besten Filmen
-                </button>
-            </div>
-
             <div class="flex flex-col sm:flex-row justify-between items-center gap-3 w-full">
                 <div class="flex flex-wrap gap-1.5 bg-gray-900/90 p-1.5 rounded-2xl border border-gray-800/80 w-full sm:w-auto backdrop-blur-md shadow-inner">
                     <button id="btnMediathek" onclick="switchView('mediathek')" class="px-4 py-2 rounded-xl bg-blue-600 text-white font-bold shadow-md transition-all cursor-pointer text-xs sm:text-sm flex-1 sm:flex-none text-center active-glow">🍿 Filme</button>
+                    <button type="button" id="btnRouletteSmall" onclick="playMovieRoulette()" aria-label="Zufallsauswahl aus den besten Filmen" title="Zufallsauswahl aus den besten Filmen" class="px-3 py-2 rounded-xl bg-gray-950/50 border border-transparent text-gray-400 hover:text-white hover:bg-gray-800 transition-all cursor-pointer text-base sm:text-lg leading-none flex-none flex items-center justify-center"><span aria-hidden="true">🎲</span></button>
                     <button id="btnLiveTv" onclick="switchView('livetv')" class="px-4 py-2 rounded-xl bg-gray-950/50 border border-transparent text-gray-400 hover:text-white hover:bg-gray-800 transition-all cursor-pointer text-xs sm:text-sm flex-1 sm:flex-none text-center">📺 Live TV</button>
                     <button id="btnNews" onclick="switchView('news')" class="px-4 py-2 rounded-xl bg-gray-950/50 border border-transparent text-gray-400 hover:text-white hover:bg-gray-800 transition-all cursor-pointer text-xs sm:text-sm flex-1 sm:flex-none text-center">📰 News</button>
                     <button id="btnInstallPWA" class="hidden px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg transition-all cursor-pointer text-xs sm:text-sm flex-1 sm:flex-none text-center animate-pulse">📲 App laden</button>        
@@ -717,7 +706,7 @@
             <h2 class="text-lg font-bold mb-1 text-center text-gray-100 tracking-wide">💾 Backup</h2>
             <p id="backupStatus" class="text-gray-400 text-[11px] text-center mb-4 leading-relaxed"></p>
             <div class="flex flex-col gap-2">
-                <button tabindex="0" onclick="createBackup()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">⬇️  Backup erstellen</button>
+                <button tabindex="0" id="btnBackupCreate" onclick="createBackup()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">⬇️  Backup erstellen</button>
                 <button tabindex="0" onclick="document.getElementById('backupFileInput').click()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">📂  Backup wiederherstellen</button>
                 <input type="file" id="backupFileInput" accept=".json,application/json,.backup,.txt" style="display:none" onchange="handleBackupFileSelected(event)">
             </div>
@@ -937,10 +926,18 @@
         function openBackupModal() {
             updateBackupStatus();
             document.getElementById('backupModal').style.display = 'flex';
+            // Fokus ins Fenster holen, sonst bleibt er mit der Fernbedienung
+            // auf dem Button dahinter und man kommt an die Knöpfe nicht ran.
+            setTimeout(() => {
+                const first = document.getElementById('btnBackupCreate');
+                if (first) first.focus();
+            }, 30);
         }
 
         function closeBackupModal() {
             document.getElementById('backupModal').style.display = 'none';
+            const btn = document.getElementById('btnBackup');
+            if (btn && document.getElementById('backupConfirmModal').style.display !== 'flex') btn.focus({ preventScroll: true });
         }
 
         function createBackup() {
@@ -2609,7 +2606,14 @@
             document.body.style.overflow = 'auto';
             const againBtn = document.getElementById('rouletteAgainBtn');
             if (againBtn) againBtn.style.display = '';
-            if (infoReturnFocus && document.contains(infoReturnFocus)) infoReturnFocus.focus();
+            if (infoReturnFocus && document.contains(infoReturnFocus)) {
+                infoReturnFocus.focus();
+            } else {
+                // Zufallsauswahl kam vom Würfel: Fokus dorthin zurück statt ins Leere
+                const dice = document.getElementById('btnRouletteSmall');
+                const a = document.activeElement;
+                if (dice && (!a || a === document.body || document.getElementById('rouletteModal').contains(a))) dice.focus({ preventScroll: true });
+            }
             infoReturnFocus = null;
         }
 
@@ -3193,21 +3197,121 @@
             }
         });
 
+        // ---- Kopfzeile mit der Fernbedienung ----
+        // Reihenfolge links→rechts: Filme, Würfel, Live TV, News, (App laden),
+        // Suche, Backup, Tag/Nacht. Links/Rechts geht diese Liste entlang
+        // (im Suchfeld erst, wenn der Cursor am Anfang/Ende steht – sonst kam
+        // man nie zu Backup und Tag/Nacht). Hoch/Runter wechselt zwischen den
+        // Zeilen (Hochformat: Tabs oben, Suche darunter) bzw. runter zur Genre-Leiste.
+        const HEADER_NAV_IDS = ['btnMediathek', 'btnRouletteSmall', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'searchBar', 'btnBackup', 'btnThemeToggle'];
+        let lastHeaderFocus = null;
+
+        function headerNavItems() {
+            return HEADER_NAV_IDS
+                .map(id => document.getElementById(id))
+                .filter(el => el && !el.disabled && el.offsetParent !== null && !el.classList.contains('hidden'));
+        }
+
+        function focusHeaderItem(el) {
+            if (!el) return;
+            el.focus({ preventScroll: true });
+            if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function headerEntryTarget() {
+            const items = headerNavItems();
+            if (lastHeaderFocus && items.includes(lastHeaderFocus)) return lastHeaderFocus;
+            const activeTab = ['btnMediathek', 'btnLiveTv', 'btnNews']
+                .map(id => document.getElementById(id))
+                .find(el => el && el.classList.contains('active-glow'));
+            return activeTab || items[0] || null;
+        }
+
+        function belowHeaderTarget() {
+            return document.querySelector('#genreLeiste button.active-glow')
+                || document.querySelector('#genreLeiste button')
+                || getSizeSliderTarget()
+                || document.querySelector('#movieGrid [data-action="menu"], #movieGrid .epg-prog, #movieGrid .epg-ch');
+        }
+
+        // Fokus ist "verloren" (liegt auf der Seite selbst, z.B. nach einem
+        // geschlossenen Fenster): erste Pfeiltaste holt ihn zurück.
         window.addEventListener('keydown', (e) => {
-            if (e.key === 'ArrowDown' && !isPlayerOpen) {
-                const activeElement = document.activeElement;
-                const headerElements = ['searchBar', 'btnThemeToggle', 'btnBackup', 'btnMediathek', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'btnRouletteSmall'];
-        
-                if (headerElements.includes(activeElement.id) || activeElement.tagName === 'BODY') {
-                    e.preventDefault();
-                    const firstGenreBtn = document.querySelector('#genreLeiste button');
-                    if (firstGenreBtn) {
-                        firstGenreBtn.focus();
-                        firstGenreBtn.scrollIntoView({ behavior: 'smooth', inline: 'center' });
-                    }
-                }
+            const k = e.key;
+            if (k !== 'ArrowLeft' && k !== 'ArrowRight' && k !== 'ArrowUp' && k !== 'ArrowDown') return;
+            const a = document.activeElement;
+            if (a && a !== document.body && a !== document.documentElement) return;
+            if (isPlayerOpen || isExitOpen() || findOpenOverlay()) return;
+            const target = k === 'ArrowDown' ? belowHeaderTarget() : headerEntryTarget();
+            if (!target) return;
+            e.preventDefault();
+            if (k === 'ArrowDown') {
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            } else {
+                focusHeaderItem(target);
             }
         });
+
+        document.querySelector('header').addEventListener('focusin', (e) => {
+            if (HEADER_NAV_IDS.includes(e.target.id)) lastHeaderFocus = e.target;
+        });
+
+        document.querySelector('header').addEventListener('keydown', (e) => {
+            const k = e.key;
+            if (k !== 'ArrowLeft' && k !== 'ArrowRight' && k !== 'ArrowUp' && k !== 'ArrowDown') return;
+            if (isPlayerOpen) return;
+            const items = headerNavItems();
+            const cur = document.activeElement;
+            const i = items.indexOf(cur);
+            if (i === -1) return;
+
+            if (cur.tagName === 'INPUT' && (k === 'ArrowLeft' || k === 'ArrowRight')) {
+                const len = cur.value.length;
+                const s = cur.selectionStart, en = cur.selectionEnd;
+                if (k === 'ArrowLeft' && !(s === 0 && en === 0)) return;
+                if (k === 'ArrowRight' && !(s === len && en === len)) return;
+            }
+
+            let target = null;
+            if (k === 'ArrowLeft') target = items[i - 1] || null;
+            else if (k === 'ArrowRight') target = items[i + 1] || null;
+            else {
+                const r = cur.getBoundingClientRect();
+                const cx = r.left + r.width / 2;
+                const cand = items.filter(el => {
+                    if (el === cur) return false;
+                    const rr = el.getBoundingClientRect();
+                    return k === 'ArrowDown' ? rr.top >= r.bottom - 2 : rr.bottom <= r.top + 2;
+                });
+                if (cand.length) {
+                    const tops = cand.map(el => el.getBoundingClientRect().top);
+                    const rowTop = k === 'ArrowDown' ? Math.min(...tops) : Math.max(...tops);
+                    let best = null, bestD = Infinity;
+                    cand.forEach(el => {
+                        const rr = el.getBoundingClientRect();
+                        if (Math.abs(rr.top - rowTop) > 12) return;
+                        const d = Math.abs(rr.left + rr.width / 2 - cx);
+                        if (d < bestD) { bestD = d; best = el; }
+                    });
+                    target = best;
+                } else if (k === 'ArrowDown') {
+                    const below = belowHeaderTarget();
+                    if (below) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        below.focus({ preventScroll: true });
+                        below.scrollIntoView({ block: 'nearest', inline: 'center' });
+                    }
+                    return;
+                }
+            }
+
+            // Immer abfangen, damit die TV-Fokus-Engine nicht irgendwohin springt
+            e.preventDefault();
+            e.stopPropagation();
+            if (target) focusHeaderItem(target);
+        }, true);
 
         let guardArmed = false;
         let guardExit = false;
@@ -3325,6 +3429,28 @@
             if (open) { open[1](); return; }
             showExitDialog();
         });
+
+        // Kleine Dialoge (Backup, Wiederherstellen, Beenden): Hoch/Runter
+        // springt nur zwischen deren Knöpfen, die Fernbedienung kann nicht
+        // mehr hinter das Fenster auf die Seite "ausbüxen".
+        (function setupSmallDialogNav() {
+            const ids = ['backupConfirmModal', 'exitModal', 'backupModal'];
+            window.addEventListener('keydown', (e) => {
+                const k = e.key;
+                if (k !== 'ArrowUp' && k !== 'ArrowDown' && k !== 'ArrowLeft' && k !== 'ArrowRight') return;
+                const m = ids.map(id => document.getElementById(id)).find(el => el && el.style.display === 'flex');
+                if (!m) return;
+                const btns = Array.from(m.querySelectorAll('button')).filter(b => b.offsetParent !== null && !b.disabled);
+                if (!btns.length) return;
+                e.preventDefault();
+                e.stopPropagation();
+                const i = btns.indexOf(document.activeElement);
+                if (i === -1) { btns[0].focus(); return; }
+                if (k === 'ArrowLeft' || k === 'ArrowRight') return;
+                const next = btns[Math.min(btns.length - 1, Math.max(0, i + (k === 'ArrowDown' ? 1 : -1)))];
+                next.focus();
+            }, true);
+        })();
 
         (function setupInfoScroll() {
             const sc = document.getElementById('rouletteModalScroll');
@@ -3535,16 +3661,6 @@
                     const next = parseInt(slider.value, 10) + (e.key === 'ArrowRight' ? step : -step);
                     slider.value = String(Math.min(parseInt(slider.max, 10), Math.max(parseInt(slider.min, 10), next)));
                     slider.dispatchEvent(new Event('input', { bubbles: true }));
-                } else if (e.key === 'ArrowUp') {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    const target = document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button');
-                    if (target) target.focus();
-                } else if (e.key === 'ArrowDown') {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    const target = document.querySelector('#movieGrid [data-action="menu"]');
-                    if (target) target.focus();
                 } else if (e.key === 'Enter') {
                     e.preventDefault();
                     resetCardSize();
@@ -3575,6 +3691,16 @@
         }
 
         document.getElementById('genreLeiste').addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowUp') {
+                // Hoch aus der Genre-Leiste: zurück in die Kopfzeile (zuletzt
+                // benutzter Knopf, sonst der aktive Tab) und Seite ganz nach oben.
+                const target = headerEntryTarget();
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                focusHeaderItem(target);
+                return;
+            }
             if (e.key !== 'ArrowDown') return;
 
             if (currentView === 'livetv' && tvMode === 'epg') {
@@ -3666,34 +3792,80 @@
         document.getElementById('movieGrid').addEventListener('keydown', handleEpgNav);
         // Hoch/Runter in den Postern: die native TV-Fokus-Engine schätzt die
         // Zielkarte rein geometrisch und hat sich dabei öfter vertan (Sprünge,
-        // Pendeln hoch/runter, "kommt nie oben an"), besonders in den obersten
-        // Reihen. Deshalb rechnen wir die Zielkarte selbst aus — Spaltenzahl aus
-        // dem tatsächlichen Grid-Layout lesen (reagiert automatisch auf die
-        // responsiven Tailwind-Breakpoints) und per Index ± Spaltenzahl springen,
-        // statt der Geräte-Spatial-Navigation zu vertrauen.
+        // Pendeln, "kommt nie oben an"). Deshalb suchen wir die Zielkarte selbst:
+        // nächste/vorige Reihe anhand der echten Kartenposition, darin die Karte,
+        // die horizontal am nächsten liegt.
+        // Gedrückt halten: höchstens ein Reihenwechsel alle GRID_REPEAT_MS, und
+        // gescrollt wird nur so weit wie nötig (Karte bleibt mit etwas Abstand
+        // im Bild) statt jedes Mal auf die Bildschirmmitte zu springen – das
+        // sah vorher aus, als würde er plötzlich weit vor oder zurück springen.
+        const GRID_REPEAT_MS = 140;
+        let gridLastMove = 0;
+        let gridLastKeyAt = 0;
+        let gridScrollFast = false;
+
+        function gridNeighbor(cards, idx, dir) {
+            const cur = cards[idx];
+            const top = cur.offsetTop, left = cur.offsetLeft;
+            let rowTop = null, best = null, bestD = Infinity;
+            for (let j = idx + dir; j >= 0 && j < cards.length; j += dir) {
+                const c = cards[j];
+                const t = c.offsetTop;
+                if (rowTop === null) {
+                    if (Math.abs(t - top) < 2) continue;
+                    rowTop = t;
+                } else if (Math.abs(t - rowTop) >= 2) break;
+                const d = Math.abs(c.offsetLeft - left);
+                if (d < bestD) { bestD = d; best = c; }
+            }
+            return best;
+        }
+
+        function keepCardInView(card, fast) {
+            const rect = card.getBoundingClientRect();
+            const vh = window.innerHeight;
+            const margin = Math.max(40, Math.round(vh * 0.12));
+            let delta = 0;
+            if (rect.top < margin) {
+                delta = rect.top - margin;
+            } else if (rect.bottom > vh - margin) {
+                delta = (rect.height > vh - 2 * margin) ? rect.top - margin : rect.bottom - (vh - margin);
+            }
+            if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: fast ? 'auto' : 'smooth' });
+        }
+
         document.getElementById('movieGrid').addEventListener('keydown', (e) => {
             if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
             const card = e.target.closest ? e.target.closest('.movie-card') : null;
             if (!card) return;
             const grid = document.getElementById('movieGrid');
-            const cards = Array.from(grid.querySelectorAll('.movie-card'));
+            const cards = Array.from(grid.querySelectorAll('.movie-card')).filter(c => c.offsetParent !== null);
             const idx = cards.indexOf(card);
             if (idx === -1) return;
 
-            const cols = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).filter(Boolean).length || 1;
-            const dir = e.key === 'ArrowUp' ? -1 : 1;
-            const targetIdx = idx + dir * cols;
+            // Ab hier gehört die Taste uns – die TV-Engine soll nicht nebenher springen.
+            e.preventDefault();
+            e.stopPropagation();
 
-            if (targetIdx >= 0 && targetIdx < cards.length) {
-                e.preventDefault();
-                e.stopPropagation();
-                cards[targetIdx].focus({ preventScroll: true });
+            // "Gehalten" erkennen: e.repeat, oder – falls das Gerät das nicht
+            // setzt – Tastenereignisse, die schneller kommen als man tippen kann.
+            const now = Date.now();
+            const held = e.repeat || (now - gridLastKeyAt < 100);
+            gridLastKeyAt = now;
+            if (held && now - gridLastMove < GRID_REPEAT_MS) return;
+            gridLastMove = now;
+
+            const dir = e.key === 'ArrowUp' ? -1 : 1;
+            const next = gridNeighbor(cards, idx, dir);
+            if (next) {
+                gridScrollFast = held;
+                next.focus({ preventScroll: true });
+                gridScrollFast = false;
                 return;
             }
 
-            // Keine Zielkarte mehr in dieser Richtung. Beim Hochgehen aus der
-            // ersten Reihe (z.B. nur 1 Treffer in einem Filter) wie bei EPG/AZ-
-            // Leiste explizit zur Postergröße bzw. AZ-/Genre-Leiste springen.
+            // Keine Reihe mehr darüber: zur Postergröße bzw. AZ-/Genre-Leiste.
+            // Darunter: Seite bleibt einfach stehen.
             if (dir === -1) {
                 const azBar = document.getElementById('azBar');
                 const target = getSizeSliderTarget() || (
@@ -3702,12 +3874,9 @@
                         : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'))
                 );
                 if (!target) return;
-                e.preventDefault();
-                e.stopPropagation();
                 target.focus({ preventScroll: true });
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             }
-            // Runter über die letzte Karte hinaus: Seite bleibt einfach stehen.
         }, true);
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
@@ -3720,20 +3889,7 @@
                 return;
             }
             const card = e.target.closest ? e.target.closest('.movie-card') : null;
-            if (card) {
-                // Nur korrigieren, wenn die Karte wirklich aus dem sichtbaren
-                // Bereich ragt. Der Fernseher scrollt beim Fokuswechsel oft
-                // schon selbst passend mit – bei JEDEM Fokuswechsel zusätzlich
-                // zwanghaft zu zentrieren, hat sich beim schnellen/gehaltenen
-                // Hoch/Runter mit dem eigenen Scrollen der TV-Engine gebissen
-                // (sichtbares Hängenbleiben, Sprünge, nie oben ankommen).
-                const rect = card.getBoundingClientRect();
-                const margin = 16;
-                const outOfView = rect.top < margin || rect.bottom > (window.innerHeight - margin);
-                if (outOfView) {
-                    card.scrollIntoView({ behavior: 'auto', block: 'center', inline: 'nearest' });
-                }
-            }
+            if (card) keepCardInView(card, gridScrollFast);
         });
         document.getElementById('movieGrid').addEventListener('focusout', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
