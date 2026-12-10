@@ -1884,7 +1884,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2623,7 +2623,7 @@
     "title": "Black Hawk Down",
     "search": "Black Hawk Down",
     "year": "2001",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/03/250307_sony_black_hawk_down_spielfilm/1/250307_sony_black_hawk_down_spielfilm_3360k_p36v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/08/230825_black_hawk_down_spielfilm/1/230825_black_hawk_down_spielfilm_2360k_p35v17.mp4",
     "plot": "Mogadischu 1993: Der machthungrige Clan-Chef Mohamed Aidid regiert mit Hilfe seiner Terror-Milizen das darbende Somalia und scheut auch nicht davor zurück, die UNO-Truppen anzugreifen. Um den Machtapparat des Despoten zu schwächen, entführen US-Einheiten dessen wichtigste Männer. Doch der Einsatz mündet in einer Katastrophe, als am 3. Oktober 1993 zwei Hubschrauber abgeschossen werden und rund 100 versprengte amerikanische Soldaten in den Häuserschluchten festsitzen. Was als kurzes Kommandounternehmen geplant war, entwickelt sich zu einem langen und blutigen Feuergefecht und endet in der größten amerikanischen Militärkatastrophe seit Vietnam.",
     "mediathek_desc": "1993 sollen amerikanische Eliteeinheiten in Mogadischu führende Köpfe des Warlords Aidid mitten in der Stadt verhaften. Doch es kommt zu einer verhängnisvollen Entwicklung.",
     "director": "Ridley Scott",
@@ -2644,7 +2644,7 @@
     "isNew": false,
     "tmdb_id": 855,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/black-hawk-down-100.html"
+    "url_website": "https://www.zdf.de/filme/spielfilm-highlights/black-hawk-down-102.html"
   },
   {
     "title": "Bleib bei mir",
@@ -3493,7 +3493,7 @@
     "search": "Code 3",
     "original_title": "Code 3",
     "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260828_0315_sendung_spf/1/260828_0315_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260828_0315_sendung_spf/1/260828_0315_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/code-3-movie-100",
     "plot": "Randy ist ein talentierter, aber erschöpfter Notfallsanitäter, der kurz vor dem beruflichen Neuanfang steht. Ein Bürojob mit festen Arbeitszeiten, echter Mittagspause und fairer Bezahlung scheint endlich greifbar. Doch bevor er endgültig den Dienstwagen gegen den Schreibtisch tauschen kann, liegt noch eine letzte 24-Stunden-Schicht in Los Angeles vor ihm. Gemeinsam mit seinem Kollegen Mike navigiert er durch das übliche Chaos - bis ihre Vorgesetzte ihm zusätzlich Jessica zuteilt, eine Medizinstudentin mit unerschütterlichem Idealismus. Während die Nacht voranschreitet, prallen Weltbilder aufeinander, und zwischen überforderten Ärzten, ungewöhnlichen Einsätzen und Randys wachsender Erschöpfung wird klar: Der Abschied fällt schwerer als gedacht.",
     "mediathek_desc": "In seiner letzten 24-Stunden-Schicht erlebt der ausgebrannte Rettungssanitäter Randy eine weitere Nacht mit vielen schicksalhaften Begegnungen auf den Straßen von Los Angeles.",
@@ -6124,8 +6124,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1785625500,
-    "isNew": false,
+    "timestamp": 1797468600,
+    "isNew": true,
     "tmdb_id": 360510,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0yOV8wMS01MC1NRVo"
@@ -6183,32 +6183,6 @@
     "tmdb_id": 18264,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/der-mann-aus-laramie-100.html"
-  },
-  {
-    "title": "Der Mann aus dem Westen",
-    "search": "Der Mann aus dem Westen",
-    "original_title": "Der Mann aus dem Westen",
-    "year": "1958",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/00c6fb0b-bf42-4872-ac65-4c1197596c35/VA-STA/XQ+KS+CHEV1/006122-000-B.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/006122-000-A/der-mann-aus-dem-westen/",
-    "plot": "Als der Zug, in dem auch der ehemalige Outlaw Link Jones mitfährt, ausgeraubt wird, kommt es zur unvermuteten Wiederbegegnung mit seiner alten Gang. Dock Tobin, der sadistische und halbverrückte Anführer, hatte Link vor zwanzig Jahren wie seinen Sohn behandelt und will ihn nun wieder in seine Bande zwingen. Um zu überleben, muss Link sein früheres Leben wieder aufnehmen - sein Leben als Killer. Was einmal seine Familie war, wird nun seine Hölle...",
-    "mediathek_desc": "1874, im amerikanischen Westen: Link Jones, ein gutbürgerlicher Familienvater, sieht sich plötzlich von seiner fragwürdigen Vergangenheit eingeholt. Als Opfer eines Zugüberfalls gerät er mit einer jungen Frau und einem Spieler in die Gewalt einer Bande, der er früher selbst angehörte. Western aus dem Jahr 1958 von Anthony Mann nach dem Roman von Will C. Brown, mit Gary Cooper.",
-    "director": "Anthony Mann",
-    "actors": [
-      "Gary Cooper",
-      "Julie London",
-      "Lee J. Cobb"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/jaJQS26X7Q9d9OQfM9J6RI7QVR6.jpg",
-    "genres_list": [
-      "Western"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1793042056,
-    "isNew": false,
-    "tmdb_id": 14674,
-    "tmdb_type": "movie"
   },
   {
     "title": "Der Mann, der alles kann",
@@ -6336,8 +6310,8 @@
       "Krimi"
     ],
     "channel": "ARD",
-    "timestamp": 1771114500,
-    "isNew": false,
+    "timestamp": 1797419400,
+    "isNew": true,
     "tmdb_id": 325684,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2Q1NDk5M2M5LTJkNTItNDBiNy05MjA2LTljZTAyY2ZkMGQ3Y19nYW56ZVNlbmR1bmc"
@@ -9468,7 +9442,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795858200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 267656,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0xMi0wOF8xNS0wMC1NRVo"
@@ -9660,6 +9634,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-spur-der-jaeger-100.html"
   },
   {
+    "title": "Die Spur der Knochen",
+    "search": "Die Spur der Knochen",
+    "original_title": "Die Spur der Knochen",
+    "year": "2022",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/04/240429_2215_sendung_spf/1/240429_2215_sendung_spf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/die-spur-der-knochen-movie-100",
+    "plot": "Mario arbeitet in einem Fundbüro. Er ist ein Einzelgänger, der sich so gut es geht von anderen Menschen fernhält. Allein Helena, eine junge Polizistin, die das Lagerhaus häufig besucht, lässt er etwas näher an sich heran. Seine Freizeit verbringt Mario damit, die Herkunft von besonders interessanten oder kuriosen Gegenständen aus seinen Regalen zu ergründen. Er hofft, so ihren Besitzern einen verlorenen Teil ihres Lebens und vielleicht auch ein Stück Seelenfrieden zurückgeben zu können. Eines Tages kommt ein alter Koffer bei ihm an, der aus dem lokalen Fluss gefischt wurde. Im Inneren des Objektes findet Mario Babykleidung und zu seinem Entsetzen auch das Skelett eines Kleinkindes. Er beschließt, auf eigene Faust Nachforschungen anzustellen. Dabei stößt er auf Sara, eine junge Frau, die sich seit früher Kindheit in den Fängen einer Menschenhandelsorganisation befindet …",
+    "mediathek_desc": "In einem Fundbüro taucht ein verschmutzter kleiner Koffer auf. Der Angestellte Mario öffnet das nasse Objekt und findet zu seinem großen Entsetzen die Knochen eines Babys.",
+    "director": "Jorge Dorado",
+    "actors": [
+      "Álvaro Morte",
+      "Eugenia Suárez",
+      "Verónica Echegui"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/2hnXqaSX2AmEnppr7zxuFH0PpL9.jpg",
+    "genres_list": [
+      "Mystery",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796818027,
+    "isNew": true,
+    "tmdb_id": 946706,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Stadt der Verlorenen",
     "search": "Die Stadt der Verlorenen",
     "original_title": "Die Stadt der Verlorenen",
@@ -9680,7 +9681,7 @@
       "Abenteuer"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796558140,
+    "timestamp": 1796558767,
     "isNew": true,
     "tmdb_id": 25848,
     "tmdb_type": "movie"
@@ -12191,7 +12192,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1796659277,
+    "timestamp": 1796854171,
     "isNew": true,
     "tmdb_id": 1824857,
     "tmdb_type": "movie"
@@ -14434,8 +14435,8 @@
       "Romanze"
     ],
     "channel": "ZDF",
-    "timestamp": 1794892039,
-    "isNew": false,
+    "timestamp": 1796809574,
+    "isNew": true,
     "tmdb_id": 652614,
     "tmdb_type": "movie"
   },
@@ -15903,7 +15904,7 @@
       "Familie"
     ],
     "channel": "ZDF",
-    "timestamp": 1796546665,
+    "timestamp": 1796803521,
     "isNew": true,
     "tmdb_id": 1371536,
     "tmdb_type": "movie"
@@ -18041,7 +18042,7 @@
     "title": "Immer Ärger mit Grandpa",
     "search": "Immer Ärger mit Grandpa",
     "year": "2017",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/03/250316_immer_aerger_mit_grandpa_spielfilm/1/250316_immer_aerger_mit_grandpa_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220602_2015_sendung_spf/1/220602_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
     "plot": "Der Sechstklässler Peter ist so ziemlich ein durchschnittliches Kind – er mag Computerspiele, hängt gern zusammen mit seinen Freunden ab und liebt seine Air Jordans. Doch als sein kürzlich verwitweter Großvater Ed bei Peters Familie einzieht, muss der Junge seinen wertvollsten Besitz von allen, sein Schlafzimmer, aufgeben. Peter will eine solche Ungerechtigkeit nicht ertragen und erfindet eine Reihe immer ausgefeilterer Streiche, um den Eindringling zu vertreiben, aber Opa Ed wird nicht kampflos bleiben.",
     "mediathek_desc": "Peter liebt seinen Grandpa – solange dieser nur zu Besuch kommt. Doch als Peter sein Zimmer räumen muss, weil Grandpa bei der Familie einzieht, erklärt er dem Großvater den Krieg.",
     "director": "Randall Emmett",
@@ -18061,7 +18062,7 @@
     "isNew": false,
     "tmdb_id": 425001,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/immer-aerger-mit-grandpa-100.html"
+    "url_website": "https://www.zdf.de/video/filme/immer-aerger-mit-grandpa-movie-100/immer-aerger-mit-grandpa-102"
   },
   {
     "title": "Immer Ärger mit Opa Charly",
@@ -18448,7 +18449,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1795819500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1001026,
     "tmdb_type": "movie"
   },
@@ -20178,7 +20179,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1795937118,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 86837,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/liebe-auf-4-pfoten-movie-100"
@@ -20977,6 +20978,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/lunchbox-100.html"
   },
   {
+    "title": "Lust auf Anderes",
+    "search": "Lust auf Anderes",
+    "original_title": "Lust auf Anderes",
+    "year": "2000",
+    "video_url": "https://secure-manifest-arte.akamaized.net/api/manifest/v1/Generate/2c532d73-d757-425b-a56e-b0f8c2411d07/VA/XQ+KS+CHEV1/041958-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/041958-000-A/lust-auf-anderes/",
+    "plot": "Der Geschäftsmann Castella muss für einen Auftrag in Iran Englisch lernen und engagiert die Privatlehrerin Clara. Eines Abends gehen er und seine Frau ins Theater und es ergeben sich allerlei Verstreckungen und Affairen zwischen ihren Kontakten.",
+    "mediathek_desc": "Der Fabrikant Castella, sein Chauffeur Deschamps, sein Bodyguard Moreno und sein Manager Weber leben in unterschiedlichen Welten. Wegen eines wichtigen Vertragsabschlusses müssen sie viel Zeit miteinander verbringen. Das macht ihnen \"Lust auf Anderes\": ein anderes Leben, vielleicht eine andere Frau ... Agnès Jaouis Regiedebüt wurde in ihrer Heimat Frankreich ein Kassenerfolg.",
+    "director": "Agnès Jaoui",
+    "actors": [
+      "Agnès Jaoui",
+      "Jean-Pierre Bacri",
+      "Anne Alvaro"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/wXrYHBuIO9DN1x9hC0HsT6D0jpL.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie",
+      "Romanze"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1796855616,
+    "isNew": true,
+    "tmdb_id": 10697,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Luther",
     "search": "Luther",
     "year": "2003",
@@ -21647,7 +21676,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1795946400,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 328632,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2MwMDYzNGM1LTQ5MzEtNGY4OS1hOWUxLTNhYzVkYjllYjlmNV9nYW56ZVNlbmR1bmc"
@@ -22476,7 +22505,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1795937118,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 671043,
     "tmdb_type": "movie"
   },
@@ -24056,29 +24085,32 @@
     "url_website": "https://www.3sat.de/film/spielfilm/nikita-100.html"
   },
   {
-    "title": "Nix ist fix",
-    "search": "Nix ist fix",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/08/260810_2015_sendung_fdw/1/260810_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Eine Gruppe langjähriger Freunde will ein Wochenende in Julianes Chalet in den Bergen verbringen. Nach anstrengendem Aufstieg oben angekommen wartet eine Überraschung.",
-    "mediathek_desc": "Eine Gruppe langjähriger Freunde will ein Wochenende in Julianes Chalet in den Bergen verbringen. Nach anstrengendem Aufstieg oben angekommen, wartet eine Überraschung.",
-    "director": "Natalie Spinell",
+    "title": "Niko 3 - Reise zu den Polarlichtern",
+    "search": "Niko 3 - Reise zu den Polarlichtern",
+    "original_title": "Niko 3 - Reise zu den Polarlichtern",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/tivi/26/10/261006_niko3_polarlichter_kfi/1/261006_niko3_polarlichter_kfi_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/niko-3---reise-zu-den-polarlichtern-movie-100/film-niko-3-reise-zu-den-polarlichtern-100",
+    "plot": "Weihnachten naht und Rentier Niko möchte unbedingt in die Fliegende Truppe des Weihnachtsmanns aufgenommen werden. Schweren Herzens verlässt er kurz vor Weihnachten seine Heimat, es geht schließlich um seinen größten Traum: Er möchte den fliegenden Weihnachts-Schlitten mitziehen und dabei zum Weihnachts-Helden werden – wie sein Vater Prancer. Doch plötzlich taucht das Rentiermädchen Stella auf und macht Niko seinen Platz streitig: Sie fordert Niko heraus und es beginnt ein heißer Kampf um den einzigen freien Platz bei der fliegenden Truppe. Doch dann wird am Tag vor Weihnachten der Schlitten gestohlen! Für Niko und die Fliegende Truppe ist dies eine Katastrophe, denn Weihnachten droht auszufallen … Niko nimmt sofort die Verfolgung auf, an seiner Seite sind dabei natürlich seine treuen Freunde Flughörnchen Julius und Wiesel Wilma. Die Abenteuer-Reise zu den Polarlichtern beginnt!",
+    "mediathek_desc": "Niko hat seinen größten Traum erreicht: Er ist Mitglied der fliegenden Truppe des Weihnachtsmanns. Doch sein Glück gerät ins Wanken, als Rentiermädchen Stella in die Truppe kommt.",
+    "director": "Kari Juusonen",
     "actors": [
-      "Julia Koschitz",
-      "Brigitte Hobmeier",
-      "Felix Hellmann"
+      "Matthew Whelan",
+      "Emma Jenkins",
+      "Paul Tylak"
     ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/fEzazKUC5ohZTDW5ANBbTphYOmh.jpg",
+    "rating": "7.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/wbUGBqh7Lfg0FbRkLNx4w3KqnYO.jpg",
     "genres_list": [
-      "Komödie"
+      "Animation",
+      "Familie",
+      "Fantasy"
     ],
     "channel": "ZDF",
-    "timestamp": 1786565432,
-    "isNew": false,
-    "tmdb_id": 1475969,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/nix-ist-fix-movie-100"
+    "timestamp": 1798098900,
+    "isNew": true,
+    "tmdb_id": 717196,
+    "tmdb_type": "movie"
   },
   {
     "title": "No Escape - Renn um Dein Leben",
@@ -28867,33 +28899,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/the-florida-project-100.html"
   },
   {
-    "title": "The Founder",
-    "search": "The Founder",
-    "original_title": "The Founder",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260911_0100_sendung_spf/2/260911_0100_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/the-founder-movie-100",
-    "plot": "Ray Kroc ist als Vertreter für Milkshake-Maschinen in Illinois unterwegs und hat wenig Erfolg – bis er bei seinen Touren auf die Brüder Mac und Dick McDonald und ihr kleines Burger-Restaurant trifft. Die Brüder McDonald haben die Arbeitsprozesse so optimiert, dass der bestellte Burger nur wenige Sekunden später beim Kunden ist. Ray ist begeistert und sieht das enorme Potential der Idee: McDonald’s soll zum Franchise werden. Zum Entsetzen seiner Frau Ethel riskiert er sein ganzes Vermögen und sogar das geliebte Eigenheim. Und doch läuft sein Vorhaben nicht richtig an, bis ihm schließlich eine zündende Idee kommt – von nichts und niemandem lässt sich Ray von seinem ambitionierten Plan, ein Imperium zu erschaffen, abhalten, nicht einmal von den eigentlichen McDonald’s-Gründern…",
-    "mediathek_desc": "Der erfolglose Vertreter Ray Kroc verfolgt den amerikanischen Traum. Als er einen beliebten Schnellimbiss besucht, entwickelt er einen visionären Plan. Er will Franchiserechte erwerben.",
-    "director": "John Lee Hancock",
-    "actors": [
-      "Michael Keaton",
-      "Nick Offerman",
-      "John Carroll Lynch"
-    ],
-    "rating": "7.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/n0st9XVCIPTwsmI8rrRMrFbPnLS.jpg",
-    "genres_list": [
-      "Drama",
-      "Historie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794780745,
-    "isNew": false,
-    "tmdb_id": 310307,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "The Game",
     "search": "The Game",
     "original_title": "The Game",
@@ -29477,7 +29482,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1795906740,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 785084,
     "tmdb_type": "movie"
   },
@@ -32008,7 +32013,7 @@
     "search": "Weekend in Taipei",
     "original_title": "Weekend in Taipei",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/weekend-in-taipei-movie-100/weekend-in-taipei-100",
     "plot": "John Lawlor ist ein engagierter DEA-Agent, der keinen Verbrecher ungestraft lassen und nichts für einen Fall ungeschehen lassen würde. Joey Kwang, eine Top-Transporterin aus Taipeh, die schnell handelt und denkt, ist schwer zu stoppen und unmöglich einzufangen. Eine Liebesbeziehung zwischen ihnen sollte nicht bestehen, aber das Schicksal führt sie zusammen, bevor sie von kriminellen und korrupten Mächten getrennt werden. Nun, 15 Jahre später, führt das Schicksal Joey und John während eines Wochenendes in Taipeh wieder in eine Konfrontation. Sie werden erkennen, dass es schwieriger ist, sich erneut zu verlieben als das erste Mal...",
     "mediathek_desc": "DEA-Agent John Lawlor reist auf eigene Faust nach Taipeh. Sein Ziel ist es, endlich den von dort aus operierenden Drogenbaron Kwang hochzunehmen.",
@@ -32083,7 +32088,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1796112762,
+    "timestamp": 1796800877,
     "isNew": true,
     "tmdb_id": 1580660,
     "tmdb_type": "movie"
