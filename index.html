@@ -3093,7 +3093,15 @@
             if (!BACK_KEYS.includes(e.key)) return;
             const t = e.target;
             if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range'))) return;
-            if (guardExit) return;
+            if (guardExit) {
+                // Wir sind schon auf dem "[GEZ] KiNO beendet"-Screen und der erste
+                // Schließversuch (window.close()/history.go in exitApp) hat nicht
+                // gereicht. Bei einem weiteren Zurück hier nochmal aktiv schließen
+                // versuchen, statt nur stumm auf die native Taste zu hoffen.
+                try { window.close(); } catch (err) {}
+                try { history.go(-1); } catch (err) {}
+                return;
+            }
             lastBackKey = Date.now();
             if (isExitOpen()) {
                 e.preventDefault();
