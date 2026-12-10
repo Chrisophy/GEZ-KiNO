@@ -2992,10 +2992,18 @@
         document.getElementById('movieGrid').addEventListener('keydown', handleEpgNav);
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
-            if (!sc || sc.dataset.entered) return;
-            sc.dataset.entered = '1';
-            const top = sc.getBoundingClientRect().top;
-            if (top < 0 || top > 40) window.scrollBy({ top: top - 8, behavior: 'smooth' });
+            if (sc) {
+                if (!sc.dataset.entered) {
+                    sc.dataset.entered = '1';
+                    const top = sc.getBoundingClientRect().top;
+                    if (top < 0 || top > 40) window.scrollBy({ top: top - 8, behavior: 'smooth' });
+                }
+                return;
+            }
+            const card = e.target.closest ? e.target.closest('.movie-card') : null;
+            if (card) {
+                card.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+            }
         });
         document.getElementById('movieGrid').addEventListener('focusout', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
