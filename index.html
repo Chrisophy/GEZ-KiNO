@@ -2889,7 +2889,21 @@
             const looksHls = /\.m3u8/i.test(url) ||
                 (currentView === 'livetv' && !/\.(mp4|mkv|webm|avi|mpd)(\?|#|$)/i.test(url));
 
-            if (looksHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
+            // Manche Live-Streams (z.B. Bild/Welt über personalstream.tv) blocken
+            // offenbar Cross-Origin-Anfragen von hls.js – der lädt Segmente per
+            // fetch/XHR und schickt dabei IMMER einen Origin-Header mit, den man
+            // per JS nicht unterdrücken kann. Kann das Gerät HLS nativ abspielen
+            // (video.src direkt, ganz ohne eigene Segment-Downloads durch unseren
+            // Code), bevorzugen wir das – das umgeht das Origin-Problem komplett.
+            const canPlayNativeHls = looksHls && !!(
+                video.canPlayType('application/vnd.apple.mpegurl') ||
+                video.canPlayType('application/x-mpegURL')
+            );
+
+            if (looksHls && canPlayNativeHls) {
+                video.src = url;
+                startPlayback(video);
+            } else if (looksHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
                 const hls = new Hls({
                     maxBufferLength: 30,
                     maxMaxBufferLength: 60,
