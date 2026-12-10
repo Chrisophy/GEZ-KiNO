@@ -2893,6 +2893,18 @@
             });
         }
 
+        document.getElementById('genreLeiste').addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowDown' || currentView !== 'livetv' || tvMode !== 'epg') return;
+            const sc = document.getElementById('epgScroller');
+            if (!sc) return;
+            const target = sc.querySelector('.epg-row .epg-prog.is-now') || sc.querySelector('.epg-prog') || sc.querySelector('.epg-ch');
+            if (!target) return;
+            e.preventDefault();
+            e.stopPropagation();
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ block: 'nearest', inline: 'center' });
+        }, true);
+
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
         document.getElementById('movieGrid').addEventListener('keydown', handleGridKey);
         document.getElementById('movieGrid').addEventListener('keydown', handleEpgNav);
