@@ -710,7 +710,7 @@
                     <span class="text-gray-300 text-xs font-bold">Deine Bewertung</span>
                     <span id="actionRatingValue" class="text-emerald-400 text-xs font-bold">–</span>
                 </div>
-                <input id="actionRatingSlider" type="range" min="0" max="10" step="1" value="0" class="w-full accent-emerald-500 cursor-pointer">
+                <input id="actionRatingSlider" type="range" min="0" max="10" step="0.5" value="0" class="w-full accent-emerald-500 cursor-pointer">
             </div>
             <div class="flex flex-col gap-2">
                 <button id="actionPlay" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶  Abspielen</button>
@@ -2026,7 +2026,7 @@
             const showProgBar = progPct > 1 && progPct < 97;
 
             const watchedMark = isTv ? '' : `<span class="watched-mark ${watched ? '' : 'hidden'} absolute bottom-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-xs font-bold rounded-lg text-emerald-400 border border-white/10 z-10" title="Gesehen">✓</span>`;
-            const ownRatingMark = isTv ? '' : `<span class="own-rating-mark ${ownRating != null ? '' : 'hidden'} absolute bottom-1.5 right-1.5 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-lg text-emerald-400 border border-white/10 z-10">👍 ${ownRating != null ? ownRating : 0}</span>`;
+            const ownRatingMark = isTv ? '' : `<span class="own-rating-mark ${ownRating != null ? '' : 'hidden'} absolute bottom-1.5 right-1.5 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-lg text-emerald-400 border border-white/10 z-10">👍 ${ownRating != null ? formatRating(ownRating) : 0}</span>`;
             const progressBarHtml = isTv ? '' : `<div class="progress-mark ${showProgBar ? '' : 'hidden'} absolute bottom-0 left-0 right-0 h-1 bg-black/60 z-10"><div class="h-full bg-blue-500" style="width:${progPct.toFixed(1)}%"></div></div>`;
 
             const imageContainerHtml = `
@@ -2195,8 +2195,14 @@
             return (typeof v === 'number' && v > 0) ? v : null;
         }
 
+        function formatRating(v) {
+            return (Math.round(v * 2) % 2 === 0) ? String(Math.round(v)) : v.toFixed(1);
+        }
+
         function setOwnRating(url, value, card) {
-            const v = parseInt(value, 10) || 0;
+            // Halbe Punkte erlaubt (Slider-Step 0.5), damit nicht jede Bewertung
+            // auf eine glatte Zahl fällt – auf 0.5 gerundet gegen Fließkomma-Reste.
+            const v = Math.round((parseFloat(value) || 0) * 2) / 2;
             if (v <= 0) delete ownRatings[url];
             else ownRatings[url] = v;
             try { localStorage.setItem('gez_kino_ratings', JSON.stringify(ownRatings)); } catch (e) {}
@@ -2204,7 +2210,7 @@
             const mark = card ? card.querySelector('.own-rating-mark') : null;
             if (mark) {
                 mark.classList.toggle('hidden', v <= 0);
-                mark.innerText = `👍 ${v}`;
+                mark.innerText = `👍 ${formatRating(v)}`;
             }
 
             updateGenreCounts();
@@ -2252,7 +2258,7 @@
             if (!slider || !label || !menuItem) return;
             const r = getOwnRating(menuItem.video_url);
             slider.value = r != null ? r : 0;
-            label.innerText = r != null ? `${r}/10` : '–';
+            label.innerText = r != null ? `${formatRating(r)}/10` : '–';
         }
 
         function openActionMenu(m, card, prog) {
@@ -3406,6 +3412,27 @@
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
         document.getElementById('movieGrid').addEventListener('keydown', handleGridKey);
         document.getElementById('movieGrid').addEventListener('keydown', handleEpgNav);
+        // Oben aus dem Grid raus: in der ersten Reihe (z.B. nur 1 Treffer in einem
+        // Filter) weiß der TV-Fokus-Engine manchmal nicht, wohin — man bleibt dann
+        // auf der Karte "hängen". Deshalb wie bei EPG/AZ-Leiste explizit zurück zur
+        // AZ-Leiste (falls sichtbar) bzw. Genre-Leiste springen.
+        document.getElementById('movieGrid').addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowUp') return;
+            const card = e.target.closest ? e.target.closest('.movie-card') : null;
+            if (!card) return;
+            const grid = document.getElementById('movieGrid');
+            const firstCard = grid.querySelector('.movie-card');
+            if (!firstCard || card.offsetTop !== firstCard.offsetTop) return;
+            const azBar = document.getElementById('azBar');
+            const target = (azBar && azBar.style.display !== 'none')
+                ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'));
+            if (!target) return;
+            e.preventDefault();
+            e.stopPropagation();
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ block: 'nearest', inline: 'center' });
+        }, true);
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
             if (sc) {
