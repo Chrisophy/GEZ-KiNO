@@ -64,6 +64,15 @@
             --focus-ring: #dbeafe;
         }
 
+        /* Die Leisten selbst sind nur per Script fokussierbar (tabindex="-1"),
+           damit die TV-Fokus-Engine beim schnellen Scrollen nie auf dem
+           Container statt auf einem Button landet – das erzeugte sonst einen
+           großen hellen Standard-Rahmen um die ganze Leiste. */
+        #genreLeiste:focus, #azBar:focus {
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
         #genreLeiste button:focus {
             background-color: var(--focus-fill) !important;
             border-color: var(--focus-fill) !important;
@@ -551,8 +560,8 @@
             </div>
         </header>
 
-        <nav id="genreLeiste" class="relative z-10 flex flex-row items-center gap-2 pt-1 pb-2 mb-5 scroll-smooth min-h-[52px] w-full overflow-x-auto no-scrollbar"></nav>
-        <nav id="azBar" class="relative z-10 flex-row items-center gap-1.5 pb-3 -mt-3 mb-3 scroll-smooth w-full overflow-x-auto no-scrollbar" style="display:none"></nav>
+        <nav id="genreLeiste" tabindex="-1" class="relative z-10 flex flex-row items-center gap-2 pt-1 pb-2 mb-5 scroll-smooth min-h-[52px] w-full overflow-x-auto no-scrollbar"></nav>
+        <nav id="azBar" tabindex="-1" class="relative z-10 flex-row items-center gap-1.5 pb-3 -mt-3 mb-3 scroll-smooth w-full overflow-x-auto no-scrollbar" style="display:none"></nav>
 
         <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
             <span id="sizeLabel" class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
@@ -3573,15 +3582,22 @@
             }
 
             const azBar = document.getElementById('azBar');
-            if (azBar && azBar.style.display !== 'none') {
-                const target = azBar.querySelector('button[tabindex="0"]');
-                if (!target) return;
-                e.preventDefault();
-                e.stopPropagation();
-                target.focus({ preventScroll: true });
-                target.scrollIntoView({ block: 'nearest', inline: 'center' });
-            }
+            const target = (azBar && azBar.style.display !== 'none')
+                ? azBar.querySelector('button[tabindex="0"]')
+                : getSizeSliderTarget();
+            if (!target) return;
+            e.preventDefault();
+            e.stopPropagation();
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ block: 'nearest', inline: 'center' });
         }, true);
+
+        // Zeile zwischen Genre-/AZ-Leiste und Grid: der Postergrößen-Regler.
+        // Wurde bisher von den Auf/Ab-Sprüngen übersprungen – man kam da nie hin.
+        function getSizeSliderTarget() {
+            const slider = document.getElementById('cardSizeSlider');
+            return (slider && slider.offsetParent !== null) ? slider : null;
+        }
 
         document.getElementById('azBar').addEventListener('keydown', (e) => {
             if (e.key === 'ArrowUp') {
@@ -3592,13 +3608,33 @@
                 target.focus({ preventScroll: true });
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             } else if (e.key === 'ArrowDown') {
-                const target = document.querySelector('#movieGrid [data-action="menu"]');
+                const target = getSizeSliderTarget() || document.querySelector('#movieGrid [data-action="menu"]');
                 if (!target) return;
                 e.preventDefault();
                 e.stopPropagation();
                 target.focus({ preventScroll: true });
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             }
+        }, true);
+
+        document.getElementById('cardSizeSlider').addEventListener('keydown', (e) => {
+            // Wie beim Bewertungs-Slider ändert Hoch/Runter bei einem
+            // <input type="range"> sonst den Wert statt den Fokus weiterzugeben.
+            if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+            e.preventDefault();
+            e.stopPropagation();
+            let target;
+            if (e.key === 'ArrowUp') {
+                const azBar = document.getElementById('azBar');
+                target = (azBar && azBar.style.display !== 'none')
+                    ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                    : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'));
+            } else {
+                target = document.querySelector('#movieGrid [data-action="menu"]');
+            }
+            if (!target) return;
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ block: 'nearest', inline: 'center' });
         }, true);
 
         document.getElementById('actionRatingSlider').addEventListener('keydown', (e) => {
@@ -3632,9 +3668,11 @@
             const firstCard = grid.querySelector('.movie-card');
             if (!firstCard || card.offsetTop !== firstCard.offsetTop) return;
             const azBar = document.getElementById('azBar');
-            const target = (azBar && azBar.style.display !== 'none')
-                ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
-                : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'));
+            const target = getSizeSliderTarget() || (
+                (azBar && azBar.style.display !== 'none')
+                    ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                    : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'))
+            );
             if (!target) return;
             e.preventDefault();
             e.stopPropagation();
@@ -3653,10 +3691,18 @@
             }
             const card = e.target.closest ? e.target.closest('.movie-card') : null;
             if (card) {
-                // Sofort (nicht smooth) korrigieren: der Fernseher scrollt beim
-                // Fokuswechsel oft schon selbst ein Stück. Eine zweite, animierte
-                // Scroll-Bewegung obendrauf fühlt sich doppelt/träge an.
-                card.scrollIntoView({ behavior: 'auto', block: 'center', inline: 'nearest' });
+                // Nur korrigieren, wenn die Karte wirklich aus dem sichtbaren
+                // Bereich ragt. Der Fernseher scrollt beim Fokuswechsel oft
+                // schon selbst passend mit – bei JEDEM Fokuswechsel zusätzlich
+                // zwanghaft zu zentrieren, hat sich beim schnellen/gehaltenen
+                // Hoch/Runter mit dem eigenen Scrollen der TV-Engine gebissen
+                // (sichtbares Hängenbleiben, Sprünge, nie oben ankommen).
+                const rect = card.getBoundingClientRect();
+                const margin = 16;
+                const outOfView = rect.top < margin || rect.bottom > (window.innerHeight - margin);
+                if (outOfView) {
+                    card.scrollIntoView({ behavior: 'auto', block: 'center', inline: 'nearest' });
+                }
             }
         });
         document.getElementById('movieGrid').addEventListener('focusout', (e) => {
