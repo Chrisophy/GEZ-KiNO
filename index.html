@@ -88,6 +88,17 @@
             transform: scale(1.05);
         }
 
+        #azBar button:focus {
+            background-color: var(--focus-fill) !important;
+            border-color: var(--focus-fill) !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: -2px !important;
+            color: #ffffff !important;
+        }
+        #azBar::-webkit-scrollbar { height: 3px; }
+        #azBar::-webkit-scrollbar-track { background: #111827; }
+        #azBar::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 9999px; }
+
         #genreLeiste::-webkit-scrollbar { height: 4px; }
         #genreLeiste::-webkit-scrollbar-track { background: #111827; }
         #genreLeiste::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 9999px; }
@@ -372,6 +383,10 @@
             outline-offset: 2px;
             transform: scale(1.02);
         }
+        #actionRatingSlider:focus {
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 3px;
+        }
 
         #movieGrid[data-density="s"] .card-plot,
         #movieGrid[data-density="s"] .movie-credits-box,
@@ -516,6 +531,7 @@
         </header>
 
         <nav id="genreLeiste" class="relative z-10 flex flex-row items-center gap-2 pt-1 pb-2 mb-5 scroll-smooth min-h-[52px] w-full overflow-x-auto no-scrollbar"></nav>
+        <nav id="azBar" class="relative z-10 flex-row items-center gap-1.5 pb-3 -mt-3 mb-3 scroll-smooth w-full overflow-x-auto no-scrollbar" style="display:none"></nav>
 
         <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
             <span id="sizeLabel" class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
@@ -677,9 +693,17 @@
                 </div>
             </div>
             <p id="actionDesc" class="text-gray-300 text-xs leading-relaxed mb-3 whitespace-pre-line line-clamp-6" style="display:none"></p>
+            <div id="actionRatingBox" class="bg-gray-800/60 border border-gray-700/50 rounded-xl px-4 py-3 mb-3" style="display:none">
+                <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-gray-300 text-xs font-bold">Deine Bewertung</span>
+                    <span id="actionRatingValue" class="text-emerald-400 text-xs font-bold">–</span>
+                </div>
+                <input id="actionRatingSlider" type="range" min="0" max="10" step="1" value="0" class="w-full accent-emerald-500 cursor-pointer">
+            </div>
             <div class="flex flex-col gap-2">
                 <button id="actionPlay" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶  Abspielen</button>
                 <button id="actionFav" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer">☆  Zu Favoriten hinzufügen</button>
+                <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
@@ -1054,7 +1078,7 @@
         }
 
         function getGenreCounts() {
-            const counts = { "Alle": 0, "Neu hinzugefügt": 0, "Sonstige": 0, "Nach Jahren": 0, "Nach Bewertung": 0, "⭐ Favoriten": 0 };
+            const counts = { "Alle": 0, "Neu hinzugefügt": 0, "Sonstige": 0, "Nach Jahren": 0, "Nach Bewertung": 0, "⭐ Favoriten": 0, "👁 Gesehen": 0, "⏯ Weiterschauen": 0, "🌟 Meine Bewertung": 0 };
             Object.values(GENRES_MAP).forEach(g => counts[g] = 0);
 
             let currentSet = allMovies;
@@ -1093,6 +1117,15 @@
                         if (m.rating && m.rating !== 'N/A' && parseFloat(m.rating) > 0) {
                             counts["Nach Bewertung"]++;
                         }
+                        if (isWatched(m.video_url)) {
+                            counts["👁 Gesehen"]++;
+                        }
+                        if (getProgress(m.video_url)) {
+                            counts["⏯ Weiterschauen"]++;
+                        }
+                        if (getOwnRating(m.video_url) != null) {
+                            counts["🌟 Meine Bewertung"]++;
+                        }
                         if (m.genres_list.includes('Sonstige')) {
                             counts["Sonstige"]++;
                         } else {
@@ -1115,7 +1148,7 @@
             let genres = [];
             if (currentView === 'mediathek') {
                 const sortedGenres = Object.values(GENRES_MAP).sort();
-                genres = ['Alle', 'Neu hinzugefügt', 'Nach Jahren', 'Nach Bewertung', 'TV-Filme-Umschalter', '⭐ Favoriten', ...sortedGenres, 'Sonstige'];
+                genres = ['Alle', 'Neu hinzugefügt', 'Nach Jahren', 'Nach Bewertung', '🌟 Meine Bewertung', 'TV-Filme-Umschalter', '⭐ Favoriten', '⏯ Weiterschauen', '👁 Gesehen', ...sortedGenres, 'Sonstige'];
             } else if (currentView === 'news') {
                 const newsCats = new Set();
                 newsArticles.forEach(m => {
@@ -1489,6 +1522,9 @@
                 }
 
                 if (currentGenre === '⭐ Favoriten') return favoriteUrls.includes(m.video_url);
+                if (currentGenre === '👁 Gesehen') return isWatched(m.video_url);
+                if (currentGenre === '⏯ Weiterschauen') return !!getProgress(m.video_url);
+                if (currentGenre === '🌟 Meine Bewertung') return getOwnRating(m.video_url) != null;
                 if (currentGenre === 'Neu hinzugefügt') return !!m.isNew;
 
                 if (isMedia) {
@@ -1504,11 +1540,19 @@
                 moviesToRender.sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
             } else if (isRating || yearFilter !== null) {
                 moviesToRender.sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0));
+            } else if (currentGenre === '⏯ Weiterschauen') {
+                moviesToRender.sort((a, b) => {
+                    const pa = getProgress(a.video_url), pb = getProgress(b.video_url);
+                    return (pb ? pb.updatedAt : 0) - (pa ? pa.updatedAt : 0);
+                });
+            } else if (currentGenre === '🌟 Meine Bewertung') {
+                moviesToRender.sort((a, b) => (getOwnRating(b.video_url) || 0) - (getOwnRating(a.video_url) || 0));
             }
 
             const grid = document.getElementById('movieGrid');
             grid.innerHTML = '';
             renderedCount = 0;
+            renderAzBar();
 
             if (moviesToRender.length === 0) {
                 grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-500 font-medium">Keine Inhalte für diese Auswahl vorhanden.</div>`;
@@ -1522,6 +1566,69 @@
 
             renderNextChunk(0);
             setupInfiniteScroll();
+        }
+
+        function firstLetterOf(title) {
+            const t = (title || '').trim();
+            if (!t) return '#';
+            let c = t[0].toUpperCase();
+            const map = { 'Ä': 'A', 'Ö': 'O', 'Ü': 'U' };
+            if (map[c]) c = map[c];
+            return /[A-Z]/.test(c) ? c : '#';
+        }
+
+        function azBarApplicable() {
+            if (currentView !== 'mediathek') return false;
+            if (currentGenre === 'Neu hinzugefügt') return false;
+            if (currentGenre.startsWith('Jahr: ') || currentGenre.startsWith('Rating: ')) return false;
+            if (currentGenre === '⏯ Weiterschauen' || currentGenre === '🌟 Meine Bewertung') return false;
+            return true;
+        }
+
+        function renderAzBar() {
+            const bar = document.getElementById('azBar');
+            if (!bar) return;
+            if (!azBarApplicable() || moviesToRender.length < 20) {
+                bar.style.display = 'none';
+                bar.innerHTML = '';
+                return;
+            }
+            const present = new Set();
+            moviesToRender.forEach(m => present.add(firstLetterOf(m.title)));
+            const letters = ['#', ..."ABCDEFGHIJKLMNOPQRSTUVWXYZ".split('')];
+            bar.innerHTML = '';
+            letters.forEach(L => {
+                const has = present.has(L);
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.setAttribute('tabindex', '0');
+                btn.innerText = L;
+                btn.className = `flex-shrink-0 w-8 h-8 rounded-lg text-xs font-bold flex items-center justify-center border transition-all cursor-pointer focus:outline-none ${
+                    has ? 'bg-gray-900/90 border-gray-800 text-gray-300 hover:border-blue-500/60' : 'bg-gray-900/40 border-gray-800/50 text-gray-700 opacity-40 cursor-default'
+                }`;
+                if (has) {
+                    btn.onclick = () => jumpToLetter(L);
+                } else {
+                    btn.tabIndex = -1;
+                }
+                bar.appendChild(btn);
+            });
+            bar.style.display = 'flex';
+        }
+
+        function jumpToLetter(L) {
+            const idx = moviesToRender.findIndex(m => firstLetterOf(m.title) === L);
+            if (idx === -1) return;
+            while (renderedCount <= idx && renderedCount < moviesToRender.length) {
+                renderNextChunk(renderedCount);
+            }
+            requestAnimationFrame(() => {
+                const card = document.querySelector(`#movieGrid [data-i="${idx}"]`);
+                if (card) {
+                    card.focus({ preventScroll: true });
+                    card.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' });
+                }
+            });
         }
 
         const EPG_URL_GZ = 'https://raw.githubusercontent.com/Chrisophy/VLTE/main/guide.xml.gz';
@@ -1900,11 +2007,24 @@
             const nowBox = nowHtml ? `<div class="card-plot epg-now mt-1.5">${nowHtml}</div>` : '';
             const favMark = `<span class="fav-mark ${isFav ? '' : 'hidden'} absolute top-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-xs font-bold rounded-lg text-yellow-400 border border-white/10 z-10">★</span>`;
 
+            const watched = !isTv && isWatched(m.video_url);
+            const ownRating = isTv ? null : getOwnRating(m.video_url);
+            const prog = isTv ? null : getProgress(m.video_url);
+            const progPct = prog ? Math.min(100, Math.max(0, (prog.time / prog.duration) * 100)) : 0;
+            const showProgBar = progPct > 1 && progPct < 97;
+
+            const watchedMark = isTv ? '' : `<span class="watched-mark ${watched ? '' : 'hidden'} absolute bottom-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-xs font-bold rounded-lg text-emerald-400 border border-white/10 z-10" title="Gesehen">✓</span>`;
+            const ownRatingMark = isTv ? '' : `<span class="own-rating-mark ${ownRating != null ? '' : 'hidden'} absolute bottom-1.5 right-1.5 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-lg text-emerald-400 border border-white/10 z-10">👍 ${ownRating != null ? ownRating : 0}</span>`;
+            const progressBarHtml = isTv ? '' : `<div class="progress-mark ${showProgBar ? '' : 'hidden'} absolute bottom-0 left-0 right-0 h-1 bg-black/60 z-10"><div class="h-full bg-blue-500" style="width:${progPct.toFixed(1)}%"></div></div>`;
+
             const imageContainerHtml = `
                     <div class="relative ${isTv ? 'aspect-[4/3]' : 'aspect-[2/3]'} w-full bg-gray-950 overflow-hidden flex items-center justify-center p-2">
                         ${favMark}
+                        ${watchedMark}
+                        ${ownRatingMark}
                         <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'} group-hover:scale-105 transition-transform duration-500 ease-out">
                         <span class="card-badge absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
+                        ${progressBarHtml}
                     </div>`;
 
             return `
@@ -2020,6 +2140,83 @@
             }
         }
 
+        function removeCardIfFilteredOut(genreName, stillIncluded, card) {
+            if (currentGenre !== genreName || stillIncluded || !card) return;
+            card.remove();
+            const grid = document.getElementById('movieGrid');
+            if (!grid.querySelector('[data-i]') && !document.getElementById('scrollSentinel')) {
+                grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-500 font-medium">Keine Inhalte für diese Auswahl vorhanden.</div>`;
+            }
+        }
+
+        function isWatched(url) {
+            return !!url && watchedUrls.includes(url);
+        }
+
+        function setWatched(url, watched) {
+            const idx = watchedUrls.indexOf(url);
+            if (watched && idx === -1) watchedUrls.push(url);
+            if (!watched && idx !== -1) watchedUrls.splice(idx, 1);
+            try { localStorage.setItem('gez_kino_watched', JSON.stringify(watchedUrls)); } catch (e) {}
+        }
+
+        function toggleWatched(url, card) {
+            const nowWatched = !isWatched(url);
+            setWatched(url, nowWatched);
+            if (nowWatched) clearProgress(url);
+
+            const mark = card ? card.querySelector('.watched-mark') : null;
+            if (mark) mark.classList.toggle('hidden', !nowWatched);
+            if (nowWatched) {
+                const bar = card ? card.querySelector('.progress-mark') : null;
+                if (bar) bar.classList.add('hidden');
+            }
+
+            updateGenreCounts();
+            removeCardIfFilteredOut('👁 Gesehen', nowWatched, card);
+            return nowWatched;
+        }
+
+        function getOwnRating(url) {
+            if (!url) return null;
+            const v = ownRatings[url];
+            return (typeof v === 'number' && v > 0) ? v : null;
+        }
+
+        function setOwnRating(url, value, card) {
+            const v = parseInt(value, 10) || 0;
+            if (v <= 0) delete ownRatings[url];
+            else ownRatings[url] = v;
+            try { localStorage.setItem('gez_kino_ratings', JSON.stringify(ownRatings)); } catch (e) {}
+
+            const mark = card ? card.querySelector('.own-rating-mark') : null;
+            if (mark) {
+                mark.classList.toggle('hidden', v <= 0);
+                mark.innerText = `👍 ${v}`;
+            }
+
+            updateGenreCounts();
+            removeCardIfFilteredOut('🌟 Meine Bewertung', v > 0, card);
+        }
+
+        function getProgress(url) {
+            if (!url) return null;
+            const p = progressMap[url];
+            return (p && p.duration > 0) ? p : null;
+        }
+
+        function saveProgress(url, time, duration) {
+            if (!url || !duration || !isFinite(duration)) return;
+            progressMap[url] = { time, duration, updatedAt: Date.now() };
+            try { localStorage.setItem('gez_kino_progress', JSON.stringify(progressMap)); } catch (e) {}
+        }
+
+        function clearProgress(url) {
+            if (!url || !progressMap[url]) return;
+            delete progressMap[url];
+            try { localStorage.setItem('gez_kino_progress', JSON.stringify(progressMap)); } catch (e) {}
+        }
+
         let menuItem = null;
         let menuCard = null;
 
@@ -2028,6 +2225,22 @@
             if (!btn || !menuItem) return;
             const isFav = favoriteUrls.includes(menuItem.video_url);
             btn.innerText = isFav ? '★  Aus Favoriten entfernen' : '☆  Zu Favoriten hinzufügen';
+        }
+
+        function updateActionWatchedLabel() {
+            const btn = document.getElementById('actionWatched');
+            if (!btn || !menuItem) return;
+            const w = isWatched(menuItem.video_url);
+            btn.innerText = w ? '✓  Als ungesehen markieren' : '👁  Als gesehen markieren';
+        }
+
+        function updateActionRatingUI() {
+            const slider = document.getElementById('actionRatingSlider');
+            const label = document.getElementById('actionRatingValue');
+            if (!slider || !label || !menuItem) return;
+            const r = getOwnRating(menuItem.video_url);
+            slider.value = r != null ? r : 0;
+            label.innerText = r != null ? `${r}/10` : '–';
         }
 
         function openActionMenu(m, card, prog) {
@@ -2085,6 +2298,24 @@
                 closeActionMenu(false);
                 openMovieInfo(m, trigger);
             };
+
+            const watchedBtn = document.getElementById('actionWatched');
+            watchedBtn.style.display = showInfo ? 'flex' : 'none';
+            watchedBtn.onclick = () => {
+                toggleWatched(m.video_url, menuCard);
+                updateActionWatchedLabel();
+                updateActionRatingUI();
+            };
+            updateActionWatchedLabel();
+
+            const ratingBox = document.getElementById('actionRatingBox');
+            ratingBox.style.display = showInfo ? 'block' : 'none';
+            const slider = document.getElementById('actionRatingSlider');
+            slider.oninput = () => {
+                setOwnRating(m.video_url, slider.value, menuCard);
+                updateActionRatingUI();
+            };
+            updateActionRatingUI();
 
             document.getElementById('actionModal').style.display = 'flex';
             document.body.style.overflow = 'hidden';
@@ -2307,6 +2538,14 @@
             if (isFinite(video.duration) && video.duration > 0) {
                 hudTime.innerText = `${formatTime(video.currentTime)} / ${formatTime(video.duration)}`;
                 if (bar) bar.style.width = Math.min(100, Math.max(0, video.currentTime / video.duration * 100)).toFixed(1) + '%';
+
+                if (!playerIsLive && currentPlayUrl && video.currentTime > 3) {
+                    const now = Date.now();
+                    if (now - lastProgressSaveAt > 5000) {
+                        lastProgressSaveAt = now;
+                        saveProgress(currentPlayUrl, video.currentTime, video.duration);
+                    }
+                }
             } else {
                 const behind = range ? Math.max(0, range[1] - video.currentTime) : 0;
                 hudTime.innerText = behind > 8 ? `⏪ ${formatTime(behind)} hinter Live` : '🔴 LIVE';
@@ -2322,6 +2561,19 @@
         let playerIsLive = false;
         let playerFsEntered = false;
         let hudSticky = false;
+        let currentPlayUrl = null;
+        let pendingResumeSeconds = 0;
+        let resumeHudShown = true;
+        let lastProgressSaveAt = 0;
+        let playerEndedNaturally = false;
+
+        function applyPendingResume() {
+            const video = document.getElementById('mainVideoPlayer');
+            if (!video || pendingResumeSeconds <= 0 || resumeHudShown) return;
+            resumeHudShown = true;
+            try { video.currentTime = pendingResumeSeconds; } catch (e) {}
+            showHUD(`⏩ Weiter ab ${formatTime(pendingResumeSeconds)}`);
+        }
 
         function showPlayerMessage(text) {
             const el = document.getElementById('playerMsg');
@@ -2380,6 +2632,7 @@
 
             video.addEventListener('timeupdate', updateHudTime);
             video.addEventListener('loadedmetadata', updateHudTime);
+            video.addEventListener('loadedmetadata', applyPendingResume);
 
             hidePlayerMessage();
             video.controls = false;
@@ -2387,6 +2640,18 @@
             playerFsEntered = false;
             hudSticky = false;
             seekRepeat = 0;
+            playerEndedNaturally = false;
+            currentPlayUrl = url;
+            lastProgressSaveAt = 0;
+            resumeHudShown = true;
+            pendingResumeSeconds = 0;
+            if (!playerIsLive) {
+                const p = getProgress(url);
+                if (p && p.time > 5 && p.time < p.duration * 0.95) {
+                    pendingResumeSeconds = p.time;
+                    resumeHudShown = false;
+                }
+            }
             document.body.classList.add('player-open');
             modal.classList.remove('hidden');
             isPlayerOpen = true;
@@ -2460,6 +2725,22 @@
             if (!modal || !video) return;
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
+            video.removeEventListener('loadedmetadata', applyPendingResume);
+
+            let refreshDynamicFilter = false;
+            if (!playerIsLive && currentPlayUrl) {
+                const dur = video.duration;
+                const cur = video.currentTime;
+                if (playerEndedNaturally || (isFinite(dur) && dur > 0 && cur / dur >= 0.95)) {
+                    setWatched(currentPlayUrl, true);
+                    clearProgress(currentPlayUrl);
+                    refreshDynamicFilter = true;
+                } else if (isFinite(dur) && dur > 0 && cur > 5) {
+                    saveProgress(currentPlayUrl, cur, dur);
+                    refreshDynamicFilter = (currentGenre === '⏯ Weiterschauen');
+                }
+            }
+            currentPlayUrl = null;
 
             video.pause();
             if (hlsInstance) {
@@ -2493,10 +2774,19 @@
                 }
             }
 
+            if (refreshDynamicFilter && currentView === 'mediathek' && (currentGenre === '⏯ Weiterschauen' || currentGenre === '👁 Gesehen')) {
+                filterResults();
+            }
+
             const back = playerReturnFocus;
             playerReturnFocus = null;
             if (back && document.contains(back) && back.focus) {
                 setTimeout(() => back.focus({ preventScroll: true }), 30);
+            } else if (refreshDynamicFilter) {
+                setTimeout(() => {
+                    const first = document.querySelector('#movieGrid [data-action="menu"]') || document.querySelector('#genreLeiste button');
+                    if (first) first.focus({ preventScroll: true });
+                }, 30);
             }
         }
 
@@ -2575,7 +2865,10 @@
 
             video.addEventListener('playing', hidePlayerMessage);
             video.addEventListener('ended', () => {
-                if (isPlayerOpen && !playerIsLive) closePlayer();
+                if (isPlayerOpen && !playerIsLive) {
+                    playerEndedNaturally = true;
+                    closePlayer();
+                }
             });
 
             const onFsChange = () => {
@@ -3010,15 +3303,47 @@
         }
 
         document.getElementById('genreLeiste').addEventListener('keydown', (e) => {
-            if (e.key !== 'ArrowDown' || currentView !== 'livetv' || tvMode !== 'epg') return;
-            const sc = document.getElementById('epgScroller');
-            if (!sc) return;
-            const target = sc.querySelector('.epg-row .epg-prog.is-now') || sc.querySelector('.epg-prog') || sc.querySelector('.epg-ch');
-            if (!target) return;
-            e.preventDefault();
-            e.stopPropagation();
-            target.focus({ preventScroll: true });
-            target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            if (e.key !== 'ArrowDown') return;
+
+            if (currentView === 'livetv' && tvMode === 'epg') {
+                const sc = document.getElementById('epgScroller');
+                if (!sc) return;
+                const target = sc.querySelector('.epg-row .epg-prog.is-now') || sc.querySelector('.epg-prog') || sc.querySelector('.epg-ch');
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+                return;
+            }
+
+            const azBar = document.getElementById('azBar');
+            if (azBar && azBar.style.display !== 'none') {
+                const target = azBar.querySelector('button[tabindex="0"]');
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            }
+        }, true);
+
+        document.getElementById('azBar').addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowUp') {
+                const target = document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button');
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            } else if (e.key === 'ArrowDown') {
+                const target = document.querySelector('#movieGrid [data-action="menu"]');
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            }
         }, true);
 
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
