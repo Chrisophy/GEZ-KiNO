@@ -70,17 +70,13 @@
             color: #ffffff !important;
         }
 
-        header button:not(#btnRoulette):focus,
+        header button:focus,
         #btnSizeReset:focus,
         #btnBackToTop:focus {
             background-color: var(--focus-fill) !important;
             color: #ffffff !important;
             outline: 3px solid var(--focus-ring) !important;
             outline-offset: 2px;
-        }
-        #btnRoulette:focus {
-            outline: 4px solid var(--focus-ring) !important;
-            outline-offset: -4px;
         }
         #searchBar:focus {
             outline: 3px solid var(--focus-ring);
@@ -139,14 +135,6 @@
 
         .active-glow {
             box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4), 0 0 20px rgba(59, 130, 246, 0.45) !important;
-        }
-
-        #btnRoulette {
-            border: none !important;
-            box-shadow: none !important;
-            backdrop-filter: none !important;
-            -webkit-backdrop-filter: none !important;
-            transform: none !important;
         }
 
         html:not(.dark) body {
@@ -466,12 +454,10 @@
         <header class="mb-5 flex flex-col gap-4">
             <div id="banner-container" class="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800/80 bg-gray-950 relative group">
                 <img src="banner.png" alt="[GEZ] Kino Banner" class="w-full h-auto block select-none pointer-events-none object-cover max-h-48 sm:max-h-64 md:max-h-80">
-                <button type="button" 
-                        onclick="playMovieRoulette()" 
-                        id="btnRoulette"
-                        class="absolute inset-0 p-0 m-0 border-none bg-gradient-to-t from-black/80 via-black/20 to-transparent hover:bg-black/10 cursor-pointer flex flex-col items-center justify-end pb-4 sm:pb-6 gap-1 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
-                        aria-label="Film-Roulette starten">
-                </button>
+            </div>
+
+            <div class="flex justify-center -mt-2">
+                <button type="button" id="btnRouletteSmall" onclick="playMovieRoulette()" class="px-3.5 py-1.5 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-400 hover:text-white text-[11px] sm:text-xs font-medium cursor-pointer">🎲 Zufallsauswahl aus den besten Filmen</button>
             </div>
 
             <div class="flex flex-col sm:flex-row justify-between items-center gap-3 w-full">
@@ -1799,7 +1785,7 @@
                 return;
             }
 
-            const btn = document.getElementById('btnRoulette');
+            const btn = document.getElementById('btnRouletteSmall');
             const searchBar = document.getElementById('searchBar');
             const originalBtnText = btn.innerHTML;
             let counter = 0;
@@ -2048,7 +2034,7 @@
         window.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowDown' && !isPlayerOpen) {
                 const activeElement = document.activeElement;
-                const headerElements = ['searchBar', 'btnThemeToggle', 'btnMediathek', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'btnRoulette'];
+                const headerElements = ['searchBar', 'btnThemeToggle', 'btnMediathek', 'btnLiveTv', 'btnNews', 'btnInstallPWA', 'btnRouletteSmall'];
         
                 if (headerElements.includes(activeElement.id) || activeElement.tagName === 'BODY') {
                     e.preventDefault();
