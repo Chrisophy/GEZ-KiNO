@@ -565,9 +565,13 @@
 
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
-        <div id="playerHUD" class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-gray-950/90 border border-gray-800 px-6 py-3 rounded-2xl flex items-center gap-6 opacity-0 invisible transition-opacity duration-300 pointer-events-none z-20 shadow-2xl">
-            <span id="hudStatus" class="text-blue-400 font-bold text-sm">▶ PLAY</span>
-            <span id="hudTime" class="text-gray-300 text-xs font-mono">00:00 / 00:00</span>
+        <div id="playerHUD" class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-gray-950/90 border border-gray-800 px-6 py-3 rounded-2xl flex flex-col items-stretch gap-2 w-[min(92vw,34rem)] opacity-0 invisible transition-opacity duration-300 pointer-events-none z-20 shadow-2xl">
+            <div class="flex items-center justify-between gap-4">
+                <span id="hudStatus" class="text-blue-400 font-bold text-sm truncate min-w-0">▶ PLAY</span>
+                <span id="hudTime" class="text-gray-300 text-xs font-mono flex-shrink-0">00:00 / 00:00</span>
+            </div>
+            <div class="h-1.5 rounded-full bg-white/15 overflow-hidden"><span id="hudBar" class="block h-full bg-blue-500" style="width:0%"></span></div>
+            <div id="hudHint" class="text-[11px] text-gray-400 text-center"></div>
         </div>
     </div>
 
@@ -801,19 +805,34 @@
             filterResults();
         }
 
+        let seekRepeat = 0;
+        let lastSeekAt = 0;
+
+        function nextSeekStep() {
+            const now = Date.now();
+            if (now - lastSeekAt > 700) seekRepeat = 0;
+            lastSeekAt = now;
+            seekRepeat++;
+            return seekRepeat > 14 ? 60 : seekRepeat > 5 ? 30 : 10;
+        }
+
+        function seekRange(video) {
+            if (isFinite(video.duration) && video.duration > 0) return [0, video.duration];
+            const sk = video.seekable;
+            if (sk && sk.length) return [sk.start(0), sk.end(sk.length - 1)];
+            return null;
+        }
+
         function seekPlayer(seconds, event) {
             if (event) event.stopPropagation();
             const video = document.getElementById('mainVideoPlayer');
             if (!video) return;
 
-            if (seconds < 0) {
-                video.currentTime = Math.max(0, video.currentTime + seconds);
-                showHUD(`⏪ ${seconds}s`);
-            } else {
-                const target = video.currentTime + seconds;
-                video.currentTime = isFinite(video.duration) ? Math.min(video.duration, target) : target;
-                showHUD(`⏩ +${seconds}s`);
-            }
+            const range = seekRange(video);
+            if (!range) { showHUD(playerIsLive ? '🔴 Live – Spulen noch nicht möglich' : '⏳ Wird geladen …'); return; }
+            const target = video.currentTime + seconds;
+            video.currentTime = Math.min(range[1], Math.max(range[0], target));
+            showHUD(seconds < 0 ? `⏪ ${seconds} s` : `⏩ +${seconds} s`);
         }
 
         function togglePlayerTouch(event) {
@@ -828,10 +847,12 @@
             }
 
             if (video.paused) {
+                hudSticky = false;
                 video.play();
                 showHUD("▶ PLAY");
             } else {
                 video.pause();
+                hudSticky = true;
                 showHUD("⏸ PAUSE");
             }
         }
@@ -2263,11 +2284,26 @@
             const hudTime = document.getElementById('hudTime');
             if (!video || !hudTime) return;
 
-            hudTime.innerText = `${formatTime(video.currentTime)} / ${formatTime(video.duration)}`;
+            const bar = document.getElementById('hudBar');
+            const range = seekRange(video);
+            if (isFinite(video.duration) && video.duration > 0) {
+                hudTime.innerText = `${formatTime(video.currentTime)} / ${formatTime(video.duration)}`;
+                if (bar) bar.style.width = Math.min(100, Math.max(0, video.currentTime / video.duration * 100)).toFixed(1) + '%';
+            } else {
+                const behind = range ? Math.max(0, range[1] - video.currentTime) : 0;
+                hudTime.innerText = behind > 8 ? `⏪ ${formatTime(behind)} hinter Live` : '🔴 LIVE';
+                if (bar) {
+                    const span = range ? range[1] - range[0] : 0;
+                    bar.style.width = (span > 0 ? Math.min(100, Math.max(0, (video.currentTime - range[0]) / span * 100)) : 100).toFixed(1) + '%';
+                }
+            }
         }
         
         let isPlayerOpen = false;
         let playerReturnFocus = null;
+        let playerIsLive = false;
+        let playerFsEntered = false;
+        let hudSticky = false;
 
         function showPlayerMessage(text) {
             const el = document.getElementById('playerMsg');
@@ -2329,6 +2365,10 @@
 
             hidePlayerMessage();
             video.controls = false;
+            playerIsLive = currentView === 'livetv';
+            playerFsEntered = false;
+            hudSticky = false;
+            seekRepeat = 0;
             document.body.classList.add('player-open');
             modal.classList.remove('hidden');
             isPlayerOpen = true;
@@ -2416,8 +2456,15 @@
             modal.classList.add('hidden');
             document.body.classList.remove('player-open');
 
+            hudSticky = false;
+            clearTimeout(window.hudTimeout);
+            const hudEl = document.getElementById('playerHUD');
+            if (hudEl) hudEl.classList.add('opacity-0', 'invisible');
+
             if (document.fullscreenElement) {
                 document.exitFullscreen().catch(() => {});
+            } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+                document.webkitExitFullscreen();
             }
 
             if (isPlayerOpen) {
@@ -2435,10 +2482,12 @@
             }
         }
 
+        const BACK_KEYS = ['Escape', 'Backspace', 'GoBack', 'BrowserBack'];
+
         window.addEventListener('keydown', (e) => {
             if (!isPlayerOpen) {
                 const actionOpen = document.getElementById('actionModal').style.display === 'flex';
-                if (e.key === 'Escape' || (e.key === 'Backspace' && (actionOpen || document.getElementById('rouletteModal').style.display === 'flex'))) {
+                if (e.key === 'Escape' || e.key === 'GoBack' || e.key === 'BrowserBack' || (e.key === 'Backspace' && (actionOpen || document.getElementById('rouletteModal').style.display === 'flex'))) {
                     if (actionOpen) { closeActionMenu(); return; }
                     if (document.getElementById('newsModal').style.display === 'flex') closeNewsModal();
                     else if (document.getElementById('rouletteModal').style.display === 'flex') closeRouletteModal();
@@ -2446,15 +2495,28 @@
                 return;
             }
 
-            if (e.key === 'Escape' || e.key === 'Backspace') {
-                closePlayer();
-            } else if (e.key === ' ' || e.key === 'Enter' || e.key === 'Select') {
+            const video = document.getElementById('mainVideoPlayer');
+            if (BACK_KEYS.includes(e.key)) {
                 e.preventDefault();
-                togglePlayerTouch();
-            } else if (e.key === 'ArrowRight') {
-                seekPlayer(60);
-            } else if (e.key === 'ArrowLeft') {
-                seekPlayer(-60);
+                closePlayer();
+            } else if (e.key === ' ' || e.key === 'Enter' || e.key === 'Select' || e.key === 'MediaPlayPause') {
+                e.preventDefault();
+                if (!e.repeat) togglePlayerTouch();
+            } else if (e.key === 'MediaPlay') {
+                e.preventDefault();
+                if (video && video.paused) togglePlayerTouch();
+            } else if (e.key === 'MediaPause') {
+                e.preventDefault();
+                if (video && !video.paused) togglePlayerTouch();
+            } else if (e.key === 'ArrowRight' || e.key === 'MediaFastForward') {
+                e.preventDefault();
+                seekPlayer(nextSeekStep());
+            } else if (e.key === 'ArrowLeft' || e.key === 'MediaRewind') {
+                e.preventDefault();
+                seekPlayer(-nextSeekStep());
+            } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+                e.preventDefault();
+                showHUD(video && video.paused ? '⏸ PAUSE' : '▶ PLAY');
             }
         });
 
@@ -2464,12 +2526,20 @@
             if (!hud || !hudStatus) return;
 
             hudStatus.innerText = text;
+            const hint = document.getElementById('hudHint');
+            if (hint) {
+                hint.innerText = playerIsLive
+                    ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  Zurück beendet'
+                    : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  Zurück beendet';
+            }
+            updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
             
             clearTimeout(window.hudTimeout);
             window.hudTimeout = setTimeout(() => {
+                if (hudSticky) return;
                 hud.classList.add('opacity-0', 'invisible');
-            }, 2500);
+            }, 3500);
         }
 
         (function setupPlayerEvents() {
@@ -2480,12 +2550,24 @@
             modal.addEventListener('click', (e) => {
                 if (!isPlayerOpen || video.controls || e.detail === 0) return;
                 const x = e.clientX / window.innerWidth;
-                if (x < 0.33) seekPlayer(-60, e);
-                else if (x > 0.67) seekPlayer(60, e);
+                if (x < 0.33) seekPlayer(-10, e);
+                else if (x > 0.67) seekPlayer(10, e);
                 else togglePlayerTouch(e);
             });
 
             video.addEventListener('playing', hidePlayerMessage);
+            video.addEventListener('ended', () => {
+                if (isPlayerOpen && !playerIsLive) closePlayer();
+            });
+
+            const onFsChange = () => {
+                const fs = document.fullscreenElement || document.webkitFullscreenElement;
+                if (fs) { playerFsEntered = true; return; }
+                if (playerFsEntered && isPlayerOpen) closePlayer();
+                playerFsEntered = false;
+            };
+            document.addEventListener('fullscreenchange', onFsChange);
+            document.addEventListener('webkitfullscreenchange', onFsChange);
             video.addEventListener('error', () => {
                 if (!isPlayerOpen || hlsInstance) return;
                 const code = video.error ? video.error.code : 0;
@@ -2601,7 +2683,7 @@
 
         function armBackGuard(e) {
             if (guardArmed) return;
-            if (e && e.type === 'keydown' && (e.key === 'Escape' || e.key === 'Backspace')) return;
+            if (e && e.type === 'keydown' && BACK_KEYS.includes(e.key)) return;
             ['keydown', 'pointerup', 'click', 'touchend'].forEach(t => document.removeEventListener(t, armBackGuard, true));
             if (location.hash) return;
             try {
@@ -2613,7 +2695,7 @@
         ['keydown', 'pointerup', 'click', 'touchend'].forEach(t => document.addEventListener(t, armBackGuard, true));
 
         window.addEventListener('keydown', (e) => {
-            if (e.key !== 'Escape' && e.key !== 'Backspace') return;
+            if (!BACK_KEYS.includes(e.key)) return;
             const t = e.target;
             if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range'))) return;
             if (guardExit) return;
