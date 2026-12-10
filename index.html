@@ -714,6 +714,24 @@
                 return Array.isArray(v) ? v : [];
             } catch (e) { return []; }
         })();
+        let watchedUrls = (() => {
+            try {
+                const v = JSON.parse(localStorage.getItem('gez_kino_watched') || '[]');
+                return Array.isArray(v) ? v : [];
+            } catch (e) { return []; }
+        })();
+        let ownRatings = (() => {
+            try {
+                const v = JSON.parse(localStorage.getItem('gez_kino_ratings') || '{}');
+                return (v && typeof v === 'object' && !Array.isArray(v)) ? v : {};
+            } catch (e) { return {}; }
+        })();
+        let progressMap = (() => {
+            try {
+                const v = JSON.parse(localStorage.getItem('gez_kino_progress') || '{}');
+                return (v && typeof v === 'object' && !Array.isArray(v)) ? v : {};
+            } catch (e) { return {}; }
+        })();
         let hideTvMovies = localStorage.getItem('gez_kino_hide_tv') === 'true';
         let currentNewsSource = 'ÖRR';
         let currentGenre = 'Alle';
@@ -2578,12 +2596,28 @@
         })();
 
         const backTopBtn = document.getElementById('btnBackToTop');
+        let backTopIdleTimer = null;
         window.addEventListener('scroll', () => {
-            const show = window.scrollY > 300;
-            if (show !== backTopVisible) {
-                backTopVisible = show;
-                backTopBtn.classList.toggle('hidden', !show);
+            clearTimeout(backTopIdleTimer);
+            if (window.scrollY <= 300) {
+                if (backTopVisible) {
+                    backTopVisible = false;
+                    backTopBtn.classList.add('hidden');
+                }
+                return;
             }
+            // Während der Bewegung (z.B. Fernbedienungs-Navigation) ausblenden,
+            // damit er nicht versehentlich als nächstes Fokusziel angesteuert wird.
+            if (backTopVisible) {
+                backTopVisible = false;
+                backTopBtn.classList.add('hidden');
+            }
+            backTopIdleTimer = setTimeout(() => {
+                if (window.scrollY > 300 && !backTopVisible) {
+                    backTopVisible = true;
+                    backTopBtn.classList.remove('hidden');
+                }
+            }, 500);
         }, { passive: true });
 
         window.addEventListener('beforeinstallprompt', (e) => {
