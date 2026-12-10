@@ -3,6 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Manche Live-Streams (z.B. Bild/Welt über personalstream.tv) blocken offenbar
+         anhand des Referer-Headers, den der Browser sonst automatisch mitschickt
+         (unsere Seite ist ja nicht bild.de). Per JS lässt sich der Referer nicht
+         erzwingen/fälschen, aber komplett unterdrücken schon – das ist der einzige
+         im Browser zulässige Hebel dafür. -->
+    <meta name="referrer" content="no-referrer">
     <title>[GEZ] KiNO</title>
     
     <script>
