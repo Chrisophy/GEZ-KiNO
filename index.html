@@ -431,6 +431,13 @@
             outline: 3px solid var(--focus-ring) !important;
             outline-offset: 2px;
         }
+        body.player-open > *:not(#videoModal) { visibility: hidden !important; }
+        #exitScreen button:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+        }
     </style>    
 
     <link rel="manifest" href="manifest.json">
@@ -524,22 +531,12 @@
         </div>
     </div>
     
-    <div id="videoModal" class="fixed inset-0 bg-black hidden z-50 flex flex-col justify-center items-center w-full h-full select-none cursor-pointer">
-        <video id="mainVideoPlayer" autoplay playsinline class="w-full h-full object-contain bg-black"></video>
+    <div id="videoModal" tabindex="-1" class="fixed inset-0 bg-black hidden z-50 flex flex-col justify-center items-center w-full h-full select-none cursor-pointer">
+        <video id="mainVideoPlayer" autoplay playsinline poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" class="w-full h-full object-contain bg-black"></video>
 
-        <div class="absolute inset-0 grid grid-cols-3 z-10 pointer-events-auto">
-            <div tabindex="-1" onclick="seekPlayer(-60, event)" class="h-full flex items-center justify-center group active:bg-white/10 transition-colors">
-                <span class="text-white/80 font-bold text-xl sm:text-2xl opacity-0 group-active:opacity-100 transition-opacity bg-black/60 px-4 py-2 rounded-2xl backdrop-blur-md">⏪ -60s</span>
-            </div>
-        
-            <div tabindex="-1" onclick="togglePlayerTouch(event)" class="h-full"></div>
+        <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
-            <div tabindex="-1" onclick="seekPlayer(60, event)" class="h-full flex items-center justify-center group active:bg-white/10 transition-colors">
-                <span class="text-white/80 font-bold text-xl sm:text-2xl opacity-0 group-active:opacity-100 transition-opacity bg-black/60 px-4 py-2 rounded-2xl backdrop-blur-md">⏩ +60s</span>
-            </div>
-        </div>
-
-        <div id="playerHUD" class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-gray-950/90 border border-gray-800 px-6 py-3 rounded-2xl backdrop-blur-md flex items-center gap-6 opacity-0 transition-opacity duration-300 pointer-events-none z-20 shadow-2xl">
+        <div id="playerHUD" class="absolute bottom-10 left-1/2 -translate-x-1/2 bg-gray-950/90 border border-gray-800 px-6 py-3 rounded-2xl flex items-center gap-6 opacity-0 invisible transition-opacity duration-300 pointer-events-none z-20 shadow-2xl">
             <span id="hudStatus" class="text-blue-400 font-bold text-sm">▶ PLAY</span>
             <span id="hudTime" class="text-gray-300 text-xs font-mono">00:00 / 00:00</span>
         </div>
@@ -629,6 +626,12 @@
                 <button id="btnExitQuit" type="button" onclick="exitApp()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">BEENDEN</button>
             </div>
         </div>
+    </div>
+
+    <div id="exitScreen" class="fixed inset-0 z-[70] flex-col items-center justify-center gap-4 text-center p-6" style="display:none; background:#0b0f17; color:#f3f4f6;">
+        <h2 class="text-xl font-bold">[GEZ] KiNO beendet</h2>
+        <p class="text-sm" style="color:#9ca3af;">Zum Verlassen die Home-Taste drücken.</p>
+        <button id="btnExitBack" type="button" onclick="resumeAfterExit()" class="px-6 py-3 rounded-xl font-bold text-sm bg-blue-600 text-white cursor-pointer active-glow">ZURÜCK ZUR APP</button>
     </div>
 
     <div id="actionModal" class="fixed inset-0 bg-black/80 hidden z-50 justify-center items-center p-4 backdrop-blur-md" onclick="if(event.target===this)closeActionMenu()">
@@ -780,6 +783,12 @@
             if (event) event.stopPropagation();
             const video = document.getElementById('mainVideoPlayer');
             if (!video) return;
+
+            if (video.muted && !video.paused) {
+                video.muted = false;
+                showHUD("🔊 Ton an");
+                return;
+            }
 
             if (video.paused) {
                 video.play();
@@ -1618,7 +1627,7 @@
             playBtn.onclick = () => {
                 closeActionMenu(false);
                 if (opensArticle) openNewsModal(m.id);
-                else openPlayer(m.video_url, m.title);
+                else openPlayer(m.video_url, m.title, menuCard);
             };
 
             const favBtn = document.getElementById('actionFav');
@@ -1866,57 +1875,124 @@
         }
         
         let isPlayerOpen = false;
+        let playerReturnFocus = null;
 
-        function openPlayer(url, title) {
+        function showPlayerMessage(text) {
+            const el = document.getElementById('playerMsg');
+            if (!el) return;
+            el.textContent = text;
+            el.style.display = 'block';
+        }
+
+        function hidePlayerMessage() {
+            const el = document.getElementById('playerMsg');
+            if (el) el.style.display = 'none';
+        }
+
+        function disableSubtitles(video) {
+            const off = () => {
+                for (let i = 0; i < video.textTracks.length; i++) {
+                    if (video.textTracks[i].mode !== 'disabled') video.textTracks[i].mode = 'disabled';
+                }
+            };
+            off();
+            if (!video._subtitlesOff) {
+                video._subtitlesOff = true;
+                video.textTracks.addEventListener('addtrack', off);
+                video.textTracks.addEventListener('change', off);
+            }
+        }
+
+        function startPlayback(video) {
+            video.muted = false;
+            const first = video.play();
+            if (first && first.catch) {
+                first.catch(() => {
+                    video.muted = true;
+                    const second = video.play();
+                    if (second && second.catch) {
+                        second.catch(() => {
+                            video.controls = true;
+                            showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
+                        });
+                    }
+                    showHUD('🔇 Stumm – OK drücken für Ton');
+                });
+            }
+        }
+
+        function openPlayer(url, title, returnEl) {
             if (!url) return;
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
-        
-            if (document.activeElement) {
-                document.activeElement.blur();
-            }
+
+            const active = document.activeElement;
+            playerReturnFocus = returnEl || (active && active !== document.body ? active : null);
+            if (active && active.blur) active.blur();
             modal.focus();
-        
+
             video.addEventListener('timeupdate', updateHudTime);
             video.addEventListener('loadedmetadata', updateHudTime);
-        
+
+            hidePlayerMessage();
+            video.controls = false;
+            document.body.classList.add('player-open');
             modal.classList.remove('hidden');
             isPlayerOpen = true;
-        
+
             if (window.location.hash !== '#player') {
                 history.pushState({ playerOpen: true }, '', '#player');
             }
-        
-            if (typeof hlsInstance !== 'undefined' && hlsInstance) {
+
+            if (hlsInstance) {
                 hlsInstance.destroy();
                 hlsInstance = null;
             }
-        
-            if (url.includes('.m3u8') && typeof Hls !== 'undefined' && Hls.isSupported()) {
-                hlsInstance = new Hls({
+            disableSubtitles(video);
+
+            const looksHls = /\.m3u8/i.test(url) ||
+                (currentView === 'livetv' && !/\.(mp4|mkv|webm|avi|mpd)(\?|#|$)/i.test(url));
+
+            if (looksHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
+                const hls = new Hls({
                     maxBufferLength: 30,
                     maxMaxBufferLength: 60,
-                    enableWorker: true
+                    backBufferLength: 30,
+                    enableWorker: true,
+                    capLevelOnFPSDrop: true,
+                    enableWebVTT: false,
+                    enableIMSC1: false,
+                    enableCEA708Captions: false,
+                    subtitleDisplay: false
                 });
-                hlsInstance.loadSource(url);
-                hlsInstance.attachMedia(video);
-                hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
-                    video.muted = false;
-                    video.play().catch(() => {
-                        video.muted = true;
-                        video.play().catch(e => console.error("Wiedergabe fehlgeschlagen:", e));
-                    });
+                hlsInstance = hls;
+                let recoveries = 0;
+                hls.on(Hls.Events.ERROR, (evt, data) => {
+                    if (!data || !data.fatal) return;
+                    if (data.type === Hls.ErrorTypes.NETWORK_ERROR && recoveries < 3) {
+                        recoveries++;
+                        hls.startLoad();
+                    } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
+                        recoveries++;
+                        hls.recoverMediaError();
+                    } else {
+                        const code = data.response && data.response.code ? ' · HTTP ' + data.response.code : '';
+                        showPlayerMessage('Stream nicht abspielbar\n(' + (data.details || data.type) + code + ')');
+                    }
                 });
+                hls.on(Hls.Events.MANIFEST_PARSED, () => {
+                    hls.subtitleDisplay = false;
+                    hls.subtitleTrack = -1;
+                    startPlayback(video);
+                });
+                hls.loadSource(url);
+                hls.attachMedia(video);
             } else {
-                video.muted = false;
                 video.src = url;
-                video.play().catch(err => {
-                    video.muted = true;
-                    video.play().catch(e => console.error("Wiedergabe fehlgeschlagen:", e));
-                });
+                startPlayback(video);
             }
-        
+
             if (modal.requestFullscreen) {
                 modal.requestFullscreen().catch(err => console.log("Vollbild blockiert:", err));
             } else if (modal.webkitRequestFullscreen) {
@@ -1933,8 +2009,7 @@
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
             video.removeEventListener('timeupdate', updateHudTime);
-            video.removeEventListener('loadedmetadata', updateHudTime);            
-            if (!modal || !video) return;
+            video.removeEventListener('loadedmetadata', updateHudTime);
 
             video.pause();
             if (hlsInstance) {
@@ -1943,8 +2018,11 @@
             }
             video.removeAttribute('src');
             video.load();
+            video.controls = false;
+            hidePlayerMessage();
 
             modal.classList.add('hidden');
+            document.body.classList.remove('player-open');
 
             if (document.fullscreenElement) {
                 document.exitFullscreen().catch(() => {});
@@ -1957,9 +2035,13 @@
                     history.back();
                 }
             }
-        }
 
-       
+            const back = playerReturnFocus;
+            playerReturnFocus = null;
+            if (back && document.contains(back) && back.focus) {
+                setTimeout(() => back.focus({ preventScroll: true }), 30);
+            }
+        }
 
         window.addEventListener('keydown', (e) => {
             if (!isPlayerOpen) {
@@ -1990,19 +2072,36 @@
             if (!hud || !hudStatus) return;
 
             hudStatus.innerText = text;
-            hud.classList.remove('opacity-0');
+            hud.classList.remove('opacity-0', 'invisible');
             
             clearTimeout(window.hudTimeout);
             window.hudTimeout = setTimeout(() => {
-                hud.classList.add('opacity-0');
+                hud.classList.add('opacity-0', 'invisible');
             }, 2500);
         }
 
-        document.getElementById('videoModal')?.addEventListener('click', (e) => {
-            if (e.target.id === 'videoModal') {
-                closePlayer();
-            }
-        });
+        (function setupPlayerEvents() {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('mainVideoPlayer');
+            if (!modal || !video) return;
+
+            modal.addEventListener('click', (e) => {
+                if (!isPlayerOpen || video.controls || e.detail === 0) return;
+                const x = e.clientX / window.innerWidth;
+                if (x < 0.33) seekPlayer(-60, e);
+                else if (x > 0.67) seekPlayer(60, e);
+                else togglePlayerTouch(e);
+            });
+
+            video.addEventListener('playing', hidePlayerMessage);
+            video.addEventListener('error', () => {
+                if (!isPlayerOpen || hlsInstance) return;
+                const code = video.error ? video.error.code : 0;
+                showPlayerMessage(code === 4
+                    ? 'Dieses Format wird auf diesem Gerät nicht unterstützt.'
+                    : 'Stream lässt sich nicht abspielen.');
+            });
+        })();
 
         const backTopBtn = document.getElementById('btnBackToTop');
         window.addEventListener('scroll', () => {
@@ -2088,10 +2187,25 @@
         function exitApp() {
             guardExit = true;
             document.getElementById('exitModal').style.display = 'none';
+            const screen = document.getElementById('exitScreen');
+            if (screen) {
+                screen.style.display = 'flex';
+                const back = document.getElementById('btnExitBack');
+                if (back) setTimeout(() => back.focus(), 30);
+            }
             try { window.close(); } catch (e) {}
             history.go(guardArmed ? -2 : -1);
-            setTimeout(() => { location.replace('about:blank'); }, 400);
         }
+
+        function resumeAfterExit() {
+            guardExit = false;
+            const screen = document.getElementById('exitScreen');
+            if (screen) screen.style.display = 'none';
+        }
+
+        window.addEventListener('pageshow', (e) => {
+            if (e.persisted) resumeAfterExit();
+        });
 
         function armBackGuard(e) {
             if (guardArmed) return;
@@ -2110,6 +2224,7 @@
             if (e.key !== 'Escape' && e.key !== 'Backspace') return;
             const t = e.target;
             if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range'))) return;
+            if (guardExit) return;
             lastBackKey = Date.now();
             if (isExitOpen()) {
                 e.preventDefault();
