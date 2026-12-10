@@ -50,10 +50,42 @@
             scrollbar-color: #3b82f6 #1f2937;
         }
 
+        :root {
+            --focus-fill: #1e3a8a;
+            --focus-ring: #1e3a8a;
+        }
+        html.dark {
+            --focus-ring: #dbeafe;
+        }
+
         #genreLeiste button:focus {
-            outline: none !important;
-            border-color: #3b82f6 !important;
-            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5) !important;
+            background-color: var(--focus-fill) !important;
+            border-color: var(--focus-fill) !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: -3px !important;
+            box-shadow: none !important;
+        }
+        #genreLeiste button:focus,
+        #genreLeiste button:focus span {
+            color: #ffffff !important;
+        }
+
+        header button:not(#btnRoulette):focus,
+        #btnSizeReset:focus,
+        #btnBackToTop:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+        }
+        #btnRoulette:focus {
+            outline: 4px solid var(--focus-ring) !important;
+            outline-offset: -4px;
+        }
+        #searchBar:focus {
+            outline: 3px solid var(--focus-ring);
+            outline-offset: 3px;
+            box-shadow: 0 0 0 3px var(--focus-fill) !important;
         }
 
         #genreLeiste button:focus-visible {
@@ -206,9 +238,9 @@
         #yearsModal button:focus-visible,
         #ratingModal button:focus,
         #ratingModal button:focus-visible {
-            outline: 3px solid #3b82f6 !important;
+            outline: 3px solid var(--focus-ring) !important;
             outline-offset: 1px !important;
-            background-color: #2563eb !important;
+            background-color: var(--focus-fill) !important;
             color: #ffffff !important;
             transform: scale(1.04);
         }        
@@ -312,14 +344,27 @@
             border: 2px solid rgba(255, 255, 255, 0.75);
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
         }
-        #cardSizeSlider:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.5); }
-        #cardSizeSlider:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.5); }
+        #cardSizeSlider:focus-visible::-webkit-slider-thumb { background: var(--focus-fill); box-shadow: 0 0 0 5px var(--focus-ring); }
+        #cardSizeSlider:focus-visible::-moz-range-thumb { background: var(--focus-fill); box-shadow: 0 0 0 5px var(--focus-ring); }
         html:not(.dark) #cardSizeSlider::-webkit-slider-runnable-track { background: #cbd5e1; }
         html:not(.dark) #cardSizeSlider::-moz-range-track { background: #cbd5e1; }
 
-        #movieGrid button:focus-visible {
-            outline: 3px solid #3b82f6 !important;
+        #movieGrid .movie-card:focus {
+            outline: 6px solid var(--focus-ring);
+            outline-offset: -6px;
+            border-color: var(--focus-fill);
+            background-color: rgba(30, 58, 138, 0.35) !important;
+            transform: scale(1.03);
+            z-index: 5;
+        }
+        #exitModal button:focus,
+        #actionModal button:focus,
+        #actionModal a:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
             outline-offset: 2px;
+            transform: scale(1.02);
         }
 
         #movieGrid[data-density="s"] .card-plot,
@@ -525,6 +570,36 @@
             </div>
             <div class="p-4 bg-gray-950 border-t border-gray-800/80 flex justify-end items-center">
                 <button onclick="closeNewsModal()" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-xl text-xs font-bold transition-all shadow-md cursor-pointer">Schließen</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="exitModal" class="fixed inset-0 bg-black/85 hidden z-[60] justify-center items-center p-4 backdrop-blur-md">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-xs w-full p-6 flex flex-col shadow-2xl text-center">
+            <h2 class="text-lg font-bold text-gray-100 mb-1">App beenden?</h2>
+            <p class="text-gray-400 text-xs mb-5">Möchtest du [GEZ] KiNO wirklich verlassen?</p>
+            <div class="flex flex-col gap-2">
+                <button id="btnExitStay" type="button" onclick="stayInApp()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">BLEIBEN</button>
+                <button id="btnExitQuit" type="button" onclick="exitApp()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">BEENDEN</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="actionModal" class="fixed inset-0 bg-black/80 hidden z-50 justify-center items-center p-4 backdrop-blur-md" onclick="if(event.target===this)closeActionMenu()">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-sm w-full p-5 flex flex-col shadow-2xl">
+            <div class="flex gap-3 items-center mb-4">
+                <img id="actionThumb" src="" alt="" class="w-14 aspect-[2/3] object-cover rounded-lg border border-gray-800 bg-gray-950 flex-shrink-0">
+                <div class="min-w-0">
+                    <h2 id="actionTitle" class="text-sm font-bold text-gray-100 leading-tight line-clamp-3"></h2>
+                    <p id="actionMeta" class="text-gray-400 text-xs mt-1 font-medium"></p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-2">
+                <button id="actionPlay" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶  Abspielen</button>
+                <button id="actionFav" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer">☆  Zu Favoriten hinzufügen</button>
+                <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
+                <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
+                <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
             </div>
         </div>
     </div>
@@ -1332,89 +1407,48 @@
             const isTv = currentView === 'livetv';
             const isNews = currentView === 'news';
             const isFav = favoriteUrls.includes(m.video_url);
-            const isDirectVideo = /\.(mp4|m3u8|mkv|avi)(\?.*)?$/i.test(m.video_url);
-            const opensArticle = isNews && !isDirectVideo;
 
             let badgeClass = "text-yellow-400 border-yellow-500/30";
             let badgeText = `★ ${esc(m.rating)}`;
             if (isTv) { badgeClass = "text-red-400 border-red-500/30"; badgeText = "🔴 LIVE"; }
             if (isNews) { badgeClass = "text-blue-400 border-blue-500/30"; badgeText = esc(m.source || m.channel || "News"); }
 
-            const plotAction = isNews ? 'news' : 'plot';
-            const plotAria = isNews ? '' : ' aria-expanded="false"';
-            const plotTitleHint = isNews ? 'Klicken, um den ganzen Artikel zu lesen' : 'Klicken, um die Beschreibung & Credits zu erweitern';
-
-            let creditsHtml = '';
-            if (!isTv && !isNews && (m.director || m.actors.length > 0)) {
-                creditsHtml = `<div class="movie-credits-box hidden text-[10px] text-gray-400 bg-gray-950/80 p-2 rounded-xl mt-2 border border-gray-800/60 font-medium">${generateCreditsHtml(m.director, m.actors)}</div>`;
-            }
-
-            const downloadBtnHtml = (!isTv && !isNews && m.video_url) ? `
-                <div class="card-dl dl-tooltip-wrapper">
-                    <span class="dl-tooltip-text">Zum Speichern: Lange drücken oder Rechtsklick & 'Link herunterladen'</span>
-                    <a href="${esc(m.video_url)}" target="_blank" rel="noopener noreferrer" data-action="dl"
-                       class="bg-gray-800 hover:bg-gray-700 text-gray-300 hover:text-white font-bold p-2 rounded-xl transition-all text-xs flex items-center justify-center border border-gray-700 active:scale-95">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                        </svg>
-                    </a>
-                </div>` : '';
-
-            const infoBtnHtml = (!isTv && !isNews) ? `
-                <button type="button" tabindex="0" data-action="info" aria-label="Film- und Crew-Infos" title="Film- und Crew-Infos"
-                        class="card-info bg-gray-800 hover:bg-gray-700 text-gray-300 hover:text-white px-3 rounded-xl transition-all flex items-center justify-center border border-gray-700 active:scale-95 cursor-pointer">
-                    <span class="font-serif italic font-bold text-sm leading-none">i</span>
-                </button>` : '';
-
-            const favClass = isFav ? 'text-yellow-400 hover:text-gray-400' : 'text-gray-400 hover:text-yellow-400';
             const imgAttrs = `src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';"`;
+            const favMark = `<span class="fav-mark ${isFav ? '' : 'hidden'} absolute top-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-xs font-bold rounded-lg text-yellow-400 border border-white/10 z-10">★</span>`;
 
             let imageContainerHtml;
             if (isNews) {
                 imageContainerHtml = `
                     <div class="relative aspect-video w-full bg-gray-950 overflow-hidden flex items-center justify-center">
-                        <button type="button" tabindex="0" data-action="fav" aria-label="Favorit"
-                                class="fav-btn absolute top-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-md transition-colors cursor-pointer ${favClass} z-10 border border-white/10">${isFav ? '★' : '☆'}</button>
+                        ${favMark}
                         <img ${imgAttrs} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
                         <span class="card-badge absolute top-1.5 right-1.5 bg-black/75 px-2 py-0.5 text-[9px] font-bold ${badgeClass} rounded-md border">${badgeText}</span>
                     </div>`;
             } else {
                 imageContainerHtml = `
                     <div class="relative ${isTv ? 'aspect-[4/3]' : 'aspect-[2/3]'} w-full bg-gray-950 overflow-hidden flex items-center justify-center p-2">
-                        <button type="button" tabindex="0" data-action="fav" aria-label="Favorit"
-                                class="fav-btn absolute top-2 left-2 bg-black/75 px-2 py-0.5 text-xs font-bold rounded-lg transition-colors cursor-pointer ${favClass} z-10 border border-white/10">${isFav ? '★' : '☆'}</button>
+                        ${favMark}
                         <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'} group-hover:scale-105 transition-transform duration-500 ease-out">
                         <span class="card-badge absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
                     </div>`;
             }
 
-            const genresHtml = m.genres_list.map(g => `<span class="bg-gray-800/80 text-gray-300 text-[9px] px-1.5 py-0.5 rounded-md font-medium border border-gray-700/40">${esc(g)}</span>`).join('');
+            const newsPlot = isNews
+                ? `<p class="card-plot text-gray-300 text-[11px] sm:text-xs line-clamp-2 mt-1.5 font-normal leading-relaxed">${esc(m.plot || '')}</p>`
+                : '';
 
             return `
-            <div data-i="${i}" class="movie-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col justify-between hover:border-blue-500/80 hover:shadow-blue-500/10 transition-all duration-300 group h-full">
+            <div data-i="${i}" data-action="menu" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen"
+                 class="movie-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col hover:border-blue-500/80 hover:shadow-blue-500/10 transition-all duration-300 group h-full cursor-pointer">
                 ${imageContainerHtml}
-                <div class="p-2.5 sm:p-3 flex-1 flex flex-col justify-between">
-                    <div>
-                        <h3 class="font-bold text-xs sm:text-sm text-gray-100 line-clamp-2 mb-1 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
-                        <p class="card-meta text-gray-400 text-[10px] sm:text-[11px] mb-1.5 font-medium flex items-center gap-1.5">
-                            <span class="text-blue-400 font-semibold">${esc(m.channel)}</span>
-                            <span class="text-gray-600">·</span>
-                            <span>${esc(m.year)}</span>
-                        </p>
-                        <p tabindex="0" data-action="${plotAction}"${plotAria}
-                           class="card-plot text-gray-300 text-[11px] sm:text-xs line-clamp-2 mb-2 font-normal cursor-pointer hover:text-white transition-colors leading-relaxed"
-                           title="${plotTitleHint}">${esc(m.plot || 'Keine Beschreibung verfügbar.')}</p>
-                        ${creditsHtml}
-                    </div>
-                    <div class="space-y-2 mt-auto pt-1">
-                        <div class="card-genres flex flex-wrap gap-1">${genresHtml}</div>
-                        <div class="flex gap-1.5">
-                            <button type="button" tabindex="0" data-action="${opensArticle ? 'news' : 'play'}"
-                                    class="flex-1 bg-blue-600 hover:bg-blue-500 text-white font-bold py-1.5 px-2.5 rounded-xl transition-all text-[11px] tracking-wider cursor-pointer shadow-md active-glow">${opensArticle ? 'LESEN' : 'ABSPIELEN'}</button>
-                            ${downloadBtnHtml}
-                            ${infoBtnHtml}
-                        </div>
-                    </div>
+                <div class="p-2.5 sm:p-3 flex-1 flex flex-col">
+                    <h3 class="font-bold text-xs sm:text-sm text-gray-100 line-clamp-2 mb-1 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
+                    <p class="card-meta text-gray-400 text-[10px] sm:text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="text-blue-400 font-semibold">${esc(m.channel)}</span>
+                        <span class="text-gray-600">·</span>
+                        <span>${esc(m.year)}</span>
+                    </p>
+                    ${newsPlot}
                 </div>
             </div>`;
         }
@@ -1466,33 +1500,22 @@
                 return;
             }
 
-            const el = e.target.closest('[data-action]');
-            if (!el) return;
-            const card = el.closest('[data-i]');
-            const m = card ? moviesToRender[Number(card.dataset.i)] : null;
-            if (!m) return;
-
-            switch (el.dataset.action) {
-                case 'play': openPlayer(m.video_url, m.title); break;
-                case 'news': openNewsModal(m.id); break;
-                case 'plot': togglePlot(el); break;
-                case 'fav':  toggleFavorite(m.video_url, card, e); break;
-                case 'dl':   toggleTooltip(el, e); break;
-                case 'info': openMovieInfo(m, el); break;
-            }
+            const card = e.target.closest('[data-action="menu"]');
+            if (!card) return;
+            const m = moviesToRender[Number(card.dataset.i)];
+            if (m) openActionMenu(m, card);
         }
 
         function handleGridKey(e) {
             if (e.key !== 'Enter' && e.key !== ' ') return;
-            const el = e.target.closest('p[data-action]');
-            if (el) {
+            const card = e.target.closest ? e.target.closest('[data-action="menu"]') : null;
+            if (card && e.target === card) {
                 e.preventDefault();
-                el.click();
+                card.click();
             }
         }
 
-        function toggleFavorite(url, card, event) {
-            if (event) event.stopPropagation();
+        function toggleFavorite(url, card) {
             const index = favoriteUrls.indexOf(url);
             const isFav = index === -1;
 
@@ -1504,14 +1527,8 @@
 
             try { localStorage.setItem('gez_kino_favs', JSON.stringify(favoriteUrls)); } catch (e) {}
 
-            const btn = card ? card.querySelector('.fav-btn') : null;
-            if (btn) {
-                btn.textContent = isFav ? '★' : '☆';
-                btn.classList.toggle('text-yellow-400', isFav);
-                btn.classList.toggle('hover:text-gray-400', isFav);
-                btn.classList.toggle('text-gray-400', !isFav);
-                btn.classList.toggle('hover:text-yellow-400', !isFav);
-            }
+            const mark = card ? card.querySelector('.fav-mark') : null;
+            if (mark) mark.classList.toggle('hidden', !isFav);
 
             updateGenreCounts();
 
@@ -1520,6 +1537,82 @@
                 const grid = document.getElementById('movieGrid');
                 if (!grid.querySelector('[data-i]') && !document.getElementById('scrollSentinel')) {
                     grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-500 font-medium">Keine Inhalte für diese Auswahl vorhanden.</div>`;
+                }
+            }
+        }
+
+        let menuItem = null;
+        let menuCard = null;
+
+        function updateActionFavLabel() {
+            const btn = document.getElementById('actionFav');
+            if (!btn || !menuItem) return;
+            const isFav = favoriteUrls.includes(menuItem.video_url);
+            btn.innerText = isFav ? '★  Aus Favoriten entfernen' : '☆  Zu Favoriten hinzufügen';
+        }
+
+        function openActionMenu(m, card) {
+            menuItem = m;
+            menuCard = card;
+
+            const isTv = currentView === 'livetv';
+            const isNews = currentView === 'news';
+            const isDirectVideo = /\.(mp4|m3u8|mkv|avi)(\?.*)?$/i.test(m.video_url);
+            const opensArticle = isNews && !isDirectVideo;
+
+            document.getElementById('actionTitle').innerText = m.title;
+            document.getElementById('actionMeta').innerText = isTv ? 'Live TV' : `${m.channel} · ${m.year}`;
+            const thumb = document.getElementById('actionThumb');
+            thumb.src = m.thumb || 'placeholder.png';
+            thumb.onerror = () => { thumb.src = 'placeholder.png'; };
+
+            const playBtn = document.getElementById('actionPlay');
+            playBtn.innerText = opensArticle ? '📖  Lesen' : '▶  Abspielen';
+            playBtn.onclick = () => {
+                closeActionMenu(false);
+                if (opensArticle) openNewsModal(m.id);
+                else openPlayer(m.video_url, m.title);
+            };
+
+            const favBtn = document.getElementById('actionFav');
+            favBtn.onclick = () => {
+                toggleFavorite(m.video_url, menuCard);
+                if (!document.contains(menuCard)) {
+                    closeActionMenu();
+                } else {
+                    updateActionFavLabel();
+                }
+            };
+            updateActionFavLabel();
+
+            const dlLink = document.getElementById('actionDownload');
+            const showDl = !isTv && !isNews && !!m.video_url;
+            dlLink.style.display = showDl ? 'flex' : 'none';
+            if (showDl) dlLink.href = m.video_url;
+
+            const infoBtn = document.getElementById('actionInfo');
+            const showInfo = !isTv && !isNews;
+            infoBtn.style.display = showInfo ? 'flex' : 'none';
+            infoBtn.onclick = () => {
+                const trigger = menuCard;
+                closeActionMenu(false);
+                openMovieInfo(m, trigger);
+            };
+
+            document.getElementById('actionModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => playBtn.focus(), 50);
+        }
+
+        function closeActionMenu(restoreFocus = true) {
+            document.getElementById('actionModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+            if (restoreFocus) {
+                if (menuCard && document.contains(menuCard)) {
+                    menuCard.focus();
+                } else {
+                    const first = document.querySelector('#movieGrid [data-action="menu"]');
+                    if (first) first.focus();
                 }
             }
         }
@@ -1812,20 +1905,19 @@
             if (isPlayerOpen) {
                 isPlayerOpen = false;
                 if (!fromPopState && window.location.hash === '#player') {
+                    guardIgnore++;
                     history.back();
                 }
             }
         }
 
-        window.addEventListener('popstate', () => {
-            if (isPlayerOpen) {
-                closePlayer(true);
-            }
-        });       
+       
 
         window.addEventListener('keydown', (e) => {
             if (!isPlayerOpen) {
-                if (e.key === 'Escape' || (e.key === 'Backspace' && document.getElementById('rouletteModal').style.display === 'flex')) {
+                const actionOpen = document.getElementById('actionModal').style.display === 'flex';
+                if (e.key === 'Escape' || (e.key === 'Backspace' && (actionOpen || document.getElementById('rouletteModal').style.display === 'flex'))) {
+                    if (actionOpen) { closeActionMenu(); return; }
                     if (document.getElementById('newsModal').style.display === 'flex') closeNewsModal();
                     else if (document.getElementById('rouletteModal').style.display === 'flex') closeRouletteModal();
                 }
@@ -1907,6 +1999,97 @@
             }
         });
 
+        let guardArmed = false;
+        let guardExit = false;
+        let guardIgnore = 0;
+        let lastBackKey = 0;
+        let exitReturnFocus = null;
+        const OVERLAYS = [
+            ['actionModal', () => closeActionMenu()],
+            ['rouletteModal', () => closeRouletteModal()],
+            ['newsModal', () => closeNewsModal()],
+            ['yearsModal', () => closeYearsModal()],
+            ['ratingModal', () => closeRatingModal()]
+        ];
+
+        function isExitOpen() {
+            return document.getElementById('exitModal').style.display === 'flex';
+        }
+
+        function findOpenOverlay() {
+            return OVERLAYS.find(([id]) => document.getElementById(id).style.display === 'flex') || null;
+        }
+
+        function showExitDialog() {
+            exitReturnFocus = document.activeElement;
+            document.getElementById('exitModal').style.display = 'flex';
+            setTimeout(() => {
+                const stay = document.getElementById('btnExitStay');
+                if (stay) stay.focus();
+            }, 30);
+        }
+
+        function stayInApp() {
+            document.getElementById('exitModal').style.display = 'none';
+            if (exitReturnFocus && document.contains(exitReturnFocus) && exitReturnFocus.focus) {
+                exitReturnFocus.focus();
+            }
+            exitReturnFocus = null;
+        }
+
+        function exitApp() {
+            guardExit = true;
+            document.getElementById('exitModal').style.display = 'none';
+            try { window.close(); } catch (e) {}
+            history.go(guardArmed ? -2 : -1);
+            setTimeout(() => { location.replace('about:blank'); }, 400);
+        }
+
+        function armBackGuard(e) {
+            if (guardArmed) return;
+            if (e && e.type === 'keydown' && (e.key === 'Escape' || e.key === 'Backspace')) return;
+            ['keydown', 'pointerup', 'click', 'touchend'].forEach(t => document.removeEventListener(t, armBackGuard, true));
+            if (location.hash) return;
+            try {
+                history.replaceState({ guard: 'base' }, '');
+                history.pushState({ guard: 'top' }, '');
+                guardArmed = true;
+            } catch (err) {}
+        }
+        ['keydown', 'pointerup', 'click', 'touchend'].forEach(t => document.addEventListener(t, armBackGuard, true));
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape' && e.key !== 'Backspace') return;
+            const t = e.target;
+            if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range'))) return;
+            lastBackKey = Date.now();
+            if (isExitOpen()) {
+                e.preventDefault();
+                e.stopPropagation();
+                stayInApp();
+                return;
+            }
+            if (isPlayerOpen || findOpenOverlay()) return;
+            e.preventDefault();
+            e.stopPropagation();
+            showExitDialog();
+        }, true);
+
+        window.addEventListener('popstate', () => {
+            if (guardExit) return;
+            if (guardIgnore > 0) { guardIgnore--; return; }
+            if (isPlayerOpen) { closePlayer(true); return; }
+            if (!guardArmed) return;
+
+            try { history.pushState({ guard: 'top' }, ''); } catch (err) {}
+            if (isExitOpen()) return;
+            if (Date.now() - lastBackKey < 400) return;
+
+            const open = findOpenOverlay();
+            if (open) { open[1](); return; }
+            showExitDialog();
+        });
+
         const CARD_SIZE_KEY = 'gez_kino_card_size';
         const CARD_SIZE_MIN = 80;
         const CARD_SIZE_MAX = 420;
@@ -1932,7 +2115,7 @@
             const cols = Math.max(1, Math.floor((width + CARD_GAP) / (size + CARD_GAP)));
             const actual = (width - CARD_GAP * (cols - 1)) / cols;
             grid.dataset.density = actual < 115 ? 'xs' : actual < 150 ? 's' : 'm';
-            const extra = actual < 115 ? 60 : actual < 150 ? 75 : 160;
+            const extra = actual < 115 ? 40 : actual < 150 ? 60 : 85;
             grid.style.setProperty('--card-h', Math.round(actual * 1.5 + extra) + 'px');
         }
 
@@ -1989,7 +2172,7 @@
                 } else if (e.key === 'ArrowDown') {
                     e.preventDefault();
                     e.stopPropagation();
-                    const target = document.querySelector('#movieGrid button[data-action="play"], #movieGrid button[data-action="news"]');
+                    const target = document.querySelector('#movieGrid [data-action="menu"]');
                     if (target) target.focus();
                 } else if (e.key === 'Enter') {
                     e.preventDefault();
