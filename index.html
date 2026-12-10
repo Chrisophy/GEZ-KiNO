@@ -2587,6 +2587,29 @@
             showHUD(`⏩ Weiter ab ${formatTime(pendingResumeSeconds)}`);
         }
 
+        const ZOOM_MODES = ['contain', 'cover', 'stretch'];
+        const ZOOM_LABELS = { contain: '🖼 Standard (ganzes Bild)', cover: '🔍 Zoom (Ränder abgeschnitten)', stretch: '↔ Strecken (randfüllend)' };
+        let zoomMode = (() => {
+            try {
+                const v = localStorage.getItem('gez_kino_zoom');
+                return ZOOM_MODES.includes(v) ? v : 'contain';
+            } catch (e) { return 'contain'; }
+        })();
+
+        function applyZoomMode() {
+            const video = document.getElementById('mainVideoPlayer');
+            if (!video) return;
+            video.style.objectFit = zoomMode === 'stretch' ? 'fill' : zoomMode;
+        }
+
+        function cycleZoom(dir) {
+            const idx = ZOOM_MODES.indexOf(zoomMode);
+            zoomMode = ZOOM_MODES[(idx + dir + ZOOM_MODES.length) % ZOOM_MODES.length];
+            try { localStorage.setItem('gez_kino_zoom', zoomMode); } catch (e) {}
+            applyZoomMode();
+            showHUD(ZOOM_LABELS[zoomMode]);
+        }
+
         function showPlayerMessage(text) {
             const el = document.getElementById('playerMsg');
             if (!el) return;
@@ -2614,20 +2637,22 @@
         }
 
         function startPlayback(video) {
-            video.muted = false;
-            const first = video.play();
-            if (first && first.catch) {
-                first.catch(() => {
-                    video.muted = true;
-                    const second = video.play();
-                    if (second && second.catch) {
-                        second.catch(() => {
-                            video.controls = true;
-                            showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
-                        });
-                    }
-                    showHUD('🔇 Stumm – OK drücken für Ton');
+            // Stumm autoplayen (das lässt praktisch jeder Browser zu) und den Ton
+            // direkt danach wieder anschalten. Das vermeidet, dass die "Bitte mit
+            // OK starten"-Meldung bei jedem Film erscheint, nur weil die eigentliche
+            // Wiedergabe erst nach dem asynchronen HLS-Laden losgeht und der Browser
+            // dann keine "Nutzeraktion" mehr erkennt.
+            video.muted = true;
+            const p = video.play();
+            if (p && p.then) {
+                p.then(() => {
+                    video.muted = false;
+                }).catch(() => {
+                    video.controls = true;
+                    showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
                 });
+            } else {
+                video.muted = false;
             }
         }
 
@@ -2648,6 +2673,7 @@
 
             hidePlayerMessage();
             video.controls = false;
+            applyZoomMode();
             playerIsLive = currentView === 'livetv';
             playerFsEntered = false;
             hudSticky = false;
@@ -2834,9 +2860,12 @@
             } else if (e.key === 'ArrowLeft' || e.key === 'MediaRewind') {
                 e.preventDefault();
                 seekPlayer(-nextSeekStep());
-            } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+            } else if (e.key === 'ArrowUp') {
                 e.preventDefault();
-                showHUD(video && video.paused ? '⏸ PAUSE' : '▶ PLAY');
+                cycleZoom(1);
+            } else if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                cycleZoom(-1);
             }
         });
 
@@ -2849,8 +2878,8 @@
             const hint = document.getElementById('hudHint');
             if (hint) {
                 hint.innerText = playerIsLive
-                    ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  Zurück beendet'
-                    : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  Zurück beendet';
+                    ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  ▲▼ Bildformat  ·  Zurück beendet'
+                    : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück beendet';
             }
             updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
@@ -3356,6 +3385,22 @@
                 target.focus({ preventScroll: true });
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             }
+        }, true);
+
+        document.getElementById('actionRatingSlider').addEventListener('keydown', (e) => {
+            // Ein <input type="range"> ändert bei Hoch/Runter (nicht nur Links/Rechts)
+            // selbst den Wert, statt den Fokus weiterzugeben – man bleibt also hängen.
+            // Hoch/Runter soll stattdessen zum nächsten/vorherigen Element im Menü springen.
+            if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+            e.preventDefault();
+            e.stopPropagation();
+            const modal = document.getElementById('actionModal');
+            const focusable = Array.from(modal.querySelectorAll('button, a, input')).filter(el => el.offsetParent !== null);
+            const idx = focusable.indexOf(e.currentTarget);
+            if (idx === -1) return;
+            const nextIdx = (idx + (e.key === 'ArrowDown' ? 1 : -1) + focusable.length) % focusable.length;
+            const target = focusable[nextIdx];
+            if (target) target.focus({ preventScroll: true });
         }, true);
 
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
