@@ -16,4 +16,4 @@ Der Speed-Vorteil: Weil alles in einer lokalen Datenbank zwischengespeichert wir
 
 Beste Grüße an mr-evil1, an Kangool, an Kato14 an Eragon, an Stonetester ....
 
-https://chrisophy.github.io/GEZ-KiNO/
+https://chrisophy.github.io/GEZ-KiNO
