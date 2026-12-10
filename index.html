@@ -407,6 +407,42 @@
             padding-left: 2px !important;
             padding-right: 2px !important;
         }
+
+        .news-card { padding: 0.9em 1em; gap: 0.55em; }
+        .news-head { display: flex; align-items: center; gap: 0.65em; min-width: 0; }
+        .news-icon {
+            width: 2.5em; height: 2.5em; flex-shrink: 0; border-radius: 0.6em;
+            object-fit: contain; background: #0b0f17; padding: 0.12em;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .news-meta { flex: 1; min-width: 0; margin: 0; font-size: 0.8em; font-weight: 600; line-height: 1.3; color: #9ca3af; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .news-meta .news-src { color: #60a5fa; }
+        .news-badge {
+            flex-shrink: 0; font-size: 0.65em; font-weight: 700; padding: 0.15em 0.6em;
+            border-radius: 0.5em; border: 1px solid rgba(96, 165, 250, 0.35);
+            color: #60a5fa; background: rgba(0, 0, 0, 0.45);
+        }
+        .news-title {
+            margin: 0; font-size: 1.1em; line-height: 1.3; font-weight: 700; overflow-wrap: anywhere;
+            display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
+        }
+        .news-plot {
+            margin: 0; font-size: 0.92em; line-height: 1.5; overflow-wrap: anywhere;
+            display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden;
+        }
+        html:not(.dark) .news-icon { background: #e2e8f0; border-color: rgba(0, 0, 0, 0.12); }
+        html:not(.dark) .news-meta { color: #334155; }
+        html:not(.dark) .news-meta .news-src,
+        html:not(.dark) .news-badge { color: #1d4ed8; }
+
+        #newsModalTitle { font-size: calc(1.5rem * var(--news-scale, 1)); }
+        #newsModalContent { font-size: calc(1rem * var(--news-scale, 1)); }
+        #newsModal button:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+        }
     </style>    
 
     <link rel="manifest" href="manifest.json">
@@ -460,10 +496,12 @@
         <nav id="genreLeiste" class="relative z-10 flex flex-row items-center gap-2 pt-1 pb-2 mb-5 scroll-smooth min-h-[52px] w-full overflow-x-auto no-scrollbar"></nav>
 
         <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
-            <span class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
-            <span class="inline-block w-2.5 h-3.5 rounded-[3px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <span id="sizeLabel" class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
+            <span class="ico-poster inline-block w-2.5 h-3.5 rounded-[3px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <span class="ico-font text-xs font-bold leading-none opacity-70 flex-shrink-0" style="display:none" aria-hidden="true">A</span>
             <input type="range" id="cardSizeSlider" min="80" max="420" step="5" value="170" aria-label="Postergröße einstellen" class="flex-1 min-w-0 sm:flex-none sm:w-64">
-            <span class="inline-block w-4 h-6 rounded-[4px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <span class="ico-poster inline-block w-4 h-6 rounded-[4px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <span class="ico-font text-2xl font-bold leading-none opacity-70 flex-shrink-0" style="display:none" aria-hidden="true">A</span>
             <button id="btnSizeReset" type="button" onclick="resetCardSize()" title="Auf Standardgröße zurücksetzen" aria-label="Postergröße zurücksetzen" class="invisible px-2.5 py-1 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-300 text-xs cursor-pointer flex-shrink-0">↺</button>
         </div>
 
@@ -586,7 +624,11 @@
                     <div id="newsModalContent" class="text-gray-300 text-sm md:text-base leading-relaxed whitespace-pre-line font-normal"></div>
                 </div>
             </div>
-            <div class="p-4 bg-gray-950 border-t border-gray-800/80 flex justify-end items-center">
+            <div class="p-4 bg-gray-950 border-t border-gray-800/80 flex justify-between items-center gap-3">
+                <div class="flex gap-2">
+                    <button id="btnNewsFontDown" type="button" onclick="changeNewsFont(-10)" aria-label="Schrift kleiner" class="bg-gray-800/80 hover:bg-gray-700 text-gray-100 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer">A−</button>
+                    <button id="btnNewsFontUp" type="button" onclick="changeNewsFont(10)" aria-label="Schrift größer" class="bg-gray-800/80 hover:bg-gray-700 text-gray-100 px-3.5 py-2 rounded-xl text-base leading-none font-bold cursor-pointer">A+</button>
+                </div>
                 <button onclick="closeNewsModal()" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-xl text-xs font-bold transition-all shadow-md cursor-pointer">Schließen</button>
             </div>
         </div>
@@ -911,6 +953,7 @@
             const grid = document.getElementById('movieGrid');
 
             grid.className = "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 sm:gap-4";
+            syncCardSize();
 
             if (view === 'mediathek') {
                 btnMedia.className = activeClass;
@@ -1426,34 +1469,35 @@
             const isNews = currentView === 'news';
             const isFav = favoriteUrls.includes(m.video_url);
 
+            if (isNews) {
+                const iconAttrs = `src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';"`;
+                return `
+            <div data-i="${i}" data-action="menu" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen"
+                 class="movie-card news-card bg-gray-900/90 rounded-2xl overflow-hidden shadow-lg border border-gray-800/80 flex flex-col hover:border-blue-500/80 hover:shadow-blue-500/10 transition-all duration-300 group h-full cursor-pointer">
+                <div class="news-head">
+                    <img ${iconAttrs} class="news-icon">
+                    <p class="news-meta"><span class="news-src">${esc(m.channel)}</span> <span class="text-gray-600">·</span> <span>${esc(m.year)}</span></p>
+                    <span class="fav-mark ${isFav ? '' : 'hidden'} text-yellow-400 font-bold flex-shrink-0">★</span>
+                    <span class="news-badge">${esc(m.source || m.channel || 'News')}</span>
+                </div>
+                <h3 class="news-title text-gray-100 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
+                <p class="card-plot news-plot text-gray-300 font-normal">${esc(m.plot || '')}</p>
+            </div>`;
+            }
+
             let badgeClass = "text-yellow-400 border-yellow-500/30";
             let badgeText = `★ ${esc(m.rating)}`;
             if (isTv) { badgeClass = "text-red-400 border-red-500/30"; badgeText = "🔴 LIVE"; }
-            if (isNews) { badgeClass = "text-blue-400 border-blue-500/30"; badgeText = esc(m.source || m.channel || "News"); }
 
             const imgAttrs = `src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';"`;
             const favMark = `<span class="fav-mark ${isFav ? '' : 'hidden'} absolute top-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-xs font-bold rounded-lg text-yellow-400 border border-white/10 z-10">★</span>`;
 
-            let imageContainerHtml;
-            if (isNews) {
-                imageContainerHtml = `
-                    <div class="relative aspect-video w-full bg-gray-950 overflow-hidden flex items-center justify-center">
-                        ${favMark}
-                        <img ${imgAttrs} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
-                        <span class="card-badge absolute top-1.5 right-1.5 bg-black/75 px-2 py-0.5 text-[9px] font-bold ${badgeClass} rounded-md border">${badgeText}</span>
-                    </div>`;
-            } else {
-                imageContainerHtml = `
+            const imageContainerHtml = `
                     <div class="relative ${isTv ? 'aspect-[4/3]' : 'aspect-[2/3]'} w-full bg-gray-950 overflow-hidden flex items-center justify-center p-2">
                         ${favMark}
                         <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'} group-hover:scale-105 transition-transform duration-500 ease-out">
                         <span class="card-badge absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
                     </div>`;
-            }
-
-            const newsPlot = isNews
-                ? `<p class="card-plot text-gray-300 text-[11px] sm:text-xs line-clamp-2 mt-1.5 font-normal leading-relaxed">${esc(m.plot || '')}</p>`
-                : '';
 
             return `
             <div data-i="${i}" data-action="menu" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen"
@@ -1466,7 +1510,6 @@
                         <span class="text-gray-600">·</span>
                         <span>${esc(m.year)}</span>
                     </p>
-                    ${newsPlot}
                 </div>
             </div>`;
         }
@@ -2174,11 +2217,17 @@
         });
 
         const CARD_SIZE_KEY = 'gez_kino_card_size';
+        const NEWS_FONT_KEY = 'gez_kino_news_font';
         const CARD_SIZE_MIN = 80;
         const CARD_SIZE_MAX = 420;
+        const NEWS_FONT_MIN = 70;
+        const NEWS_FONT_MAX = 200;
+        const NEWS_FONT_DEFAULT = 100;
         const CARD_GAP = 15;
         let cardSizeCustom = false;
         let cardSizeValue = 170;
+        let newsFontCustom = false;
+        let newsFontValue = NEWS_FONT_DEFAULT;
         let cardSizeResizeTimer = null;
 
         function getAutoCardSize() {
@@ -2190,7 +2239,14 @@
             return Math.max(CARD_SIZE_MIN, Math.floor(base * 0.67));
         }
 
+        function clearNewsMode() {
+            const grid = document.getElementById('movieGrid');
+            delete grid.dataset.news;
+            grid.style.fontSize = '';
+        }
+
         function applyCardSize(size) {
+            clearNewsMode();
             const grid = document.getElementById('movieGrid');
             const width = grid.clientWidth || window.innerWidth;
             grid.style.gridTemplateColumns = `repeat(auto-fill, minmax(${size}px, 1fr))`;
@@ -2202,16 +2258,52 @@
             grid.style.setProperty('--card-h', Math.round(actual * 1.5 + extra) + 'px');
         }
 
+        function applyNewsFont(pct) {
+            const grid = document.getElementById('movieGrid');
+            grid.dataset.news = '1';
+            grid.dataset.density = 'm';
+            grid.style.fontSize = (16 * pct / 100) + 'px';
+            grid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(min(100%, 20em), 1fr))';
+            grid.style.setProperty('--card-h', '14em');
+            document.documentElement.style.setProperty('--news-scale', String(pct / 100));
+        }
+
+        function setSizeControlMode(news) {
+            const label = document.getElementById('sizeLabel');
+            const slider = document.getElementById('cardSizeSlider');
+            const resetBtn = document.getElementById('btnSizeReset');
+            if (label) label.textContent = news ? 'Schriftgröße' : 'Postergröße';
+            if (slider) slider.setAttribute('aria-label', news ? 'Schriftgröße einstellen' : 'Postergröße einstellen');
+            if (resetBtn) resetBtn.setAttribute('aria-label', news ? 'Schriftgröße zurücksetzen' : 'Postergröße zurücksetzen');
+            document.querySelectorAll('#sizeControl .ico-poster').forEach(el => { el.style.display = news ? 'none' : ''; });
+            document.querySelectorAll('#sizeControl .ico-font').forEach(el => { el.style.display = news ? '' : 'none'; });
+        }
+
         function syncCardSize() {
             const slider = document.getElementById('cardSizeSlider');
             const grid = document.getElementById('movieGrid');
             const resetBtn = document.getElementById('btnSizeReset');
             if (!slider || !grid) return;
 
+            const news = currentView === 'news';
+            setSizeControlMode(news);
+
+            if (news) {
+                slider.min = String(NEWS_FONT_MIN);
+                slider.max = String(NEWS_FONT_MAX);
+                slider.step = '5';
+                const pct = Math.min(NEWS_FONT_MAX, Math.max(NEWS_FONT_MIN, newsFontCustom ? newsFontValue : NEWS_FONT_DEFAULT));
+                slider.value = String(pct);
+                applyNewsFont(pct);
+                if (resetBtn) resetBtn.classList.toggle('invisible', !newsFontCustom);
+                return;
+            }
+
             const width = grid.clientWidth || window.innerWidth;
             const max = Math.max(CARD_SIZE_MIN + 40, Math.min(CARD_SIZE_MAX, width));
             slider.min = String(CARD_SIZE_MIN);
             slider.max = String(max);
+            slider.step = '5';
 
             let size = cardSizeCustom ? cardSizeValue : getAutoCardSize();
             size = Math.min(max, Math.max(CARD_SIZE_MIN, size));
@@ -2222,8 +2314,21 @@
         }
 
         function resetCardSize() {
-            cardSizeCustom = false;
-            try { localStorage.removeItem(CARD_SIZE_KEY); } catch (e) {}
+            if (currentView === 'news') {
+                newsFontCustom = false;
+                try { localStorage.removeItem(NEWS_FONT_KEY); } catch (e) {}
+            } else {
+                cardSizeCustom = false;
+                try { localStorage.removeItem(CARD_SIZE_KEY); } catch (e) {}
+            }
+            syncCardSize();
+        }
+
+        function changeNewsFont(delta) {
+            const current = newsFontCustom ? newsFontValue : NEWS_FONT_DEFAULT;
+            newsFontValue = Math.min(NEWS_FONT_MAX, Math.max(NEWS_FONT_MIN, current + delta));
+            newsFontCustom = true;
+            try { localStorage.setItem(NEWS_FONT_KEY, String(newsFontValue)); } catch (e) {}
             syncCardSize();
         }
 
@@ -2237,6 +2342,13 @@
                 cardSizeCustom = true;
                 cardSizeValue = saved;
             }
+            let savedFont = NaN;
+            try { savedFont = parseInt(localStorage.getItem(NEWS_FONT_KEY), 10); } catch (e) {}
+            if (Number.isFinite(savedFont)) {
+                newsFontCustom = true;
+                newsFontValue = savedFont;
+            }
+            document.documentElement.style.setProperty('--news-scale', String((newsFontCustom ? newsFontValue : NEWS_FONT_DEFAULT) / 100));
             syncCardSize();
 
             slider.addEventListener('keydown', (e) => {
@@ -2264,10 +2376,18 @@
             });
 
             slider.addEventListener('input', () => {
-                cardSizeCustom = true;
-                cardSizeValue = parseInt(slider.value, 10);
-                try { localStorage.setItem(CARD_SIZE_KEY, String(cardSizeValue)); } catch (e) {}
-                applyCardSize(cardSizeValue);
+                const value = parseInt(slider.value, 10);
+                if (currentView === 'news') {
+                    newsFontCustom = true;
+                    newsFontValue = value;
+                    try { localStorage.setItem(NEWS_FONT_KEY, String(value)); } catch (e) {}
+                    applyNewsFont(value);
+                } else {
+                    cardSizeCustom = true;
+                    cardSizeValue = value;
+                    try { localStorage.setItem(CARD_SIZE_KEY, String(value)); } catch (e) {}
+                    applyCardSize(value);
+                }
                 const resetBtn = document.getElementById('btnSizeReset');
                 if (resetBtn) resetBtn.classList.remove('invisible');
             });
