@@ -269,7 +269,75 @@
 
         .movie-card {
             content-visibility: auto;
-            contain-intrinsic-size: auto 520px;
+            contain-intrinsic-size: auto var(--card-h, 520px);
+            min-width: 0;
+        }
+
+        #cardSizeSlider {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 28px;
+            margin: 0;
+            background: transparent;
+            cursor: pointer;
+            accent-color: #3b82f6;
+        }
+        #cardSizeSlider:focus { outline: none; }
+        #cardSizeSlider::-webkit-slider-runnable-track {
+            height: 6px;
+            border-radius: 9999px;
+            background: #1f2937;
+        }
+        #cardSizeSlider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            margin-top: -8px;
+            border-radius: 50%;
+            background: #3b82f6;
+            border: 2px solid rgba(255, 255, 255, 0.75);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        #cardSizeSlider::-moz-range-track {
+            height: 6px;
+            border-radius: 9999px;
+            background: #1f2937;
+        }
+        #cardSizeSlider::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #3b82f6;
+            border: 2px solid rgba(255, 255, 255, 0.75);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        #cardSizeSlider:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.5); }
+        #cardSizeSlider:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 5px rgba(59, 130, 246, 0.5); }
+        html:not(.dark) #cardSizeSlider::-webkit-slider-runnable-track { background: #cbd5e1; }
+        html:not(.dark) #cardSizeSlider::-moz-range-track { background: #cbd5e1; }
+
+        #movieGrid[data-density="s"] .card-plot,
+        #movieGrid[data-density="s"] .movie-credits-box,
+        #movieGrid[data-density="s"] .card-genres,
+        #movieGrid[data-density="xs"] .card-plot,
+        #movieGrid[data-density="xs"] .movie-credits-box,
+        #movieGrid[data-density="xs"] .card-genres,
+        #movieGrid[data-density="xs"] .card-meta,
+        #movieGrid[data-density="xs"] .card-dl {
+            display: none !important;
+        }
+        #movieGrid[data-density="s"] h3 { font-size: 11px; line-height: 1.25; }
+        #movieGrid[data-density="s"] .card-badge { font-size: 9px !important; padding: 0 5px !important; }
+        #movieGrid[data-density="xs"] h3 { font-size: 10px; line-height: 1.2; }
+        #movieGrid[data-density="xs"] .card-badge { font-size: 8px !important; padding: 0 3px !important; }
+        #movieGrid[data-density="xs"] .fav-btn { font-size: 9px !important; padding: 0 4px !important; }
+        #movieGrid[data-density="xs"] button[data-action="play"],
+        #movieGrid[data-density="xs"] button[data-action="news"] {
+            font-size: 9px !important;
+            letter-spacing: 0 !important;
+            padding-left: 2px !important;
+            padding-right: 2px !important;
         }
     </style>    
 
@@ -322,6 +390,14 @@
         </header>
 
         <nav id="genreLeiste" class="relative z-10 flex flex-row items-center gap-2 pt-1 pb-2 mb-5 scroll-smooth min-h-[52px] w-full overflow-x-auto no-scrollbar"></nav>
+
+        <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
+            <span class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
+            <span class="inline-block w-2.5 h-3.5 rounded-[3px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <input type="range" id="cardSizeSlider" min="80" max="420" step="5" value="170" aria-label="Postergröße einstellen" class="flex-1 min-w-0 sm:flex-none sm:w-64">
+            <span class="inline-block w-4 h-6 rounded-[4px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
+            <button id="btnSizeReset" type="button" onclick="resetCardSize()" title="Auf Standardgröße zurücksetzen" aria-label="Postergröße zurücksetzen" class="invisible px-2.5 py-1 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-300 text-xs cursor-pointer flex-shrink-0">↺</button>
+        </div>
 
         <main id="movieGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5 sm:gap-4">
             <div id="statusMessage" class="text-center col-span-full py-20 text-gray-500 font-medium animate-pulse">Lade Filme...</div>
@@ -1269,7 +1345,7 @@
             }
 
             const downloadBtnHtml = (!isTv && !isNews && m.video_url) ? `
-                <div class="dl-tooltip-wrapper">
+                <div class="card-dl dl-tooltip-wrapper">
                     <span class="dl-tooltip-text">Zum Speichern: Lange drücken oder Rechtsklick & 'Link herunterladen'</span>
                     <a href="${esc(m.video_url)}" target="_blank" rel="noopener noreferrer" data-action="dl"
                        class="bg-gray-800 hover:bg-gray-700 text-gray-300 hover:text-white font-bold p-2 rounded-xl transition-all text-xs flex items-center justify-center border border-gray-700 active:scale-95">
@@ -1289,7 +1365,7 @@
                         <button type="button" tabindex="0" data-action="fav" aria-label="Favorit"
                                 class="fav-btn absolute top-1.5 left-1.5 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-md transition-colors cursor-pointer ${favClass} z-10 border border-white/10">${isFav ? '★' : '☆'}</button>
                         <img ${imgAttrs} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
-                        <span class="absolute top-1.5 right-1.5 bg-black/75 px-2 py-0.5 text-[9px] font-bold ${badgeClass} rounded-md border">${badgeText}</span>
+                        <span class="card-badge absolute top-1.5 right-1.5 bg-black/75 px-2 py-0.5 text-[9px] font-bold ${badgeClass} rounded-md border">${badgeText}</span>
                     </div>`;
             } else {
                 imageContainerHtml = `
@@ -1297,7 +1373,7 @@
                         <button type="button" tabindex="0" data-action="fav" aria-label="Favorit"
                                 class="fav-btn absolute top-2 left-2 bg-black/75 px-2 py-0.5 text-xs font-bold rounded-lg transition-colors cursor-pointer ${favClass} z-10 border border-white/10">${isFav ? '★' : '☆'}</button>
                         <img ${imgAttrs} class="${isTv ? 'max-w-full max-h-full object-contain' : 'w-full h-full object-cover'} group-hover:scale-105 transition-transform duration-500 ease-out">
-                        <span class="absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
+                        <span class="card-badge absolute top-2 right-2 bg-black/75 px-2 py-0.5 text-[10px] font-bold ${badgeClass} rounded-lg border">${badgeText}</span>
                     </div>`;
             }
 
@@ -1309,18 +1385,18 @@
                 <div class="p-2.5 sm:p-3 flex-1 flex flex-col justify-between">
                     <div>
                         <h3 class="font-bold text-xs sm:text-sm text-gray-100 line-clamp-2 mb-1 group-hover:text-blue-400 transition-colors" title="${esc(m.title)}">${esc(m.title)}</h3>
-                        <p class="text-gray-400 text-[10px] sm:text-[11px] mb-1.5 font-medium flex items-center gap-1.5">
+                        <p class="card-meta text-gray-400 text-[10px] sm:text-[11px] mb-1.5 font-medium flex items-center gap-1.5">
                             <span class="text-blue-400 font-semibold">${esc(m.channel)}</span>
                             <span class="text-gray-600">·</span>
                             <span>${esc(m.year)}</span>
                         </p>
                         <p tabindex="0" data-action="${plotAction}"${plotAria}
-                           class="text-gray-300 text-[11px] sm:text-xs line-clamp-2 mb-2 font-normal cursor-pointer hover:text-white transition-colors leading-relaxed"
+                           class="card-plot text-gray-300 text-[11px] sm:text-xs line-clamp-2 mb-2 font-normal cursor-pointer hover:text-white transition-colors leading-relaxed"
                            title="${plotTitleHint}">${esc(m.plot || 'Keine Beschreibung verfügbar.')}</p>
                         ${creditsHtml}
                     </div>
                     <div class="space-y-2 mt-auto pt-1">
-                        <div class="flex flex-wrap gap-1">${genresHtml}</div>
+                        <div class="card-genres flex flex-wrap gap-1">${genresHtml}</div>
                         <div class="flex gap-1.5">
                             <button type="button" tabindex="0" data-action="${opensArticle ? 'news' : 'play'}"
                                     class="flex-1 bg-blue-600 hover:bg-blue-500 text-white font-bold py-1.5 px-2.5 rounded-xl transition-all text-[11px] tracking-wider cursor-pointer shadow-md active-glow">${opensArticle ? 'LESEN' : 'ABSPIELEN'}</button>
@@ -1766,12 +1842,93 @@
             }
         });
 
+        const CARD_SIZE_KEY = 'gez_kino_card_size';
+        const CARD_SIZE_MIN = 80;
+        const CARD_SIZE_MAX = 420;
+        const CARD_GAP = 15;
+        let cardSizeCustom = false;
+        let cardSizeValue = 170;
+        let cardSizeResizeTimer = null;
+
+        function getAutoCardSize() {
+            const grid = document.getElementById('movieGrid');
+            const w = window.innerWidth;
+            const cols = w >= 1280 ? 6 : w >= 1024 ? 5 : w >= 768 ? 4 : w >= 640 ? 3 : 2;
+            const width = grid.clientWidth || (w - 24);
+            return Math.floor((width - CARD_GAP * (cols - 1)) / cols);
+        }
+
+        function applyCardSize(size) {
+            const grid = document.getElementById('movieGrid');
+            const width = grid.clientWidth || window.innerWidth;
+            grid.style.gridTemplateColumns = `repeat(auto-fill, minmax(${size}px, 1fr))`;
+
+            const cols = Math.max(1, Math.floor((width + CARD_GAP) / (size + CARD_GAP)));
+            const actual = (width - CARD_GAP * (cols - 1)) / cols;
+            grid.dataset.density = actual < 115 ? 'xs' : actual < 150 ? 's' : 'm';
+            const extra = actual < 115 ? 60 : actual < 150 ? 75 : 160;
+            grid.style.setProperty('--card-h', Math.round(actual * 1.5 + extra) + 'px');
+        }
+
+        function syncCardSize() {
+            const slider = document.getElementById('cardSizeSlider');
+            const grid = document.getElementById('movieGrid');
+            const resetBtn = document.getElementById('btnSizeReset');
+            if (!slider || !grid) return;
+
+            const width = grid.clientWidth || window.innerWidth;
+            const max = Math.max(CARD_SIZE_MIN + 40, Math.min(CARD_SIZE_MAX, width));
+            slider.min = String(CARD_SIZE_MIN);
+            slider.max = String(max);
+
+            let size = cardSizeCustom ? cardSizeValue : getAutoCardSize();
+            size = Math.min(max, Math.max(CARD_SIZE_MIN, size));
+            slider.value = String(size);
+            applyCardSize(size);
+
+            if (resetBtn) resetBtn.classList.toggle('invisible', !cardSizeCustom);
+        }
+
+        function resetCardSize() {
+            cardSizeCustom = false;
+            try { localStorage.removeItem(CARD_SIZE_KEY); } catch (e) {}
+            syncCardSize();
+        }
+
+        function initCardSize() {
+            const slider = document.getElementById('cardSizeSlider');
+            if (!slider) return;
+
+            let saved = NaN;
+            try { saved = parseInt(localStorage.getItem(CARD_SIZE_KEY), 10); } catch (e) {}
+            if (Number.isFinite(saved)) {
+                cardSizeCustom = true;
+                cardSizeValue = saved;
+            }
+            syncCardSize();
+
+            slider.addEventListener('input', () => {
+                cardSizeCustom = true;
+                cardSizeValue = parseInt(slider.value, 10);
+                try { localStorage.setItem(CARD_SIZE_KEY, String(cardSizeValue)); } catch (e) {}
+                applyCardSize(cardSizeValue);
+                const resetBtn = document.getElementById('btnSizeReset');
+                if (resetBtn) resetBtn.classList.remove('invisible');
+            });
+
+            window.addEventListener('resize', () => {
+                clearTimeout(cardSizeResizeTimer);
+                cardSizeResizeTimer = setTimeout(syncCardSize, 150);
+            });
+        }
+
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
         document.getElementById('movieGrid').addEventListener('keydown', handleGridKey);
         document.getElementById('rouletteModal').addEventListener('click', handleGridClick);
 
         document.addEventListener('DOMContentLoaded', () => {
             updateThemeUI();
+            initCardSize();
             fetchAllData();
         });
     </script>
