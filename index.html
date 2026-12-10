@@ -175,6 +175,11 @@
             box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4), 0 0 20px rgba(59, 130, 246, 0.45) !important;
         }
 
+        #btnRouletteSmall:hover, #btnRouletteSmall:focus-visible {
+            border-color: rgba(96, 165, 250, 0.8);
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.35), 0 0 14px rgba(59, 130, 246, 0.45);
+        }
+
         html:not(.dark) body {
             background-color: #f1f5f9;
             color: #0f172a;
@@ -535,7 +540,10 @@
             </div>
 
             <div class="flex justify-center -mt-2">
-                <button type="button" id="btnRouletteSmall" onclick="playMovieRoulette()" class="px-3.5 py-1.5 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-400 hover:text-white text-[11px] sm:text-xs font-medium cursor-pointer">🎲 Zufallsauswahl aus den besten Filmen</button>
+                <button type="button" id="btnRouletteSmall" onclick="playMovieRoulette()" class="flex items-center gap-2.5 pl-2 pr-4 py-1.5 rounded-full bg-gray-900/90 border border-blue-500/25 text-gray-200 text-[11px] sm:text-xs font-semibold cursor-pointer backdrop-blur-md shadow-md transition-all">
+                    <span class="flex items-center justify-center w-6 h-6 rounded-full bg-blue-600/90 text-sm shadow-inner flex-shrink-0" aria-hidden="true">🎲</span>
+                    Zufallsauswahl aus den besten Filmen
+                </button>
             </div>
 
             <div class="flex flex-col sm:flex-row justify-between items-center gap-3 w-full">
@@ -3656,28 +3664,50 @@
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
         document.getElementById('movieGrid').addEventListener('keydown', handleGridKey);
         document.getElementById('movieGrid').addEventListener('keydown', handleEpgNav);
-        // Oben aus dem Grid raus: in der ersten Reihe (z.B. nur 1 Treffer in einem
-        // Filter) weiß der TV-Fokus-Engine manchmal nicht, wohin — man bleibt dann
-        // auf der Karte "hängen". Deshalb wie bei EPG/AZ-Leiste explizit zurück zur
-        // AZ-Leiste (falls sichtbar) bzw. Genre-Leiste springen.
+        // Hoch/Runter in den Postern: die native TV-Fokus-Engine schätzt die
+        // Zielkarte rein geometrisch und hat sich dabei öfter vertan (Sprünge,
+        // Pendeln hoch/runter, "kommt nie oben an"), besonders in den obersten
+        // Reihen. Deshalb rechnen wir die Zielkarte selbst aus — Spaltenzahl aus
+        // dem tatsächlichen Grid-Layout lesen (reagiert automatisch auf die
+        // responsiven Tailwind-Breakpoints) und per Index ± Spaltenzahl springen,
+        // statt der Geräte-Spatial-Navigation zu vertrauen.
         document.getElementById('movieGrid').addEventListener('keydown', (e) => {
-            if (e.key !== 'ArrowUp') return;
+            if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
             const card = e.target.closest ? e.target.closest('.movie-card') : null;
             if (!card) return;
             const grid = document.getElementById('movieGrid');
-            const firstCard = grid.querySelector('.movie-card');
-            if (!firstCard || card.offsetTop !== firstCard.offsetTop) return;
-            const azBar = document.getElementById('azBar');
-            const target = getSizeSliderTarget() || (
-                (azBar && azBar.style.display !== 'none')
-                    ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
-                    : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'))
-            );
-            if (!target) return;
-            e.preventDefault();
-            e.stopPropagation();
-            target.focus({ preventScroll: true });
-            target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            const cards = Array.from(grid.querySelectorAll('.movie-card'));
+            const idx = cards.indexOf(card);
+            if (idx === -1) return;
+
+            const cols = getComputedStyle(grid).gridTemplateColumns.trim().split(/\s+/).filter(Boolean).length || 1;
+            const dir = e.key === 'ArrowUp' ? -1 : 1;
+            const targetIdx = idx + dir * cols;
+
+            if (targetIdx >= 0 && targetIdx < cards.length) {
+                e.preventDefault();
+                e.stopPropagation();
+                cards[targetIdx].focus({ preventScroll: true });
+                return;
+            }
+
+            // Keine Zielkarte mehr in dieser Richtung. Beim Hochgehen aus der
+            // ersten Reihe (z.B. nur 1 Treffer in einem Filter) wie bei EPG/AZ-
+            // Leiste explizit zur Postergröße bzw. AZ-/Genre-Leiste springen.
+            if (dir === -1) {
+                const azBar = document.getElementById('azBar');
+                const target = getSizeSliderTarget() || (
+                    (azBar && azBar.style.display !== 'none')
+                        ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                        : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'))
+                );
+                if (!target) return;
+                e.preventDefault();
+                e.stopPropagation();
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            }
+            // Runter über die letzte Karte hinaus: Seite bleibt einfach stehen.
         }, true);
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
