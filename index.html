@@ -2465,6 +2465,7 @@
         }
 
         function startEpgLoad() {
+            return;
             if (epgState === 'ready' || epgState === 'loading') return;
             const refresh = () => { if (currentView === 'livetv') { updateGenreCounts(); filterResults(); } };
             loadEpg().then(refresh).catch(refresh);
@@ -4441,7 +4442,7 @@
                 hint.innerText = playerIsLive
                     ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  ▲▼ Bildformat  ·  Zurück beendet'
                     : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück = Pause-Menü';
-                hint.innerText += '  ·  Stand 11.12. 16:55';
+                hint.innerText += '  ·  Stand 11.12. 17:05 (ohne Sendeplan)';
             }
             updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
