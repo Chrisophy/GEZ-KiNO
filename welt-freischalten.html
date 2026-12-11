@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welt freischalten – [GEZ] KiNO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#e5e7eb;font:16px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:24px;margin:8px 0 4px}
+h2{font-size:18px;margin:28px 0 8px;color:#93c5fd}
+p,li{color:#cbd5e1}
+ol{padding-left:22px}
+li{margin:8px 0}
+.box{background:#111a2e;border:1px solid #243049;border-radius:14px;padding:14px 16px;margin:12px 0}
+#status{font-weight:700}
+#status.ok{color:#86efac}
+#status.no{color:#fca5a5}
+button,a.btn{display:inline-block;background:#2563eb;color:#fff;border:0;border-radius:12px;padding:12px 16px;font:700 15px system-ui,sans-serif;text-decoration:none;cursor:pointer;margin:4px 6px 4px 0}
+button.grau,a.grau{background:#334155}
+textarea{width:100%;background:#0b1020;color:#e5e7eb;border:1px solid #334155;border-radius:10px;padding:10px;font:12px/1.4 ui-monospace,monospace}
+#code{height:110px}
+#einfuegen{height:150px}
+#meldung{margin-top:8px;font-weight:700}
+.klein{font-size:13px;color:#94a3b8}
+</style>
+</head>
+<body>
+<main>
+<h1>🔓 Welt freischalten</h1>
+<p class="klein">Der Welt-Livestream lässt sich nur von welt.de aus abfragen. Mit dieser Freischaltung holst du dir einmal die Senderliste und kannst Welt danach 24 Stunden lang direkt in [GEZ] KiNO schauen.</p>
+
+<div class="box"><span id="status">…</span></div>
+
+<h2>Weg 1: Lesezeichen (einmal einrichten, dann ein Tipp)</h2>
+<ol>
+<li>Code kopieren:<br>
+<textarea id="code" readonly></textarea><br>
+<button id="kopieren" type="button">Code kopieren</button></li>
+<li>Im Browser irgendeine Seite als Lesezeichen speichern, Name: <b>Welt holen</b>. Das Lesezeichen bearbeiten und die Adresse durch den kopierten Code ersetzen.</li>
+<li>welt.de öffnen:<br>
+<a class="btn" href="https://www.welt.de/tv-programm-live-stream/">welt.de öffnen</a></li>
+<li>Dort in die Adresszeile <b>Welt holen</b> tippen und das Lesezeichen wählen. Die Seite springt zurück zu [GEZ] KiNO und meldet „Welt freigeschaltet“.</li>
+</ol>
+
+<h2>Weg 2: Einfügen (ohne Lesezeichen)</h2>
+<ol>
+<li><a class="btn grau" href="https://welt.personalstream.tv/v1/master.m3u8?ads.country=de&amp;ads.pf=welttv" target="_blank" rel="noopener">Senderliste öffnen</a><br>
+<span class="klein">Zeigt der Browser nur einen Download an, in der Adresszeile <b>view-source:</b> vor die Adresse setzen.</span></li>
+<li>Den ganzen Text markieren und kopieren.</li>
+<li>Hier einfügen:<br>
+<textarea id="einfuegen" placeholder="#EXTM3U …"></textarea><br>
+<button id="speichern" type="button">Speichern</button></li>
+</ol>
+<div id="meldung"></div>
+
+<p class="klein">Hinweis: Die Freischaltung gilt nur in dem Browser (oder der App), in dem du sie machst. Nach etwa 24 Stunden wiederholen.</p>
+<p><a class="btn grau" href="index.html">← Zurück zu [GEZ] KiNO</a></p>
+</main>
+<script>
+(function () {
+    var KEY = 'gez_kino_welt_master';
+    var MASTER = 'https://welt.personalstream.tv/v1/master.m3u8?ads.country=de&ads.pf=welttv';
+    var ZIEL = new URL('index.html', location.href).href;
+
+    function exp(text) {
+        var m = /hdntl=exp=(\d+)/.exec(text || '');
+        return m ? parseInt(m[1], 10) * 1000 : 0;
+    }
+    function ok(text) {
+        return typeof text === 'string' && text.indexOf('#EXTM3U') === 0 && /^https?:\/\/.+$/m.test(text);
+    }
+    function hm(ms) {
+        var d = new Date(ms);
+        return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+    }
+    function status() {
+        var el = document.getElementById('status');
+        var t = null;
+        try { t = localStorage.getItem(KEY); } catch (e) {}
+        var e = exp(t);
+        if (ok(t) && (!e || e > Date.now())) {
+            el.className = 'ok';
+            el.textContent = e ? 'Freigeschaltet bis ' + hm(e) + ' Uhr (' + new Date(e).toLocaleDateString('de-DE') + ')' : 'Freigeschaltet';
+        } else {
+            el.className = 'no';
+            el.textContent = 'Nicht freigeschaltet';
+        }
+    }
+
+    var code = "javascript:(function(){if(location.hostname!=='www.welt.de'){alert('Bitte auf www.welt.de ausführen');return}" +
+        "fetch('" + MASTER + "').then(function(r){return r.text()}).then(function(t){if(t.indexOf('#EXTM3U')!==0)throw 0;" +
+        "location.href='" + ZIEL + "#welt='+encodeURIComponent(btoa(t))}).catch(function(){alert('Welt-Liste nicht lesbar')})})()";
+    document.getElementById('code').value = code;
+
+    document.getElementById('kopieren').onclick = function () {
+        var ta = document.getElementById('code');
+        var fertig = function () { document.getElementById('meldung').textContent = 'Code kopiert.'; };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(fertig, function () { ta.select(); document.execCommand('copy'); fertig(); });
+        } else {
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            fertig();
+        }
+    };
+
+    document.getElementById('speichern').onclick = function () {
+        var text = document.getElementById('einfuegen').value.replace(/^\s+/, '');
+        var meldung = document.getElementById('meldung');
+        if (!ok(text)) {
+            meldung.style.color = '#fca5a5';
+            meldung.textContent = 'Das sieht nicht nach der Senderliste aus. Sie muss mit #EXTM3U beginnen.';
+            return;
+        }
+        try { localStorage.setItem(KEY, text); } catch (e) {
+            meldung.style.color = '#fca5a5';
+            meldung.textContent = 'Speichern nicht möglich.';
+            return;
+        }
+        meldung.style.color = '#86efac';
+        meldung.textContent = 'Gespeichert. Welt ist freigeschaltet.';
+        status();
+    };
+
+    status();
+})();
+</script>
+</body>
+</html>

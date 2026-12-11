@@ -1132,6 +1132,7 @@
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <button id="actionForget" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">🗑  Aus „Zuletzt gesehen“ entfernen</button>
                 <button id="actionExternal" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">📲  In externer App öffnen (VLC, Kodi …)</button>
+                <button id="actionWelt" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">🔓  Welt freischalten (24 Std.)</button>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
@@ -3665,6 +3666,16 @@
                 };
             }
 
+            const weltBtn = document.getElementById('actionWelt');
+            const canWelt = isTv && isWeltMaster(m.video_url);
+            weltBtn.style.display = canWelt ? 'flex' : 'none';
+            if (canWelt) {
+                weltBtn.onclick = () => {
+                    closeActionMenu(false);
+                    window.location.href = 'welt-freischalten.html';
+                };
+            }
+
             const dlLink = document.getElementById('actionDownload');
             const showDl = !isTv && !isNews && !!m.video_url;
             dlLink.style.display = showDl ? 'flex' : 'none';
@@ -4102,6 +4113,74 @@
             return u;
         }
 
+        const WELT_KEY = 'gez_kino_welt_master';
+        const WELT_HILFE = 'Welt braucht eine Freischaltung (gilt ca. 24 Std.).\nKarte gedrückt halten → „Welt freischalten“.\nOder: „In externer App öffnen“ (VLC, Kodi).';
+
+        function isWeltMaster(u) {
+            return /^https?:\/\/welt\.personalstream\.tv\//i.test(u || '');
+        }
+
+        function weltExp(text) {
+            const m = /hdntl=exp=(\d+)/.exec(text || '');
+            return m ? parseInt(m[1], 10) * 1000 : 0;
+        }
+
+        function weltMasterOk(text) {
+            return typeof text === 'string' && text.indexOf('#EXTM3U') === 0 && /^https?:\/\/.+$/m.test(text);
+        }
+
+        function weltMasterHolen() {
+            try {
+                const t = localStorage.getItem(WELT_KEY);
+                if (!weltMasterOk(t)) return null;
+                const exp = weltExp(t);
+                if (exp && exp < Date.now() + 120000) {
+                    localStorage.removeItem(WELT_KEY);
+                    return null;
+                }
+                return t;
+            } catch (e) { return null; }
+        }
+
+        function weltMasterSpeichern(text) {
+            if (!weltMasterOk(text)) return 0;
+            try { localStorage.setItem(WELT_KEY, text); } catch (e) { return 0; }
+            return weltExp(text) || (Date.now() + 86400000);
+        }
+
+        function weltHinweis(text) {
+            let el = document.getElementById('weltToast');
+            if (!el) {
+                el = document.createElement('div');
+                el.id = 'weltToast';
+                el.setAttribute('style', 'position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:90;max-width:90vw;padding:12px 18px;border-radius:14px;background:#0f1623;color:#f3f4f6;font:700 14px system-ui,sans-serif;border:1px solid #374151;box-shadow:0 8px 24px #000a;text-align:center');
+                document.body.appendChild(el);
+            }
+            el.textContent = text;
+            el.style.display = 'block';
+            clearTimeout(el._t);
+            el._t = setTimeout(() => { el.style.display = 'none'; }, 6000);
+        }
+
+        (function weltLinkLesen() {
+            const m = /^#welt=(.+)$/.exec(location.hash || '');
+            if (!m) return;
+            let text = '';
+            try { text = atob(decodeURIComponent(m[1])); } catch (e) {}
+            try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+            const exp = weltMasterSpeichern(text);
+            const start = () => {
+                if (exp) {
+                    const d = new Date(exp);
+                    const hm = String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+                    weltHinweis('Welt freigeschaltet bis ' + hm + ' Uhr');
+                } else {
+                    weltHinweis('Welt-Freischaltung hat nicht geklappt');
+                }
+            };
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+        })();
+
         function openPlayer(url, title, returnEl) {
             if (!url) return;
             url = withAdParams(url);
@@ -4155,6 +4234,15 @@
             }
             disableSubtitles(video);
 
+            if (video._weltBlob) { try { URL.revokeObjectURL(video._weltBlob); } catch (e) {} video._weltBlob = null; }
+            const isWelt = isWeltMaster(url);
+            const weltText = isWelt ? weltMasterHolen() : null;
+            let weltBlob = null;
+            if (weltText) {
+                try { weltBlob = URL.createObjectURL(new Blob([weltText], { type: 'application/vnd.apple.mpegurl' })); } catch (e) {}
+                video._weltBlob = weltBlob;
+            }
+
             const looksHls = /\.m3u8/i.test(url) ||
                 (currentView === 'livetv' && !/\.(mp4|mkv|webm|avi|mpd)(\?|#|$)/i.test(url));
 
@@ -4170,7 +4258,7 @@
             );
             const canHlsJs = looksHls && typeof Hls !== 'undefined' && Hls.isSupported();
             const extOnly = /personalstream\.tv|bild\.de/i.test(url);
-            const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
+            const preferNative = canPlayNativeHls && (!canHlsJs || (!weltBlob && /personalstream\.tv|bild\.de/i.test(url)));
             const myToken = ++playTokenCounter;
             activePlayToken = myToken;
             let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0;
@@ -4238,6 +4326,11 @@
                     } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.recoverMediaError();
+                    } else if (weltBlob) {
+                        hls.destroy();
+                        if (hlsInstance === hls) hlsInstance = null;
+                        try { localStorage.removeItem(WELT_KEY); } catch (e) {}
+                        showPlayerMessage('Welt-Freischaltung ist abgelaufen.\nKarte gedrückt halten → „Welt freischalten“.');
                     } else if (playerIsLive && hlsRestarts < 4) {
                         hlsRestarts++;
                         hls.destroy();
@@ -4259,12 +4352,14 @@
                     hls.subtitleTrack = -1;
                     startPlayback(video);
                 });
-                hls.loadSource(url);
+                hls.loadSource(weltBlob || url);
                 hls.attachMedia(video);
             };
 
             const startDefault = () => {
-                if (preferNative) {
+                if (isWelt && !weltBlob) {
+                    showPlayerMessage(WELT_HILFE);
+                } else if (preferNative) {
                     runNative(true);
                 } else if (canHlsJs) {
                     runHlsJs();
@@ -4292,6 +4387,7 @@
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
             activePlayToken = 0;
+            if (video._weltBlob) { try { URL.revokeObjectURL(video._weltBlob); } catch (e) {} video._weltBlob = null; }
             if (video._nativeErrHandler) { video.removeEventListener('error', video._nativeErrHandler); video._nativeErrHandler = null; }
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
