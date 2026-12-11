@@ -1143,7 +1143,8 @@
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <button id="actionForget" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">🗑  Aus „Zuletzt gesehen“ entfernen</button>
                 <button id="actionExternal" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">📲  In externer App öffnen (VLC, Kodi …)</button>
-                <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
+                <button id="actionDownload" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download (Download-Manager wählen)</button>
+                <button id="actionCopyLink" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">🔗  Link kopieren</button>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
             </div>
@@ -3677,9 +3678,47 @@
             }
 
             const dlLink = document.getElementById('actionDownload');
+            const copyBtn = document.getElementById('actionCopyLink');
             const showDl = !isTv && !isNews && !!m.video_url;
             dlLink.style.display = showDl ? 'flex' : 'none';
-            if (showDl) dlLink.href = m.video_url;
+            copyBtn.style.display = showDl ? 'flex' : 'none';
+            copyBtn.textContent = '🔗  Link kopieren';
+            if (showDl) {
+                dlLink.onclick = () => {
+                    const u = m.video_url;
+                    if (/Android/i.test(navigator.userAgent) && /^https?:\/\//i.test(u)) {
+                        closeActionMenu(false);
+                        window.location.href = 'intent:#Intent;action=android.intent.action.SEND;type=text/plain;S.android.intent.extra.TEXT=' +
+                            encodeURIComponent(u) + ';end';
+                    } else {
+                        window.open(u, '_blank', 'noopener');
+                    }
+                };
+                copyBtn.onclick = () => {
+                    const done = () => {
+                        copyBtn.textContent = '✓  Link kopiert';
+                        setTimeout(() => { copyBtn.textContent = '🔗  Link kopieren'; }, 2500);
+                    };
+                    const fallback = () => {
+                        try {
+                            const ta = document.createElement('textarea');
+                            ta.value = m.video_url;
+                            ta.style.position = 'fixed';
+                            ta.style.opacity = '0';
+                            document.body.appendChild(ta);
+                            ta.select();
+                            const ok = document.execCommand('copy');
+                            document.body.removeChild(ta);
+                            if (ok) done(); else copyBtn.textContent = '✗  Kopieren nicht möglich';
+                        } catch (e) { copyBtn.textContent = '✗  Kopieren nicht möglich'; }
+                    };
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(m.video_url).then(done, fallback);
+                    } else {
+                        fallback();
+                    }
+                };
+            }
 
             const infoBtn = document.getElementById('actionInfo');
             const showInfo = !isTv && !isNews;
