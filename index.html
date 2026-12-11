@@ -972,6 +972,7 @@
             </div>
         </div>
 
+        <pre id="playerDiag" class="absolute left-2 top-2 right-16 z-30 pointer-events-none text-[10px] leading-snug text-emerald-300" style="display:none; white-space:pre-wrap; text-shadow:0 1px 4px #000; margin:0; font-family:monospace;"></pre>
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
         <button type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
@@ -4081,6 +4082,24 @@
             el.style.display = 'block';
         }
 
+        let diagLines = [];
+        let diagOn = false;
+        function diagReset(on) {
+            diagLines = [];
+            diagOn = !!on;
+            const el = document.getElementById('playerDiag');
+            if (el) { el.textContent = ''; el.style.display = 'none'; }
+        }
+        function diag(text) {
+            if (!diagOn) return;
+            const el = document.getElementById('playerDiag');
+            if (!el) return;
+            diagLines.push(text);
+            if (diagLines.length > 14) diagLines.shift();
+            el.textContent = diagLines.join('\n');
+            el.style.display = 'block';
+        }
+
         function hidePlayerMessage() {
             const el = document.getElementById('playerMsg');
             if (el) el.style.display = 'none';
@@ -4267,7 +4286,17 @@
                         showPlayerMessage('Stream nicht abspielbar\n(' + (data.details || data.type) + code + ')');
                     }
                 });
+                if (diagOn) {
+                    hls.on(Hls.Events.ERROR, (evt, data) => {
+                        if (!data || activePlayToken !== myToken) return;
+                        diag('hls ' + (data.fatal ? 'FATAL ' : '') + (data.details || data.type) + (data.response && data.response.code ? ' HTTP ' + data.response.code : '') + (data.frag ? ' frag ' + data.frag.sn : ''));
+                    });
+                    let fragN = 0;
+                    hls.on(Hls.Events.FRAG_LOADED, () => { fragN++; if (fragN <= 3 || fragN % 10 === 0) diag('Segment ' + fragN + ' geladen'); });
+                    hls.on(Hls.Events.LEVEL_LOADED, (e, d) => { if (!hls._lvlDiag) { hls._lvlDiag = true; diag('Variante geladen (' + (d && d.details ? d.details.totalduration : '?') + ' s)'); } });
+                }
                 hls.on(Hls.Events.MANIFEST_PARSED, () => {
+                    diag('hls: Master gelesen');
                     hidePlayerMessage();
                     hls.subtitleDisplay = false;
                     hls.subtitleTrack = -1;
@@ -4288,6 +4317,18 @@
                 }
             };
 
+            diagReset(!!getEngine() && /personalstream\.tv|bild\.de/i.test(url));
+            diag('Engine: ' + (getEngine() ? getEngine().base : '-'));
+            if (diagOn) {
+                ['playing', 'waiting', 'stalled', 'error', 'ended', 'loadedmetadata', 'resize'].forEach(ev => {
+                    video.addEventListener(ev, () => {
+                        if (activePlayToken !== myToken) return;
+                        if (ev === 'loadedmetadata' || ev === 'resize') diag('Video ' + ev + ': ' + video.videoWidth + 'x' + video.videoHeight);
+                        else if (ev === 'error') diag('Video error: ' + (video.error ? video.error.code + ' ' + (video.error.message || '') : '?'));
+                        else diag('Video ' + ev + ' @' + video.currentTime.toFixed(1) + 's');
+                    });
+                });
+            }
             const masterKey = /welt\.personalstream\.tv/i.test(url) ? 'welt'
                 : (/bild\.personalstream\.tv/i.test(url) ? 'bild' : null);
             if (masterKey && canHlsJs) {
@@ -4300,15 +4341,17 @@
                     const cand = candidates[i];
                     const sep = cand.indexOf('?') >= 0 ? '&' : '?';
                     const isEngine = cand === viaEngine;
+                    if (isEngine) diag('Master holen …');
                     return fetch(isEngine ? cand : cand + sep + 't=' + Date.now(), { cache: 'no-store' })
                         .then(r => r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))
                         .then(txt => {
                             if (!/^#EXTM3U/.test(txt) || txt.indexOf('#EXT-X-STREAM-INF') < 0) throw new Error('keine Playlist');
                             const m = txt.match(/exp=(\d+)/);
                             if (m && Number(m[1]) * 1000 < Date.now() + 10 * 60 * 1000) throw new Error('abgelaufen');
+                            if (isEngine) diag('Master ok (' + (txt.match(/#EXT-X-STREAM-INF/g) || []).length + ' Varianten)');
                             return cand;
                         })
-                        .catch(() => probe(i + 1));
+                        .catch(e => { if (isEngine) diag('Master Fehler: ' + (e && e.message ? e.message : e)); return probe(i + 1); });
                 };
                 probe(0)
                     .then(good => { if (activePlayToken !== myToken) return; hlsSrcOverride = good; runHlsJs(); })
@@ -4333,6 +4376,7 @@
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
             activePlayToken = 0;
+            diagReset(false);
             if (video._nativeErrHandler) { video.removeEventListener('error', video._nativeErrHandler); video._nativeErrHandler = null; }
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
