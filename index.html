@@ -90,7 +90,6 @@
 
         header button:focus,
         #btnSizeReset:focus,
-        #btnSizeLock:focus,
         #btnBackToTop:focus {
             background-color: var(--focus-fill) !important;
             color: #ffffff !important;
@@ -873,7 +872,6 @@
         <nav id="azBar" tabindex="-1" class="relative z-10 flex-row items-center gap-1.5 pb-3 -mt-3 mb-3 scroll-smooth w-full overflow-x-auto no-scrollbar" style="display:none"></nav>
 
         <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
-            <button id="btnSizeLock" type="button" onclick="toggleSizeLock()" title="Regler sperren, damit er beim Scrollen nicht verstellt wird" aria-label="Regler sperren" aria-pressed="false" class="px-2.5 py-1 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-300 text-xs cursor-pointer flex-shrink-0">🔓</button>
             <span id="sizeLabel" class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
             <span class="ico-poster inline-block w-2.5 h-3.5 rounded-[3px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
             <span class="ico-font text-xs font-bold leading-none opacity-70 flex-shrink-0" style="display:none" aria-hidden="true">A</span>
@@ -1133,7 +1131,6 @@
                 <button id="actionRemind" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">⏰  Erinnerung setzen</button>
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <button id="actionForget" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">🗑  Aus „Zuletzt gesehen“ entfernen</button>
-                <button id="actionExternal" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">📲  In externer App öffnen (VLC, Kodi …)</button>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
@@ -1149,7 +1146,6 @@
 
     <script>
         const IPTV_FULL_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/clean/clean.m3u';
-
         const IPTV_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/refs/heads/master/iptv/clean/clean_tv_main.m3u';
         const NEWS_URL = 'https://raw.githubusercontent.com/Chrisophy/Fassbrause/refs/heads/main/news.json';
         
@@ -1329,7 +1325,7 @@
         const BACKUP_KEYS = [
             'gez_kino_favs', 'gez_kino_watched', 'gez_kino_ratings', 'gez_kino_progress',
             'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_look', 'gez_kino_reminders', 'gez_kino_extra_channels', 'gez_kino_chan_epgonly', 'gez_kino_zoom',
-            'gez_kino_card_size', 'gez_kino_news_font', 'gez_kino_size_lock'
+            'gez_kino_card_size', 'gez_kino_news_font'
         ];
         const LAST_BACKUP_KEY = 'gez_kino_last_backup';
         let pendingRestoreData = null;
@@ -2465,7 +2461,6 @@
         }
 
         function startEpgLoad() {
-            return;
             if (epgState === 'ready' || epgState === 'loading') return;
             const refresh = () => { if (currentView === 'livetv') { updateGenreCounts(); filterResults(); } };
             loadEpg().then(refresh).catch(refresh);
@@ -3652,22 +3647,6 @@
                 updateActionRemindLabel();
             }
 
-            const extBtn = document.getElementById('actionExternal');
-            const canExternal = isTv && /^https?:\/\//i.test(m.video_url || '') && /Android/i.test(navigator.userAgent);
-            extBtn.style.display = canExternal ? 'flex' : 'none';
-            if (canExternal) {
-                extBtn.onclick = () => {
-                    try {
-                        const eu = new URL(withAdParams(m.video_url));
-                        const scheme = eu.protocol.replace(':', '');
-                        const intentUrl = 'intent://' + eu.host + eu.pathname + eu.search +
-                            '#Intent;scheme=' + scheme + ';type=application/x-mpegURL;end';
-                        closeActionMenu(false);
-                        window.location.href = intentUrl;
-                    } catch (e) {}
-                };
-            }
-
             const dlLink = document.getElementById('actionDownload');
             const showDl = !isTv && !isNews && !!m.video_url;
             dlLink.style.display = showDl ? 'flex' : 'none';
@@ -4083,8 +4062,7 @@
             if (p && p.then) {
                 p.then(() => {
                     video.muted = false;
-                }).catch((err) => {
-                    if (video.error || (err && err.name === 'NotSupportedError') || (err && err.name === 'AbortError')) return;
+                }).catch(() => {
                     video.controls = true;
                     showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
                 });
@@ -4093,21 +4071,8 @@
             }
         }
 
-        function withAdParams(u) {
-            try {
-                const x = new URL(u);
-                if (/(^|\.)welt\.personalstream\.tv$/i.test(x.hostname) && !x.searchParams.has('ads.country')) {
-                    x.searchParams.set('ads.country', 'de');
-                    x.searchParams.set('ads.pf', 'welttv');
-                    return x.toString();
-                }
-            } catch (e) {}
-            return u;
-        }
-
         function openPlayer(url, title, returnEl) {
             if (!url) return;
-            url = withAdParams(url);
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
@@ -4172,11 +4137,10 @@
                 video.canPlayType('application/x-mpegURL')
             );
             const canHlsJs = looksHls && typeof Hls !== 'undefined' && Hls.isSupported();
-            const extOnly = /personalstream\.tv|bild\.de/i.test(url);
             const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
             const myToken = ++playTokenCounter;
             activePlayToken = myToken;
-            let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0;
+            let triedNative = false, triedHlsJs = false;
 
             const stopNativeListener = () => {
                 if (video._nativeErrHandler) {
@@ -4193,24 +4157,12 @@
                     video._nativeErrHandler = () => {
                         if (activePlayToken !== myToken) return;
                         stopNativeListener();
-                        if (extOnly) {
-                            showPlayerMessage('Dieser Sender läuft im Browser nicht.\nKarte gedrückt halten → „In externer App öffnen“ (VLC, Kodi).');
-                            return;
-                        }
-                        const me = video.error;
-                        const nativeInfo = me ? ('Code ' + me.code + (me.message ? ': ' + me.message : '')) : 'unbekannt';
-                        if (playerIsLive && video.currentTime > 1 && nativeRestarts < 3) {
-                            nativeRestarts++;
-                            showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(nativ · ' + nativeInfo + ')');
-                            setTimeout(() => { if (activePlayToken === myToken) runNative(true); }, 1500);
-                            return;
-                        }
                         if (!triedHlsJs && canHlsJs) {
                             video.removeAttribute('src');
                             video.load();
                             runHlsJs();
                         } else {
-                            showPlayerMessage('Stream nicht abspielbar\n(nativ · ' + nativeInfo + ')' + (canHlsJs ? '' : '\n(hls.js nicht verfügbar)') + '\nTipp: Im Sender-Menü „In externer App öffnen“');
+                            showPlayerMessage('Stream nicht abspielbar\n(Format wird nicht unterstützt)');
                         }
                     };
                     video.addEventListener('error', video._nativeErrHandler);
@@ -4241,12 +4193,6 @@
                     } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.recoverMediaError();
-                    } else if (playerIsLive && hlsRestarts < 4) {
-                        hlsRestarts++;
-                        hls.destroy();
-                        if (hlsInstance === hls) hlsInstance = null;
-                        showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(' + (data.details || data.type) + ')');
-                        setTimeout(() => { if (activePlayToken === myToken) runHlsJs(); }, 1500);
                     } else if (!triedNative && canPlayNativeHls) {
                         hls.destroy();
                         if (hlsInstance === hls) hlsInstance = null;
@@ -4257,7 +4203,6 @@
                     }
                 });
                 hls.on(Hls.Events.MANIFEST_PARSED, () => {
-                    hidePlayerMessage();
                     hls.subtitleDisplay = false;
                     hls.subtitleTrack = -1;
                     startPlayback(video);
@@ -4266,18 +4211,14 @@
                 hls.attachMedia(video);
             };
 
-            const startDefault = () => {
-                if (preferNative) {
-                    runNative(true);
-                } else if (canHlsJs) {
-                    runHlsJs();
-                } else {
-                    video.src = url;
-                    startPlayback(video);
-                }
-            };
-
-            startDefault();
+            if (preferNative) {
+                runNative(true);
+            } else if (canHlsJs) {
+                runHlsJs();
+            } else {
+                video.src = url;
+                startPlayback(video);
+            }
 
             if (modal.requestFullscreen) {
                 modal.requestFullscreen().catch(err => console.log("Vollbild blockiert:", err));
@@ -4442,7 +4383,6 @@
                 hint.innerText = playerIsLive
                     ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  ▲▼ Bildformat  ·  Zurück beendet'
                     : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück = Pause-Menü';
-                hint.innerText += '  ·  Stand 11.12. 17:05 (ohne Sendeplan)';
             }
             updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
@@ -4485,7 +4425,6 @@
             document.addEventListener('webkitfullscreenchange', onFsChange);
             video.addEventListener('error', () => {
                 if (!isPlayerOpen || hlsInstance) return;
-                if (/personalstream\.tv|bild\.de/i.test(video.currentSrc || video.src || '')) return;
                 const code = video.error ? video.error.code : 0;
                 showPlayerMessage(code === 4
                     ? 'Dieses Format wird auf diesem Gerät nicht unterstützt.'
@@ -4906,9 +4845,6 @@
         });
 
         const CARD_SIZE_KEY = 'gez_kino_card_size';
-        const SIZE_LOCK_KEY = 'gez_kino_size_lock';
-        let sizeLocked = false;
-        try { sizeLocked = localStorage.getItem(SIZE_LOCK_KEY) === '1'; } catch (e) {}
         const NEWS_FONT_KEY = 'gez_kino_news_font';
         const CARD_SIZE_MIN = 80;
         const CARD_SIZE_MAX = 420;
@@ -4960,28 +4896,6 @@
             document.documentElement.style.setProperty('--news-scale', String(pct / 100));
         }
 
-        function applySizeLock() {
-            const slider = document.getElementById('cardSizeSlider');
-            const resetBtn = document.getElementById('btnSizeReset');
-            const lockBtn = document.getElementById('btnSizeLock');
-            const box = document.getElementById('sizeControl');
-            if (slider) slider.disabled = sizeLocked;
-            if (resetBtn) resetBtn.disabled = sizeLocked;
-            if (box) box.style.opacity = sizeLocked ? '0.55' : '';
-            if (lockBtn) {
-                lockBtn.textContent = sizeLocked ? '🔒' : '🔓';
-                lockBtn.setAttribute('aria-pressed', sizeLocked ? 'true' : 'false');
-                lockBtn.setAttribute('aria-label', sizeLocked ? 'Regler entsperren' : 'Regler sperren');
-                lockBtn.title = sizeLocked ? 'Regler ist gesperrt – zum Entsperren tippen' : 'Regler sperren, damit er beim Scrollen nicht verstellt wird';
-            }
-        }
-
-        function toggleSizeLock() {
-            sizeLocked = !sizeLocked;
-            try { localStorage.setItem(SIZE_LOCK_KEY, sizeLocked ? '1' : '0'); } catch (e) {}
-            applySizeLock();
-        }
-
         function setSizeControlMode(news) {
             const label = document.getElementById('sizeLabel');
             const slider = document.getElementById('cardSizeSlider');
@@ -4998,7 +4912,6 @@
             const grid = document.getElementById('movieGrid');
             const resetBtn = document.getElementById('btnSizeReset');
             if (!slider || !grid) return;
-            applySizeLock();
 
             const news = currentView === 'news';
             setSizeControlMode(news);
@@ -5031,7 +4944,6 @@
         }
 
         function resetCardSize() {
-            if (sizeLocked) return;
             if (currentView === 'news') {
                 newsFontCustom = false;
                 try { localStorage.removeItem(NEWS_FONT_KEY); } catch (e) {}
@@ -5070,7 +4982,6 @@
             syncCardSize();
 
             slider.addEventListener('keydown', (e) => {
-                if (sizeLocked) return;
                 if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
                     e.preventDefault();
                     e.stopPropagation();
@@ -5085,7 +4996,6 @@
             });
 
             slider.addEventListener('input', () => {
-                if (sizeLocked) return;
                 const value = parseInt(slider.value, 10);
                 if (currentView === 'news') {
                     newsFontCustom = true;
