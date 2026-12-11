@@ -772,18 +772,11 @@
             #rouletteModalThumb { width: 4.5rem !important; }
         }
         @media (orientation: landscape) and (max-height: 480px) {
-            #banner-container { background-color: #0a0f1d; isolation: isolate; }
-            #banner-container::before {
-                content: ''; position: absolute; inset: -24px; z-index: 0;
-                background: url(banner.png) center / cover no-repeat;
-                filter: blur(14px) brightness(0.65) saturate(1.2);
-            }
             #banner-container img {
-                position: relative; z-index: 1;
-                width: auto !important; height: auto !important;
-                max-width: 100% !important; max-height: 30vh !important;
-                margin: 0 auto;
+                width: 100% !important; height: 32vh !important; max-height: none !important;
+                object-fit: cover; object-position: 50% 0%;
             }
+            html.has-wide #banner-container img { content: url(banner-wide.png); height: auto !important; object-position: 50% 50%; }
         }
         #chanModal > div { background-color: #0f1623 !important; }
         @media (max-height: 480px) {
@@ -849,7 +842,7 @@
     <div class="flex-grow">
         <header class="mb-5 flex flex-col gap-4">
             <div id="banner-container" class="w-full rounded-2xl overflow-hidden shadow-2xl border border-gray-800/80 bg-gray-950 relative group">
-                <img src="banner.png" alt="[GEZ] Kino Banner" class="w-full h-auto block select-none pointer-events-none object-cover max-h-48 sm:max-h-64 md:max-h-80">
+                <img src="banner.png" alt="[GEZ] KiNO Banner" class="w-full h-auto block select-none pointer-events-none object-cover max-h-48 sm:max-h-64 md:max-h-80">
             </div>
 
             <div class="flex flex-col sm:flex-row justify-between items-center gap-3 w-full">
@@ -5270,6 +5263,14 @@
             if (sc && !(e.relatedTarget && sc.contains(e.relatedTarget))) delete sc.dataset.entered;
         });
         document.getElementById('rouletteModal').addEventListener('click', handleGridClick);
+
+        (function () {
+            try {
+                const w = new Image();
+                w.onload = () => document.documentElement.classList.add('has-wide');
+                w.src = 'banner-wide.png';
+            } catch (e) {}
+        })();
 
         document.addEventListener('DOMContentLoaded', () => {
             updateThemeUI();
