@@ -4341,9 +4341,21 @@
                     const cand = candidates[i];
                     const sep = cand.indexOf('?') >= 0 ? '&' : '?';
                     const isEngine = cand === viaEngine;
-                    if (isEngine) diag('Master holen …');
-                    return fetch(isEngine ? cand : cand + sep + 't=' + Date.now(), { cache: 'no-store' })
-                        .then(r => r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))
+                    const t0 = Date.now();
+                    const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                    const timer = ctl ? setTimeout(() => ctl.abort(), isEngine ? 25000 : 8000) : null;
+                    let pre = Promise.resolve();
+                    if (isEngine) {
+                        diag('Engine anpingen …');
+                        const pc = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                        const pt = pc ? setTimeout(() => pc.abort(), 5000) : null;
+                        pre = fetch(getEngine().base + '/', { mode: 'no-cors', cache: 'no-store', signal: pc ? pc.signal : undefined })
+                            .then(() => { diag('Engine antwortet (' + (Date.now() - t0) + ' ms)'); })
+                            .catch(e => { diag('Engine ping: ' + (e && e.name === 'AbortError' ? 'keine Antwort nach 5 s' : (e && e.message) || e)); })
+                            .then(() => { if (pt) clearTimeout(pt); diag('Master holen …'); });
+                    }
+                    return pre.then(() => fetch(isEngine ? cand : cand + sep + 't=' + Date.now(), { cache: 'no-store', signal: ctl ? ctl.signal : undefined }))
+                        .then(r => { if (timer) clearTimeout(timer); if (isEngine) diag('Master: HTTP ' + r.status + ' nach ' + (Date.now() - t0) + ' ms'); return r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)); })
                         .then(txt => {
                             if (!/^#EXTM3U/.test(txt) || txt.indexOf('#EXT-X-STREAM-INF') < 0) throw new Error('keine Playlist');
                             const m = txt.match(/exp=(\d+)/);
@@ -4351,7 +4363,7 @@
                             if (isEngine) diag('Master ok (' + (txt.match(/#EXT-X-STREAM-INF/g) || []).length + ' Varianten)');
                             return cand;
                         })
-                        .catch(e => { if (isEngine) diag('Master Fehler: ' + (e && e.message ? e.message : e)); return probe(i + 1); });
+                        .catch(e => { if (timer) clearTimeout(timer); if (isEngine) diag('Master Fehler: ' + (e && e.name === 'AbortError' ? 'keine Antwort nach 25 s' : (e && e.message ? e.message : e))); return probe(i + 1); });
                 };
                 probe(0)
                     .then(good => { if (activePlayToken !== myToken) return; hlsSrcOverride = good; runHlsJs(); })
