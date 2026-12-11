@@ -3398,6 +3398,20 @@
             guardExit = false;
             const screen = document.getElementById('exitScreen');
             if (screen) screen.style.display = 'none';
+            // Beim Beenden-Versuch wurde der Zurück-Schutz im Verlauf
+            // verbraucht (history.go). Ohne ihn neu aufzubauen, hat das
+            // nächste Zurück die App sofort und ohne Nachfrage verlassen.
+            try {
+                const st = history.state;
+                if (!st || st.guard !== 'top') {
+                    if (!st || st.guard !== 'base') history.replaceState({ guard: 'base' }, '');
+                    history.pushState({ guard: 'top' }, '');
+                }
+                guardArmed = true;
+            } catch (err) {}
+            const back = (exitReturnFocus && document.contains(exitReturnFocus)) ? exitReturnFocus : headerEntryTarget();
+            exitReturnFocus = null;
+            if (back && back.focus) back.focus({ preventScroll: true });
         }
 
         window.addEventListener('pageshow', (e) => {
@@ -3966,6 +3980,30 @@
             gridScrollFast = true;
             target.focus({ preventScroll: true });
             gridScrollFast = false;
+        }, true);
+
+        // Info-Taste: auf einem markierten Film direkt die Filmbeschreibung,
+        // bei Live TV / News das normale Menü. Nochmal Info schließt sie wieder.
+        window.addEventListener('keydown', (e) => {
+            if (e.key !== 'Info' && e.keyCode !== 165) return;
+            if (isPlayerOpen || isExitOpen()) return;
+            const info = document.getElementById('rouletteModal');
+            if (info.style.display === 'flex') {
+                e.preventDefault();
+                e.stopPropagation();
+                closeRouletteModal();
+                return;
+            }
+            if (findOpenOverlay()) return;
+            const a = document.activeElement;
+            const card = a && a.closest ? a.closest('#movieGrid [data-action="menu"]') : null;
+            if (!card) return;
+            const m = moviesToRender[Number(card.dataset.i)];
+            if (!m) return;
+            e.preventDefault();
+            e.stopPropagation();
+            if (currentView === 'mediathek') openMovieInfo(m, card);
+            else openActionMenu(m, card);
         }, true);
 
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
