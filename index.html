@@ -545,7 +545,7 @@
                 
                 <div class="w-full sm:w-80 md:w-96 flex gap-2">
                     <div class="relative w-full">
-                        <input type="text" id="searchBar" oninput="debouncedFilter()" placeholder="Film | Regie | Schauspieler..." class="bg-gray-900/90 text-white pl-4 pr-10 py-2.5 rounded-2xl w-full focus:outline-none focus:ring-2 focus:ring-blue-500 border border-gray-800 shadow-inner text-xs sm:text-sm transition-all placeholder:text-gray-500">
+                        <input type="text" id="searchBar" readonly oninput="debouncedFilter()" placeholder="Film | Regie | Schauspieler..." class="bg-gray-900/90 text-white pl-4 pr-10 py-2.5 rounded-2xl w-full focus:outline-none focus:ring-2 focus:ring-blue-500 border border-gray-800 shadow-inner text-xs sm:text-sm transition-all placeholder:text-gray-500">
                     </div>
                     <button id="btnBackup" onclick="openBackupModal()" type="button" aria-label="Backup" title="Backup erstellen oder wiederherstellen" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-emerald-400 hover:text-emerald-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
                         <span class="text-base sm:text-lg select-none">💾</span>
@@ -3253,6 +3253,34 @@
             }
         });
 
+        // Suchfeld: Tastatur erst nach OK bzw. Antippen. Solange es nur
+        // angesteuert ist, ist es schreibgeschützt (dann geht keine Tastatur
+        // auf) – OK schaltet es frei und holt die Tastatur. Beim Verlassen
+        // wird es wieder gesperrt.
+        (function setupSearchKeyboardGate() {
+            const sb = document.getElementById('searchBar');
+            if (!sb) return;
+            sb.readOnly = true;
+            function unlock() {
+                if (!sb.readOnly) return;
+                sb.readOnly = false;
+                sb.blur();
+                sb.focus();
+                const len = sb.value.length;
+                try { sb.setSelectionRange(len, len); } catch (err) {}
+            }
+            sb.addEventListener('keydown', (e) => {
+                if (sb.readOnly && (e.key === 'Enter' || e.key === ' ')) {
+                    e.preventDefault();
+                    unlock();
+                }
+            });
+            sb.addEventListener('click', unlock);
+            sb.addEventListener('blur', () => {
+                setTimeout(() => { if (document.activeElement !== sb) sb.readOnly = true; }, 0);
+            });
+        })();
+
         document.querySelector('header').addEventListener('focusin', (e) => {
             if (HEADER_NAV_IDS.includes(e.target.id)) lastHeaderFocus = e.target;
         });
@@ -3266,7 +3294,7 @@
             const i = items.indexOf(cur);
             if (i === -1) return;
 
-            if (cur.tagName === 'INPUT' && (k === 'ArrowLeft' || k === 'ArrowRight')) {
+            if (cur.tagName === 'INPUT' && !cur.readOnly && (k === 'ArrowLeft' || k === 'ArrowRight')) {
                 const len = cur.value.length;
                 const s = cur.selectionStart, en = cur.selectionEnd;
                 if (k === 'ArrowLeft' && !(s === 0 && en === 0)) return;
@@ -3392,7 +3420,7 @@
         window.addEventListener('keydown', (e) => {
             if (!BACK_KEYS.includes(e.key)) return;
             const t = e.target;
-            if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range'))) return;
+            if (t && (t.tagName === 'TEXTAREA' || (t.tagName === 'INPUT' && t.type !== 'range' && !t.readOnly))) return;
             if (guardExit) {
                 // Wir sind schon auf dem "[GEZ] KiNO beendet"-Screen und der erste
                 // Schließversuch (window.close()/history.go in exitApp) hat nicht
@@ -3795,14 +3823,37 @@
         // Pendeln, "kommt nie oben an"). Deshalb suchen wir die Zielkarte selbst:
         // nächste/vorige Reihe anhand der echten Kartenposition, darin die Karte,
         // die horizontal am nächsten liegt.
-        // Gedrückt halten: höchstens ein Reihenwechsel alle GRID_REPEAT_MS, und
-        // gescrollt wird nur so weit wie nötig (Karte bleibt mit etwas Abstand
-        // im Bild) statt jedes Mal auf die Bildschirmmitte zu springen – das
-        // sah vorher aus, als würde er plötzlich weit vor oder zurück springen.
-        const GRID_REPEAT_MS = 140;
-        let gridLastMove = 0;
-        let gridLastKeyAt = 0;
+        // Gescrollt wird nur so weit wie nötig (Karte bleibt mit etwas Abstand
+        // im Bild) statt jedes Mal auf die Bildschirmmitte zu springen.
         let gridScrollFast = false;
+
+        // Hoch/Runter GEDRÜCKT HALTEN: höchstens ein Schritt alle
+        // HOLD_STEP_MS (= 2 Reihen pro Sekunde, bleibt lesbar). Gilt für
+        // Poster, Kopfzeile, Genre-/AZ-Leiste und Postergröße – einzelnes
+        // Tippen bleibt so schnell, wie man drückt. Für schnelles Blättern
+        // gibt es Kanal hoch/runter.
+        const HOLD_STEP_MS = 500;
+        let vLastMove = 0;
+        let vLastKeyAt = 0;
+        window.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+            if (isPlayerOpen || isExitOpen() || findOpenOverlay()) return;
+            const a = document.activeElement;
+            if (!a || !a.closest) return;
+            const inScope = a.closest('header, #genreLeiste, #azBar, #sizeControl') || a.closest('#movieGrid .movie-card');
+            if (!inScope) return;
+            // "Gehalten" erkennen: e.repeat, oder – falls das Gerät das nicht
+            // setzt – Tastenereignisse, die schneller kommen als man tippen kann.
+            const now = Date.now();
+            const held = e.repeat || (now - vLastKeyAt < 100);
+            vLastKeyAt = now;
+            if (held && now - vLastMove < HOLD_STEP_MS) {
+                e.preventDefault();
+                e.stopPropagation();
+                return;
+            }
+            vLastMove = now;
+        }, true);
 
         function gridNeighbor(cards, idx, dir) {
             const cur = cards[idx];
@@ -3847,20 +3898,10 @@
             e.preventDefault();
             e.stopPropagation();
 
-            // "Gehalten" erkennen: e.repeat, oder – falls das Gerät das nicht
-            // setzt – Tastenereignisse, die schneller kommen als man tippen kann.
-            const now = Date.now();
-            const held = e.repeat || (now - gridLastKeyAt < 100);
-            gridLastKeyAt = now;
-            if (held && now - gridLastMove < GRID_REPEAT_MS) return;
-            gridLastMove = now;
-
             const dir = e.key === 'ArrowUp' ? -1 : 1;
             const next = gridNeighbor(cards, idx, dir);
             if (next) {
-                gridScrollFast = held;
                 next.focus({ preventScroll: true });
-                gridScrollFast = false;
                 return;
             }
 
@@ -3878,6 +3919,55 @@
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             }
         }, true);
+        // Kanal hoch/runter (bzw. Bild auf/ab): seitenweise durch die Poster.
+        const PAGE_UP_KEYS = ['ChannelUp', 'PageUp'];
+        const PAGE_DOWN_KEYS = ['ChannelDown', 'PageDown'];
+        window.addEventListener('keydown', (e) => {
+            let dir = 0;
+            if (PAGE_UP_KEYS.includes(e.key) || e.keyCode === 166) dir = -1;
+            else if (PAGE_DOWN_KEYS.includes(e.key) || e.keyCode === 167) dir = 1;
+            if (!dir) return;
+            if (isPlayerOpen || isExitOpen() || findOpenOverlay()) return;
+            const grid = document.getElementById('movieGrid');
+            const cards = Array.from(grid.querySelectorAll('.movie-card')).filter(c => c.offsetParent !== null);
+            if (!cards.length) return;
+            e.preventDefault();
+            e.stopPropagation();
+
+            const a = document.activeElement;
+            const card = a && a.closest ? a.closest('#movieGrid .movie-card') : null;
+            let idx = card ? cards.indexOf(card) : -1;
+            if (idx === -1) {
+                // Noch nicht in den Postern: runter = erste Karte, hoch = Kopfzeile
+                if (dir === 1) {
+                    gridScrollFast = true;
+                    cards[0].focus({ preventScroll: true });
+                    gridScrollFast = false;
+                } else {
+                    focusHeaderItem(headerEntryTarget());
+                }
+                return;
+            }
+
+            // So viele Reihen, wie ungefähr auf einen Bildschirm passen
+            const next1 = gridNeighbor(cards, idx, 1) || gridNeighbor(cards, idx, -1);
+            const rowH = next1 ? Math.abs(next1.offsetTop - cards[idx].offsetTop) : cards[idx].offsetHeight;
+            const rows = Math.max(1, Math.floor((window.innerHeight * 0.85) / Math.max(1, rowH)));
+            let target = cards[idx];
+            for (let n = 0; n < rows; n++) {
+                const nb = gridNeighbor(cards, cards.indexOf(target), dir);
+                if (!nb) break;
+                target = nb;
+            }
+            if (target === cards[idx] && dir === -1) {
+                focusHeaderItem(headerEntryTarget());
+                return;
+            }
+            gridScrollFast = true;
+            target.focus({ preventScroll: true });
+            gridScrollFast = false;
+        }, true);
+
         document.getElementById('movieGrid').addEventListener('focusin', (e) => {
             const sc = e.target.closest ? e.target.closest('.epg-scroller') : null;
             if (sc) {
