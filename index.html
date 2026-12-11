@@ -1132,6 +1132,11 @@
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <button id="actionForget" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">🗑  Aus „Zuletzt gesehen“ entfernen</button>
                 <button id="actionExternal" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">📲  In externer App öffnen (VLC, Kodi …)</button>
+                <div id="actionEngineBox" class="bg-gray-800/60 border border-gray-700/50 rounded-xl px-4 py-3" style="display:none">
+                    <label for="actionEngineInput" class="block text-gray-300 text-xs font-bold mb-1.5">🔌  MovieScout-Engine (für Welt &amp; Bild)</label>
+                    <input id="actionEngineInput" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="http://127.0.0.1:Port" class="w-full bg-gray-900 text-white px-3 py-2 rounded-lg text-xs border border-gray-700 focus:outline-none">
+                    <p class="text-gray-500 text-[10px] mt-1.5 leading-snug">Adresse der Engine auf diesem Gerät, wie in MovieScout (api=…). Leer lassen = ohne Engine.</p>
+                </div>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
@@ -1147,7 +1152,20 @@
 
     <script>
         const IPTV_FULL_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/clean/clean.m3u';
-        const STREAM_MASTER_PROXY = '';
+        const ENGINE_KEY = 'gez_kino_engine';
+        function getEngine() {
+            try {
+                const raw = (localStorage.getItem(ENGINE_KEY) || '').trim();
+                if (!raw) return null;
+                const u = new URL(/^https?:\/\//i.test(raw) ? raw : 'http://' + raw);
+                return { base: u.origin, token: u.searchParams.get('token') || '' };
+            } catch (e) { return null; }
+        }
+        function engineProxyUrl(target) {
+            const eng = getEngine();
+            if (!eng) return '';
+            return eng.base + '/api/proxy?u=' + encodeURIComponent(target) + (eng.token ? '&token=' + encodeURIComponent(eng.token) : '');
+        }
 
         const IPTV_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/refs/heads/master/iptv/clean/clean_tv_main.m3u';
         const NEWS_URL = 'https://raw.githubusercontent.com/Chrisophy/Fassbrause/refs/heads/main/news.json';
@@ -1328,7 +1346,7 @@
         const BACKUP_KEYS = [
             'gez_kino_favs', 'gez_kino_watched', 'gez_kino_ratings', 'gez_kino_progress',
             'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_look', 'gez_kino_reminders', 'gez_kino_extra_channels', 'gez_kino_chan_epgonly', 'gez_kino_zoom',
-            'gez_kino_card_size', 'gez_kino_news_font'
+            'gez_kino_card_size', 'gez_kino_news_font', 'gez_kino_engine'
         ];
         const LAST_BACKUP_KEY = 'gez_kino_last_backup';
         let pendingRestoreData = null;
@@ -3666,6 +3684,20 @@
                 };
             }
 
+            const engBox = document.getElementById('actionEngineBox');
+            const engIn = document.getElementById('actionEngineInput');
+            const showEng = isTv && /personalstream\.tv|bild\.de/i.test(m.video_url || '');
+            engBox.style.display = showEng ? 'block' : 'none';
+            if (showEng) {
+                try { engIn.value = localStorage.getItem(ENGINE_KEY) || ''; } catch (e) {}
+                engIn.oninput = () => {
+                    try {
+                        const v = engIn.value.trim();
+                        if (v) localStorage.setItem(ENGINE_KEY, v); else localStorage.removeItem(ENGINE_KEY);
+                    } catch (e) {}
+                };
+            }
+
             const dlLink = document.getElementById('actionDownload');
             const showDl = !isTv && !isNews && !!m.video_url;
             dlLink.style.display = showDl ? 'flex' : 'none';
@@ -4260,13 +4292,15 @@
                 : (/bild\.personalstream\.tv/i.test(url) ? 'bild' : null);
             if (masterKey && canHlsJs) {
                 const candidates = [];
-                if (STREAM_MASTER_PROXY) candidates.push(STREAM_MASTER_PROXY.replace(/\/+$/, '') + '/' + masterKey);
+                const viaEngine = engineProxyUrl(url);
+                if (viaEngine) candidates.push(viaEngine);
                 candidates.push(new URL('streams/' + masterKey + '.m3u8', location.href).href);
                 const probe = (i) => {
                     if (i >= candidates.length) return Promise.reject(new Error('keine Quelle'));
                     const cand = candidates[i];
                     const sep = cand.indexOf('?') >= 0 ? '&' : '?';
-                    return fetch(cand + sep + 't=' + Date.now(), { cache: 'no-store' })
+                    const isEngine = cand === viaEngine;
+                    return fetch(isEngine ? cand : cand + sep + 't=' + Date.now(), { cache: 'no-store' })
                         .then(r => r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))
                         .then(txt => {
                             if (!/^#EXTM3U/.test(txt) || txt.indexOf('#EXT-X-STREAM-INF') < 0) throw new Error('keine Playlist');
