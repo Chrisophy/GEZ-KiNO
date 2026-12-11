@@ -1,0 +1,47 @@
+name: Stream-Master aktualisieren
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  streams:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Master-Playlisten holen
+        run: |
+          mkdir -p streams
+          UA='Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36'
+          ok=0
+          holen() {
+            if curl -fsSL --max-time 30 -A "$UA" "$2" -o "streams/$1.tmp" \
+              && head -1 "streams/$1.tmp" | grep -q '^#EXTM3U' \
+              && grep -q 'STREAM-INF' "streams/$1.tmp"; then
+              mv "streams/$1.tmp" "streams/$1.m3u8"
+              echo "OK: $1"
+              ok=$((ok+1))
+            else
+              rm -f "streams/$1.tmp"
+              echo "FEHLER: $1 nicht abrufbar"
+            fi
+          }
+          holen welt https://welt.personalstream.tv/v1/master.m3u8
+          holen bild https://bild.personalstream.tv/v1/master.m3u8
+          test "$ok" -gt 0
+
+      - name: Committen und pushen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add streams
+          git diff --cached --quiet && echo "Keine Aenderung" && exit 0
+          git commit -m "Stream-Master aktualisiert"
+          git pull --rebase
+          git push
