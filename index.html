@@ -719,6 +719,7 @@
         #lookModal button:focus .look-sub, #lookModal button:focus .look-name { color: #ffffff !important; }
 
         /* ===== Upgrades: Pause-Menü, Zuletzt gesehen, Hauptabend, Erinnerungen ===== */
+        #videoModal:has(#playerHUD.invisible) #zoomBtn { opacity: 0; pointer-events: none; }
         #pauseMenu button:focus, #remindToast button:focus {
             background-color: var(--focus-fill) !important;
             color: #ffffff !important;
@@ -974,7 +975,7 @@
 
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
-        <button type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
+        <button id="zoomBtn" type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
                 class="absolute top-4 right-4 z-30 bg-gray-950/80 border border-gray-700 text-gray-200 hover:text-white p-2.5 rounded-full shadow-lg backdrop-blur-md cursor-pointer active:scale-95 transition-all"
                 aria-label="Bildformat wechseln" title="Bildformat wechseln (Zoom) – für Touch-Geräte ohne Pfeiltasten">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
