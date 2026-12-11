@@ -674,6 +674,18 @@
             outline-offset: 2px;
             transform: scale(1.02);
         }
+        #actionModal > div, #ratingModal > div, #backupModal > div, #backupConfirmModal > div,
+        #exitModal > div, #lookModal > div, #yearsModal > div {
+            max-height: calc(100dvh - 1rem);
+            overflow-y: auto;
+            overscroll-behavior: contain;
+        }
+        #rouletteModal > div, #newsModal > div { max-height: calc(100dvh - 1rem); }
+        @media (max-height: 480px) {
+            #actionModal, #ratingModal, #backupModal, #backupConfirmModal, #exitModal, #lookModal, #yearsModal, #rouletteModal, #newsModal { padding: 0.25rem !important; }
+            #actionModal > div { padding: 0.75rem !important; }
+            #actionModal button, #actionModal a { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+        }
         #chanModal > div { background-color: #0f1623 !important; }
         @media (max-height: 480px) {
             #chanModal { padding: 0.25rem; }
@@ -4960,7 +4972,7 @@
             if (idx === -1) return;
             const nextIdx = (idx + (e.key === 'ArrowDown' ? 1 : -1) + focusable.length) % focusable.length;
             const target = focusable[nextIdx];
-            if (target) target.focus({ preventScroll: true });
+            if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'nearest' }); }
         }, true);
 
         document.getElementById('movieGrid').addEventListener('click', handleGridClick);
