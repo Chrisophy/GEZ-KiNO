@@ -4320,12 +4320,19 @@
             diagReset(!!getEngine() && /personalstream\.tv|bild\.de/i.test(url));
             diag('Engine: ' + (getEngine() ? getEngine().base : '-'));
             if (diagOn) {
-                ['playing', 'waiting', 'stalled', 'error', 'ended', 'loadedmetadata', 'resize'].forEach(ev => {
+                ['playing', 'error', 'ended', 'loadedmetadata'].forEach(ev => {
                     video.addEventListener(ev, () => {
                         if (activePlayToken !== myToken) return;
                         if (ev === 'loadedmetadata' || ev === 'resize') diag('Video ' + ev + ': ' + video.videoWidth + 'x' + video.videoHeight);
                         else if (ev === 'error') diag('Video error: ' + (video.error ? video.error.code + ' ' + (video.error.message || '') : '?'));
                         else diag('Video ' + ev + ' @' + video.currentTime.toFixed(1) + 's');
+                        if (ev === 'playing' && !video._diagHide) {
+                            video._diagHide = setTimeout(() => {
+                                video._diagHide = null;
+                                const d = document.getElementById('playerDiag');
+                                if (d && activePlayToken === myToken) d.style.display = 'none';
+                            }, 12000);
+                        }
                     });
                 });
             }
@@ -4389,6 +4396,7 @@
             if (!modal || !video) return;
             activePlayToken = 0;
             diagReset(false);
+            if (video._diagHide) { clearTimeout(video._diagHide); video._diagHide = null; }
             if (video._nativeErrHandler) { video.removeEventListener('error', video._nativeErrHandler); video._nativeErrHandler = null; }
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
