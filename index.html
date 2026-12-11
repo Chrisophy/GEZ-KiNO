@@ -3655,7 +3655,7 @@
             if (canExternal) {
                 extBtn.onclick = () => {
                     try {
-                        const eu = new URL(m.video_url);
+                        const eu = new URL(withAdParams(m.video_url));
                         const scheme = eu.protocol.replace(':', '');
                         const intentUrl = 'intent://' + eu.host + eu.pathname + eu.search +
                             '#Intent;scheme=' + scheme + ';type=application/x-mpegURL;end';
@@ -4089,8 +4089,21 @@
             }
         }
 
+        function withAdParams(u) {
+            try {
+                const x = new URL(u);
+                if (/(^|\.)welt\.personalstream\.tv$/i.test(x.hostname) && !x.searchParams.has('ads.country')) {
+                    x.searchParams.set('ads.country', 'de');
+                    x.searchParams.set('ads.pf', 'welttv');
+                    return x.toString();
+                }
+            } catch (e) {}
+            return u;
+        }
+
         function openPlayer(url, title, returnEl) {
             if (!url) return;
+            url = withAdParams(url);
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
