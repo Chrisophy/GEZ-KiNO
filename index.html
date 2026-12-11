@@ -90,6 +90,7 @@
 
         header button:focus,
         #btnSizeReset:focus,
+        #btnSizeLock:focus,
         #btnBackToTop:focus {
             background-color: var(--focus-fill) !important;
             color: #ffffff !important;
@@ -873,6 +874,7 @@
         <nav id="azBar" tabindex="-1" class="relative z-10 flex-row items-center gap-1.5 pb-3 -mt-3 mb-3 scroll-smooth w-full overflow-x-auto no-scrollbar" style="display:none"></nav>
 
         <div id="sizeControl" class="flex items-center justify-end gap-2.5 mb-4 px-1 text-gray-400 select-none">
+            <button id="btnSizeLock" type="button" onclick="toggleSizeLock()" title="Regler sperren, damit er beim Scrollen nicht verstellt wird" aria-label="Regler sperren" aria-pressed="false" class="px-2.5 py-1 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-300 text-xs cursor-pointer flex-shrink-0">🔓</button>
             <span id="sizeLabel" class="text-[11px] font-semibold tracking-wide hidden sm:inline">Postergröße</span>
             <span class="ico-poster inline-block w-2.5 h-3.5 rounded-[3px] border-2 border-current opacity-70 flex-shrink-0" aria-hidden="true"></span>
             <span class="ico-font text-xs font-bold leading-none opacity-70 flex-shrink-0" style="display:none" aria-hidden="true">A</span>
@@ -1328,7 +1330,7 @@
         const BACKUP_KEYS = [
             'gez_kino_favs', 'gez_kino_watched', 'gez_kino_ratings', 'gez_kino_progress',
             'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_look', 'gez_kino_reminders', 'gez_kino_extra_channels', 'gez_kino_chan_epgonly', 'gez_kino_zoom',
-            'gez_kino_card_size', 'gez_kino_news_font'
+            'gez_kino_card_size', 'gez_kino_news_font', 'gez_kino_size_lock'
         ];
         const LAST_BACKUP_KEY = 'gez_kino_last_backup';
         let pendingRestoreData = null;
@@ -4903,6 +4905,9 @@
         });
 
         const CARD_SIZE_KEY = 'gez_kino_card_size';
+        const SIZE_LOCK_KEY = 'gez_kino_size_lock';
+        let sizeLocked = false;
+        try { sizeLocked = localStorage.getItem(SIZE_LOCK_KEY) === '1'; } catch (e) {}
         const NEWS_FONT_KEY = 'gez_kino_news_font';
         const CARD_SIZE_MIN = 80;
         const CARD_SIZE_MAX = 420;
@@ -4954,6 +4959,28 @@
             document.documentElement.style.setProperty('--news-scale', String(pct / 100));
         }
 
+        function applySizeLock() {
+            const slider = document.getElementById('cardSizeSlider');
+            const resetBtn = document.getElementById('btnSizeReset');
+            const lockBtn = document.getElementById('btnSizeLock');
+            const box = document.getElementById('sizeControl');
+            if (slider) slider.disabled = sizeLocked;
+            if (resetBtn) resetBtn.disabled = sizeLocked;
+            if (box) box.style.opacity = sizeLocked ? '0.55' : '';
+            if (lockBtn) {
+                lockBtn.textContent = sizeLocked ? '🔒' : '🔓';
+                lockBtn.setAttribute('aria-pressed', sizeLocked ? 'true' : 'false');
+                lockBtn.setAttribute('aria-label', sizeLocked ? 'Regler entsperren' : 'Regler sperren');
+                lockBtn.title = sizeLocked ? 'Regler ist gesperrt – zum Entsperren tippen' : 'Regler sperren, damit er beim Scrollen nicht verstellt wird';
+            }
+        }
+
+        function toggleSizeLock() {
+            sizeLocked = !sizeLocked;
+            try { localStorage.setItem(SIZE_LOCK_KEY, sizeLocked ? '1' : '0'); } catch (e) {}
+            applySizeLock();
+        }
+
         function setSizeControlMode(news) {
             const label = document.getElementById('sizeLabel');
             const slider = document.getElementById('cardSizeSlider');
@@ -4970,6 +4997,7 @@
             const grid = document.getElementById('movieGrid');
             const resetBtn = document.getElementById('btnSizeReset');
             if (!slider || !grid) return;
+            applySizeLock();
 
             const news = currentView === 'news';
             setSizeControlMode(news);
@@ -5002,6 +5030,7 @@
         }
 
         function resetCardSize() {
+            if (sizeLocked) return;
             if (currentView === 'news') {
                 newsFontCustom = false;
                 try { localStorage.removeItem(NEWS_FONT_KEY); } catch (e) {}
@@ -5040,6 +5069,7 @@
             syncCardSize();
 
             slider.addEventListener('keydown', (e) => {
+                if (sizeLocked) return;
                 if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
                     e.preventDefault();
                     e.stopPropagation();
@@ -5054,6 +5084,7 @@
             });
 
             slider.addEventListener('input', () => {
+                if (sizeLocked) return;
                 const value = parseInt(slider.value, 10);
                 if (currentView === 'news') {
                     newsFontCustom = true;
