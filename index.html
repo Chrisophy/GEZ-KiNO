@@ -4080,7 +4080,8 @@
             if (p && p.then) {
                 p.then(() => {
                     video.muted = false;
-                }).catch(() => {
+                }).catch((err) => {
+                    if (video.error || (err && err.name === 'NotSupportedError') || (err && err.name === 'AbortError')) return;
                     video.controls = true;
                     showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
                 });
@@ -4168,6 +4169,7 @@
                 video.canPlayType('application/x-mpegURL')
             );
             const canHlsJs = looksHls && typeof Hls !== 'undefined' && Hls.isSupported();
+            const extOnly = /personalstream\.tv|bild\.de/i.test(url);
             const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
             const myToken = ++playTokenCounter;
             activePlayToken = myToken;
@@ -4188,6 +4190,10 @@
                     video._nativeErrHandler = () => {
                         if (activePlayToken !== myToken) return;
                         stopNativeListener();
+                        if (extOnly) {
+                            showPlayerMessage('Dieser Sender läuft im Browser nicht.\nKarte gedrückt halten → „In externer App öffnen“ (VLC, Kodi).');
+                            return;
+                        }
                         const me = video.error;
                         const nativeInfo = me ? ('Code ' + me.code + (me.message ? ': ' + me.message : '')) : 'unbekannt';
                         if (playerIsLive && video.currentTime > 1 && nativeRestarts < 3) {
@@ -4475,6 +4481,7 @@
             document.addEventListener('webkitfullscreenchange', onFsChange);
             video.addEventListener('error', () => {
                 if (!isPlayerOpen || hlsInstance) return;
+                if (/personalstream\.tv|bild\.de/i.test(video.currentSrc || video.src || '')) return;
                 const code = video.error ? video.error.code : 0;
                 showPlayerMessage(code === 4
                     ? 'Dieses Format wird auf diesem Gerät nicht unterstützt.'
