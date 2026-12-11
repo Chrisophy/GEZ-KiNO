@@ -118,6 +118,15 @@
         #azBar::-webkit-scrollbar-track { background: #111827; }
         #azBar::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 9999px; }
 
+        #videoModal, #videoModal * {
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+        }
+        #videoModal:has(#playerHUD.invisible) #zoomBtn {
+            opacity: 0;
+            pointer-events: none;
+        }
+
         /* Leichtgewichtige Buttons: ohne Blur/Schatten, da 27 Stück auf einmal
            gerendert werden und das auf dem Fernseher spürbar Leistung kostet. */
         #azBar button {
@@ -976,7 +985,7 @@
 
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
-        <button type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
+        <button id="zoomBtn" type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
                 class="absolute top-4 right-4 z-30 bg-gray-950/80 border border-gray-700 text-gray-200 hover:text-white p-2.5 rounded-full shadow-lg backdrop-blur-md cursor-pointer active:scale-95 transition-all"
                 aria-label="Bildformat wechseln" title="Bildformat wechseln (Zoom) – für Touch-Geräte ohne Pfeiltasten">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -2465,7 +2474,6 @@
         }
 
         function startEpgLoad() {
-            return;
             if (epgState === 'ready' || epgState === 'loading') return;
             const refresh = () => { if (currentView === 'livetv') { updateGenreCounts(); filterResults(); } };
             loadEpg().then(refresh).catch(refresh);
@@ -4442,7 +4450,7 @@
                 hint.innerText = playerIsLive
                     ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  ▲▼ Bildformat  ·  Zurück beendet'
                     : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück = Pause-Menü';
-                hint.innerText += '  ·  Stand 11.12. 17:05 (ohne Sendeplan)';
+                hint.innerText += '  ·  Stand 11.12. 17:55';
             }
             updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
