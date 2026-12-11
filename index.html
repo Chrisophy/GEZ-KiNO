@@ -4140,7 +4140,7 @@
             const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
             const myToken = ++playTokenCounter;
             activePlayToken = myToken;
-            let triedNative = false, triedHlsJs = false;
+            let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0;
 
             const stopNativeListener = () => {
                 if (video._nativeErrHandler) {
@@ -4157,6 +4157,12 @@
                     video._nativeErrHandler = () => {
                         if (activePlayToken !== myToken) return;
                         stopNativeListener();
+                        if (playerIsLive && video.currentTime > 1 && nativeRestarts < 3) {
+                            nativeRestarts++;
+                            showPlayerMessage('Verbindung unterbrochen – neuer Versuch …');
+                            setTimeout(() => { if (activePlayToken === myToken) runNative(true); }, 1500);
+                            return;
+                        }
                         if (!triedHlsJs && canHlsJs) {
                             video.removeAttribute('src');
                             video.load();
@@ -4193,6 +4199,12 @@
                     } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.recoverMediaError();
+                    } else if (playerIsLive && hlsRestarts < 4) {
+                        hlsRestarts++;
+                        hls.destroy();
+                        if (hlsInstance === hls) hlsInstance = null;
+                        showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(' + (data.details || data.type) + ')');
+                        setTimeout(() => { if (activePlayToken === myToken) runHlsJs(); }, 1500);
                     } else if (!triedNative && canPlayNativeHls) {
                         hls.destroy();
                         if (hlsInstance === hls) hlsInstance = null;
@@ -4203,6 +4215,7 @@
                     }
                 });
                 hls.on(Hls.Events.MANIFEST_PARSED, () => {
+                    hidePlayerMessage();
                     hls.subtitleDisplay = false;
                     hls.subtitleTrack = -1;
                     startPlayback(video);
