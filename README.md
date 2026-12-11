@@ -1,4 +1,4 @@
-<img width="650" height="650" alt="icon" src="https://github.com/user-attachments/assets/11cf51c6-40fd-47c3-90c0-1f904d6050e8" />
+<img width="650" height="650" alt="icon" src="[https://github.com/user-attachments/assets/11cf51c6-40fd-47c3-90c0-1f904d6050e8](https://raw.githubusercontent.com/Chrisophy/GEZ-KiNO/main/icon.png)" />
 
 Was ist [GEZ] KiNO?
 
