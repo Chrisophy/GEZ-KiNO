@@ -21,12 +21,15 @@
 
     <script>
         (function() {
-            const savedTheme = localStorage.getItem('gez_kino_theme');
-            if (savedTheme === 'light') {
-                document.documentElement.classList.remove('dark');
-            } else {
-                document.documentElement.classList.add('dark');
-            }
+            const h = document.documentElement;
+            let look = 'nacht';
+            try {
+                look = localStorage.getItem('gez_kino_look') || (localStorage.getItem('gez_kino_theme') === 'light' ? 'tag' : 'nacht');
+            } catch (e) {}
+            if (!/^(nacht|tag|klassik|minze|beere|konsole)$/.test(look)) look = 'nacht';
+            h.setAttribute('data-look', look);
+            h.classList.toggle('dark', look !== 'tag');
+            h.classList.toggle('sk', look !== 'nacht' && look !== 'tag');
         })();
     </script>
 
@@ -509,6 +512,204 @@
         html:not(.dark) .epg-prog { background: #e2e8f0; border-color: rgba(0,0,0,0.12); }
         html:not(.dark) .epg-prog.is-now { background: #bfdbfe; border-color: #3b82f6; }
         html:not(.dark) .epg-t, html:not(.dark) .epg-tick, html:not(.dark) .epg-corner { color: #475569; }
+
+        /* ===== Looks (Skins aus MovieScout): Nacht, Tag, Klassik 95, Minze, Himbeere, Konsole ===== */
+        html[data-look="klassik"] {
+            --l-bg: #008080; --l-bgimg: none; --l-bg2: #c0c0c0; --l-panel: #c0c0c0; --l-panel2: #d4d0c8;
+            --l-line: #808080; --l-ink: #000000; --l-mut: #404040; --l-acc: #000080; --l-acc-ink: #ffffff;
+            --focus-fill: #000080; --focus-ring: #000000;
+            --radius-lg: 0px; --radius-xl: 0px; --radius-2xl: 0px; --radius-3xl: 0px;
+        }
+        html[data-look="minze"] {
+            --l-bg: #0f2a26; --l-bgimg: radial-gradient(120% 100% at 15% 0%, #5fa84a 0%, #1f6a4a 40%, #0b2b2f 100%);
+            --l-bg2: #15352f; --l-panel: #1d2a27; --l-panel2: #2a3d38;
+            --l-line: #3d5a52; --l-ink: #f2faf4; --l-mut: #a9c7b8; --l-acc: #87cf3e; --l-acc-ink: #10230a;
+            --focus-fill: #3f7d1e; --focus-ring: #eaffd0;
+            --radius-lg: 6px; --radius-xl: 8px; --radius-2xl: 10px; --radius-3xl: 14px;
+        }
+        html[data-look="beere"] {
+            --l-bg: #2a0f26; --l-bgimg: radial-gradient(110% 90% at 20% 15%, #f0789c 0%, #b8315f 32%, #5a1d44 66%, #220c22 100%);
+            --l-bg2: #35142f; --l-panel: #3a2433; --l-panel2: #4f3146;
+            --l-line: #6b4560; --l-ink: #ffffff; --l-mut: #e0bfd2; --l-acc: #ff5d8f; --l-acc-ink: #2a0614;
+            --focus-fill: #a3174f; --focus-ring: #ffd6e4;
+            --radius-lg: 4px; --radius-xl: 6px; --radius-2xl: 8px; --radius-3xl: 12px;
+        }
+        html[data-look="konsole"] {
+            --l-bg: #050a1c;
+            --l-bgimg: radial-gradient(90% 70% at 85% -10%, rgba(86,128,255,.5) 0%, transparent 60%), radial-gradient(80% 70% at 0% 105%, rgba(0,84,184,.55) 0%, transparent 62%), linear-gradient(165deg, #0b1535 0%, #050a1c 55%, #02040c 100%);
+            --l-bg2: #0a1230; --l-panel: #0e1735; --l-panel2: #1a2650;
+            --l-line: #2a3a70; --l-ink: #ffffff; --l-mut: #9db0e0; --l-acc: #4f8cff; --l-acc-ink: #ffffff;
+            --focus-fill: #1f4fcf; --focus-ring: #ffffff;
+            --radius-lg: 14px; --radius-xl: 18px; --radius-2xl: 24px; --radius-3xl: 32px;
+        }
+
+        html.sk {
+            --color-gray-100: var(--l-ink);
+            --color-gray-200: var(--l-ink);
+            --color-gray-300: color-mix(in srgb, var(--l-ink) 90%, var(--l-bg2));
+            --color-gray-400: var(--l-mut);
+            --color-gray-500: color-mix(in srgb, var(--l-mut) 75%, var(--l-bg2));
+            --color-gray-600: var(--l-line);
+            --color-gray-700: var(--l-line);
+            --color-gray-800: var(--l-panel2);
+            --color-gray-900: var(--l-panel);
+            --color-gray-950: var(--l-bg2);
+            --color-blue-400: var(--l-acc);
+            --color-blue-500: var(--l-acc);
+            --color-blue-600: var(--l-acc);
+        }
+        html.sk body {
+            background: var(--l-bgimg) fixed;
+            background-color: var(--l-bg);
+            color: var(--l-ink);
+        }
+        html.sk .bg-gray-900, html.sk button.bg-gray-900,
+        html.sk .bg-gray-950\/50, html.sk button.bg-gray-950\/50,
+        html.sk .bg-gray-800, html.sk button.bg-gray-800,
+        html.sk .bg-gray-800\/80, html.sk button.bg-gray-800\/80 {
+            background-color: color-mix(in srgb, var(--l-panel) 78%, transparent) !important;
+        }
+        html.sk button.bg-gray-800:hover, html.sk button.bg-gray-800\/80:hover, html.sk button.bg-gray-900:hover {
+            background-color: color-mix(in srgb, var(--l-panel2) 90%, transparent) !important;
+        }
+        html.sk .bg-blue-600, html.sk button.bg-blue-600 {
+            background-color: color-mix(in srgb, var(--l-acc) 55%, transparent) !important;
+            color: #ffffff;
+        }
+        html.sk .bg-blue-600:hover, html.sk button.bg-blue-600:hover {
+            background-color: color-mix(in srgb, var(--l-acc) 75%, transparent) !important;
+            box-shadow: inset 0 1px 0 0 rgba(255,255,255,.5), 0 0 20px color-mix(in srgb, var(--l-acc) 50%, transparent) !important;
+        }
+        html.sk .active-glow {
+            box-shadow: inset 0 1px 0 0 rgba(255,255,255,.4), 0 0 20px color-mix(in srgb, var(--l-acc) 45%, transparent) !important;
+        }
+        html.sk #genreLeiste, html.sk #azBar { scrollbar-color: var(--l-acc) var(--l-panel); }
+        html.sk #genreLeiste::-webkit-scrollbar-track, html.sk #azBar::-webkit-scrollbar-track { background: var(--l-panel); }
+        html.sk #genreLeiste::-webkit-scrollbar-thumb, html.sk #azBar::-webkit-scrollbar-thumb { background: var(--l-acc); }
+        html.sk #cardSizeSlider::-webkit-slider-runnable-track { background: var(--l-panel2); }
+        html.sk #cardSizeSlider::-moz-range-track { background: var(--l-panel2); }
+        html.sk #cardSizeSlider::-webkit-slider-thumb { background: var(--l-acc); }
+        html.sk #cardSizeSlider::-moz-range-thumb { background: var(--l-acc); }
+        html.sk .news-icon { background: var(--l-bg2); }
+        html.sk .news-meta { color: var(--l-mut); }
+        html.sk .news-meta .news-src, html.sk .news-badge { color: var(--l-acc); }
+        html.sk .epg-scroller { background: var(--l-bg2); border-color: var(--l-line); }
+        html.sk .epg-head, html.sk .epg-corner { background: var(--l-bg2); }
+        html.sk .epg-ch { background: var(--l-panel); }
+        html.sk .epg-ch span, html.sk .epg-n { color: var(--l-ink); }
+        html.sk .epg-prog { background: var(--l-panel2); border-color: var(--l-line); }
+        html.sk .epg-prog.is-now { background: var(--focus-fill); border-color: var(--l-acc); }
+        html.sk .epg-t, html.sk .epg-tick, html.sk .epg-corner, html.sk .epg-empty { color: var(--l-mut); }
+        html.sk .epg-row, html.sk .epg-tick, html.sk .epg-ch, html.sk .epg-corner { border-color: var(--l-line); }
+        html.sk .epg-bar > span { background: var(--l-acc); }
+        html.sk .movie-card:focus { background-color: color-mix(in srgb, var(--focus-fill) 45%, transparent) !important; }
+        html.sk input[type="range"] { accent-color: var(--l-acc); }
+
+        html[data-look="minze"] header { border-bottom: 1px solid rgba(135,207,62,.35); padding-bottom: .9rem; }
+        html[data-look="beere"] header { border-bottom: 2px solid var(--l-acc); padding-bottom: .9rem; }
+
+        html[data-look="konsole"] header button, html[data-look="konsole"] #genreLeiste button { border-radius: 999px !important; }
+        html[data-look="konsole"] #movieGrid .movie-card:focus {
+            box-shadow: 0 0 0 3px #ffffff, 0 0 26px rgba(120,170,255,.85) !important;
+            outline-width: 0;
+        }
+        html[data-look="konsole"] #genreLeiste button:focus, html[data-look="konsole"] header button:focus {
+            box-shadow: 0 0 0 3px #ffffff, 0 0 22px rgba(120,170,255,.85) !important;
+        }
+
+        html[data-look="klassik"] body { font-family: Tahoma, "DejaVu Sans", Verdana, system-ui, sans-serif; }
+        html[data-look="klassik"] button {
+            backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+            border: 2px solid !important;
+            border-color: #ffffff #404040 #404040 #ffffff !important;
+            box-shadow: inset -1px -1px #808080, inset 1px 1px #dfdfdf !important;
+            transform: none !important;
+            color: #000000;
+        }
+        html[data-look="klassik"] button:hover { background-color: #d4d0c8 !important; }
+        html[data-look="klassik"] button:active {
+            border-color: #404040 #ffffff #ffffff #404040 !important;
+            box-shadow: inset 1px 1px #808080 !important;
+        }
+        html[data-look="klassik"] .bg-blue-600, html[data-look="klassik"] button.bg-blue-600 {
+            background-color: #000080 !important; color: #ffffff !important;
+        }
+        html[data-look="klassik"] .bg-blue-600:hover, html[data-look="klassik"] button.bg-blue-600:hover {
+            background-color: #1010a0 !important;
+        }
+        html[data-look="klassik"] .bg-emerald-600, html[data-look="klassik"] button.bg-emerald-600 {
+            background-color: #008000 !important; color: #ffffff;
+        }
+        html[data-look="klassik"] .active-glow { box-shadow: inset -1px -1px #00004d, inset 1px 1px #4040c0 !important; }
+        html[data-look="klassik"] .movie-card, html[data-look="klassik"] .news-card,
+        html[data-look="klassik"] [id$="Modal"] > div, html[data-look="klassik"] #banner-container {
+            border: 2px solid; border-color: #ffffff #404040 #404040 #ffffff;
+            box-shadow: inset -1px -1px #808080, inset 1px 1px #dfdfdf;
+        }
+        html[data-look="klassik"] .bg-gray-900, html[data-look="klassik"] button.bg-gray-900, html[data-look="klassik"] .bg-gray-900\/90,
+        html[data-look="klassik"] .bg-gray-950, html[data-look="klassik"] .bg-gray-950\/50,
+        html[data-look="klassik"] .bg-gray-950\/80, html[data-look="klassik"] .bg-gray-950\/90,
+        html[data-look="klassik"] .bg-gray-800, html[data-look="klassik"] button.bg-gray-800, html[data-look="klassik"] button.bg-gray-800\/80, html[data-look="klassik"] .bg-gray-800\/80 {
+            background-color: #c0c0c0 !important;
+        }
+        html[data-look="klassik"] input#searchBar { background-color: #ffffff !important; color: #000000; border: 2px solid; border-color: #808080 #ffffff #ffffff #808080; }
+        html[data-look="klassik"] #statusMessage, html[data-look="klassik"] #movieGrid > .text-gray-500, html[data-look="klassik"] #movieGrid > .text-gray-400 { color: #000000 !important; }
+        html[data-look="klassik"] #movieGrid .movie-card:focus { background-color: #000080 !important; outline-color: #000000; }
+        html[data-look="klassik"] #movieGrid .movie-card:focus h3, html[data-look="klassik"] #movieGrid .movie-card:focus p, html[data-look="klassik"] #movieGrid .movie-card:focus span:not(.card-badge) { color: #ffffff !important; }
+
+        html.sk #lookModal > div { background-color: var(--l-panel) !important; }
+        #lookModal button:focus, #lookModal button:focus-visible {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 1px !important;
+        }
+        #lookModal button:focus .look-sub, #lookModal button:focus .look-name { color: #ffffff !important; }
+
+        /* ===== Upgrades: Pause-Menü, Zuletzt gesehen, Hauptabend, Erinnerungen ===== */
+        #pauseMenu button:focus, #remindToast button:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+            transform: scale(1.02);
+        }
+        #chanModal > div { background-color: #0f1623 !important; }
+        @media (max-height: 480px) {
+            #chanModal { padding: 0.25rem; }
+            #chanModal > div { padding: 0.5rem; max-height: calc(100dvh - 0.5rem); }
+            #chanModal h2, #cmInfo { display: none; }
+            #cmChips { max-height: 2.6rem; padding-bottom: 0.25rem; }
+            #cmList { min-height: 3rem !important; margin-top: 0.4rem; }
+            #cmDone { margin-top: 0.4rem; padding-top: 0.5rem; padding-bottom: 0.5rem; }
+        }
+        html.sk #chanModal > div, html[data-look="tag"] #chanModal > div { background-color: var(--l-panel) !important; }
+        #chanModal button:focus, #chanModal input:focus {
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+        }
+        #chanModal .cm-row:focus, #chanModal #cmDone:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+        }
+        #chanModal .cm-row:focus .cm-sub { color: #ffffff !important; }
+        #pauseMenu > div, #remindToast > div { background-color: #0f1623 !important; }
+        html.sk #pauseMenu > div, html.sk #remindToast > div { background-color: var(--l-panel) !important; }
+        html[data-look="tag"] #pauseMenu > div, html[data-look="tag"] #remindToast > div { background-color: var(--l-panel) !important; }
+        #recentRow { scrollbar-width: thin; scrollbar-color: #3b82f6 #1f2937; }
+        #recentRow .rc:focus {
+            outline: 5px solid var(--focus-ring);
+            outline-offset: -5px;
+            background-color: rgba(30, 58, 138, 0.45) !important;
+            transform: scale(1.04);
+            z-index: 5;
+        }
+        html.sk #recentRow { scrollbar-color: var(--l-acc) var(--l-panel); }
+        html.sk #recentRow .rc:focus { background-color: color-mix(in srgb, var(--focus-fill) 45%, transparent) !important; }
+        html[data-look="konsole"] #recentRow .rc:focus { box-shadow: 0 0 0 3px #ffffff, 0 0 26px rgba(120,170,255,.85); outline-width: 0; }
+        html[data-look="klassik"] #recentRow .rc { border: 2px solid; border-color: #ffffff #404040 #404040 #ffffff; }
+        html[data-look="klassik"] #recentRow .rc:focus { background-color: #000080 !important; }
+        html[data-look="klassik"] #recentRow .rc:focus div { color: #ffffff !important; }
     </style>    
 
     <link rel="manifest" href="manifest.json">
@@ -550,8 +751,8 @@
                     <button id="btnBackup" onclick="openBackupModal()" type="button" aria-label="Backup" title="Backup erstellen oder wiederherstellen" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-emerald-400 hover:text-emerald-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
                         <span class="text-base sm:text-lg select-none">💾</span>
                     </button>
-                    <button id="btnThemeToggle" onclick="toggleTheme()" type="button" aria-label="Design-Modus wechseln" title="Tag / Nacht Modus umschalten" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-yellow-400 hover:text-yellow-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
-                        <span id="themeToggleIcon" class="text-base sm:text-lg select-none">☀️</span>
+                    <button id="btnThemeToggle" onclick="openLookModal()" type="button" aria-label="Look wählen" title="Look wählen (Nacht, Tag, Klassik 95, Minze, Himbeere, Konsole)" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-yellow-400 hover:text-yellow-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
+                        <span id="themeToggleIcon" class="text-base sm:text-lg select-none">🎨</span>
                     </button>
                 </div>
             </div>
@@ -569,6 +770,13 @@
             <span class="ico-font text-2xl font-bold leading-none opacity-70 flex-shrink-0" style="display:none" aria-hidden="true">A</span>
             <button id="btnSizeReset" type="button" onclick="resetCardSize()" title="Auf Standardgröße zurücksetzen" aria-label="Postergröße zurücksetzen" class="invisible px-2.5 py-1 rounded-xl bg-gray-900/90 border border-gray-800 text-gray-300 text-xs cursor-pointer flex-shrink-0">↺</button>
         </div>
+
+        <section id="recentWrap" class="hidden mb-5" aria-label="Zuletzt gesehen">
+            <div class="flex items-baseline justify-between mb-2 px-1">
+                <h2 class="text-sm font-bold text-gray-200 tracking-wide">🕒 Zuletzt gesehen</h2>
+            </div>
+            <div id="recentRow" class="flex gap-3 overflow-x-auto px-1.5 py-2 scroll-smooth"></div>
+        </section>
 
         <main id="movieGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5 sm:gap-4">
             <div id="statusMessage" class="text-center col-span-full py-20 text-gray-500 font-medium animate-pulse">Lade Filme...</div>
@@ -603,8 +811,55 @@
         </div>
     </div>
     
+    <div id="chanModal" class="fixed inset-0 bg-black/60 hidden z-50 justify-center items-center p-2 sm:p-4">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-xl w-full p-3 sm:p-4 flex flex-col max-h-[calc(100dvh-1rem)] shadow-2xl">
+            <h2 class="flex-none text-base sm:text-lg font-bold text-center text-gray-100 tracking-wide">📡 Sender wählen</h2>
+            <p id="cmInfo" class="flex-none text-[11px] text-gray-400 text-center mt-1 mb-2"></p>
+            <div id="cmChips" class="flex-none flex flex-wrap gap-2 max-h-24 overflow-y-auto px-1 pb-2"></div>
+            <div class="flex-none flex gap-2 items-stretch">
+                <input id="cmSearch" type="text" autocomplete="off" placeholder="Sender suchen …" class="min-w-0 flex-1 bg-gray-800/80 text-white px-4 py-2.5 rounded-xl text-sm border border-gray-700 focus:outline-none">
+                <button id="cmEpgToggle" type="button" class="flex-none px-3 rounded-xl text-xs font-bold border cursor-pointer"></button>
+            </div>
+            <div id="cmList" class="flex-1 min-h-[5rem] overflow-y-auto mt-2 flex flex-col gap-1.5 pr-1"></div>
+            <button id="cmDone" type="button" onclick="closeChanModal()" class="flex-none mt-2 w-full px-4 py-2.5 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">FERTIG</button>
+        </div>
+    </div>
+
+    <div id="lookModal" class="fixed inset-0 bg-black/50 hidden z-50 justify-center items-center p-4">
+        <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-sm w-full p-5 flex flex-col max-h-[90vh] shadow-2xl">
+            <h2 class="text-lg font-bold mb-1 text-center text-gray-100 tracking-wide">🎨 Look wählen</h2>
+            <p class="text-gray-400 text-[11px] text-center mb-3">Wird sofort angewendet und gemerkt.</p>
+            <div id="lookList" class="flex flex-col gap-2 mb-3 overflow-y-auto pr-1"></div>
+            <button tabindex="0" onclick="closeLookModal()" class="w-full bg-gray-800 hover:bg-gray-700 text-gray-300 font-bold py-2.5 rounded-xl transition-colors text-xs border border-gray-700">ZURÜCK</button>
+        </div>
+    </div>
+
+    <div id="remindToast" class="fixed inset-x-0 top-4 hidden z-[65] justify-center px-4">
+        <div class="bg-gray-900 border border-blue-500/50 rounded-3xl max-w-sm w-full p-4 shadow-2xl text-center">
+            <div class="text-xs text-blue-400 font-bold tracking-wide">⏰ ERINNERUNG</div>
+            <div id="remindTitle" class="font-bold text-gray-100 mt-1 leading-snug"></div>
+            <div id="remindMeta" class="text-xs text-gray-400 mt-1"></div>
+            <div class="flex gap-2 mt-3">
+                <button id="btnRemindWatch" type="button" onclick="remindWatch()" class="flex-1 px-3 py-2.5 rounded-xl font-bold text-xs bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶ ANSEHEN</button>
+                <button id="btnRemindClose" type="button" onclick="closeRemindToast()" class="flex-1 px-3 py-2.5 rounded-xl font-bold text-xs bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">SCHLIESSEN</button>
+            </div>
+        </div>
+    </div>
+
     <div id="videoModal" tabindex="-1" class="fixed inset-0 bg-black hidden z-50 flex flex-col justify-center items-center w-full h-full select-none cursor-pointer">
         <video id="mainVideoPlayer" autoplay playsinline poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" class="w-full h-full object-contain bg-black"></video>
+
+        <div id="pauseMenu" class="absolute inset-0 z-30 hidden flex-col items-center justify-center bg-black/70" onclick="event.stopPropagation()">
+            <div class="bg-gray-900 border border-gray-800 rounded-3xl w-[min(92vw,22rem)] p-5 text-center shadow-2xl">
+                <div class="text-xs text-blue-400 font-bold tracking-wide">PAUSE</div>
+                <div id="pauseTitle" class="font-bold text-gray-100 mt-1 leading-snug line-clamp-2"></div>
+                <div id="pauseTime" class="text-xs text-gray-400 font-mono mt-1 mb-4"></div>
+                <div class="flex flex-col gap-2">
+                    <button id="btnPauseResume" type="button" onclick="event.stopPropagation(); closePauseMenu(true)" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶  Weiter ansehen</button>
+                    <button id="btnPauseExit" type="button" onclick="event.stopPropagation(); closePlayer()" class="w-full px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-200 cursor-pointer">■  Beenden</button>
+                </div>
+            </div>
+        </div>
 
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
@@ -762,6 +1017,7 @@
             <div class="flex flex-col gap-2">
                 <button id="actionPlay" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-blue-600 hover:bg-blue-500 text-white cursor-pointer active-glow">▶  Abspielen</button>
                 <button id="actionFav" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer">☆  Zu Favoriten hinzufügen</button>
+                <button id="actionRemind" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">⏰  Erinnerung setzen</button>
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
@@ -777,6 +1033,7 @@
     </button>
 
     <script>
+        const IPTV_FULL_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/iptv/clean/clean.m3u';
         const IPTV_URL = 'https://raw.githubusercontent.com/jnk22/kodinerds-iptv/refs/heads/master/iptv/clean/clean_tv_main.m3u';
         const NEWS_URL = 'https://raw.githubusercontent.com/Chrisophy/Fassbrause/refs/heads/main/news.json';
         
@@ -867,31 +1124,84 @@
             return m._tvFilm;
         } 
 
-        function toggleTheme() {
+        const LOOKS = [
+            { id: 'nacht',   name: 'Nacht',      sub: 'Dunkel, blau (Standard)',                     sw: ['#0b0f17', '#111827', '#2563eb'], meta: '#0b0f17' },
+            { id: 'tag',     name: 'Tag',        sub: 'Hell, ruhig',                                 sw: ['#f1f5f9', '#ffffff', '#2563eb'], meta: '#f1f5f9' },
+            { id: 'klassik', name: 'Klassik 95', sub: 'Graue Leiste mit Relief, türkise Fläche, eckig', sw: ['#008080', '#c0c0c0', '#000080'], meta: '#008080' },
+            { id: 'minze',   name: 'Minze',      sub: 'Dunkles Grün, frisch, abgerundet',            sw: ['#0f2a26', '#1d2a27', '#87cf3e'], meta: '#0f2a26' },
+            { id: 'beere',   name: 'Himbeere',   sub: 'Rosa auf Pflaume',                            sw: ['#2a0f26', '#3a2433', '#ff5d8f'], meta: '#2a0f26' },
+            { id: 'konsole', name: 'Konsole',    sub: 'Dunkelblau, große runde Formen, heller Fokus', sw: ['#050a1c', '#0e1735', '#4f8cff'], meta: '#050a1c' }
+        ];
+
+        function currentLook() {
+            const id = document.documentElement.getAttribute('data-look');
+            return LOOKS.some(l => l.id === id) ? id : 'nacht';
+        }
+
+        function applyLook(id, save = true) {
+            const look = LOOKS.find(l => l.id === id) || LOOKS[0];
             const html = document.documentElement;
-            const isDark = html.classList.contains('dark');
-            if (isDark) {
-                html.classList.remove('dark');
-                localStorage.setItem('gez_kino_theme', 'light');
-            } else {
-                html.classList.add('dark');
-                localStorage.setItem('gez_kino_theme', 'dark');
+            html.setAttribute('data-look', look.id);
+            html.classList.toggle('dark', look.id !== 'tag');
+            html.classList.toggle('sk', look.id !== 'nacht' && look.id !== 'tag');
+            if (save) {
+                try { localStorage.setItem('gez_kino_look', look.id); } catch (e) {}
             }
             updateThemeUI();
+            renderLookList();
         }
 
         function updateThemeUI() {
-            const isDark = document.documentElement.classList.contains('dark');
-            const icon = document.getElementById('themeToggleIcon');
+            const look = LOOKS.find(l => l.id === currentLook()) || LOOKS[0];
             const themeMeta = document.querySelector('meta[name="theme-color"]');
-            
-            if (icon) {
-                icon.innerText = isDark ? '☀️' : '🌙';
-            }
-            if (themeMeta) {
-                themeMeta.setAttribute('content', isDark ? '#0b0f17' : '#f1f5f9');
+            if (themeMeta) themeMeta.setAttribute('content', look.meta);
+        }
+
+        function renderLookList() {
+            const list = document.getElementById('lookList');
+            if (!list) return;
+            const cur = currentLook();
+            const focusId = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.look : null;
+            list.innerHTML = '';
+            LOOKS.forEach(l => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.setAttribute('tabindex', '0');
+                btn.dataset.look = l.id;
+                btn.className = 'look-btn w-full flex items-center gap-3 text-left px-3 py-2.5 rounded-xl text-sm cursor-pointer ' + (l.id === cur ? 'bg-blue-600 text-white font-bold active-glow' : 'bg-gray-800/80 hover:bg-gray-700 text-gray-100');
+                const dots = l.sw.map(c => `<span class="inline-block w-4 h-6 rounded-sm border border-white/30" style="background:${c}"></span>`).join('');
+                btn.innerHTML = `<span class="flex flex-shrink-0 gap-0.5">${dots}</span><span class="min-w-0 flex-1"><span class="look-name block font-bold">${esc(l.name)}</span><span class="look-sub block text-[10px] font-normal opacity-70 leading-tight">${esc(l.sub)}</span></span><span class="flex-shrink-0 font-bold">${l.id === cur ? '✓' : ''}</span>`;
+                btn.onclick = () => { applyLook(l.id); const again = document.querySelector(`#lookList [data-look="${l.id}"]`); if (again) again.focus(); };
+                list.appendChild(btn);
+            });
+            if (focusId) {
+                const again = list.querySelector(`[data-look="${focusId}"]`);
+                if (again) again.focus({ preventScroll: true });
             }
         }
+
+        function openLookModal() {
+            renderLookList();
+            document.getElementById('lookModal').style.display = 'flex';
+            setTimeout(() => {
+                const cur = document.querySelector(`#lookList [data-look="${currentLook()}"]`) || document.querySelector('#lookList button');
+                if (cur) cur.focus();
+            }, 30);
+        }
+
+        function closeLookModal() {
+            document.getElementById('lookModal').style.display = 'none';
+            const btn = document.getElementById('btnThemeToggle');
+            if (btn) btn.focus({ preventScroll: true });
+        }
+
+        document.getElementById('lookModal').addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' || e.key === 'Backspace' || e.key === 'GoBack' || e.key === 'BrowserBack') {
+                e.preventDefault();
+                e.stopPropagation();
+                closeLookModal();
+            }
+        });
 
         // Backup / Wiederherstellen: alle Nutzerdaten (Favoriten, Gesehen, eigene
         // Bewertungen, Weiterschauen-Fortschritt) und Einstellungen landen in EINER
@@ -901,7 +1211,7 @@
         // über neuere Daten drübergespielt wird.
         const BACKUP_KEYS = [
             'gez_kino_favs', 'gez_kino_watched', 'gez_kino_ratings', 'gez_kino_progress',
-            'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_zoom',
+            'gez_kino_hide_tv', 'gez_kino_tv_mode', 'gez_kino_theme', 'gez_kino_look', 'gez_kino_reminders', 'gez_kino_extra_channels', 'gez_kino_chan_epgonly', 'gez_kino_zoom',
             'gez_kino_card_size', 'gez_kino_news_font'
         ];
         const LAST_BACKUP_KEY = 'gez_kino_last_backup';
@@ -1011,6 +1321,9 @@
             if (!pendingRestoreData || typeof pendingRestoreData.data !== 'object') {
                 closeBackupConfirmModal();
                 return;
+            }
+            if (pendingRestoreData.data.gez_kino_look === undefined) {
+                try { localStorage.removeItem('gez_kino_look'); } catch (e) {}
             }
             BACKUP_KEYS.forEach(k => {
                 const v = pendingRestoreData.data[k];
@@ -1170,10 +1483,16 @@
                         currentChannel = null;
                     }
                 }
+                mergeExtraChannels();
                 normalizeItems(liveTvChannels, m => m.title.toLowerCase());
                 liveTvChannels.sort((a, b) => collator.compare(a.title, b.title));
             } catch (err) {
                 console.error("Fehler beim IPTV-Parsing:", err);
+                if (!liveTvChannels.some(c => !c._extra)) {
+                    mergeExtraChannels();
+                    normalizeItems(liveTvChannels, m => m.title.toLowerCase());
+                    liveTvChannels.sort((a, b) => collator.compare(a.title, b.title));
+                }
             } finally {
                 document.getElementById('scanner')?.classList.add('hidden');
             }
@@ -1273,9 +1592,14 @@
             return !isNaN(rat) && rat >= min && (max >= 10 ? rat <= max : rat < max);
         }
 
+        const GENRE_PRIME = '🌙 Hauptabend';
+        const GENRE_REMIND = '⏰ Erinnerungen';
+
         function getGenreCounts() {
             const counts = { "Alle": 0, "Neu hinzugefügt": 0, "Sonstige": 0, "Nach Jahren": 0, "Nach Bewertung": 0, "⭐ Favoriten": 0, "👁 Gesehen": 0, "⏯ Weiterschauen": 0, "🌟 Meine Bewertung": 0, "_ratingBucket": 0 };
             Object.values(GENRES_MAP).forEach(g => counts[g] = 0);
+            counts[GENRE_PRIME] = 0;
+            counts[GENRE_REMIND] = 0;
 
             const isRatingBucket = currentGenre.startsWith('Rating: ');
             let bucketMin = 0, bucketMax = 10;
@@ -1341,6 +1665,13 @@
                     }
                 }
             });
+            if (currentView === 'livetv') {
+                counts[GENRE_REMIND] = activeReminders().length;
+                if (epgState === 'ready') {
+                    const ts = primeSlot().ts;
+                    liveTvChannels.forEach(m => { if (progAtTime(epgFor(m), ts)) counts[GENRE_PRIME]++; });
+                }
+            }
             return counts;
         }
 
@@ -1365,7 +1696,7 @@
                 });
                 genres = ['News-Quelle-Umschalter', 'Alle', '⭐ Favoriten', ...Array.from(newsCats).sort()];
             } else {
-                genres = ['TV-Ansicht-Umschalter', 'Alle', '⭐ Favoriten'];
+                genres = ['TV-Ansicht-Umschalter', 'Sender-Auswahl', 'Alle', '⭐ Favoriten', GENRE_PRIME, GENRE_REMIND];
             }
         
             leiste.innerHTML = '';
@@ -1385,6 +1716,17 @@
                     btn.onclick = () => {
                         btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
                         toggleNewsSource();
+                    };
+                } else if (g === 'Sender-Auswahl') {
+                    btn.id = "btnChanPick";
+                    btn.className = "flex-shrink-0 min-w-[120px] px-3.5 py-1.5 rounded-xl text-center flex flex-col justify-center transition-all cursor-pointer border font-semibold shadow-sm bg-gray-900 border-gray-800 text-blue-400 hover:border-blue-500/50 focus:outline-none focus:ring-2 focus:ring-blue-500";
+                    btn.innerHTML = `
+                        <span class="text-xs tracking-wide font-bold">📡 Sender wählen</span>
+                        <span class="text-[9px] opacity-60 font-medium">(${extraChannels.length ? extraChannels.length + ' zusätzlich' : 'Liste erweitern'})</span>
+                    `;
+                    btn.onclick = () => {
+                        btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                        openChanModal();
                     };
                 } else if (g === 'TV-Ansicht-Umschalter') {
                     btn.id = "btnToggleTvMode";
@@ -1449,6 +1791,7 @@
                             currentGenre = g;
                             document.getElementById('searchBar').value = '';
                             setActiveGenreStyling();
+                            if (currentView === 'livetv') syncCardSize();
                             filterResults();
                         }
                     };
@@ -1462,7 +1805,7 @@
             
             genreButtons.forEach(btn => {
                 const g = btn.getAttribute('data-genre');
-                if (g === 'TV-Filme-Umschalter' || g === 'News-Quelle-Umschalter' || g === 'TV-Ansicht-Umschalter') return;
+                if (g === 'TV-Filme-Umschalter' || g === 'News-Quelle-Umschalter' || g === 'TV-Ansicht-Umschalter' || g === 'Sender-Auswahl') return;
                 const isActive = currentGenre === g || (g === 'Nach Jahren' && currentGenre.startsWith('Jahr: ')) || (g === 'Nach Bewertung' && currentGenre.startsWith('Rating: '));
                 const labelSpan = btn.querySelector('span');
         
@@ -1693,6 +2036,7 @@
         function filterResults() {
             clearTimeout(searchTimer);
             const query = document.getElementById('searchBar').value.toLowerCase().trim();
+            renderRecentRow(query);
 
             let currentSet = allMovies;
             if (currentView === 'livetv') currentSet = liveTvChannels;
@@ -1764,8 +2108,18 @@
             renderedCount = 0;
             renderAzBar();
 
+            if (currentView === 'livetv' && currentGenre === GENRE_REMIND) {
+                renderReminders();
+                return;
+            }
+
             if (moviesToRender.length === 0) {
                 grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-500 font-medium">Keine Inhalte für diese Auswahl vorhanden.</div>`;
+                return;
+            }
+
+            if (currentView === 'livetv' && currentGenre === GENRE_PRIME) {
+                renderPrimetime();
                 return;
             }
 
@@ -1857,8 +2211,19 @@
             "WeltderWunder.de": "4005", "Nickelodeon.de": "485", "RiC.de": "771", "DeLuxeMusic.de": "511"
         };
 
+        const NAME_ALIASES = { rtlzwei: 'rtl2', kabeleins: 'kabel1', pro7: 'prosieben', ard: 'daserste' };
+
         function normName(value) {
-            return String(value || '').toLowerCase().replace(/\bhd\b/g, '').replace(/[^a-z0-9äöüß]/g, '');
+            let s = String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+            s = s.replace(/^[\s|\[(]*(?:de|ger|deu|at|aut|ch|che|uk|us)\s*[|\])\:\-]+\s*/, '');
+            s = s.replace(/[\(\[].*?[\)\]]/g, ' ');
+            s = s.replace(/\b(?:hd|uhd|fhd|sd|4k|hevc|h265|h264|1080p?|720p?|raw|backup)\b/g, ' ');
+            for (let i = 0; i < 3; i++) {
+                s = s.trim().replace(/(?:^|\s)(?:de|ger|deu|germany|deutschland|at|ch)\s*$/, ' ');
+                s = s.replace(/^\s*(?:de|ger|deu|germany|deutschland)\s+/, ' ');
+            }
+            s = s.replace(/&/g, 'und').replace(/[^a-z0-9]+/g, '');
+            return NAME_ALIASES[s] || s;
         }
 
         function hhmm(ts) {
@@ -1982,15 +2347,27 @@
 
         function startEpgLoad() {
             if (epgState === 'ready' || epgState === 'loading') return;
-            const refresh = () => { if (currentView === 'livetv') filterResults(); };
+            const refresh = () => { if (currentView === 'livetv') { updateGenreCounts(); filterResults(); } };
             loadEpg().then(refresh).catch(refresh);
         }
+
+        const EPG_MAP_LC = {};
+        Object.keys(EPG_MAP).forEach(k => { EPG_MAP_LC[k.toLowerCase()] = EPG_MAP[k]; });
+        EPG_MAP_LC['rbbbrandenburg.de'] = '52';
+        EPG_MAP_LC['mdrthuringen.de'] = '48';
 
         function epgFor(ch) {
             if (epgState !== 'ready') return null;
             if (ch._epgList === undefined) {
-                let id = EPG_MAP[ch.tvgId];
-                if (!id || !epgByChannel.has(id)) id = epgNames.get(normName(ch.title));
+                let id = EPG_MAP[ch.tvgId] || EPG_MAP_LC[String(ch.tvgId || '').toLowerCase()];
+                if (!id || !epgByChannel.has(id)) {
+                    id = (ch.tvgId && epgByChannel.has(ch.tvgId)) ? ch.tvgId : null;
+                    const cands = [ch.tvgId ? ch.tvgId.replace(/\.[a-z]{2}$/i, '') : '', ch.tvgName, ch.title];
+                    for (let i = 0; !id && i < cands.length; i++) {
+                        const k = normName(cands[i]);
+                        if (k && epgNames.has(k)) id = epgNames.get(k);
+                    }
+                }
                 ch._epgList = (id && epgByChannel.has(id)) ? epgByChannel.get(id) : null;
             }
             return ch._epgList;
@@ -2043,6 +2420,7 @@
         function renderEpg() {
             const grid = document.getElementById('movieGrid');
             if (epgState !== 'ready') {
+                if (epgState !== 'loading') startEpgLoad();
                 const failed = epgState === 'error';
                 grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-400 font-medium ${failed ? '' : 'animate-pulse'}">${failed ? 'EPG konnte nicht geladen werden. Zum Wiederholen kurz auf Karten und zurück wechseln.' : 'EPG wird geladen…'}</div>`;
                 return;
@@ -2293,6 +2671,596 @@
             if (sentinel) chunkObserver.observe(sentinel);
         }
 
+        // ---- Senderauswahl aus der großen Kodinerds-Liste ----
+        let extraChannels = (() => {
+            try {
+                const v = JSON.parse(localStorage.getItem('gez_kino_extra_channels') || '[]');
+                return Array.isArray(v) ? v.filter(x => x && x.url && x.name) : [];
+            } catch (e) { return []; }
+        })();
+        let chanFull = null;
+        let chanLoading = false;
+        let chanError = '';
+        let chanGroup = 'IPTV-DE';
+        let chanDirty = false;
+        let chanEpgOnly = localStorage.getItem('gez_kino_chan_epgonly') !== 'false';
+
+        function saveExtraChannels() {
+            try { localStorage.setItem('gez_kino_extra_channels', JSON.stringify(extraChannels)); } catch (e) {}
+        }
+
+        function groupLabel(g) { return String(g || '').replace(/^IPTV-/, ''); }
+
+        function mergeExtraChannels() {
+            extraChannels.forEach(x => {
+                if (liveTvChannels.some(c => c.video_url === x.url)) return;
+                liveTvChannels.push({
+                    title: x.name,
+                    tvgId: x.tvgId || '',
+                    tvgName: x.tvgName || '',
+                    search: x.name,
+                    year: 'LIVE',
+                    video_url: x.url,
+                    plot: 'Live-Stream über das Kodinerds IPTV-Projekt.',
+                    director: '', actors: [],
+                    rating: 'TV',
+                    thumb: x.logo || 'placeholder.png',
+                    genres_list: ['Live TV'],
+                    channel: groupLabel(x.group),
+                    _extra: true
+                });
+            });
+        }
+
+        function applyExtraChannels() {
+            if (!chanDirty) return;
+            chanDirty = false;
+            for (let i = liveTvChannels.length - 1; i >= 0; i--) {
+                if (liveTvChannels[i]._extra) liveTvChannels.splice(i, 1);
+            }
+            mergeExtraChannels();
+            normalizeItems(liveTvChannels, m => m.title.toLowerCase());
+            liveTvChannels.sort((a, b) => collator.compare(a.title, b.title));
+            liveTvChannels.forEach(c => { c._epgList = undefined; });
+            if (currentView === 'livetv') {
+                renderGenreLeiste();
+                filterResults();
+            }
+        }
+
+        function parseM3u(text) {
+            const out = [];
+            let cur = null;
+            text.split(/\r?\n/).forEach(raw => {
+                const line = raw.trim();
+                if (line.startsWith('#EXTINF:')) {
+                    const at = (n) => { const m = line.match(new RegExp(n + '="([^"]*)"')); return m ? m[1] : ''; };
+                    const ci = line.lastIndexOf('",');
+                    const comma = ci !== -1 ? ci + 1 : line.indexOf(',');
+                    cur = {
+                        name: (comma !== -1 ? line.substring(comma + 1).trim() : '') || at('tvg-name') || 'Sender',
+                        tvgId: at('tvg-id'),
+                        tvgName: at('tvg-name'),
+                        logo: at('tvg-logo'),
+                        group: at('group-title')
+                    };
+                } else if (/^https?:/i.test(line) && cur) {
+                    cur.url = line;
+                    out.push(cur);
+                    cur = null;
+                }
+            });
+            return out;
+        }
+
+        async function loadChanFull() {
+            if (chanFull || chanLoading) return;
+            chanLoading = true;
+            chanError = '';
+            renderChanModal();
+            try {
+                const res = await fetch(IPTV_FULL_URL);
+                if (!res.ok) throw new Error('Liste nicht erreichbar');
+                chanFull = parseM3u(await res.text()).filter(e => !/^radio/i.test(e.group));
+            } catch (err) {
+                chanError = 'Die große Senderliste konnte nicht geladen werden.';
+            } finally {
+                chanLoading = false;
+                renderChanModal();
+            }
+        }
+
+        function chanGroups() {
+            const map = new Map();
+            (chanFull || []).forEach(e => { if (chanVisible(e)) map.set(e.group, (map.get(e.group) || 0) + 1); });
+            const pref = ['IPTV-DE', 'IPTV-AT', 'IPTV-CH'];
+            return Array.from(map.keys()).sort((a, b) => {
+                const ia = pref.indexOf(a), ib = pref.indexOf(b);
+                if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+                return a.localeCompare(b);
+            }).map(g => ({ g, n: map.get(g) }));
+        }
+
+        function chanIsDefault(e) {
+            return liveTvChannels.some(c => !c._extra && (c.video_url === e.url || (e.tvgId && c.tvgId === e.tvgId)));
+        }
+
+        function chanIsSelected(e) { return extraChannels.some(x => x.url === e.url); }
+
+        function chanHasEpg(e) {
+            if (epgState !== 'ready') return null;
+            if (e._epg === undefined) e._epg = !!epgFor({ tvgId: e.tvgId, tvgName: e.tvgName, title: e.name });
+            return e._epg;
+        }
+
+        function chanFilterActive() { return chanEpgOnly && epgState === 'ready'; }
+
+        function chanVisible(e) {
+            if (!chanFilterActive()) return true;
+            return chanHasEpg(e) === true || chanIsDefault(e) || chanIsSelected(e);
+        }
+
+        function updateEpgToggle() {
+            const b = document.getElementById('cmEpgToggle');
+            if (!b) return;
+            b.innerText = chanEpgOnly ? '📺 Nur mit EPG' : '📺 Alle';
+            b.className = 'flex-none px-3 rounded-xl text-xs font-bold border cursor-pointer ' + (chanEpgOnly ? 'bg-blue-600 border-blue-500 text-white' : 'bg-gray-800/80 border-gray-700 text-gray-200');
+        }
+
+        function chanRowInner(e) {
+            const def = chanIsDefault(e);
+            const sel = chanIsSelected(e);
+            const epg = chanHasEpg(e);
+            const mark = def ? '✓' : (sel ? '☑' : '☐');
+            const sub = [groupLabel(e.group), def ? 'Standard' : '', epg === true ? 'EPG ✓' : (epg === false ? 'kein EPG' : '')].filter(Boolean).join(' · ');
+            return `<img src="${esc(e.logo)}" alt="" loading="lazy" class="w-9 h-9 object-contain flex-none bg-gray-950 rounded-lg p-0.5" onerror="this.style.visibility='hidden'">
+                <span class="min-w-0 flex-1"><span class="block font-semibold text-sm truncate">${esc(e.name)}</span><span class="cm-sub block text-[10px] text-gray-400">${esc(sub)}</span></span>
+                <span class="text-lg flex-none ${sel || def ? 'text-blue-400' : 'text-gray-500'}">${mark}</span>`;
+        }
+
+        function renderChanModal() {
+            const modal = document.getElementById('chanModal');
+            if (!modal || modal.style.display !== 'flex') return;
+            updateEpgToggle();
+            const info = document.getElementById('cmInfo');
+            const chips = document.getElementById('cmChips');
+            const list = document.getElementById('cmList');
+            if (chanLoading || !chanFull) {
+                chips.innerHTML = '';
+                info.innerText = '';
+                list.innerHTML = `<div class="text-center text-gray-400 text-sm py-10 ${chanError ? '' : 'animate-pulse'}">${chanError || 'Senderliste wird geladen …'}</div>`;
+                return;
+            }
+            const groups = chanGroups();
+            if (!groups.some(x => x.g === chanGroup) && groups.length) chanGroup = groups[0].g;
+            chips.innerHTML = groups.map(x => `<button type="button" class="cm-chip flex-none px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${x.g === chanGroup ? 'bg-blue-600 border-blue-500 text-white' : 'bg-gray-800/80 border-gray-700 text-gray-200'}" data-g="${esc(x.g)}">${esc(groupLabel(x.g))} <span class="opacity-60">${x.n}</span></button>`).join('');
+            renderChanRows();
+        }
+
+        function renderChanRows() {
+            const modal = document.getElementById('chanModal');
+            if (!modal || modal.style.display !== 'flex' || !chanFull) return;
+            const list = document.getElementById('cmList');
+            const q = normName(document.getElementById('cmSearch').value);
+            const qRaw = document.getElementById('cmSearch').value.trim().toLowerCase();
+            let items = chanFull.filter(e => chanVisible(e) && (q || qRaw ? (normName(e.name).includes(q) || e.name.toLowerCase().includes(qRaw)) : e.group === chanGroup));
+            items.sort((a, b) => collator.compare(a.name, b.name));
+            const total = items.length;
+            items = items.slice(0, 250);
+            chanRowItems = items;
+            list.innerHTML = items.length
+                ? items.map((e, i) => `<button type="button" class="cm-row flex items-center gap-3 w-full text-left px-3 py-2 rounded-xl bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" data-i="${i}">${chanRowInner(e)}</button>`).join('')
+                : '<div class="text-center text-gray-400 text-sm py-10">Keine Sender gefunden.</div>';
+            const matched = epgState === 'ready' ? items.filter(e => chanHasEpg(e)).length : null;
+            document.getElementById('cmInfo').innerText = `${extraChannels.length} zusätzlich gewählt · ${total}${total > items.length ? ' (erste ' + items.length + ')' : ''} Sender` + (matched === null ? ' · EPG wird geladen …' : (chanFilterActive() ? ' · Sender ohne EPG ausgeblendet' : ` · EPG für ${matched}`));
+        }
+
+        let chanRowItems = [];
+        let chanReturnFocus = null;
+
+        function chanToggle(btn) {
+            const e = chanRowItems[Number(btn.dataset.i)];
+            if (!e || chanIsDefault(e)) return;
+            const idx = extraChannels.findIndex(x => x.url === e.url);
+            if (idx !== -1) extraChannels.splice(idx, 1);
+            else extraChannels.push({ name: e.name, tvgId: e.tvgId, tvgName: e.tvgName, logo: e.logo, group: e.group, url: e.url });
+            saveExtraChannels();
+            chanDirty = true;
+            btn.innerHTML = chanRowInner(e);
+            document.getElementById('cmInfo').innerText = document.getElementById('cmInfo').innerText.replace(/^\d+ zusätzlich/, extraChannels.length + ' zusätzlich');
+        }
+
+        function openChanModal() {
+            chanReturnFocus = document.activeElement;
+            document.getElementById('chanModal').style.display = 'flex';
+            document.getElementById('cmSearch').value = '';
+            renderChanModal();
+            loadChanFull();
+            if (epgState === 'idle' || epgState === 'error') startEpgLoad();
+            const refreshAfterEpg = () => {
+                if (chanFull) chanFull.forEach(e => { e._epg = undefined; });
+                const had = document.activeElement && document.getElementById('chanModal').contains(document.activeElement);
+                renderChanModal();
+                if (!had || document.activeElement === document.body) {
+                    const f = document.querySelector('#chanModal .cm-chip.bg-blue-600') || document.getElementById('cmSearch');
+                    if (f && document.getElementById('chanModal').style.display === 'flex') f.focus({ preventScroll: true });
+                }
+            };
+            if (epgPromise) epgPromise.then(refreshAfterEpg).catch(() => {});
+            setTimeout(() => {
+                const first = document.querySelector('#chanModal .cm-chip.bg-blue-600') || document.getElementById('cmSearch');
+                if (first) first.focus();
+            }, 40);
+        }
+
+        function closeChanModal() {
+            document.getElementById('chanModal').style.display = 'none';
+            applyExtraChannels();
+            const back = document.getElementById('btnChanPick') || chanReturnFocus;
+            if (back && back.focus) back.focus({ preventScroll: true });
+            chanReturnFocus = null;
+        }
+
+        (function setupChanModal() {
+            const modal = document.getElementById('chanModal');
+            modal.addEventListener('click', (e) => {
+                const chip = e.target.closest('.cm-chip');
+                if (chip) {
+                    chanGroup = chip.dataset.g;
+                    document.getElementById('cmSearch').value = '';
+                    modal.querySelectorAll('.cm-chip').forEach(c => {
+                        const on = c === chip;
+                        c.classList.toggle('bg-blue-600', on);
+                        c.classList.toggle('border-blue-500', on);
+                        c.classList.toggle('text-white', on);
+                        c.classList.toggle('bg-gray-800/80', !on);
+                        c.classList.toggle('border-gray-700', !on);
+                        c.classList.toggle('text-gray-200', !on);
+                    });
+                    renderChanRows();
+                    return;
+                }
+                const row = e.target.closest('.cm-row');
+                if (row) chanToggle(row);
+                else if (e.target === modal) closeChanModal();
+            });
+            document.getElementById('cmSearch').addEventListener('input', () => renderChanRows());
+            document.getElementById('cmEpgToggle').addEventListener('click', () => {
+                chanEpgOnly = !chanEpgOnly;
+                try { localStorage.setItem('gez_kino_chan_epgonly', chanEpgOnly ? 'true' : 'false'); } catch (e) {}
+                renderChanModal();
+                document.getElementById('cmEpgToggle').focus({ preventScroll: true });
+            });
+            modal.addEventListener('keydown', (e) => {
+                if (!BACK_KEYS.includes(e.key)) return;
+                if (e.target && e.target.tagName === 'INPUT' && e.key === 'Backspace') return;
+                e.preventDefault();
+                e.stopPropagation();
+                closeChanModal();
+            });
+            window.addEventListener('keydown', (e) => {
+                if (modal.style.display !== 'flex') return;
+                const k = e.key;
+                if (k !== 'ArrowUp' && k !== 'ArrowDown' && k !== 'ArrowLeft' && k !== 'ArrowRight') return;
+                const a = document.activeElement;
+                const search = document.getElementById('cmSearch');
+                if (a === search && (k === 'ArrowLeft' || k === 'ArrowRight') && search.value) return;
+                const chips = Array.from(modal.querySelectorAll('.cm-chip'));
+                const rows = Array.from(modal.querySelectorAll('.cm-row'));
+                const done = document.getElementById('cmDone');
+                const activeChip = chips.find(c => c.dataset.g === chanGroup) || chips[0];
+                const epgBtn = document.getElementById('cmEpgToggle');
+                const col = [activeChip, search, epgBtn, ...rows, done].filter(Boolean);
+                e.preventDefault();
+                e.stopPropagation();
+                const inChip = chips.includes(a);
+                if (k === 'ArrowLeft' || k === 'ArrowRight') {
+                    if (inChip) {
+                        const n = chips[chips.indexOf(a) + (k === 'ArrowRight' ? 1 : -1)];
+                        if (n) { n.focus(); n.scrollIntoView({ block: 'nearest', inline: 'center' }); }
+                    }
+                    return;
+                }
+                const i = inChip ? 0 : col.indexOf(a);
+                if (i === -1) { col[0].focus(); return; }
+                const n = col[Math.min(col.length - 1, Math.max(0, i + (k === 'ArrowDown' ? 1 : -1)))];
+                n.focus();
+                n.scrollIntoView({ block: 'nearest' });
+            }, true);
+        })();
+
+        // ---- Zuletzt gesehen (Reihe über den Postern) ----
+        let movieUrlMap = null;
+
+        function movieByUrl(url) {
+            if (!movieUrlMap || movieUrlMap.size === 0 || movieUrlMap._n !== allMovies.length) {
+                movieUrlMap = new Map();
+                allMovies.forEach(m => { if (m.video_url && !movieUrlMap.has(m.video_url)) movieUrlMap.set(m.video_url, m); });
+                movieUrlMap._n = allMovies.length;
+            }
+            return movieUrlMap.get(url) || null;
+        }
+
+        function cardMovie(card) {
+            if (!card) return null;
+            if (card.dataset.url) return movieByUrl(card.dataset.url);
+            return moviesToRender[Number(card.dataset.i)] || null;
+        }
+
+        function recentItems() {
+            const out = [];
+            const seen = new Set();
+            const add = (url, withProgress) => {
+                if (!url || seen.has(url)) return;
+                const m = movieByUrl(url);
+                if (!m) return;
+                if (hideTvMovies && isTvFilm(m)) return;
+                seen.add(url);
+                out.push({ m, prog: withProgress ? getProgress(url) : null });
+            };
+            Object.keys(progressMap)
+                .filter(u => getProgress(u) && !isWatched(u))
+                .sort((a, b) => (progressMap[b].updatedAt || 0) - (progressMap[a].updatedAt || 0))
+                .forEach(u => add(u, true));
+            watchedUrls.slice().reverse().forEach(u => add(u, false));
+            return out.slice(0, 14);
+        }
+
+        function renderRecentRow(query) {
+            const wrap = document.getElementById('recentWrap');
+            const row = document.getElementById('recentRow');
+            if (!wrap || !row) return;
+            const q = query === undefined ? document.getElementById('searchBar').value.trim() : query;
+            const show = currentView === 'mediathek' && currentGenre === 'Alle' && !q && allMovies.length > 0;
+            const items = show ? recentItems() : [];
+            if (!items.length) {
+                wrap.classList.add('hidden');
+                row.innerHTML = '';
+                return;
+            }
+            const keepUrl = (document.activeElement && row.contains(document.activeElement)) ? document.activeElement.dataset.url : null;
+            row.innerHTML = items.map(({ m, prog }) => {
+                const pct = prog ? Math.min(100, Math.max(0, (prog.time / prog.duration) * 100)) : 0;
+                const bar = prog && pct > 1 && pct < 97 ? `<div class="absolute bottom-0 left-0 right-0 h-1 bg-black/60"><div class="h-full bg-blue-500" style="width:${pct.toFixed(1)}%"></div></div>` : '';
+                const mark = prog ? '' : '<span class="absolute bottom-1 left-1 bg-black/75 px-1.5 py-0.5 text-[10px] font-bold rounded-lg text-emerald-400 border border-white/10">✓</span>';
+                return `<div class="rc flex-none w-28 sm:w-32 rounded-xl bg-gray-900/90 border border-gray-800/80 overflow-hidden cursor-pointer transition-all duration-200" tabindex="0" role="button" data-action="menu" data-url="${esc(m.video_url)}" aria-haspopup="dialog" aria-label="${esc(m.title)} – Menü öffnen">
+                    <div class="relative aspect-[2/3] w-full bg-gray-950 overflow-hidden">
+                        <img src="${esc(m.thumb)}" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';">
+                        ${mark}${bar}
+                    </div>
+                    <div class="p-1.5 text-[10px] sm:text-[11px] font-semibold text-gray-100 leading-tight line-clamp-2">${esc(m.title)}</div>
+                </div>`;
+            }).join('');
+            wrap.classList.remove('hidden');
+            if (keepUrl) {
+                const again = row.querySelector(`[data-url="${CSS.escape(keepUrl)}"]`);
+                if (again) again.focus({ preventScroll: true });
+            }
+        }
+
+        function recentFirstCard() {
+            const wrap = document.getElementById('recentWrap');
+            if (!wrap || wrap.classList.contains('hidden')) return null;
+            return document.querySelector('#recentRow .rc');
+        }
+
+        (function setupRecentRow() {
+            const row = document.getElementById('recentRow');
+            if (!row) return;
+            row.addEventListener('click', (e) => {
+                const card = e.target.closest('.rc');
+                if (!card) return;
+                const m = cardMovie(card);
+                if (m) openActionMenu(m, card);
+            });
+            row.addEventListener('keydown', (e) => {
+                const card = e.target.closest ? e.target.closest('.rc') : null;
+                if (!card) return;
+                const k = e.key;
+                if (k === 'Enter' || k === ' ') {
+                    e.preventDefault();
+                    card.click();
+                    return;
+                }
+                const cards = Array.from(row.querySelectorAll('.rc'));
+                const i = cards.indexOf(card);
+                let target = null;
+                if (k === 'ArrowRight') target = cards[i + 1] || null;
+                else if (k === 'ArrowLeft') target = cards[i - 1] || null;
+                else if (k === 'ArrowDown') target = document.querySelector('#movieGrid .movie-card');
+                else if (k === 'ArrowUp') {
+                    const azBar = document.getElementById('azBar');
+                    target = getSizeSliderTarget() || ((azBar && azBar.style.display !== 'none')
+                        ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                        : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button')));
+                } else return;
+                e.preventDefault();
+                e.stopPropagation();
+                if (!target) return;
+                target.focus({ preventScroll: true });
+                if (k === 'ArrowLeft' || k === 'ArrowRight') target.scrollIntoView({ block: 'nearest', inline: 'center' });
+                else target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            });
+            row.addEventListener('focusin', (e) => {
+                const card = e.target.closest ? e.target.closest('.rc') : null;
+                if (card) keepCardInView(card, false);
+            });
+        })();
+
+        // ---- Hauptabend (EPG um 20:15) ----
+        function primeSlot() {
+            const n = new Date();
+            const t = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 20, 15, 0, 0);
+            let tomorrow = false;
+            if (n.getHours() >= 22) { t.setDate(t.getDate() + 1); tomorrow = true; }
+            return { ts: t.getTime(), tomorrow };
+        }
+
+        function progAtTime(list, ts) {
+            if (!list) return null;
+            return list.find(p => p.s <= ts && ts < p.e) || null;
+        }
+
+        function progRowHtml(ch, i, prog, attrs, note) {
+            const logo = `<img src="${esc(ch.thumb)}" alt="" loading="lazy" class="w-12 h-12 object-contain flex-none bg-gray-950 rounded-lg p-1" onerror="if(!this.src.includes('placeholder.png'))this.src='placeholder.png';">`;
+            const desc = prog.d ? esc(prog.d) : '';
+            return `<div ${attrs} tabindex="0" role="button" aria-haspopup="dialog" aria-label="${esc(ch.title)}: ${esc(prog.t)} – Menü öffnen"
+                 class="movie-card bg-gray-900/90 rounded-2xl border border-gray-800/80 col-span-full flex items-center gap-3 p-2.5 cursor-pointer transition-all duration-300" style="contain-intrinsic-size:auto 4.5rem">
+                ${logo}
+                <div class="min-w-0 flex-1">
+                    <div class="text-[11px] font-semibold text-blue-400 truncate">${esc(ch.title)} · ${hhmm(prog.s)}–${hhmm(prog.e)}${note ? ' · ' + esc(note) : ''}</div>
+                    <div class="font-bold text-sm text-gray-100 line-clamp-1">${esc(prog.t)}</div>
+                    ${desc ? `<div class="text-[11px] text-gray-400 line-clamp-1">${desc}</div>` : ''}
+                </div>
+            </div>`;
+        }
+
+        function renderPrimetime() {
+            const grid = document.getElementById('movieGrid');
+            if (epgState !== 'ready') {
+                if (epgState !== 'loading') startEpgLoad();
+                const failed = epgState === 'error';
+                grid.innerHTML = `<div class="text-center col-span-full py-20 text-gray-400 font-medium ${failed ? '' : 'animate-pulse'}">${failed ? 'EPG konnte nicht geladen werden.' : 'EPG wird geladen…'}</div>`;
+                return;
+            }
+            const slot = primeSlot();
+            let html = `<div class="col-span-full px-1 text-sm font-bold text-gray-200">🌙 Hauptabend · ${slot.tomorrow ? 'Morgen' : 'Heute'} um 20:15 Uhr</div>`;
+            let n = 0;
+            moviesToRender.forEach((ch, i) => {
+                const list = epgFor(ch);
+                const prog = progAtTime(list, slot.ts);
+                if (!prog) return;
+                const pi = list.indexOf(prog);
+                n++;
+                const note = prog.s <= Date.now() && prog.e > Date.now() ? 'läuft jetzt' : '';
+                html += progRowHtml(ch, i, prog, `data-i="${i}" data-p="${pi}" data-action="epg"`, note);
+            });
+            if (!n) html += `<div class="text-center col-span-full py-16 text-gray-400 font-medium">Für diesen Zeitpunkt gibt es keine Programmdaten.</div>`;
+            grid.innerHTML = html;
+            renderedCount = moviesToRender.length;
+        }
+
+        // ---- Erinnerungen ----
+        let reminders = (() => {
+            try {
+                const v = JSON.parse(localStorage.getItem('gez_kino_reminders') || '[]');
+                return Array.isArray(v) ? v.filter(r => r && r.url && r.s && r.e) : [];
+            } catch (e) { return []; }
+        })();
+        let remindTarget = null;
+        let remindReturnFocus = null;
+
+        function saveReminders() {
+            try { localStorage.setItem('gez_kino_reminders', JSON.stringify(reminders)); } catch (e) {}
+        }
+
+        function activeReminders() {
+            const now = Date.now();
+            return reminders.filter(r => r.e > now).sort((a, b) => a.s - b.s);
+        }
+
+        function reminderId(ch, prog) { return ch.video_url + '|' + prog.s; }
+
+        function hasReminder(ch, prog) {
+            const id = reminderId(ch, prog);
+            return reminders.some(r => r.id === id);
+        }
+
+        function toggleReminder(ch, prog) {
+            const id = reminderId(ch, prog);
+            const idx = reminders.findIndex(r => r.id === id);
+            if (idx !== -1) {
+                reminders.splice(idx, 1);
+            } else {
+                reminders.push({ id, url: ch.video_url, ch: ch.title, thumb: ch.thumb || '', t: prog.t, s: prog.s, e: prog.e, d: (prog.d || '').slice(0, 160), done: false });
+            }
+            saveReminders();
+            updateGenreCounts();
+            return idx === -1;
+        }
+
+        function updateActionRemindLabel() {
+            const btn = document.getElementById('actionRemind');
+            if (!btn || !menuItem || !menuProg) return;
+            const has = hasReminder(menuItem, menuProg);
+            btn.innerText = has ? `⏰  Erinnerung entfernen (${hhmm(menuProg.s)})` : `⏰  Erinnerung setzen (${hhmm(menuProg.s)})`;
+        }
+
+        function renderReminders() {
+            const grid = document.getElementById('movieGrid');
+            const list = activeReminders();
+            if (!list.length) {
+                grid.innerHTML = `<div class="text-center col-span-full py-16 text-gray-400 font-medium leading-relaxed">Noch keine Erinnerung.<br><span class="text-xs">Im Programm (EPG-Tabelle oder Hauptabend) eine Sendung öffnen und „Erinnerung setzen“ wählen.</span></div>`;
+                return;
+            }
+            let html = `<div class="col-span-full px-1 text-sm font-bold text-gray-200">⏰ Deine Erinnerungen · ${list.length}</div>`;
+            list.forEach((r, i) => {
+                const ch = { title: r.ch, thumb: r.thumb };
+                const day = new Date(r.s).toDateString() === new Date().toDateString() ? 'heute' : new Date(r.s).toLocaleDateString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit' });
+                html += progRowHtml(ch, i, { t: r.t, s: r.s, e: r.e, d: r.d }, `data-r="${i}" data-action="remind"`, day);
+            });
+            grid.innerHTML = html;
+            renderedCount = moviesToRender.length;
+        }
+
+        function reminderChannel(r) {
+            return liveTvChannels.find(c => c.video_url === r.url) || { title: r.ch, thumb: r.thumb, video_url: r.url, plot: '', genres_list: ['Live TV'] };
+        }
+
+        function showRemindToast(r) {
+            document.getElementById('remindTitle').innerText = r.t;
+            document.getElementById('remindMeta').innerText = `${r.ch} · ${hhmm(r.s)}–${hhmm(r.e)}`;
+            remindTarget = r;
+            remindReturnFocus = document.activeElement;
+            document.getElementById('remindToast').style.display = 'flex';
+            setTimeout(() => { const b = document.getElementById('btnRemindWatch'); if (b) b.focus(); }, 30);
+        }
+
+        document.getElementById('remindToast').addEventListener('keydown', function(e) {
+            if (BACK_KEYS.includes(e.key)) {
+                e.preventDefault();
+                e.stopPropagation();
+                closeRemindToast();
+            }
+        });
+
+        function closeRemindToast() {
+            document.getElementById('remindToast').style.display = 'none';
+            remindTarget = null;
+            if (remindReturnFocus && document.contains(remindReturnFocus) && remindReturnFocus.focus && remindReturnFocus !== document.body) {
+                remindReturnFocus.focus({ preventScroll: true });
+            }
+            remindReturnFocus = null;
+        }
+
+        async function remindWatch() {
+            const r = remindTarget;
+            closeRemindToast();
+            if (!r) return;
+            if (currentView !== 'livetv') await switchView('livetv');
+            openPlayer(r.url, r.t);
+        }
+
+        function checkReminders() {
+            const now = Date.now();
+            const before = reminders.length;
+            reminders = reminders.filter(r => r.e + 3600000 > now);
+            if (reminders.length !== before) saveReminders();
+            if (document.getElementById('remindToast').style.display === 'flex') return;
+            const due = reminders.find(r => !r.done && now >= r.s - 120000 && now < r.e);
+            if (!due) return;
+            due.done = true;
+            saveReminders();
+            if (isPlayerOpen) {
+                showHUD(`⏰ Gleich: ${due.t} (${due.ch}, ${hhmm(due.s)})`);
+                return;
+            }
+            showRemindToast(due);
+        }
+        setInterval(checkReminders, 20000);
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) checkReminders(); });
+        setTimeout(checkReminders, 3000);
+
         function handleGridClick(e) {
             const personEl = e.target.closest('[data-person]');
             if (personEl) {
@@ -2309,6 +3277,13 @@
                 return;
             }
 
+            const remEl = e.target.closest('[data-action="remind"]');
+            if (remEl) {
+                const r = activeReminders()[Number(remEl.dataset.r)];
+                if (r) openActionMenu(reminderChannel(r), remEl, { t: r.t, s: r.s, e: r.e, d: r.d });
+                return;
+            }
+
             const card = e.target.closest('[data-action="menu"]');
             if (!card) return;
             const m = moviesToRender[Number(card.dataset.i)];
@@ -2317,7 +3292,7 @@
 
         function handleGridKey(e) {
             if (e.key !== 'Enter' && e.key !== ' ') return;
-            const card = e.target.closest ? e.target.closest('[data-action="menu"], [data-action="epg"]') : null;
+            const card = e.target.closest ? e.target.closest('[data-action="menu"], [data-action="epg"], [data-action="remind"]') : null;
             if (card && e.target === card) {
                 e.preventDefault();
                 card.click();
@@ -2435,6 +3410,7 @@
 
         let menuItem = null;
         let menuCard = null;
+        let menuProg = null;
 
         function updateActionFavLabel() {
             const btn = document.getElementById('actionFav');
@@ -2462,6 +3438,7 @@
         function openActionMenu(m, card, prog) {
             menuItem = m;
             menuCard = card;
+            menuProg = prog || null;
 
             const isTv = currentView === 'livetv';
             const isNews = currentView === 'news';
@@ -2500,6 +3477,24 @@
                 }
             };
             updateActionFavLabel();
+
+            const remBtn = document.getElementById('actionRemind');
+            const canRemind = isTv && !!prog && prog.s > Date.now();
+            remBtn.style.display = canRemind ? 'flex' : 'none';
+            if (canRemind) {
+                remBtn.onclick = () => {
+                    toggleReminder(m, prog);
+                    if (currentGenre === GENRE_REMIND) {
+                        closeActionMenu(false);
+                        filterResults();
+                        const first = document.querySelector('#movieGrid [data-action="remind"]');
+                        if (first) first.focus({ preventScroll: true });
+                        return;
+                    }
+                    updateActionRemindLabel();
+                };
+                updateActionRemindLabel();
+            }
 
             const dlLink = document.getElementById('actionDownload');
             const showDl = !isTv && !isNews && !!m.video_url;
@@ -2789,6 +3784,39 @@
         let resumeHudShown = true;
         let lastProgressSaveAt = 0;
         let playerEndedNaturally = false;
+        let pauseMenuOpen = false;
+        let currentPlayTitle = '';
+
+        function openPauseMenu() {
+            const video = document.getElementById('mainVideoPlayer');
+            const menu = document.getElementById('pauseMenu');
+            if (!video || !menu) return;
+            video.pause();
+            pauseMenuOpen = true;
+            if (currentPlayUrl && isFinite(video.duration) && video.duration > 0 && video.currentTime > 5) {
+                saveProgress(currentPlayUrl, video.currentTime, video.duration);
+            }
+            const hud = document.getElementById('playerHUD');
+            if (hud) hud.classList.add('opacity-0', 'invisible');
+            document.getElementById('pauseTitle').innerText = currentPlayTitle || 'Pause';
+            document.getElementById('pauseTime').innerText = `${formatTime(video.currentTime)} / ${formatTime(video.duration)}`;
+            menu.style.display = 'flex';
+            const b = document.getElementById('btnPauseResume');
+            if (b) b.focus();
+        }
+
+        function closePauseMenu(resume) {
+            const menu = document.getElementById('pauseMenu');
+            if (menu) menu.style.display = 'none';
+            pauseMenuOpen = false;
+            const modal = document.getElementById('videoModal');
+            if (modal) modal.focus();
+            if (resume) {
+                const video = document.getElementById('mainVideoPlayer');
+                if (video) { hudSticky = false; video.play(); }
+                showHUD('▶ PLAY');
+            }
+        }
 
         function applyPendingResume() {
             const video = document.getElementById('mainVideoPlayer');
@@ -2891,6 +3919,10 @@
             seekRepeat = 0;
             playerEndedNaturally = false;
             currentPlayUrl = url;
+            currentPlayTitle = title || '';
+            pauseMenuOpen = false;
+            const pm = document.getElementById('pauseMenu');
+            if (pm) pm.style.display = 'none';
             lastProgressSaveAt = 0;
             resumeHudShown = true;
             pendingResumeSeconds = 0;
@@ -3004,6 +4036,9 @@
                 }
             }
             currentPlayUrl = null;
+            pauseMenuOpen = false;
+            const pmEl = document.getElementById('pauseMenu');
+            if (pmEl) pmEl.style.display = 'none';
 
             video.pause();
             if (hlsInstance) {
@@ -3041,6 +4076,10 @@
                 filterResults();
             }
 
+            let retUrl = null;
+            if (playerReturnFocus && playerReturnFocus.closest && playerReturnFocus.closest('#recentRow')) retUrl = playerReturnFocus.dataset.url;
+            if (refreshDynamicFilter || currentView === 'mediathek') renderRecentRow();
+            if (retUrl) playerReturnFocus = document.querySelector(`#recentRow [data-url="${CSS.escape(retUrl)}"]`) || document.querySelector('#recentRow .rc');
             const back = playerReturnFocus;
             playerReturnFocus = null;
             if (back && document.contains(back) && back.focus) {
@@ -3067,9 +4106,29 @@
             }
 
             const video = document.getElementById('mainVideoPlayer');
+            if (pauseMenuOpen) {
+                e.preventDefault();
+                const k = e.key;
+                if (BACK_KEYS.includes(k)) {
+                    closePlayer();
+                } else if (k === 'ArrowUp' || k === 'ArrowDown' || k === 'ArrowLeft' || k === 'ArrowRight') {
+                    const resume = document.getElementById('btnPauseResume');
+                    const exit = document.getElementById('btnPauseExit');
+                    const down = (k === 'ArrowDown' || k === 'ArrowRight');
+                    (down ? exit : resume).focus();
+                } else if (k === 'Enter' || k === ' ' || k === 'Select') {
+                    const a = document.activeElement;
+                    if (a && a.closest && a.closest('#pauseMenu') && a.tagName === 'BUTTON') a.click();
+                    else closePauseMenu(true);
+                } else if (k === 'MediaPlayPause' || k === 'MediaPlay') {
+                    closePauseMenu(true);
+                }
+                return;
+            }
             if (BACK_KEYS.includes(e.key)) {
                 e.preventDefault();
-                closePlayer();
+                if (!playerIsLive) openPauseMenu();
+                else closePlayer();
             } else if (e.key === ' ' || e.key === 'Enter' || e.key === 'Select' || e.key === 'MediaPlayPause') {
                 e.preventDefault();
                 if (!e.repeat) togglePlayerTouch();
@@ -3104,7 +4163,7 @@
             if (hint) {
                 hint.innerText = playerIsLive
                     ? 'OK Pause / Weiter  ·  ◀ ▶ Zurückspulen  ·  ▲▼ Bildformat  ·  Zurück beendet'
-                    : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück beendet';
+                    : 'OK Pause / Weiter  ·  ◀ ▶ Spulen (10 s)  ·  ▲▼ Bildformat  ·  Zurück = Pause-Menü';
             }
             updateHudTime();
             hud.classList.remove('opacity-0', 'invisible');
@@ -3350,6 +4409,9 @@
             ['actionModal', () => closeActionMenu()],
             ['rouletteModal', () => closeRouletteModal()],
             ['newsModal', () => closeNewsModal()],
+            ['chanModal', () => closeChanModal()],
+            ['remindToast', () => closeRemindToast()],
+            ['lookModal', () => closeLookModal()],
             ['yearsModal', () => closeYearsModal()],
             ['ratingModal', () => closeRatingModal()],
             ['backupConfirmModal', () => closeBackupConfirmModal()],
@@ -3460,7 +4522,12 @@
         window.addEventListener('popstate', () => {
             if (guardExit) return;
             if (guardIgnore > 0) { guardIgnore--; return; }
-            if (isPlayerOpen) { closePlayer(true); return; }
+            if (isPlayerOpen) {
+                if (playerIsLive || (pauseMenuOpen && Date.now() - lastBackKey >= 400)) { closePlayer(true); return; }
+                try { history.pushState({ playerOpen: true }, '', '#player'); } catch (err) {}
+                if (!pauseMenuOpen && Date.now() - lastBackKey >= 400) openPauseMenu();
+                return;
+            }
             if (!guardArmed) return;
 
             try { history.pushState({ guard: 'top' }, ''); } catch (err) {}
@@ -3476,7 +4543,7 @@
         // springt nur zwischen deren Knöpfen, die Fernbedienung kann nicht
         // mehr hinter das Fenster auf die Seite "ausbüxen".
         (function setupSmallDialogNav() {
-            const ids = ['backupConfirmModal', 'exitModal', 'backupModal'];
+            const ids = ['backupConfirmModal', 'exitModal', 'backupModal', 'lookModal', 'remindToast'];
             window.addEventListener('keydown', (e) => {
                 const k = e.key;
                 if (k !== 'ArrowUp' && k !== 'ArrowDown' && k !== 'ArrowLeft' && k !== 'ArrowRight') return;
@@ -3630,7 +4697,7 @@
             const news = currentView === 'news';
             setSizeControlMode(news);
             const sizeBox = document.getElementById('sizeControl');
-            if (sizeBox) sizeBox.style.display = (currentView === 'livetv' && tvMode === 'epg') ? 'none' : '';
+            if (sizeBox) sizeBox.style.display = (currentView === 'livetv' && (tvMode === 'epg' || currentGenre === GENRE_PRIME || currentGenre === GENRE_REMIND)) ? 'none' : '';
 
             if (news) {
                 slider.min = String(NEWS_FONT_MIN);
@@ -3784,7 +4851,7 @@
                 target.focus({ preventScroll: true });
                 target.scrollIntoView({ block: 'nearest', inline: 'center' });
             } else if (e.key === 'ArrowDown') {
-                const target = getSizeSliderTarget() || document.querySelector('#movieGrid [data-action="menu"]');
+                const target = getSizeSliderTarget() || recentFirstCard() || document.querySelector('#movieGrid [data-action="menu"]');
                 if (!target) return;
                 e.preventDefault();
                 e.stopPropagation();
@@ -3806,7 +4873,7 @@
                     ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
                     : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'));
             } else {
-                target = document.querySelector('#movieGrid [data-action="menu"]');
+                target = recentFirstCard() || document.querySelector('#movieGrid [data-action="menu"]');
             }
             if (!target) return;
             target.focus({ preventScroll: true });
@@ -3854,7 +4921,7 @@
             if (isPlayerOpen || isExitOpen() || findOpenOverlay()) return;
             const a = document.activeElement;
             if (!a || !a.closest) return;
-            const inScope = a.closest('header, #genreLeiste, #azBar, #sizeControl') || a.closest('#movieGrid .movie-card');
+            const inScope = a.closest('header, #genreLeiste, #azBar, #sizeControl, #recentRow') || a.closest('#movieGrid .movie-card');
             if (!inScope) return;
             // "Gehalten" erkennen: e.repeat, oder – falls das Gerät das nicht
             // setzt – Tastenereignisse, die schneller kommen als man tippen kann.
@@ -3923,7 +4990,7 @@
             // Darunter: Seite bleibt einfach stehen.
             if (dir === -1) {
                 const azBar = document.getElementById('azBar');
-                const target = getSizeSliderTarget() || (
+                const target = recentFirstCard() || getSizeSliderTarget() || (
                     (azBar && azBar.style.display !== 'none')
                         ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
                         : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button'))
@@ -3996,9 +5063,9 @@
             }
             if (findOpenOverlay()) return;
             const a = document.activeElement;
-            const card = a && a.closest ? a.closest('#movieGrid [data-action="menu"]') : null;
+            const card = a && a.closest ? a.closest('#movieGrid [data-action="menu"], #recentRow [data-action="menu"]') : null;
             if (!card) return;
-            const m = moviesToRender[Number(card.dataset.i)];
+            const m = cardMovie(card);
             if (!m) return;
             e.preventDefault();
             e.stopPropagation();
