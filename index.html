@@ -4140,7 +4140,7 @@
             const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
             const myToken = ++playTokenCounter;
             activePlayToken = myToken;
-            let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0;
+            let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0, hlsSrcOverride = null;
 
             const stopNativeListener = () => {
                 if (video._nativeErrHandler) {
@@ -4222,17 +4222,37 @@
                     hls.subtitleTrack = -1;
                     startPlayback(video);
                 });
-                hls.loadSource(url);
+                hls.loadSource(hlsSrcOverride || url);
                 hls.attachMedia(video);
             };
 
-            if (preferNative) {
-                runNative(true);
-            } else if (canHlsJs) {
-                runHlsJs();
+            const startDefault = () => {
+                if (preferNative) {
+                    runNative(true);
+                } else if (canHlsJs) {
+                    runHlsJs();
+                } else {
+                    video.src = url;
+                    startPlayback(video);
+                }
+            };
+
+            const localMaster = /welt\.personalstream\.tv/i.test(url) ? 'streams/welt.m3u8'
+                : (/bild\.personalstream\.tv/i.test(url) ? 'streams/bild.m3u8' : null);
+            if (localMaster && canHlsJs) {
+                const localUrl = new URL(localMaster, location.href).href;
+                fetch(localUrl + '?t=' + Date.now(), { cache: 'no-store' })
+                    .then(r => r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))
+                    .then(txt => {
+                        if (!/^#EXTM3U/.test(txt) || txt.indexOf('#EXT-X-STREAM-INF') < 0) throw new Error('keine Playlist');
+                        const m = txt.match(/exp=(\d+)/);
+                        if (m && Number(m[1]) * 1000 < Date.now() + 10 * 60 * 1000) throw new Error('abgelaufen');
+                        return localUrl;
+                    })
+                    .then(good => { if (activePlayToken !== myToken) return; hlsSrcOverride = good; runHlsJs(); })
+                    .catch(() => { if (activePlayToken !== myToken) return; startDefault(); });
             } else {
-                video.src = url;
-                startPlayback(video);
+                startDefault();
             }
 
             if (modal.requestFullscreen) {

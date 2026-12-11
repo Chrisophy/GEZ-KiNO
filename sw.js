@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gez-kino-v2';
+const CACHE_NAME = 'gez-kino-v3';
 const ASSETS = [
   './',
   './index.html',
