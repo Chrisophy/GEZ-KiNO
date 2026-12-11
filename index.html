@@ -4192,6 +4192,7 @@
                 if (fallbackOnError) {
                     video._nativeErrHandler = () => {
                         if (activePlayToken !== myToken) return;
+                        if (video._gezPlayed) return;
                         stopNativeListener();
                         if (extOnly) {
                             showPlayerMessage('Dieser Sender läuft im Browser nicht.\nKarte gedrückt halten → „In externer App öffnen“ (VLC, Kodi).');
@@ -4277,6 +4278,8 @@
                 }
             };
 
+            video._gezPlayed = false;
+            video.addEventListener('playing', () => { if (activePlayToken === myToken) video._gezPlayed = true; }, { once: true });
             startDefault();
 
             if (modal.requestFullscreen) {
