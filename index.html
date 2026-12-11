@@ -4157,9 +4157,11 @@
                     video._nativeErrHandler = () => {
                         if (activePlayToken !== myToken) return;
                         stopNativeListener();
+                        const me = video.error;
+                        const nativeInfo = me ? ('Code ' + me.code + (me.message ? ': ' + me.message : '')) : 'unbekannt';
                         if (playerIsLive && video.currentTime > 1 && nativeRestarts < 3) {
                             nativeRestarts++;
-                            showPlayerMessage('Verbindung unterbrochen – neuer Versuch …');
+                            showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(nativ · ' + nativeInfo + ')');
                             setTimeout(() => { if (activePlayToken === myToken) runNative(true); }, 1500);
                             return;
                         }
@@ -4168,7 +4170,7 @@
                             video.load();
                             runHlsJs();
                         } else {
-                            showPlayerMessage('Stream nicht abspielbar\n(Format wird nicht unterstützt)');
+                            showPlayerMessage('Stream nicht abspielbar\n(nativ · ' + nativeInfo + ')' + (canHlsJs ? '' : '\n(hls.js nicht verfügbar)'));
                         }
                     };
                     video.addEventListener('error', video._nativeErrHandler);
