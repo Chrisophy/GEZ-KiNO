@@ -696,6 +696,12 @@
         #pauseMenu > div, #remindToast > div { background-color: #0f1623 !important; }
         html.sk #pauseMenu > div, html.sk #remindToast > div { background-color: var(--l-panel) !important; }
         html[data-look="tag"] #pauseMenu > div, html[data-look="tag"] #remindToast > div { background-color: var(--l-panel) !important; }
+        #btnRecentClear:focus {
+            background-color: var(--focus-fill) !important;
+            color: #ffffff !important;
+            outline: 3px solid var(--focus-ring) !important;
+            outline-offset: 2px;
+        }
         #recentRow { scrollbar-width: thin; scrollbar-color: #3b82f6 #1f2937; }
         #recentRow .rc:focus {
             outline: 5px solid var(--focus-ring);
@@ -752,7 +758,7 @@
                         <span class="text-base sm:text-lg select-none">💾</span>
                     </button>
                     <button id="btnThemeToggle" onclick="openLookModal()" type="button" aria-label="Look wählen" title="Look wählen (Nacht, Tag, Klassik 95, Minze, Himbeere, Konsole)" class="px-2.5 py-2.0 rounded-2xl bg-gray-900/90 border border-gray-800 text-yellow-400 hover:text-yellow-300 transition-all cursor-pointer flex items-center justify-center shadow-inner flex-shrink-0">
-                        <span id="themeToggleIcon" class="text-base sm:text-lg select-none">🎨</span>
+                        <span id="themeToggleIcon" class="text-base sm:text-lg select-none flex items-center"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" class="inline-block align-middle"><g fill="#3b82f6"><path d="M12 5.2c1.9-.2 2.6 1.4 3.7 2 1.4.7 3.4-.2 4.1 1.3.7 1.6-.9 2.8-.9 4.2 0 1.6 1.6 2.9.7 4.3-.9 1.4-2.8.6-4.1 1.2-1.3.6-1.8 2.6-3.5 2.5-1.7-.1-2-2.1-3.2-2.9-1.2-.8-3.3-.4-3.9-1.9-.6-1.5 1.1-2.6 1.1-4s-1.5-2.6-.8-4c.8-1.5 2.8-.9 4-1.7C9.9 6.4 10.2 5.4 12 5.2z"/><circle cx="4" cy="5" r="1.4"/><circle cx="20.3" cy="4.4" r="1"/><circle cx="21" cy="19.5" r="1.3"/><circle cx="3.6" cy="19" r="1"/><circle cx="12.2" cy="1.8" r=".8"/></g></svg></span>
                     </button>
                 </div>
             </div>
@@ -774,6 +780,7 @@
         <section id="recentWrap" class="hidden mb-5" aria-label="Zuletzt gesehen">
             <div class="flex items-baseline justify-between mb-2 px-1">
                 <h2 class="text-sm font-bold text-gray-200 tracking-wide">🕒 Zuletzt gesehen</h2>
+                <button id="btnRecentClear" type="button" class="px-3 py-1 rounded-lg text-[11px] font-bold bg-gray-800/80 border border-gray-700 text-gray-300 cursor-pointer">🗑 Liste leeren</button>
             </div>
             <div id="recentRow" class="flex gap-3 overflow-x-auto px-1.5 py-2 scroll-smooth"></div>
         </section>
@@ -827,7 +834,7 @@
 
     <div id="lookModal" class="fixed inset-0 bg-black/50 hidden z-50 justify-center items-center p-4">
         <div class="bg-gray-900 border border-gray-800 rounded-3xl max-w-sm w-full p-5 flex flex-col max-h-[90vh] shadow-2xl">
-            <h2 class="text-lg font-bold mb-1 text-center text-gray-100 tracking-wide">🎨 Look wählen</h2>
+            <h2 class="text-lg font-bold mb-1 text-center text-gray-100 tracking-wide"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" class="inline-block align-middle"><g fill="#3b82f6"><path d="M12 5.2c1.9-.2 2.6 1.4 3.7 2 1.4.7 3.4-.2 4.1 1.3.7 1.6-.9 2.8-.9 4.2 0 1.6 1.6 2.9.7 4.3-.9 1.4-2.8.6-4.1 1.2-1.3.6-1.8 2.6-3.5 2.5-1.7-.1-2-2.1-3.2-2.9-1.2-.8-3.3-.4-3.9-1.9-.6-1.5 1.1-2.6 1.1-4s-1.5-2.6-.8-4c.8-1.5 2.8-.9 4-1.7C9.9 6.4 10.2 5.4 12 5.2z"/><circle cx="4" cy="5" r="1.4"/><circle cx="20.3" cy="4.4" r="1"/><circle cx="21" cy="19.5" r="1.3"/><circle cx="3.6" cy="19" r="1"/><circle cx="12.2" cy="1.8" r=".8"/></g></svg> Look wählen</h2>
             <p class="text-gray-400 text-[11px] text-center mb-3">Wird sofort angewendet und gemerkt.</p>
             <div id="lookList" class="flex flex-col gap-2 mb-3 overflow-y-auto pr-1"></div>
             <button tabindex="0" onclick="closeLookModal()" class="w-full bg-gray-800 hover:bg-gray-700 text-gray-300 font-bold py-2.5 rounded-xl transition-colors text-xs border border-gray-700">ZURÜCK</button>
@@ -1019,6 +1026,7 @@
                 <button id="actionFav" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer">☆  Zu Favoriten hinzufügen</button>
                 <button id="actionRemind" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">⏰  Erinnerung setzen</button>
                 <button id="actionWatched" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">👁  Als gesehen markieren</button>
+                <button id="actionForget" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer" style="display:none">🗑  Aus „Zuletzt gesehen“ entfernen</button>
                 <a id="actionDownload" href="#" target="_blank" rel="noopener noreferrer" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer border border-gray-700/50 items-center" style="display:none">⬇  Download</a>
                 <button id="actionInfo" type="button" class="w-full text-left px-4 py-3 rounded-xl font-bold text-sm bg-gray-800/80 hover:bg-gray-700 text-gray-100 cursor-pointer items-center" style="display:none">ℹ  Film- und Crew-Infos</button>
                 <button id="actionClose" type="button" onclick="closeActionMenu()" class="w-full text-center px-4 py-2.5 rounded-xl font-bold text-xs bg-gray-950/50 hover:bg-gray-800 text-gray-400 cursor-pointer mt-1">SCHLIESSEN</button>
@@ -3068,18 +3076,54 @@
                 if (k === 'ArrowRight') target = cards[i + 1] || null;
                 else if (k === 'ArrowLeft') target = cards[i - 1] || null;
                 else if (k === 'ArrowDown') target = document.querySelector('#movieGrid .movie-card');
-                else if (k === 'ArrowUp') {
-                    const azBar = document.getElementById('azBar');
-                    target = getSizeSliderTarget() || ((azBar && azBar.style.display !== 'none')
-                        ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
-                        : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button')));
-                } else return;
+                else if (k === 'ArrowUp') target = document.getElementById('btnRecentClear');
+                else return;
                 e.preventDefault();
                 e.stopPropagation();
                 if (!target) return;
                 target.focus({ preventScroll: true });
                 if (k === 'ArrowLeft' || k === 'ArrowRight') target.scrollIntoView({ block: 'nearest', inline: 'center' });
                 else target.scrollIntoView({ block: 'nearest', inline: 'center' });
+            });
+            const clearBtn = document.getElementById('btnRecentClear');
+            let clearTimer = null;
+            const resetClear = () => {
+                clearTimeout(clearTimer);
+                clearBtn.dataset.armed = '';
+                clearBtn.innerText = '🗑 Liste leeren';
+            };
+            clearBtn.addEventListener('click', () => {
+                if (clearBtn.dataset.armed !== '1') {
+                    clearBtn.dataset.armed = '1';
+                    clearBtn.innerText = '⚠ Wirklich? Auch „Gesehen“ wird geleert';
+                    clearTimer = setTimeout(resetClear, 5000);
+                    return;
+                }
+                resetClear();
+                Object.keys(progressMap).forEach(u => { delete progressMap[u]; });
+                try { localStorage.setItem('gez_kino_progress', JSON.stringify(progressMap)); } catch (e) {}
+                watchedUrls.splice(0);
+                try { localStorage.setItem('gez_kino_watched', JSON.stringify(watchedUrls)); } catch (e) {}
+                updateGenreCounts();
+                filterResults();
+                const f = document.querySelector('#movieGrid .movie-card');
+                if (f) f.focus({ preventScroll: true });
+            });
+            clearBtn.addEventListener('blur', () => { if (clearBtn.dataset.armed === '1') resetClear(); });
+            clearBtn.addEventListener('keydown', (e) => {
+                const k = e.key;
+                if (k !== 'ArrowUp' && k !== 'ArrowDown' && k !== 'ArrowLeft' && k !== 'ArrowRight') return;
+                e.preventDefault();
+                e.stopPropagation();
+                let target = null;
+                if (k === 'ArrowDown') target = document.querySelector('#recentRow .rc');
+                else if (k === 'ArrowUp') {
+                    const azBar = document.getElementById('azBar');
+                    target = getSizeSliderTarget() || ((azBar && azBar.style.display !== 'none')
+                        ? (azBar.querySelector('button[tabindex="0"]') || azBar.querySelector('button'))
+                        : (document.querySelector('#genreLeiste button.active-glow') || document.querySelector('#genreLeiste button')));
+                }
+                if (target) { target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'nearest', inline: 'center' }); }
             });
             row.addEventListener('focusin', (e) => {
                 const card = e.target.closest ? e.target.closest('.rc') : null;
@@ -3518,6 +3562,29 @@
                 updateActionRatingUI();
             };
             updateActionWatchedLabel();
+
+            const forgetBtn = document.getElementById('actionForget');
+            const canForget = !isTv && !isNews && (isWatched(m.video_url) || !!getProgress(m.video_url));
+            forgetBtn.style.display = canForget ? 'flex' : 'none';
+            forgetBtn.onclick = () => {
+                const url = m.video_url;
+                const inRow = !!(menuCard && menuCard.closest && menuCard.closest('#recentRow'));
+                let nextUrl = null;
+                if (inRow) {
+                    const cards = Array.from(document.querySelectorAll('#recentRow .rc'));
+                    const i = cards.indexOf(menuCard);
+                    const n = cards[i + 1] || cards[i - 1];
+                    nextUrl = n ? n.dataset.url : null;
+                }
+                clearProgress(url);
+                setWatched(url, false);
+                updateGenreCounts();
+                closeActionMenu(false);
+                filterResults();
+                let f = nextUrl ? document.querySelector(`#recentRow [data-url="${CSS.escape(nextUrl)}"]`) : null;
+                if (!f) f = recentFirstCard() || document.querySelector('#movieGrid .movie-card');
+                if (f) f.focus({ preventScroll: true });
+            };
 
             const ratingBox = document.getElementById('actionRatingBox');
             ratingBox.style.display = showInfo ? 'block' : 'none';
@@ -4921,7 +4988,7 @@
             if (isPlayerOpen || isExitOpen() || findOpenOverlay()) return;
             const a = document.activeElement;
             if (!a || !a.closest) return;
-            const inScope = a.closest('header, #genreLeiste, #azBar, #sizeControl, #recentRow') || a.closest('#movieGrid .movie-card');
+            const inScope = a.closest('header, #genreLeiste, #azBar, #sizeControl, #recentRow, #btnRecentClear') || a.closest('#movieGrid .movie-card');
             if (!inScope) return;
             // "Gehalten" erkennen: e.repeat, oder – falls das Gerät das nicht
             // setzt – Tastenereignisse, die schneller kommen als man tippen kann.
