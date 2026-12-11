@@ -1590,6 +1590,8 @@
                             genres_list: ['Live TV'],
                             channel: 'ÖRR'
                         };
+                    } else if (line.startsWith('http') && currentChannel && /(youtube\.com|youtu\.be)\//i.test(line)) {
+                        currentChannel = null;
                     } else if (line.startsWith('http') && currentChannel) {
                         currentChannel.video_url = line;
                         liveTvChannels.push(currentChannel);
@@ -2874,7 +2876,7 @@
             try {
                 const res = await fetch(IPTV_FULL_URL);
                 if (!res.ok) throw new Error('Liste nicht erreichbar');
-                chanFull = parseM3u(await res.text()).filter(e => !/^radio/i.test(e.group));
+                chanFull = parseM3u(await res.text()).filter(e => !/^radio/i.test(e.group) && !/(youtube\.com|youtu\.be)\//i.test(e.url));
             } catch (err) {
                 chanError = 'Die große Senderliste konnte nicht geladen werden.';
             } finally {
@@ -4047,6 +4049,8 @@
             }
         }
 
+        let playTokenCounter = 0, activePlayToken = 0;
+
         function startPlayback(video) {
             // Stumm autoplayen (das lässt praktisch jeder Browser zu) und den Ton
             // direkt danach wieder anschalten. Das vermeidet, dass die "Bitte mit
@@ -4132,11 +4136,42 @@
                 video.canPlayType('application/vnd.apple.mpegurl') ||
                 video.canPlayType('application/x-mpegURL')
             );
+            const canHlsJs = looksHls && typeof Hls !== 'undefined' && Hls.isSupported();
+            const preferNative = canPlayNativeHls && (!canHlsJs || /personalstream\.tv|bild\.de/i.test(url));
+            const myToken = ++playTokenCounter;
+            activePlayToken = myToken;
+            let triedNative = false, triedHlsJs = false;
 
-            if (looksHls && canPlayNativeHls) {
+            const stopNativeListener = () => {
+                if (video._nativeErrHandler) {
+                    video.removeEventListener('error', video._nativeErrHandler);
+                    video._nativeErrHandler = null;
+                }
+            };
+
+            const runNative = (fallbackOnError) => {
+                triedNative = true;
+                stopNativeListener();
                 video.src = url;
+                if (fallbackOnError) {
+                    video._nativeErrHandler = () => {
+                        if (activePlayToken !== myToken) return;
+                        stopNativeListener();
+                        if (!triedHlsJs && canHlsJs) {
+                            video.removeAttribute('src');
+                            video.load();
+                            runHlsJs();
+                        } else {
+                            showPlayerMessage('Stream nicht abspielbar\n(Format wird nicht unterstützt)');
+                        }
+                    };
+                    video.addEventListener('error', video._nativeErrHandler);
+                }
                 startPlayback(video);
-            } else if (looksHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
+            };
+
+            const runHlsJs = () => {
+                triedHlsJs = true;
                 const hls = new Hls({
                     maxBufferLength: 30,
                     maxMaxBufferLength: 60,
@@ -4151,13 +4186,17 @@
                 hlsInstance = hls;
                 let recoveries = 0;
                 hls.on(Hls.Events.ERROR, (evt, data) => {
-                    if (!data || !data.fatal) return;
+                    if (!data || !data.fatal || activePlayToken !== myToken) return;
                     if (data.type === Hls.ErrorTypes.NETWORK_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.startLoad();
                     } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.recoverMediaError();
+                    } else if (!triedNative && canPlayNativeHls) {
+                        hls.destroy();
+                        if (hlsInstance === hls) hlsInstance = null;
+                        runNative(false);
                     } else {
                         const code = data.response && data.response.code ? ' · HTTP ' + data.response.code : '';
                         showPlayerMessage('Stream nicht abspielbar\n(' + (data.details || data.type) + code + ')');
@@ -4170,6 +4209,12 @@
                 });
                 hls.loadSource(url);
                 hls.attachMedia(video);
+            };
+
+            if (preferNative) {
+                runNative(true);
+            } else if (canHlsJs) {
+                runHlsJs();
             } else {
                 video.src = url;
                 startPlayback(video);
@@ -4190,6 +4235,8 @@
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
+            activePlayToken = 0;
+            if (video._nativeErrHandler) { video.removeEventListener('error', video._nativeErrHandler); video._nativeErrHandler = null; }
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
             video.removeEventListener('loadedmetadata', applyPendingResume);
