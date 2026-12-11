@@ -33,7 +33,17 @@ textarea{width:100%;background:#0b1020;color:#e5e7eb;border:1px solid #334155;bo
 
 <div class="box"><span id="status">…</span></div>
 
-<h2>Weg 1: Lesezeichen (einmal einrichten, dann ein Tipp)</h2>
+<h2>Weg 1: Einfügen (geht überall)</h2>
+<ol>
+<li><a class="btn grau" href="https://welt.personalstream.tv/v1/master.m3u8?ads.country=de&amp;ads.pf=welttv" target="_blank" rel="noopener">Senderliste öffnen</a><br>
+<span class="klein">Zeigt der Browser nur einen Download an, in der Adresszeile <b>view-source:</b> vor die Adresse setzen.</span></li>
+<li>Den ganzen Text markieren und kopieren (Alles auswählen, Kopieren).</li>
+<li>Zurück zu dieser Seite und auf den Knopf tippen:<br><button id="clip" type="button">Aus Zwischenablage übernehmen</button><br><span class="klein">Klappt das nicht, den Text unten einfügen und „Speichern“ tippen.</span><br>
+<textarea id="einfuegen" placeholder="#EXTM3U …"></textarea><br>
+<button id="speichern" type="button">Speichern</button></li>
+</ol>
+<div id="meldung"></div>
+<h2>Weg 2: Lesezeichen (nur falls dein Browser Lesezeichen-Code ausführt, z. B. am PC)</h2>
 <ol>
 <li>Code kopieren:<br>
 <textarea id="code" readonly></textarea><br>
@@ -44,16 +54,7 @@ textarea{width:100%;background:#0b1020;color:#e5e7eb;border:1px solid #334155;bo
 <li>Dort in die Adresszeile <b>Welt holen</b> tippen und das Lesezeichen wählen. Die Seite springt zurück zu [GEZ] KiNO und meldet „Welt freigeschaltet“.</li>
 </ol>
 
-<h2>Weg 2: Einfügen (ohne Lesezeichen)</h2>
-<ol>
-<li><a class="btn grau" href="https://welt.personalstream.tv/v1/master.m3u8?ads.country=de&amp;ads.pf=welttv" target="_blank" rel="noopener">Senderliste öffnen</a><br>
-<span class="klein">Zeigt der Browser nur einen Download an, in der Adresszeile <b>view-source:</b> vor die Adresse setzen.</span></li>
-<li>Den ganzen Text markieren und kopieren.</li>
-<li>Hier einfügen:<br>
-<textarea id="einfuegen" placeholder="#EXTM3U …"></textarea><br>
-<button id="speichern" type="button">Speichern</button></li>
-</ol>
-<div id="meldung"></div>
+
 
 <p class="klein">Hinweis: Die Freischaltung gilt nur in dem Browser (oder der App), in dem du sie machst. Nach etwa 24 Stunden wiederholen.</p>
 <p><a class="btn grau" href="index.html">← Zurück zu [GEZ] KiNO</a></p>
@@ -122,6 +123,19 @@ textarea{width:100%;background:#0b1020;color:#e5e7eb;border:1px solid #334155;bo
         meldung.style.color = '#86efac';
         meldung.textContent = 'Gespeichert. Welt ist freigeschaltet.';
         status();
+    };
+
+    document.getElementById('clip').onclick = function () {
+        var meldung = document.getElementById('meldung');
+        var fehler = function () {
+            meldung.style.color = '#fca5a5';
+            meldung.textContent = 'Zwischenablage nicht lesbar. Bitte den Text unten einfügen.';
+        };
+        if (!navigator.clipboard || !navigator.clipboard.readText) { fehler(); return; }
+        navigator.clipboard.readText().then(function (t) {
+            document.getElementById('einfuegen').value = t;
+            document.getElementById('speichern').click();
+        }, fehler);
     };
 
     status();
