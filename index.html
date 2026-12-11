@@ -720,7 +720,6 @@
         #lookModal button:focus .look-sub, #lookModal button:focus .look-name { color: #ffffff !important; }
 
         /* ===== Upgrades: Pause-Menü, Zuletzt gesehen, Hauptabend, Erinnerungen ===== */
-        #videoModal:has(#playerHUD.invisible) #zoomBtn { visibility: hidden; pointer-events: none; }
         #pauseMenu button:focus, #remindToast button:focus {
             background-color: var(--focus-fill) !important;
             color: #ffffff !important;
@@ -977,8 +976,8 @@
 
         <div id="playerMsg" class="absolute inset-x-0 top-1/2 -translate-y-1/2 text-center text-gray-100 text-base sm:text-xl font-semibold px-8 z-20 pointer-events-none" style="display:none; white-space:pre-line; text-shadow:0 2px 8px #000;"></div>
 
-        <button id="zoomBtn" type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
-                class="absolute top-4 right-4 z-30 bg-gray-950/90 border border-gray-700 text-gray-200 hover:text-white p-2.5 rounded-full cursor-pointer"
+        <button type="button" tabindex="-1" onclick="event.stopPropagation(); cycleZoom(1);"
+                class="absolute top-4 right-4 z-30 bg-gray-950/80 border border-gray-700 text-gray-200 hover:text-white p-2.5 rounded-full shadow-lg backdrop-blur-md cursor-pointer active:scale-95 transition-all"
                 aria-label="Bildformat wechseln" title="Bildformat wechseln (Zoom) – für Touch-Geräte ohne Pfeiltasten">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
@@ -4070,8 +4069,6 @@
             }
         }
 
-        let playTokenCounter = 0, activePlayToken = 0;
-
         function startPlayback(video) {
             // Stumm autoplayen (das lässt praktisch jeder Browser zu) und den Ton
             // direkt danach wieder anschalten. Das vermeidet, dass die "Bitte mit
@@ -4083,8 +4080,7 @@
             if (p && p.then) {
                 p.then(() => {
                     video.muted = false;
-                }).catch((err) => {
-                    if (video.error || (err && err.name === 'NotSupportedError') || (err && err.name === 'AbortError')) return;
+                }).catch(() => {
                     video.controls = true;
                     showPlayerMessage('Wiedergabe bitte mit der OK-Taste starten');
                 });
@@ -4107,7 +4103,6 @@
 
         function openPlayer(url, title, returnEl) {
             if (!url) return;
-            url = withAdParams(url);
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
@@ -4171,56 +4166,11 @@
                 video.canPlayType('application/vnd.apple.mpegurl') ||
                 video.canPlayType('application/x-mpegURL')
             );
-            const canHlsJs = looksHls && typeof Hls !== 'undefined' && Hls.isSupported();
-            const extOnly = /personalstream\.tv|bild\.de/i.test(url);
-            const preferNative = canPlayNativeHls;
-            const myToken = ++playTokenCounter;
-            activePlayToken = myToken;
-            let triedNative = false, triedHlsJs = false, nativeRestarts = 0, hlsRestarts = 0;
 
-            const stopNativeListener = () => {
-                if (video._nativeErrHandler) {
-                    video.removeEventListener('error', video._nativeErrHandler);
-                    video._nativeErrHandler = null;
-                }
-            };
-
-            const runNative = (fallbackOnError) => {
-                triedNative = true;
-                stopNativeListener();
+            if (looksHls && canPlayNativeHls) {
                 video.src = url;
-                if (fallbackOnError) {
-                    video._nativeErrHandler = () => {
-                        if (activePlayToken !== myToken) return;
-                        if (video._gezPlayed) return;
-                        stopNativeListener();
-                        if (extOnly) {
-                            showPlayerMessage('Dieser Sender läuft im Browser nicht.\nKarte gedrückt halten → „In externer App öffnen“ (VLC, Kodi).');
-                            return;
-                        }
-                        const me = video.error;
-                        const nativeInfo = me ? ('Code ' + me.code + (me.message ? ': ' + me.message : '')) : 'unbekannt';
-                        if (playerIsLive && video.currentTime > 1 && nativeRestarts < 3) {
-                            nativeRestarts++;
-                            showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(nativ · ' + nativeInfo + ')');
-                            setTimeout(() => { if (activePlayToken === myToken) runNative(true); }, 1500);
-                            return;
-                        }
-                        if (!triedHlsJs && canHlsJs) {
-                            video.removeAttribute('src');
-                            video.load();
-                            runHlsJs();
-                        } else {
-                            showPlayerMessage('Stream nicht abspielbar\n(nativ · ' + nativeInfo + ')' + (canHlsJs ? '' : '\n(hls.js nicht verfügbar)') + '\nTipp: Im Sender-Menü „In externer App öffnen“');
-                        }
-                    };
-                    video.addEventListener('error', video._nativeErrHandler);
-                }
                 startPlayback(video);
-            };
-
-            const runHlsJs = () => {
-                triedHlsJs = true;
+            } else if (looksHls && typeof Hls !== 'undefined' && Hls.isSupported()) {
                 const hls = new Hls({
                     maxBufferLength: 30,
                     maxMaxBufferLength: 60,
@@ -4235,52 +4185,29 @@
                 hlsInstance = hls;
                 let recoveries = 0;
                 hls.on(Hls.Events.ERROR, (evt, data) => {
-                    if (!data || !data.fatal || activePlayToken !== myToken) return;
+                    if (!data || !data.fatal) return;
                     if (data.type === Hls.ErrorTypes.NETWORK_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.startLoad();
                     } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR && recoveries < 3) {
                         recoveries++;
                         hls.recoverMediaError();
-                    } else if (playerIsLive && hlsRestarts < 4) {
-                        hlsRestarts++;
-                        hls.destroy();
-                        if (hlsInstance === hls) hlsInstance = null;
-                        showPlayerMessage('Verbindung unterbrochen – neuer Versuch …\n(' + (data.details || data.type) + ')');
-                        setTimeout(() => { if (activePlayToken === myToken) runHlsJs(); }, 1500);
-                    } else if (!triedNative && canPlayNativeHls) {
-                        hls.destroy();
-                        if (hlsInstance === hls) hlsInstance = null;
-                        runNative(false);
                     } else {
                         const code = data.response && data.response.code ? ' · HTTP ' + data.response.code : '';
                         showPlayerMessage('Stream nicht abspielbar\n(' + (data.details || data.type) + code + ')');
                     }
                 });
                 hls.on(Hls.Events.MANIFEST_PARSED, () => {
-                    hidePlayerMessage();
                     hls.subtitleDisplay = false;
                     hls.subtitleTrack = -1;
                     startPlayback(video);
                 });
                 hls.loadSource(url);
                 hls.attachMedia(video);
-            };
-
-            const startDefault = () => {
-                if (preferNative) {
-                    runNative(true);
-                } else if (canHlsJs) {
-                    runHlsJs();
-                } else {
-                    video.src = url;
-                    startPlayback(video);
-                }
-            };
-
-            video._gezPlayed = false;
-            video.addEventListener('playing', () => { if (activePlayToken === myToken) video._gezPlayed = true; }, { once: true });
-            startDefault();
+            } else {
+                video.src = url;
+                startPlayback(video);
+            }
 
             if (modal.requestFullscreen) {
                 modal.requestFullscreen().catch(err => console.log("Vollbild blockiert:", err));
@@ -4297,8 +4224,6 @@
             const modal = document.getElementById('videoModal');
             const video = document.getElementById('mainVideoPlayer');
             if (!modal || !video) return;
-            activePlayToken = 0;
-            if (video._nativeErrHandler) { video.removeEventListener('error', video._nativeErrHandler); video._nativeErrHandler = null; }
             video.removeEventListener('timeupdate', updateHudTime);
             video.removeEventListener('loadedmetadata', updateHudTime);
             video.removeEventListener('loadedmetadata', applyPendingResume);
@@ -4487,7 +4412,10 @@
             document.addEventListener('webkitfullscreenchange', onFsChange);
             video.addEventListener('error', () => {
                 if (!isPlayerOpen || hlsInstance) return;
-                if (/personalstream\.tv|bild\.de/i.test(video.currentSrc || video.src || '')) return;
+                if (/personalstream\.tv|bild\.de/i.test(video.currentSrc || video.src || '')) {
+                    showPlayerMessage('Dieser Sender läuft im Browser nicht.\nKarte gedrückt halten → „In externer App öffnen“ (VLC, Kodi).');
+                    return;
+                }
                 const code = video.error ? video.error.code : 0;
                 showPlayerMessage(code === 4
                     ? 'Dieses Format wird auf diesem Gerät nicht unterstützt.'
