@@ -771,6 +771,20 @@
             #rouletteModal > div > :nth-child(6) button { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
             #rouletteModalThumb { width: 4.5rem !important; }
         }
+        @media (orientation: landscape) and (max-height: 480px) {
+            #banner-container { background-color: #0a0f1d; isolation: isolate; }
+            #banner-container::before {
+                content: ''; position: absolute; inset: -24px; z-index: 0;
+                background: url(banner.png) center / cover no-repeat;
+                filter: blur(14px) brightness(0.65) saturate(1.2);
+            }
+            #banner-container img {
+                position: relative; z-index: 1;
+                width: auto !important; height: auto !important;
+                max-width: 100% !important; max-height: 30vh !important;
+                margin: 0 auto;
+            }
+        }
         #chanModal > div { background-color: #0f1623 !important; }
         @media (max-height: 480px) {
             #chanModal { padding: 0.25rem; }
