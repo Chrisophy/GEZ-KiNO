@@ -521,7 +521,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1795966200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 820800,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/alice-im-weihnachtsland-movie-100"
@@ -1759,7 +1759,7 @@
     "search": "Arthur Weihnachtsmann",
     "original_title": "Arthur Weihnachtsmann",
     "year": "2011",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/animation/arthur-weihnachtsmann-movie-100/arthur-weihnachtsmann-100",
     "plot": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
     "mediathek_desc": "Der Weihnachtsmann ist inzwischen recht betagt und es fällt ihm immer schwerer, alle Geschenke an nur einem Abend in der ganzen Welt zu verteilen. Seine Söhne wollen das Geschäft übernehmen.",
@@ -2379,7 +2379,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796031921,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 243739,
     "tmdb_type": "movie"
   },
@@ -2676,7 +2676,7 @@
     "title": "Bleib bei uns",
     "search": "Bleib bei uns",
     "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/3sat/26/01/260125_bleib_bei_uns_zweikanal_spielfilm/2/260125_bleib_bei_uns_zweikanal_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/3sat/26/01/260125_bleib_bei_uns_zweikanal_spielfilm/2/260125_bleib_bei_uns_zweikanal_spielfilm_a3a4_3360k_p36v17.mp4",
     "plot": "Nach drei Jahren, in denen er den \"American Dream\" gelebt hat, beschließt Gad Elmaleh (spielt sich selbst), nach Frankreich zurückzukehren. Er vermisst seine Familie und seine Freunde. Das ist zumindest die offizielle Antwort, um seine Rückkehr zu rechtfertigen - denn Gad ist nicht (nur) wegen des Couscous seiner Mutter nach Hause gekommen. Nein, es ist eine andere Frau, die er in Paris treffen will: die Jungfrau Maria.",
     "mediathek_desc": "Nach der Rückkehr aus den USA will der französische Comedian Gad Elmaleh in Paris zum Katholizismus konvertieren – zum Entsetzen seiner jüdischen Familie. - Autobiografische Komödie.",
     "director": "Gad Elmaleh",
@@ -3037,33 +3037,6 @@
     "tmdb_id": 374734,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/brandnacht-100.html"
-  },
-  {
-    "title": "Breaking Surface - Tödliche Tiefen",
-    "search": "Breaking Surface - Tödliche Tiefen",
-    "original_title": "Breaking Surface - Tödliche Tiefen",
-    "year": "2020",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/01/220110_2215_sendung_spf/1/220110_2215_sendung_spf_a3a4_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/breaking-surface---toedliche-tiefen-movie-102",
-    "plot": "Einige Tage nach Weihnachten machen sich die schwedisch-norwegischen Halbschwestern Ida und Tuva auf den Weg zu einem Wintertauchgang in einem abgelegenen Teil der norwegischen Küste. Gegen Ende des Tauchgangs schließt ein Steinschlag Tuva unter Wasser ein. Als Ida auftaucht, um um Hilfe zu rufen, entdeckt sie, dass der Steinschlag auch über Wasser einschlug und ihre Ausrüstung, Telefone und Autoschlüssel vergraben hat. Sie sind von jeder Möglichkeit einer Rettung von außen abgeschnitten...",
-    "mediathek_desc": "Kurz vor Weihnachten gehen die Schwestern Ida und Tuva auf Tauchgang. Nach einem Felsrutsch ist Tuva unter Wasser eingeklemmt, und Ida ist mit der Rettung auf sich allein gestellt.",
-    "director": "Beata Saboova",
-    "actors": [
-      "Moa Gammel",
-      "Madeleine Martin",
-      "Lena Hope"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/7GzWqIvEJIoCrUaVjaYzD8N66xQ.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796721105,
-    "isNew": true,
-    "tmdb_id": 616803,
-    "tmdb_type": "movie"
   },
   {
     "title": "Breathing Underwater",
@@ -3489,38 +3462,10 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0wMl8xNS0zMC1NRVo"
   },
   {
-    "title": "Code 3",
-    "search": "Code 3",
-    "original_title": "Code 3",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260828_0315_sendung_spf/1/260828_0315_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/code-3-movie-100",
-    "plot": "Randy ist ein talentierter, aber erschöpfter Notfallsanitäter, der kurz vor dem beruflichen Neuanfang steht. Ein Bürojob mit festen Arbeitszeiten, echter Mittagspause und fairer Bezahlung scheint endlich greifbar. Doch bevor er endgültig den Dienstwagen gegen den Schreibtisch tauschen kann, liegt noch eine letzte 24-Stunden-Schicht in Los Angeles vor ihm. Gemeinsam mit seinem Kollegen Mike navigiert er durch das übliche Chaos - bis ihre Vorgesetzte ihm zusätzlich Jessica zuteilt, eine Medizinstudentin mit unerschütterlichem Idealismus. Während die Nacht voranschreitet, prallen Weltbilder aufeinander, und zwischen überforderten Ärzten, ungewöhnlichen Einsätzen und Randys wachsender Erschöpfung wird klar: Der Abschied fällt schwerer als gedacht.",
-    "mediathek_desc": "In seiner letzten 24-Stunden-Schicht erlebt der ausgebrannte Rettungssanitäter Randy eine weitere Nacht mit vielen schicksalhaften Begegnungen auf den Straßen von Los Angeles.",
-    "director": "Christopher Leone",
-    "actors": [
-      "Rainn Wilson",
-      "Lil Rel Howery",
-      "Aimee Carrero"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/fyTr8xyMDEa2MyEuhm418U7DgRm.jpg",
-    "genres_list": [
-      "Komödie",
-      "Action",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794177297,
-    "isNew": false,
-    "tmdb_id": 1161617,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Cop Land",
     "search": "Cop Land",
     "year": "1997",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260828_cop_land_spielfilm/1/260828_cop_land_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260828_cop_land_spielfilm/1/260828_cop_land_spielfilm_a3a4_3360k_p36v17.mp4",
     "plot": "Das 1280-Einwohner-Örtchen Garrison hat eine besondere Bewandtnis. Die Einwohner sind ausnahmslos Cops aus New York und ihre Familien, die hier ihre wohlverdiente Ruhe ausleben. Doch in Cop Land ist nicht alles so sauber, wie es auf den ersten Blick erscheint – der Ort wird durch die Mafia finanziert. Als der junge Polizist Murray Babitch zwei unbewaffnete Schwarze erschießt, kommt mit dem Internal-Affairs-Agenten Moe Tilden Unruhe in den Ort. Er muß sich mit dem halbtauben Verlierertyp und Sheriff von Garrison Freddy Heflin auseinandersetzen. Dieser sieht zum ersten Mal die Gelegenheit, aus der Rolle des Losers herauszuspringen, verspürt aber gleichzeitig Loyalität zu seinen Mitbewohnern unter der Führung von Ray Donlan.",
     "mediathek_desc": "Freddy Heflin ist Sheriff im beschaulichen Städtchen Garrison in New Jersey. Er ahnt nicht, dass seine Cop-Kollegen ihr angenehmes Leben mit dem Geld der lokalen Mafia finanzieren.",
     "director": "James Mangold",
@@ -4677,32 +4622,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/das-maedchen-deiner-traeume-100.html"
   },
   {
-    "title": "Das Mädchen von früher",
-    "search": "Das Mädchen von früher",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/23/10/231016_2015_sendung_fdw/1/231016_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Bente, eine Schulabbrecherin, war ein Pflegekind auf dem abgelegenen Hof der Familie Strand. Die Rechtsmedizin findet in Bentes Magen einen Schlüssel. Wohin war das Mädchen mit zwei Benzinkanistern unterwegs? Warum hat ihr der Tankwart im Ort Benzin verkauft, obwohl bekannt war, dass sie eine Brandstifterin war? In welches Schloss passt dieser Schlüssel? Der ortsansässige Polizist Lars Klapproth könnte vielleicht etwas zur Lösung des Falles beitragen, aber tut es nicht. Denn Lars ist der Vater von Marias verschwundener Tochter Matilde. Er hatte das Kleinkind zur Wendezeit mithilfe staatlicher DDR-Stellen verschwinden lassen. Nachdem die republikflüchtige Maria kurz nach dem Mauerfall zurückkam, um ihre Tochter zu holen, war Matilde schon adoptiert und für sie unauffindbar.",
-    "mediathek_desc": "Kriminalhauptkommissarin Maria Voss wird mit ihrem Kollegen Teo Kromann zu einem Feld in Brandenburg gerufen. Dort liegt der verkohlte Leichnam der 15-jährigen Bente.",
-    "director": "Lena Knauss",
-    "actors": [
-      "Nina Kunzendorf",
-      "Godehard Giese",
-      "Rosa Enskat"
-    ],
-    "rating": "6.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/7Xm04CqXkkC0hGnpSjA8MVFpODS.jpg",
-    "genres_list": [
-      "Drama",
-      "Krimi"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1786616272,
-    "isNew": false,
-    "tmdb_id": 982385,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/das-maedchen-von-frueher-movie-100"
-  },
-  {
     "title": "Das Netz",
     "search": "Das Netz",
     "year": "1995",
@@ -5124,7 +5043,7 @@
     "title": "Das indische Grabmal",
     "search": "Das indische Grabmal",
     "year": "1958",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/21/01/210103_das_indische_grabmal_spielfilm/2/210103_das_indische_grabmal_spielfilm_2328k_p35v13.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/21/01/210103_das_indische_grabmal_spielfilm/2/210103_das_indische_grabmal_spielfilm_3328k_p36v13.mp4",
     "plot": "Nach ihrer dramatischen Flucht aus Eschnapur werden Ingenieur Harald Berger und die Tempeltänzerin Seetha schließlich doch noch von den Häschern des Maharadschas Chandra aufgegriffen und in die Stadt zurückgebracht. Den Deutschen erwartet die Haft in einem dunklen Verlies, Seetha soll als Strafe für ihren Verrat am Herrscher bei lebendigem Leib in einem riesigen Grabmal eingemauert werden. Unterdessen treffen Bergers Schwester Irene und deren Mann, der Architekt Walter Rhode, in Eschnapur ein und machen sich auf die Suche nach ihrem Verwandten. Zur selben Zeit wird die Herrschaft des Maharadschas durch eine blutige Revolte infrage gestellt.",
     "mediathek_desc": "In letzter Sekunde konnten Ingenieur Berger und Tempeltänzerin Seetha den Häschern des eifersüchtigen Maharadschas Chandra entwischen. - Fortsetzung von \"Der Tiger von Eschnapur\".",
     "director": "Fritz Lang",
@@ -5145,7 +5064,7 @@
     "isNew": false,
     "tmdb_id": 70555,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/spielfilm-highlights/das-indische-grabmal-104.html"
+    "url_website": "https://www.3sat.de/film/spielfilm/das-indische-grabmal-100.html"
   },
   {
     "title": "Das kann doch unseren Willi nicht erschüttern",
@@ -5357,31 +5276,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1725710400,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://pd-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5402,6 +5296,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1725710400,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -6345,7 +6264,7 @@
     "title": "Der Nebelmann",
     "search": "Der Nebelmann",
     "year": "2017",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/23/06/230609_der_nebelmann_spielfilm/1/230609_der_nebelmann_spielfilm_3360k_p36v15.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/06/230609_der_nebelmann_spielfilm/1/230609_der_nebelmann_spielfilm_2360k_p35v15.mp4",
     "plot": "In den nebelverhangenen Alpen Italiens lauert das Verbrechen: Wie bereits Jahrzehnte zuvor, ist in einem kleinen Bergdorf ein junges Mädchen verschwunden. Die Hoffnung der Eltern ruht auf Sonderermittler Vogel. Doch auch mit dem seinem Auftauchen kehrt keine Ruhe ein, im Gegenteil. Denn der Star-Ermittler weiß genau, wie man die Medien bedient und Verdächtige präsentiert. Und kaum jemand in dem verschlafenen Nest ist frei von Verdachtsmomenten in einem Fall, der zu den großen europäischen Krimi-Entdeckungen der letzten Jahre gehört.",
     "mediathek_desc": "Das plötzliche Verschwinden eines jungen Mädchens in einem abgelegenen italienischen Bergdorf soll von einem prominenten Ermittler aufgeklärt werden. Doch seine Methoden sind umstritten.",
     "director": "Donato Carrisi",
@@ -6366,7 +6285,7 @@
     "isNew": false,
     "tmdb_id": 468202,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-nebelmann-100.html"
+    "url_website": "https://www.zdf.de/filme/spielfilm-highlights/der-nebelmann-114.html"
   },
   {
     "title": "Der Nesthocker",
@@ -6557,7 +6476,7 @@
     "title": "Der Rosengarten von Madame Vernet",
     "search": "Der Rosengarten von Madame Vernet",
     "year": "2020",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/01/250126_der_rosengarten_der_madame_vernet_spielfilm/3/250126_der_rosengarten_der_madame_vernet_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/25/01/250126_der_rosengarten_der_madame_vernet_spielfilm/3/250126_der_rosengarten_der_madame_vernet_spielfilm_a1a2_2360k_p35v17.mp4",
     "plot": "Eve Vernet führt eine traditionsreiche Gärtnerei im französischen Burgund. Acht Jahre ist es her, seit Eves Rosen mit der begehrten 'Goldenen Rose' ausgezeichnet wurden und das Geschäft florierte. Nun ist die internationale Großzüchterei ihres Konkurrenten Constantin Lamarzelle der neue Stern am Rosenhimmel und Eves Blumenparadies von der Pleite bedroht. Unverhoffte Hilfe kommt ausgerechnet von drei durch ein Resozialisierungsprogramm neu eingestellte Mitarbeiter. Sie haben zwar von Botanik keine Ahnung, kennen sich aber in Sachen Diebstahl und Einbruch bestens aus. Mit ihnen macht sich Eve auf zum Hochsicherheits-Zuchtimperium von Lamarzelle und entführt eine der kostbarsten Rosen der Welt. Jedoch muss Eve bald feststellen, dass die Wunder des Lebens nicht berechenbar sind. In ihrer neuen Kollegengemeinschaft begegnet ihr ein unverhofftes, kleines Glück, dessen Schönheit sogar die einer frischen Rosenblüte schlägt...",
     "mediathek_desc": "Die schönsten Rosen wachsen nicht einfach so: Niemand weiß das besser als Madame Vernet. Die Rosenzucht ihres verstorbenen Vaters, die sie übernommen hat, genießt großes Ansehen.",
     "director": "David Giordano",
@@ -6576,7 +6495,7 @@
     "isNew": false,
     "tmdb_id": 716920,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-rosengarten-von-madame-vernet-100.html"
+    "url_website": "https://www.zdf.de/3sat/spielfilm/der-rosengarten-von-madame-vernet-100.html"
   },
   {
     "title": "Der Ruf der Berge",
@@ -7215,7 +7134,7 @@
     "title": "Der gute Hirte",
     "search": "Der gute Hirte",
     "year": "2006",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/25/02/250216_sony_der_gute_hirte_spielfilm/1/250216_sony_der_gute_hirte_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/08/230827_der_gute_hirte_spielfilm/1/230827_der_gute_hirte_spielfilm_2360k_p35v17.mp4",
     "plot": "Edward Wilson, ein strebsamer Yale-Student, tritt 1939 der geheimen Bruderschaft „Skull and Bones“ bei, aus der reihenweise künftige Führungskräfte der Politik hervorgehen. So auch er. Denn schon bald wird er angeworben, seinen Englisch-Professor auszuspionieren – nur der Beginn einer steilen Geheimdienstkarriere. Doch die hat auch ihren Preis. Seine Frau distanziert sich immer mehr von ihm und auch der Kontakt zum geliebten Sohn will sich nicht wirklich einstellen. Am Höhepunkt seiner Macht steht Wilson schließlich alleine da.",
     "mediathek_desc": "Die Entstehungsgeschichte der CIA, erzählt aus der Erinnerung eines Agenten, der zu den Gründungsmitgliedern gehörte und für seine unbedingte Loyalität privat einen hohen Preis zahlen musste.",
     "director": "Robert De Niro",
@@ -7236,7 +7155,7 @@
     "isNew": false,
     "tmdb_id": 1247,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-gute-hirte-100.html"
+    "url_website": "https://www.zdf.de/filme/spielfilm-highlights/der-gute-hirte-102.html"
   },
   {
     "title": "Der indische Ring",
@@ -8834,7 +8753,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796031600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 280386,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2ZkNzNhM2UxLTNiN2QtNDc3ZC1hMzU1LTQ2ODlkNTkyZGNlNF9nYW56ZVNlbmR1bmc"
@@ -9655,7 +9574,7 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1796818027,
+    "timestamp": 1796911382,
     "isNew": true,
     "tmdb_id": 946706,
     "tmdb_type": "movie"
@@ -9952,7 +9871,7 @@
     "title": "Die Witwe Clicquot",
     "search": "Die Witwe Clicquot",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/06/260604_witwe_cliquot_spielfilm/1/260604_witwe_cliquot_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/06/260604_witwe_cliquot_spielfilm/1/260604_witwe_cliquot_spielfilm_a3a4_3360k_p36v17.mp4",
     "plot": "Nach dem Tod ihres Mannes widersetzt sich Barbe-Nicole Clicquot Ponsardin den gesellschaftlichen Konventionen und übernimmt die Leitung des Weinunternehmens, das sie gemeinsam aufgebaut hatten. Direkt weht ihr der scharfe Wind der patriarchalen Realität ins Gesicht. Denn Frauen und Unternehmertum, das gemeinsam passt nicht in die Köpfe dieser Welt. Trotzdem lenkt die erst 27-Jährige das Unternehmen durch schwindelerregende politische und finanzielle Rückschläge und wird so nicht nur langsam aber sicher zu einer der ersten großen Geschäftsfrauen der Welt, sondern auch zu einer der reichsten Frauen ihrer Zeit.",
     "mediathek_desc": "Die französische Provinz Champagne im frühen 19. Jahrhundert: Nach dem Tod ihres Mannes übernimmt die 27-jährige Barbe-Nicole Clicquot die Leitung der familieneigenen Weinkellerei.",
     "director": "Thomas Napper",
@@ -10056,7 +9975,7 @@
     "search": "Die drei Musketiere - D'Artagnan",
     "original_title": "Die drei Musketiere - D'Artagnan",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/12/251228_2200_sendung_spf/4/251228_2200_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/12/251228_2200_sendung_spf/4/251228_2200_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/die-drei-musketiere---dartagnan-movie-100",
     "plot": "D’Artagnan zieht es aus der verschlafenen Gascogne im Südwesten Frankreichs ins Herz der Nation: Paris. Dort schließ er sich den drei Musketieren des Königs – Athos, Porthos und Aramis – an. Das Quartett will in einem von Religionskriegen gespaltenen und von der britischen Armee bedrohten Land für Stabilität Sorgen. Zunächst müssen sie aber gegen Kardinal Richelieu, der dunkle Pläne hegt, in die Spur gehen. Wirklich ernst wird es für D’Artagnan jedoch erst, als er sein Herz an Constance Bonacieux, eine Vertraute der Königin, verliert. Denn die Nähe zu ihr lässt auch zwielichtige Gestalten auf ihn aufmerksam werden. So hat es Milady de Winter schnell auf sein Leben abgesehen.",
     "mediathek_desc": "Der junge D'Artagnan kommt voller Mut nach Paris, um ein Musketier zu werden. Doch schon bald steckt er mitten in einem Abenteuer, das ihn mit drei tapferen Freunden zusammenbringt.",
@@ -12332,7 +12251,7 @@
     "title": "Ein mörderischer Sommer",
     "search": "Ein mörderischer Sommer",
     "year": "1983",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/24/06/240616_ein_moerderischer_sommer_spielfilm/1/240616_ein_moerderischer_sommer_spielfilm_3360k_p36v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/06/240616_ein_moerderischer_sommer_spielfilm/1/240616_ein_moerderischer_sommer_spielfilm_2360k_p35v17.mp4",
     "plot": "Nach einem traumatischen Ereignis, bei dem einige Männer in das verlassene Haus ihrer Eltern eingedrungen waren und Elianes Mutter brutal misshandelt hatten, hat sie sich nun vorgenommen sich zu rächen. Und zwar eiskalt und ohne Rücksicht auf Verluste: Sie setzt ihre Reize ein, um die Männer in ihren Bann zu ziehen.",
     "mediathek_desc": "Als die junge, hübsche Eliane mit ihren Eltern mitten im Sommer in ein kleines französisches Dorf zieht, ahnt niemand, was sich hinter ihrer naiven Fassade verbirgt.",
     "director": "Jean Becker",
@@ -12353,7 +12272,7 @@
     "isNew": false,
     "tmdb_id": 9041,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/ein-moerderischer-sommer-100.html"
+    "url_website": "https://www.zdf.de/3sat/spielfilm/ein-moerderischer-sommer-104.html"
   },
   {
     "title": "Ein schrecklich reiches Paar",
@@ -13390,7 +13309,7 @@
     "title": "Emily",
     "search": "Emily",
     "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260805_emily_mit_ov_spielfilm/1/260805_emily_mit_ov_spielfilm_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260805_emily_mit_ov_spielfilm/1/260805_emily_mit_ov_spielfilm_a3a4_3360k_p36v17.mp4",
     "plot": "Emily Brontë ist eine Pfarrerstochter, die im ländlichen Yorkshire aufwächst. Auf dem Land führt sie zusammen mit ihrer Familie ein ruhiges Leben, dennoch fällt die junge Frau immer wieder als störrische Rebellin und Außenseiterin auf. Ihr liebstes Hobby: sich gemeinsam mit ihren Geschwistern Geschichten auszudenken. Aber bald wird Emily dafür keine Zeit mehr haben, denn die Brontë-Schwestern müssen zum Familienunterhalt beitragen. Genau wie ihre ältere Schwester Charlotte soll Emily Gouvernante werden, doch der Druck, der nun auf ihr lastet, setzt ihr zu...",
     "mediathek_desc": "Emily wächst als Pfarrerstochter im ländlichen Yorkshire auf, wo sie für sonderbar gehalten wird. Wohl fühlt sie sich nur, wenn sie sich schreibend in ihre Fantasiewelt zurückziehen kann.",
     "director": "Jo Bamford",
@@ -13604,7 +13523,7 @@
     "title": "Es geschah am hellichten Tag",
     "search": "Es geschah am hellichten Tag",
     "year": "1958",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/07/240721_es_geschah_am_hellichten_tag_spielfilm/1/240721_es_geschah_am_hellichten_tag_spielfilm_2360k_p35v15.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/24/07/240721_es_geschah_am_hellichten_tag_spielfilm/1/240721_es_geschah_am_hellichten_tag_spielfilm_3360k_p36v15.mp4",
     "plot": "In einem Wald in der Nähe einer Straße wird ein ermordetes Mädchen gefunden. Die Polizei ist nervös, denn zwei ähnliche Morde, die vor einigen Jahren verübt worden waren, konnten bisher nicht aufgeklärt werden. Der Hausierer Jacquier wird sofort der Tat verdächtigt, obwohl er selbst die Polizei auf die Leiche des Mädchens aufmerksam gemacht hatte. Doch Kommissar Matthäi ist von Jacquiers Unschuld überzeugt. Er hat den Eltern der ermordeten Gritli Moser „bei seiner Seligkeit“ versprochen, dass er den Mörder finden wird. Er erinnert sich an eine Zeichnung des ermordeten Kindes, auf der kleine stachelige Bälle, ein sehr großer Mann und ein Auto zu erkennen waren. Es könnten Trüffel sein, die ein Mann mit einem Auto dem Opfer geschenkt hat. Matthäi mietet eine Tankstelle an der Straße. Er nimmt die junge Frau Heller und ihr Töchterchen Annemarie als Lockvogel ins Haus. Aber sind seine Schutzmaßnahmen für das Kind ausreichend?",
     "mediathek_desc": "In einem Wald nahe einer Straße nach Graubünden wird ein ermordetes Mädchen gefunden. Die Polizei ist nervös, denn zwei ähnliche Morde vor einigen Jahren konnte sie bisher nicht aufklären.",
     "director": "Ladislao Vajda",
@@ -13624,7 +13543,7 @@
     "isNew": false,
     "tmdb_id": 852,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/3sat/spielfilm/es-geschah-am-hellichten-tag-102.html"
+    "url_website": "https://www.3sat.de/film/spielfilm/es-geschah-am-hellichten-tag-100.html"
   },
   {
     "title": "Es ist kompliziert..!",
@@ -13890,33 +13809,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0wMl8xNC0wMC1NRVo"
   },
   {
-    "title": "Familie ist ein Fest - Taufalarm",
-    "search": "Familie ist ein Fest - Taufalarm",
-    "year": "2021",
-    "video_url": "https://ctv-videos.daserste.de/int/2023/07/20/bf8d491a-38f1-476c-8056-0dacd383957b/JOB_550268__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Viola und Faraz  brauchen keinen Trauschein, um ein glückliches Paar zu sein. Ebenso wenig spielen Religion, Tradition oder Familie eine besondere Rolle in ihrem Beziehungsleben. Das ändert sich allerdings schlagartig mit der Geburt ihres ersten Kindes. Nun besinnen sich Faraz’ aus dem Iran stammende Eltern Masud und Anoushe auf ihre Wurzeln und wünschen nachdrücklich eine auf ihren muslimischen Glauben tradierte Beschneidung für den Stammhalter. Ihr Enkel ein Moslem – das kommt aber für die Helmrichs keinesfalls infrage. Voilas Eltern geht es selbstredend nicht um Toleranz, sondern nur um die katholische Familientradition – also muss getauft werden. Weihwasser oder Beschneidung lautet jetzt die Frage?",
-    "mediathek_desc": "Spielfilm Deutschland 2021 (Amelie Kiefer) und Faraz (Reza Brojerdi) brauchen keinen Trauschein, um ein glückliches Paar zu sein. Ebenso wenig spielen Religion, Tradition oder Familie eine besondere Rolle in ihrem Beziehungsleben. Das ändert sich allerdings schlagartig mit der Geburt ihres ersten Kindes....",
-    "director": "Sebastian Hilger",
-    "actors": [
-      "Amelie Kiefer",
-      "Reza Brojerdi",
-      "Victoria Trauttmansdorff"
-    ],
-    "rating": "5.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/hH68GBaWAsgCXoIsTSxRHYJzVlS.jpg",
-    "genres_list": [
-      "Komödie",
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1690581655,
-    "isNew": false,
-    "tmdb_id": 894032,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNy0yOV8yMS00NS1NRVNa"
-  },
-  {
     "title": "Familie ist kein Wunschkonzert",
     "search": "Familie ist kein Wunschkonzert",
     "year": "2017",
@@ -14152,6 +14044,62 @@
     "tmdb_id": 9280,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/femme-fatale-100.html"
+  },
+  {
+    "title": "Ferdinand von Schirach: Feinde - Das Geständnis",
+    "search": "Ferdinand von Schirach: Feinde - Das Geständnis",
+    "original_title": "Ferdinand von Schirach: Feinde - Das Geständnis",
+    "year": "2021",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/12/12/DEGMT340715/DEGMT340715_3933961_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJkNzJmZDJjLWFmYjQtNDlmMS05NjUwLWI4ZGVlNGI3N2Y1MF9nYW56ZVNlbmR1bmc",
+    "plot": "Der erfahrene Strafverteidiger Konrad Biegler übernimmt die Verteidigung eines Mannes, der der Entführung eines jungen Mädchens beschuldigt wird. Bei der Verhandlung muss er sich dem hartnäckigen Polizeiinspektor Peter Nadler stellen.",
+    "mediathek_desc": "Spielfilm Deutschland 2021 Im Entführungsfall der zwölfjährigen Lisa von Bode (Alix Heyblom) steht Georg Kelz (Franz Hartwig) vor Gericht. Da von dem Angeklagten, Security-Mitarbeiter im Haus der wohlhabenden Familie von Bode, ein Geständnis vorliegt, scheint es nur noch um das Strafmaß zu gehen....",
+    "director": "Oliver Berben",
+    "actors": [
+      "Klaus Maria Brandauer",
+      "Bjarne Mädel",
+      "Franz Hartwig"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/7QnyqrKWZuFKRws47isx9ikBIyo.jpg",
+    "genres_list": [
+      "Drama",
+      "Thriller",
+      "TV-Film"
+    ],
+    "channel": "ARD",
+    "timestamp": 1796948700,
+    "isNew": true,
+    "tmdb_id": 788633,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Ferdinand von Schirach: Feinde - Gegen die Zeit",
+    "search": "Ferdinand von Schirach: Feinde - Gegen die Zeit",
+    "original_title": "Ferdinand von Schirach: Feinde - Gegen die Zeit",
+    "year": "2021",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/12/10/DEGMT340708/DEGMT340708_3933886_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2IxZTA4Y2NmLTk2NTctNDU1Ny1iMmRlLTcwYTM1N2MxZjUyYl9nYW56ZVNlbmR1bmc",
+    "plot": "Als ein junges Mädchen entführt wird, beginnt der skrupellose Polizeiinspektor Peter Nadler einen Wettlauf mit der Zeit, um sie zu retten.",
+    "mediathek_desc": "Spielfilm Deutschland 2021 Berlin, ein Tag im Winter. Auf dem Weg zur Schule wird die zwölfjährige Lisa von Bode (Alix Heyblom) entführt. Ihre Eltern (Harald Schrott und Ursina Lardi) erhalten kurz darauf eine Lösegeldforderung: fünf Millionen Euro in Bitcoins. Für den erfahrenen Kommissar Peter Nadler (Bjarne Mädel) gibt es schon bald keinen Zweifel, dass der Täter aus dem Nahbereich der wohlhabenden Familie kommen muss....",
+    "director": "Oliver Berben",
+    "actors": [
+      "Klaus Maria Brandauer",
+      "Bjarne Mädel",
+      "Franz Hartwig"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/dq1LARPa8YJo9m2euUG6mQToZkc.jpg",
+    "genres_list": [
+      "Drama",
+      "Thriller",
+      "TV-Film"
+    ],
+    "channel": "ARD",
+    "timestamp": 1796943300,
+    "isNew": true,
+    "tmdb_id": 782719,
+    "tmdb_type": "movie"
   },
   {
     "title": "Ferien auf Immenhof",
@@ -17405,7 +17353,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1796642125,
+    "timestamp": 1796913942,
     "isNew": true,
     "tmdb_id": 433272,
     "tmdb_type": "movie"
@@ -17593,6 +17541,33 @@
     "tmdb_id": 430040,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/im-auge-des-hurrikans-100.html"
+  },
+  {
+    "title": "Im Feuer",
+    "search": "Im Feuer",
+    "original_title": "Im Feuer",
+    "year": "2021",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/23/03/230320_0350_sendung_dks/1/230320_0350_sendung_dks_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/im-feuer-movie-100",
+    "plot": "Rojda, eine gebürtige irakische Kurdin und Soldatin der Bundeswehr, reist in ein Flüchtlingslager in Griechenland, wo sie ihre Mutter trifft, die schlechte Nachrichten über ihre Schwester Dilan hat.",
+    "mediathek_desc": "Rojda ist eine junge Bundeswehrsoldatin mit kurdisch-irakischen Wurzeln, die seit ihrer Kindheit in Deutschland lebt. Ihre Mutter und ihre Schwester sind noch in der alten Heimat.",
+    "director": "Daphne Charizani",
+    "actors": [
+      "Almila Bağrıaçık",
+      "Zübeyde Bulut",
+      "Maryam Boubani"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/ynuFG5RE32JiE7MAMLLjEe4EqUc.jpg",
+    "genres_list": [
+      "Drama",
+      "Krieg"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796901876,
+    "isNew": true,
+    "tmdb_id": 663991,
+    "tmdb_type": "movie"
   },
   {
     "title": "Im Fluss des Lebens",
@@ -18042,7 +18017,7 @@
     "title": "Immer Ärger mit Grandpa",
     "search": "Immer Ärger mit Grandpa",
     "year": "2017",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220602_2015_sendung_spf/1/220602_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/03/250316_immer_aerger_mit_grandpa_spielfilm/1/250316_immer_aerger_mit_grandpa_spielfilm_a1a2_3360k_p36v17.mp4",
     "plot": "Der Sechstklässler Peter ist so ziemlich ein durchschnittliches Kind – er mag Computerspiele, hängt gern zusammen mit seinen Freunden ab und liebt seine Air Jordans. Doch als sein kürzlich verwitweter Großvater Ed bei Peters Familie einzieht, muss der Junge seinen wertvollsten Besitz von allen, sein Schlafzimmer, aufgeben. Peter will eine solche Ungerechtigkeit nicht ertragen und erfindet eine Reihe immer ausgefeilterer Streiche, um den Eindringling zu vertreiben, aber Opa Ed wird nicht kampflos bleiben.",
     "mediathek_desc": "Peter liebt seinen Grandpa – solange dieser nur zu Besuch kommt. Doch als Peter sein Zimmer räumen muss, weil Grandpa bei der Familie einzieht, erklärt er dem Großvater den Krieg.",
     "director": "Randall Emmett",
@@ -18062,7 +18037,7 @@
     "isNew": false,
     "tmdb_id": 425001,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/video/filme/immer-aerger-mit-grandpa-movie-100/immer-aerger-mit-grandpa-102"
+    "url_website": "https://www.3sat.de/film/spielfilm/immer-aerger-mit-grandpa-100.html"
   },
   {
     "title": "Immer Ärger mit Opa Charly",
@@ -18432,7 +18407,7 @@
     "search": "Jagen auf Französisch",
     "original_title": "Jagen auf Französisch",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/06/260617_0015_sendung_spf/1/260617_0015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/06/260617_0015_sendung_spf/1/260617_0015_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/jagen-auf-franzoesisch-movie-100",
     "plot": "Gemeinsam mit ihren beiden Kindern beschließen Simon und Adélaïde, wie viele Pariser heutzutage, ihre Zweizimmerwohnung zu verlassen, um ein ruhigeres und komfortableres Leben auf dem Land zu führen. Ein Haus mitten in der Natur hat es ihnen angetan: viel Platz, ein Gemüsegarten, ein an ihren Garten angrenzender Wald und vor allem Dorfbewohner, die sie mit offenen Armen empfangen. Ein wahr gewordener Traum! Doch schon bald sollte das junge Paar desillusioniert werden: Der Wald war in Wirklichkeit ein Jagdrevier für Großwild! Die Jäger sind zwar freundlich, aber nicht bereit, ihr Revier aufzugeben, was Simons und Adélaïdes Traum vom Landleben zur Hölle macht. Doch getreu ihrem Ruf lassen sich unsere Pariser das nicht gefallen.",
     "mediathek_desc": "Paris wird zunehmend zur Hölle für eine kleine Familie. Ein Haus auf dem Land erscheint als Lösung aller Probleme. Doch die Sache hat einen großen Haken.",
@@ -19236,6 +19211,34 @@
     "tmdb_id": 650783,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/kings-of-hollywood-100.html"
+  },
+  {
+    "title": "King’s Land",
+    "search": "King’s Land",
+    "original_title": "King’s Land",
+    "year": "2023",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261211_kings_land_spielfilm/1/261211_kings_land_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/kings-land-100.html",
+    "plot": "Im Jahr 1755 kehrt der Hauptmann Ludwig Kahlen, unehelicher Sohn einer aus armen Verhältnissen stammenden Mutter, vom Kriegsdienst nach Dänemark zurück. Entschlossen verfolgt er ein ehrgeiziges Projekt, das für ihn die Möglichkeit zum gesellschaftlichen Aufstieg bedeutet: die Urbarmachung der kargen dänischen Heide durch Kartoffelanbau. Als Belohnung für die Gründung einer Siedlung verlangt Kahlen vom König einen Adelstitel. Doch der in der Nähe lebende reiche Landbesitzer Friedrich De Schinkel entpuppt sich als erbitterter Gegenspieler – und grausamer Despot. Als zwei von de Schinkels Leibeigenen sich auf Kahlens Hof flüchten, eskaliert die Situation. In wuchtigen Tableaus schildert Nikolaj Arcel das Ringen mit der Natur, das Leben im Rhythmus der Jahreszeiten, die körperlich zehrende Arbeit des Rodens, Säens und Erntens. Kahlens entgegen allen Widrigkeiten emporwachsende Siedlung wird zum Refugium der Ausgestoßenen, zum utopischen Ort inmitten einer gnadenlosen Ständegesellschaft.",
+    "mediathek_desc": "\"King's Land\" erzählt von einem Mann, der in einer rauen dänischen Landschaft gegen alle Widerstände um Anerkennung und für eine bessere Zukunft kämpft.",
+    "director": "Nikolaj Arcel",
+    "actors": [
+      "Mads Mikkelsen",
+      "Amanda Collin",
+      "Simon Bennebjerg"
+    ],
+    "rating": "7.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/fnpPAgaOks8eBXjE7wnb2EV5Iwv.jpg",
+    "genres_list": [
+      "Action",
+      "Drama",
+      "Historie"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1797024540,
+    "isNew": true,
+    "tmdb_id": 980026,
+    "tmdb_type": "movie"
   },
   {
     "title": "Kiss the Cook - So schmeckt das Leben!",
@@ -20109,7 +20112,7 @@
     "search": "Liberace - Zu viel des Guten ist wundervoll",
     "original_title": "Liberace - Zu viel des Guten ist wundervoll",
     "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260908_0125_sendung_spf/1/260908_0125_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260908_0125_sendung_spf/1/260908_0125_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/liberace--zu-viel-des-guten-ist-wundervoll-movie-100",
     "plot": "Was heute Elton John und Lady Gaga sind, war in den 70er Jahren Liberace in einer Person. Als virtuoser Pianist, Entertainer in Las Vegas und Superstar der pompösen Shows lag ihm weltweit ein Millionenpublikum zu Füßen. Auf der Bühne und im Privaten erhob er Luxus und Glamour zu seinem Lebensstil. Lange Pelzmäntel, glitzernde Kostüme, goldene Kerzenständer und massenhaft teurer Schmuck waren seine Markenzeichen. Mehrere Rolls-Royce zählten zu seinem Fuhrpark, alleine 39 Flügel schmückten seine private Villa. Alles gab es im Überfluss - und er selber sagte einmal: „Too much of a good thing is wonderful“.",
     "mediathek_desc": "Als ein junger Mann zufällig einen weltberühmten Entertainer kennenlernt, verändert sich sein Leben komplett. Zwischen den unterschiedlichen Männern entwickelt sich eine Affäre.",
@@ -21000,7 +21003,7 @@
       "Romanze"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796855616,
+    "timestamp": 1796855707,
     "isNew": true,
     "tmdb_id": 10697,
     "tmdb_type": "movie"
@@ -21472,6 +21475,34 @@
     "tmdb_id": 434177,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0wNF8xNS0zMC1NRVNa"
+  },
+  {
+    "title": "Marie Curie - Elemente des Lebens",
+    "search": "Marie Curie - Elemente des Lebens",
+    "original_title": "Marie Curie - Elemente des Lebens",
+    "year": "2020",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c858aca5-b9ac-4c46-950e-dcfa62bf51aa/VA-STA/XQ+KS+CHEV1/123824-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/123824-000-A/marie-curie-elemente-des-lebens/",
+    "plot": "Die Entdeckungen und Forschungen der polnischen Chemikerin und Physikerin Marie Curie in Frankreich haben bis heute unweigerliche Auswirkungen auf den Alltag der Menschen. Die visionäre Pionierin und zweifache Nobelpreisträgerin hatte aufgrund ihres Geschlechts zeit ihres Lebens mit Widerständen in der männlich dominierten Wissenschaftswelt zu kämpfen. Ihre ausländische Herkunft machte sie derweil zur Zielscheibe der französischen Presse. Eine wichtige Stütze fand sie nur in ihrem Ehemann und Forschungspartner Pierre, der Liebe ihres Lebens. Neben dem Sexismus ihrer Zeit kämpft Curie dabei auch mit dem Wissen darum, was ihre Entdeckung von Polonium und Radium für die Zukunft der Menschheit bedeuten könnte – neben Fortschritt lauert in der von ihr selbst so benannten Radioaktivität auch Gefahr, denn auch die Gesundheit von Curie ist bereits angeschlagen …",
+    "mediathek_desc": "Paris, um die Jahrhundertwende: Leicht hat es die Physikerin Marie Curie in der akademischen Männerwelt der Sorbonne nicht. Rückhalt findet sie in ihrem Ehemann Pierre, der sie bei ihren Forschungen unterstützt. Für ihre Entdeckungen im Bereich der Radioaktivität erhält sie als erste Frau den Nobelpreis. – Regie führte die oscarnominierte (\"Persepolis\") Marjane Satrapi.",
+    "director": "Marjane Satrapi",
+    "actors": [
+      "Rosamund Pike",
+      "Sam Riley",
+      "Aneurin Barnard"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/llKvflR7sA4pKNZDf3nuGmrGJjy.jpg",
+    "genres_list": [
+      "Drama",
+      "Romanze",
+      "Historie"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797016500,
+    "isNew": true,
+    "tmdb_id": 480857,
+    "tmdb_type": "movie"
   },
   {
     "title": "Marmorera",
@@ -22488,7 +22519,7 @@
     "search": "Meine schrecklich verwöhnte Familie",
     "original_title": "Meine schrecklich verwöhnte Familie",
     "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/07/240729_0135_sendung_spf/1/240729_0135_sendung_spf_a1a2_3360k_p36v15.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/07/240729_0135_sendung_spf/1/240729_0135_sendung_spf_a3a4_3360k_p36v15.mp4",
     "url_website": "https://www.zdf.de/filme/meine-schrecklich-verwoehnte-familie-movie-100",
     "plot": "Bislang haben Philippe, Stella und Alexandre ein sorgloses und verwöhntes Leben auf Kosten ihres Vaters Francis Bartek geführt. Doch nun reicht es dem erfolgreichen Geschäftsmann und Millionär mit seinen verzogenen und längst erwachsenen Kindern und er beschließt ihnen eine Lektion zu erteilen, damit sie endlich auf eigenen Füßen zu stehen lernen. Er tut so, als wäre er pleite und würde noch dazu von der Polizei gesucht. Nun müssen Philippe, Stella und Alexandre zum ersten Mal in ihrem Leben selbst Verantwortung übernehmen und für ihren Unterhalt arbeiten…",
     "mediathek_desc": "Ein Millionär täuscht seinen eigenen Bankrott vor, um seine verwöhnten Kinder zur Eigenverantwortung zu erziehen und ihnen das Arbeiten beizubringen.",
@@ -23921,33 +23952,6 @@
     "tmdb_id": 210633,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMS0xOF8xNC0wMC1NRVo"
-  },
-  {
-    "title": "Nichts für Feiglinge",
-    "search": "Nichts für Feiglinge",
-    "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2023/08/02/b0f3b219-9390-48bc-aed8-1528de3c62b9/JOB_513420__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Student Philip ist bei seiner Oma aufgewachsen, nun muss er sich um sie kümmern: Demenz! Philip quartiert Oma in seiner WG ein. Die Kumpels spielen mit, Oma blüht auf - zunächst… Komplexe Figuren, Mut zu unbequemen Wahrheiten: Das Drama schildert die Probleme dementer Menschen und ihrer Angehörigen sensibel und ehrlich.",
-    "mediathek_desc": "Spielfilm Deutschland 2014 \r\n\r\nDer Musikstudent Philip (Frederick Lau) nimmt das Leben von der lockeren Seite. Mit seinen WG-Kumpels Ulli (Tino Mewes) und Mehmet (Burak Yigit) versteht er sich prächtig, seine Klavierprüfungen geht er ganz entspannt an, und auch in Sachen Liebe läuft es gut, seit er seine neue Nachbarin Doro (Anna Brüggemann) kennengelernt hat. In Philips Geldbörse herrscht zwar no\n.....",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Hannelore Hoger",
-      "Frederick Lau",
-      "Anna Brüggemann"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/4rAMkzUWKFT6RERNwZVRHAjXy5g.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1691841600,
-    "isNew": false,
-    "tmdb_id": 266999,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOC0xMl8xNC0wMC1NRVNa"
   },
   {
     "title": "Nichts wie weg",
@@ -25586,7 +25590,7 @@
     "title": "Postcard Killings",
     "search": "Postcard Killings",
     "year": "2020",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/01/240128_postcard_killings_spielfilm/1/240128_postcard_killings_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/24/01/240128_postcard_killings_spielfilm/1/240128_postcard_killings_spielfilm_3360k_p36v17.mp4",
     "plot": "Der New Yorker Detective Jacob Kanon reist nach London, um dort seiner frisch verheirateten Tochter und ihrem Mann einen Besuch abzustatten. Doch soweit kommt es gar nicht erst, denn bereits am Flughafen wird er von Scotland Yard in Empfang genommen. Die Erklärung folgt auf dem Fuße: In einem Hostel wurde ein Paar getötet. Der Verdacht liegt nahe, dass es sich um Jacobs Tochter und ihren Ehemann handelt. Laut Scotland Yard wurden die Leichen auf rituelle Weise drapiert und verweisen auf ähnliche Mordfälle, die in anderen europäischen Metropolen vorgefallen sind. Also muss der US-Cop die Leiche seiner Tochter nun identifizieren. Doch dabei bleibt es nicht. Gegen den Willen der britischen Behörden mischt Jacob sich in die weiteren Ermittlungen ein.",
     "mediathek_desc": "Der brutale Doppelmord an seiner Tochter und seinem Schwiegersohn bringt US-Cop Jacob Kanon nach London. Der Fall entpuppt sich als Teil einer mysteriösen Mordserie.",
     "director": "Danis Tanović",
@@ -25606,7 +25610,7 @@
     "isNew": false,
     "tmdb_id": 449756,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/spielfilm-highlights/postcard-killings-110.html"
+    "url_website": "https://www.3sat.de/film/spielfilm/postcard-killings-100.html"
   },
   {
     "title": "Public Enemy No. 1 - Mordinstinkt",
@@ -26319,8 +26323,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1796909400,
-    "isNew": true,
+    "timestamp": 1781611380,
+    "isNew": false,
     "tmdb_id": 326843,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0wOV8xMS0xNS1NRVNa"
@@ -28011,7 +28015,7 @@
     "title": "Starve Acre",
     "search": "Starve Acre",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260807_starve_acre_mit_ov_spielfilm/1/260807_starve_acre_mit_ov_spielfilm_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/08/260807_starve_acre_mit_ov_spielfilm/1/260807_starve_acre_mit_ov_spielfilm_a1a2_3360k_p36v17.mp4",
     "plot": "Der Archäologe Richard, seine Frau Juliette und ihr Sohn Owen leben Anfang der 1970er-Jahre in einem Bauernhaus im ländlichen Nordengland. Richards Vater hatte das Grundstück einst gekauft und es dann seinem Sohn vermacht. Eines Tages entwickelt Owen jedoch merkwürdige Anwandlungen und berichtet von einem pfeifenden Jungen, den außer ihm sonst niemand sieht oder hört. Als die Dinge Richard und Juliette entgleiten, beginnt der verzweifelte Vater damit, mehr über die Mythologie der Gegend zu recherchieren. Dabei entdeckt er irgendwann Ungeheuerliches, das ebenso Gefahr wie auch Chance für das vor dem Zusammenbruch stehende Paar sein könnte.",
     "mediathek_desc": "Ein abgelegenes Bauernhaus im ländlichen England der 70er Jahre. Das Leben von Richard und Juliette gerät aus den Fugen, als ihr Sohn anfängt, sich außergewöhnlich zu verhalten.",
     "director": "Daniel Kokotajlo",
@@ -28693,7 +28697,7 @@
     "search": "Tatami",
     "original_title": "Tatami",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260915_0230_sendung_spf/1/260915_0230_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260915_0230_sendung_spf/1/260915_0230_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/tatami-movie-100",
     "plot": "Die iranischen Judokas Leila und ihre Trainerin Maryam reisen zur Judo-Weltmeisterschaft mit der Absicht, Irans erste Goldmedaille mit nach Hause zu holen. Mitten in der Judo-Weltmeisterschaft erhalten sie von der Islamischen Republik ein Ultimatum, in dem Leila angewiesen wird, eine Verletzung vorzutäuschen und zu verlieren, sonst wird sie als Staatsverräterin gebrandmarkt. Da ihre eigene Freiheit und die ihrer Familie auf dem Spiel stehen, steht Leila vor einer unmöglichen Wahl: Sie muss sich dem iranischen Regime fügen, während ihre Trainerin Maryam sie anfleht, Gold zu gewinnen oder weiterzukämpfen.",
     "mediathek_desc": "Die iranische Judoka Leila hat bei der WM gute Chancen auf Gold, doch als sich ein Duell mit der israelischen Favoritin abzeichnet, soll Leila auf Befehl ihres Landes das Turnier abbrechen.",
@@ -28796,7 +28800,7 @@
     "title": "The Convert - Krieg der Māori",
     "search": "The Convert - Krieg der Māori",
     "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/07/260731_the_convert_krieg_der_maori_spielfilm/1/260731_the_convert_krieg_der_maori_spielfilm_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/07/260731_the_convert_krieg_der_maori_spielfilm/1/260731_the_convert_krieg_der_maori_spielfilm_a1a2_3360k_p36v17.mp4",
     "plot": "Ein Laienprediger kommt in den 1830er Jahren in einer britischen Siedlung an. Seine gewalttätige Vergangenheit wird bald in Frage und sein Glaube auf die Probe gestellt, als er sich in der Mitte des Konfliktes wiederfindet.",
     "mediathek_desc": "Als Thomas Munro in den 1830ern die Küste von Neuseeland erreicht, trifft er auf ein von Māori geprägtes Aotearoa. Die Siedlung leidet unter Verfall und blutigen Stammeskonflikten.",
     "director": "Lee Tamahori",
@@ -28957,7 +28961,7 @@
     "title": "The Innocents",
     "search": "The Innocents",
     "year": "2021",
-    "video_url": "https://rodlzdf-a.akamaihd.net/none/3sat/24/02/240216_the_innocents_englisch_und_deutsch_spielfilm/1/240216_the_innocents_englisch_und_deutsch_spielfilm_a1a2_2360k_p35v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/none/3sat/24/02/240216_the_innocents_englisch_und_deutsch_spielfilm/1/240216_the_innocents_englisch_und_deutsch_spielfilm_a3a4_2360k_p35v17.mp4",
     "plot": "In einer Hochhaussiedlung entdecken vier Kinder beim Spielen, dass sie besondere Fähigkeiten besitzen. Während die Erwachsenen nicht hinschauen, erproben die Kinder ihre neu gewonnene Macht. Die Zeiten von Vernachlässigung und Bevormundung scheinen für sie endlich vorbei zu sein. Doch als die Freundschaften zu bröckeln beginnen, wird der Wohnblock zum Schauplatz eines gefährlichen Kräftemessens.",
     "mediathek_desc": "In einer norwegischen Hochhaussiedlung entdecken vier Kinder beim Spielen, dass sie besondere Fähigkeiten besitzen: Sie können stumm miteinander kommunizieren und die Welt manipulieren.",
     "director": "Eskil Vogt",
@@ -29484,34 +29488,6 @@
     "timestamp": 1795906740,
     "isNew": false,
     "tmdb_id": 785084,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "The Zone of Interest",
-    "search": "The Zone of Interest",
-    "original_title": "The Zone of Interest",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/11/261109_2215_sendung_spf/1/261109_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/the-zone-of-interest-movie-100",
-    "plot": "Hedwig Höß heißt ihre Mutter willkommen. Es ist deren erster Besuch in der stuckverzierten Villa, in der Hedwig zusammen mit ihren Kindern und ihrem Mann Rudolf lebt. Die Sonne scheint, der Garten ist gepflegt, die Blumen blühen, der Hund lässt sich von seiner Nase durch das Grün treiben, Gemüse und Kräuter gedeihen, die Sonnenblumen stehen übermannshoch, die Kinder planschen im Wasser. Die Familie Höß scheint in einer Bilderbuchidylle zu leben. Nur abseits der Grundstücksmauern wird klar, dass hier – am Rande des Vernichtungslagers Auschwitz – die Hölle auf Erden und SS-Obersturmbannführer Rudolf Höß der Teufel persönlich ist…\r Basiert auf dem gleichnamigen Roman von Martin Amis.",
-    "mediathek_desc": "Haus und Garten sind ein Traum, Mann, Frau und Kinder glücklich. Manchmal wird die Idylle gestört: Knochen und Asche schwimmen im Fluss, nachts lodern Feuer.",
-    "director": "Jonathan Glazer",
-    "actors": [
-      "Christian Friedel",
-      "Sandra Hüller",
-      "Johann Karthaus"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/3gTx0GqZaLcB61aeoy7NcSAStN7.jpg",
-    "genres_list": [
-      "Drama",
-      "Historie",
-      "Krieg"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794435028,
-    "isNew": false,
-    "tmdb_id": 467244,
     "tmdb_type": "movie"
   },
   {
@@ -30329,7 +30305,7 @@
     "search": "Unaufhaltsam",
     "original_title": "Unaufhaltsam",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260911_0245_sendung_spf/1/260911_0245_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260911_0245_sendung_spf/1/260911_0245_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/unaufhaltsam-movie-100",
     "plot": "Erzählt die inspirierende, wahre Geschichte von Anthony Robles, der mit nur einem Bein geboren wurde. Mit unbeirrbarem Kampfgeist und wilder Entschlossenheit trotzt er allen Hindernissen, um seine Träume zu verwirklichen.",
     "mediathek_desc": "Der junge Ringer Anthony möchte seinen Traum verwirklichen und eine Karriere im Profisport starten. Im Gegensatz zu seinen zahlreichen Konkurrenten hat er allerdings nur ein Bein.",
@@ -31458,7 +31434,7 @@
     "search": "Vermisst in den Highlands",
     "original_title": "Vermisst in den Highlands",
     "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250120_2215_sendung_spf/1/250120_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250120_2215_sendung_spf/1/250120_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/vermisst-in-den-highlands-movie-100",
     "plot": "Unterwegs im Herzen der Highlands, erhält Edmond Murray einen Anruf von seiner in Tränen aufgelösten Ex-Frau Joan. Ihr siebenjähriger Sohn ist auf einem Campingplatz verschwunden. Als Edmond am Campingplatz ankommt, trifft er auf Joan und den führenden Ermittler Inspector Roy. Nach aussichtlosen Einsätzen des Suchtrupps wird klar, dass es sich beim Verschwinden des Jungens um eine Entführung handelt. Eine unangenehmen Begegnung zwischen Edmond und Joans neuem Freund Frank schöpft bei Edmond Verdacht...",
     "mediathek_desc": "Der kleine Ethan wird aus einem Ferienlager in Schottland entführt. Als die Polizei nicht weiterhelfen kann, nimmt Ethans Vater Edmond eigene Ermittlungen auf.",
@@ -31512,7 +31488,7 @@
     "search": "Vesper Chronicles",
     "original_title": "Vesper Chronicles",
     "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260826_0015_sendung_spf/1/260826_0015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260826_0015_sendung_spf/1/260826_0015_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/filme/vesper-chronicles-movie-100",
     "plot": "Nach dem Zusammenbruch des Ökosystems der Erde trifft Vesper, ein 13-jähriges Mädchen, das mit ihrem gelähmten Vater ums Überleben kämpft, auf eine mysteriöse Frau mit einem Geheimnis, das Vesper dazu zwingt, ihren Verstand, ihre Kraft und ihre Bio-Hacking-Fähigkeiten einzusetzen, um für die Möglichkeit einer Zukunft zu kämpfen.",
     "mediathek_desc": "Nachdem das Ökosystem der Erde fast vollständig zerstört wurde, leben eine Jugendliche und ihr gelähmter Vater in katastrophalen Verhältnissen. Doch plötzlich scheint Rettung in Sicht.",
@@ -32013,7 +31989,7 @@
     "search": "Weekend in Taipei",
     "original_title": "Weekend in Taipei",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/weekend-in-taipei-movie-100/weekend-in-taipei-100",
     "plot": "John Lawlor ist ein engagierter DEA-Agent, der keinen Verbrecher ungestraft lassen und nichts für einen Fall ungeschehen lassen würde. Joey Kwang, eine Top-Transporterin aus Taipeh, die schnell handelt und denkt, ist schwer zu stoppen und unmöglich einzufangen. Eine Liebesbeziehung zwischen ihnen sollte nicht bestehen, aber das Schicksal führt sie zusammen, bevor sie von kriminellen und korrupten Mächten getrennt werden. Nun, 15 Jahre später, führt das Schicksal Joey und John während eines Wochenendes in Taipeh wieder in eine Konfrontation. Sie werden erkennen, dass es schwieriger ist, sich erneut zu verlieben als das erste Mal...",
     "mediathek_desc": "DEA-Agent John Lawlor reist auf eigene Faust nach Taipeh. Sein Ziel ist es, endlich den von dort aus operierenden Drogenbaron Kwang hochzunehmen.",
@@ -33595,7 +33571,7 @@
     "title": "Zeit der Unschuld",
     "search": "Zeit der Unschuld",
     "year": "1993",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/03/240331_sony_zeit_der_unschuld_spielfilm/3/240331_sony_zeit_der_unschuld_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/08/230820_zeit_der_unschuld_spielfilm/1/230820_zeit_der_unschuld_spielfilm_2360k_p35v17.mp4",
     "plot": "Newland Archer gehört zur Upper Class des New York von 1870. Seine Verlobung mit der bezaubernden May Welland steht bevor, da tritt Mays Cousine Ellen Olenska in sein Leben. Sie wird von der Gesellschaft wegen ihres fortschrittlichen Denkens und ihrer Vergangenheit abgelehnt. Obwohl Newland seine Hochzeit vorantreibt, verfällt er der schönen Ellen. Doch als sie sich ihre Liebe eingestehen, ist es schon zu spät. Newland gelingt es nicht, aus dem engen Korsett der Konventionen auszubrechen.",
     "mediathek_desc": "Der angesehene Anwalt Newland Archer verlobt sich standesgleich mit May Welland. Als die unkonventionelle, verführerische Cousine Gräfin Olenska aus Europa auftaucht, ist Archer fasziniert.",
     "director": "Martin Scorsese",
@@ -33615,7 +33591,7 @@
     "isNew": false,
     "tmdb_id": 10436,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/zeit-der-unschuld-100.html"
+    "url_website": "https://www.zdf.de/filme/spielfilme/zeit-der-unschuld-102.html"
   },
   {
     "title": "Zikaden",
@@ -34273,7 +34249,7 @@
     "title": "Zwei ritten zusammen",
     "search": "Zwei ritten zusammen",
     "year": "1961",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/12/231229_zwei_ritten_zusammen_spielfilm/1/231229_zwei_ritten_zusammen_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/12/241229_sony_zwei_ritten_zusammen_spielfilm/1/241229_sony_zwei_ritten_zusammen_spielfilm_2360k_p35v17.mp4",
     "plot": "Die straff erzählte, fesselnde Geschichte handelt von zwei Gesetzeshütern, die sich ins Comanchengebiet wagen, um weiße Gefangene freizukaufen. Ein U.S. Marschall, soll bei den Comanchen Waffen gegen Geiseln eintauschen. Gemeinsam mit einem anderen macht er die Geiseln ausfindig, ist jedoch dagegen, sie nach Hause zu bringen, weil ihm bewusst ist, dass sie sich nicht wieder in das Siedlerleben einfinden können.",
     "mediathek_desc": "Ein US-Marshall und ein Lieutenant machen sich auf ins Comanchen-Gebiet, um einige von Indianern entführte Weiße freizukaufen. Doch sie stellen fest, dass nicht alle zurückwollen.",
     "director": "John Ford",
@@ -34292,7 +34268,7 @@
     "isNew": false,
     "tmdb_id": 32634,
     "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/spielfilme/zwei-ritten-zusammen-110.html"
+    "url_website": "https://www.3sat.de/film/spielfilm/zwei-ritten-zusammen-100.html"
   },
   {
     "title": "Zwei verlorene Schafe",
