@@ -875,6 +875,35 @@
     "url_website": "https://www.zdf.de/filme/spielfilm-highlights/alles-ausser-gewoehnlich-118.html"
   },
   {
+    "title": "Alles für die Katz - Neun Leben sind nicht genug",
+    "search": "Alles für die Katz - Neun Leben sind nicht genug",
+    "original_title": "Alles für die Katz - Neun Leben sind nicht genug",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/tivi/26/10/261006_alles_fuer_die_katz_kfi/5/261006_alles_fuer_die_katz_kfi_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/alles-fuer-die-katz---neun-leben-sind-nicht-genug-movie-100/alles-fuer-die-katz-neun-leben-sind-nicht-genug-100",
+    "plot": "Beckett ist ein verwöhnter und egoistischer Kater, der die liebevolle Fürsorge seines Frauchens Rose für selbstverständlich nimmt und einfach das beste aller Katzenleben lebt. Während die engagierte Studentin Rose dafür kämpft, die weltweite Bienenpopulation zu retten, verliert Beckett bei einem seiner unbedachten Streiche sein neuntes und letztes Leben. Im Himmel erhält er jedoch eine göttliche Chance:  Er bekommt neun weitere Leben gewährt. Doch Beckett freut sich zu früh, denn: Er wird nicht als Katze in seinen gewohnten Komfort zurückkehren!  Für ihn beginnt eine Reise durch neun tierisch aufregende Leben, die ihm ungeahnte Erkenntnisse verschaffen. Manchmal liegt die beste Version von einem selbst eben noch in der Zukunft … und nicht faul auf dem Sofa.",
+    "mediathek_desc": "Der verwöhnte Kater Beckett verliert sein letztes Leben. Doch eine himmlische zweite Chance verändert alles.",
+    "director": "Christopher Jenkins",
+    "actors": [
+      "Mo Gilligan",
+      "Simone Ashley",
+      "Sophie Okonedo"
+    ],
+    "rating": "7.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/gXpTRTfk0gSYqEFI9X2ppdWVOhr.jpg",
+    "genres_list": [
+      "Animation",
+      "Komödie",
+      "Familie",
+      "Fantasy"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797618600,
+    "isNew": true,
+    "tmdb_id": 567811,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Alles für meine Tochter",
     "search": "Alles für meine Tochter",
     "year": "2013",
@@ -2415,7 +2444,7 @@
     "original_title": "Better Watch Out",
     "year": "2017",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251110_0000_sendung_nsf/1/251110_0000_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/better-watch-out-movie-100/better-watch-out-100",
+    "url_website": "https://www.zdf.de/filme/better-watch-out-movie-100",
     "plot": "Weihnachten steht vor der Tür und auch in einem kleinen, ruhigen Vorort stimmt man sich schon mal auf die Festzeit ein. Die beiden Jungs Luke und Garrett haben jedoch anderes im Sinn: Die möchten am liebsten gruselige Horrorfilme mit ihrer Babysitterin Ashley schauen, als sie für einen Abend allein gelassen werden. Und alles deutet darauf hin, dass der Abend tatsächlich so verläuft, wie sie es sich vorgestellt haben. Doch dann verschafft sich ein ungebetener Gast Zugang zum Haus und droht damit, für Chaos zu sorgen. Der Eindringling hat allerdings die Rechnung ohne Luke und Garrett gemacht – die zwei Knirpse drehen nämlich den Spieß kurzerhand um und nehmen ihn gefangen. Kurz darauf verwandelt sich das festlich dekorierte Heim in ein blutiges Schlachtfeld voll tückischer Fallen…",
     "mediathek_desc": "Luke ist heimlich in seine Babysitterin Ashley verliebt, die am Abend vor Weihnachten auf ihn aufpassen soll. Doch die Nacht verläuft alles andere als friedlich.",
     "director": "Chris Peckover",
@@ -2432,8 +2461,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1762729500,
-    "isNew": false,
+    "timestamp": 1796295420,
+    "isNew": true,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
   },
@@ -2562,7 +2591,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796039700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 304414,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2QyYTM0ZjQ2LWE0OWEtNDc2My04MjMzLWJhN2UxMDg2ZDE0N19nYW56ZVNlbmR1bmc"
@@ -10700,31 +10729,6 @@
     "url_website": "https://www.zdf.de/filme/dora-heldt-unzertrennlich-movie-100"
   },
   {
-    "title": "Dora Heldt: Urlaub mit Papa",
-    "search": "Dora Heldt: Urlaub mit Papa",
-    "year": "2009",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/04/210403_1210_sendung_sof/5/210403_1210_sendung_sof_3360k_p36v15.mp4",
-    "plot": "Eigentlich will Christine nach der Scheidung von ihrem Mann Daniel mit ihrer Freundin Dorothea einfach nur einen Frauenurlaub auf Norderney machen und dabei Gastgeberin und Pensionsbesitzerin Marleen  beim Umbau ihrer Kneipe helfen. Doch dann verdonnert sie ihre Mutter Dagmar dazu, Vater Heinz  mitzunehmen. Heinz bringt nicht nur auf der Baustelle alles durcheinander, er verdächtigt auch den charmanten Pensionsgast Johann in den sich Christine widerwillig verliebt, der auf der Insel gesuchte Heiratsschwindler zu sein. Und tatsächlich ist irgendetwas faul an Johann…",
-    "mediathek_desc": "Eigentlich will Christine nach der Scheidung von ihrem Mann Daniel mit ihrer Freundin Dorothea Urlaub auf Norderney machen und Pensionsbesitzerin Marleen beim Umbau ihrer Kneipe helfen.",
-    "director": "Mark von Seydlitz",
-    "actors": [
-      "Julia Stinshoff",
-      "Lambert Hamel",
-      "Steffen Groth"
-    ],
-    "rating": "8.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/mkuEjqvMH2FHmrE6FfFzE3YjiOm.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1787116037,
-    "isNew": false,
-    "tmdb_id": 92135,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/dora-heldt-urlaub-mit-papa-movie-100"
-  },
-  {
     "title": "Dora Heldt: Wind aus West mit starken Böen",
     "search": "Dora Heldt: Wind aus West mit starken Böen",
     "year": "2016",
@@ -11930,7 +11934,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796036478,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1204957,
     "tmdb_type": "movie"
   },
@@ -16533,7 +16537,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -19235,7 +19239,7 @@
       "Historie"
     ],
     "channel": "3Sat",
-    "timestamp": 1797024540,
+    "timestamp": 1797024420,
     "isNew": true,
     "tmdb_id": 980026,
     "tmdb_type": "movie"
@@ -21481,7 +21485,7 @@
     "search": "Marie Curie - Elemente des Lebens",
     "original_title": "Marie Curie - Elemente des Lebens",
     "year": "2020",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/c858aca5-b9ac-4c46-950e-dcfa62bf51aa/VA-STA/XQ+KS+CHEV1/123824-000-A.m3u8",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/7f9f7ca1-050b-4d44-be1a-683b6af62f0d/VA-STA/XQ+KS+CHEV1/123824-000-A.m3u8",
     "url_website": "https://www.arte.tv/de/videos/123824-000-A/marie-curie-elemente-des-lebens/",
     "plot": "Die Entdeckungen und Forschungen der polnischen Chemikerin und Physikerin Marie Curie in Frankreich haben bis heute unweigerliche Auswirkungen auf den Alltag der Menschen. Die visionäre Pionierin und zweifache Nobelpreisträgerin hatte aufgrund ihres Geschlechts zeit ihres Lebens mit Widerständen in der männlich dominierten Wissenschaftswelt zu kämpfen. Ihre ausländische Herkunft machte sie derweil zur Zielscheibe der französischen Presse. Eine wichtige Stütze fand sie nur in ihrem Ehemann und Forschungspartner Pierre, der Liebe ihres Lebens. Neben dem Sexismus ihrer Zeit kämpft Curie dabei auch mit dem Wissen darum, was ihre Entdeckung von Polonium und Radium für die Zukunft der Menschheit bedeuten könnte – neben Fortschritt lauert in der von ihr selbst so benannten Radioaktivität auch Gefahr, denn auch die Gesundheit von Curie ist bereits angeschlagen …",
     "mediathek_desc": "Paris, um die Jahrhundertwende: Leicht hat es die Physikerin Marie Curie in der akademischen Männerwelt der Sorbonne nicht. Rückhalt findet sie in ihrem Ehemann Pierre, der sie bei ihren Forschungen unterstützt. Für ihre Entdeckungen im Bereich der Radioaktivität erhält sie als erste Frau den Nobelpreis. – Regie führte die oscarnominierte (\"Persepolis\") Marjane Satrapi.",
@@ -24401,7 +24405,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796031924,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 245481,
     "tmdb_type": "movie"
   },
@@ -25112,11 +25116,11 @@
       "Drama"
     ],
     "channel": "3Sat",
-    "timestamp": 1710022260,
+    "timestamp": 1739657400,
     "isNew": false,
     "tmdb_id": 496243,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/parasite-106.html"
+    "url_website": "https://www.zdf.de/3sat/spielfilm/parasite-112.html"
   },
   {
     "title": "Paris kann warten",
@@ -28249,7 +28253,7 @@
     "title": "Stiller Abschied",
     "search": "Stiller Abschied",
     "year": "2013",
-    "video_url": "https://pd-videos.daserste.de/int/2025/06/10/DEGSM165702/DEGSM165702_3321827_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2025/06/10/DEGSM165702/DEGSM165702_3321827_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Charlotte Brüggemann, Anfang 70, führt mit Energie und Durchsetzungskraft seit dem Tod ihres Mannes das familieneigene Unternehmen. Neuerdings aber nehmen ihre Vergesslichkeit und ihre Aussetzer überhand: Charlotte leidet an Demenz.",
     "mediathek_desc": "Charlotte ist keine Frau, der man etwas vormacht. Mit Energie und Durchsetzungskraft führt sie seit dem Tod ihres Mannes das Familienunternehmen. Neuerdings wird sie fahrig und bringt Dinge durcheinander: Charlotte leidet an Demenz.",
     "director": "Florian Baxmeyer",
@@ -28264,8 +28268,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1749685800,
-    "isNew": false,
+    "timestamp": 1797640800,
+    "isNew": true,
     "tmdb_id": 227813,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0xMl8wMS01MC1NRVNa"
@@ -29066,32 +29070,6 @@
     "tmdb_id": 1075519,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/the-locksmith---der-spezialist-100.html"
-  },
-  {
-    "title": "The Look of Love - Das Geschäft mit dem Sex",
-    "search": "The Look of Love - Das Geschäft mit dem Sex",
-    "year": "2013",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/22/09/220903_the_look_of_love_das_geschaeft_mit_dem_sex_spielfilm/1/220903_the_look_of_love_das_geschaeft_mit_dem_sex_spielfilm_2360k_p35v15.mp4",
-    "plot": "Vom Bühnenmagier zum reichsten und umstrittensten Mann Großbritanniens: Praktisch im Alleingang hat Paul Raymond seit den späten 50er Jahren aus Soho das Londoner In- und Amüsierviertel \"gezaubert\", als das es auch heute noch berühmt ist. Zunächst mit Varieté- und Stripshows, schließlich auch als Verleger pornografischer Männermagazine. Ein Leben zwischen Sex, Drogen und unverschämtem Luxus, das den Exzentriker das einzige kosten könnte, was ihm wirklich  wichtig ist: Die Beziehung zu seiner Tochter Debbie.",
-    "mediathek_desc": "Paul Raymond eröffnet 1958 eine Bar in Soho. Als Privatclub deklariert, wird sie zum ersten Strip-Club des Landes. Im prüden Nachkriegsengland zieht Raymond ein Sex-Imperium auf.",
-    "director": "Michael Winterbottom",
-    "actors": [
-      "Steve Coogan",
-      "Anna Friel",
-      "Imogen Poots"
-    ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/y0z11oO94cBIcI2zzGeuxfrPQuw.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1504652700,
-    "isNew": false,
-    "tmdb_id": 158914,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/the-look-of-love---das-geschaeft-mit-dem-sex-100.html"
   },
   {
     "title": "The Marksman - Der Scharfschütze",
