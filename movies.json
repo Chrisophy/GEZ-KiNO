@@ -789,8 +789,8 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1785316800,
-    "isNew": false,
+    "timestamp": 1797818400,
+    "isNew": true,
     "tmdb_id": 335681,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0wNF8wMi0yNS1NRVo"
@@ -1913,7 +1913,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2254,6 +2254,32 @@
     "url_website": "https://www.3sat.de/film/spielfilm/belle-sebastian-100.html"
   },
   {
+    "title": "Ben is Back",
+    "search": "Ben is Back",
+    "original_title": "Ben is Back",
+    "year": "2018",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/14/DEGSM255327/DEGSM255327_3924826_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2NmYjA3Y2E3LWM2NTctNDNmZi1hYTZmLWZmZDUxOWYwZDI5MV9nYW56ZVNlbmR1bmc",
+    "plot": "Holly Burns weiß gar nicht, wie ihr geschieht: Wie aus dem Nichts steht plötzlich ihr ältester Sohn Ben vor der Tür, bereit, wieder in den Kreis der Familie aufgenommen zu werden. Doch die Stimmung droht schon bald zu kippen, denn auch wenn seine Mutter nur zu gerne glauben würde, dass Ben sein Drogenproblem hinter sich gelassen hat, bleibt ein gewisser Zweifel. Sein Stiefvater Neal und seine Schwester Ivy sind von der Rückkehr nur wenig begeistert und befürchten, schon bald vor einem emotionalen Trümmerhaufen zu stehen – schon wieder. Doch Holly gibt ihren Sohn nicht auf und steht ihm in dieser besonders schweren Zeit bei, um die Familie zusammenzuhalten. Ben wird allerdings schnell von seiner Vergangenheit eingeholt, sodass sich seine Mutter fragen muss, ob sie ihren eigenen Sohn überhaupt kennt.",
+    "mediathek_desc": "Spielfilm USA 2018 Holly Burns (Julia Roberts) wünscht sich sehnlichst, dass ihr suchtkranker Sohn Ben (Lucas Hedges) wieder in die Familie zurückkehrt. Als der 19-Jährige an Weihnachten unangemeldet vor der Tür steht, währt ihre Freude nur kurz, denn Ben sollte auch über die Feiertage in der Entzugsklinik bleiben. Seine Schwester Ivy (Kathryn Newton) und sein Stiefvater Neal (Courtney B....",
+    "director": "Dan Friedkin",
+    "actors": [
+      "Julia Roberts",
+      "Lucas Hedges",
+      "Courtney B. Vance"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/xSJa1yHmLPFbKMLQea6VwNpA14R.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1797213000,
+    "isNew": true,
+    "tmdb_id": 492452,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Benedetta",
     "search": "Benedetta",
     "year": "2021",
@@ -2444,7 +2470,7 @@
     "original_title": "Better Watch Out",
     "year": "2017",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251110_0000_sendung_nsf/1/251110_0000_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/better-watch-out-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/better-watch-out-movie-100/better-watch-out-100",
     "plot": "Weihnachten steht vor der Tür und auch in einem kleinen, ruhigen Vorort stimmt man sich schon mal auf die Festzeit ein. Die beiden Jungs Luke und Garrett haben jedoch anderes im Sinn: Die möchten am liebsten gruselige Horrorfilme mit ihrer Babysitterin Ashley schauen, als sie für einen Abend allein gelassen werden. Und alles deutet darauf hin, dass der Abend tatsächlich so verläuft, wie sie es sich vorgestellt haben. Doch dann verschafft sich ein ungebetener Gast Zugang zum Haus und droht damit, für Chaos zu sorgen. Der Eindringling hat allerdings die Rechnung ohne Luke und Garrett gemacht – die zwei Knirpse drehen nämlich den Spieß kurzerhand um und nehmen ihn gefangen. Kurz darauf verwandelt sich das festlich dekorierte Heim in ein blutiges Schlachtfeld voll tückischer Fallen…",
     "mediathek_desc": "Luke ist heimlich in seine Babysitterin Ashley verliebt, die am Abend vor Weihnachten auf ihn aufpassen soll. Doch die Nacht verläuft alles andere als friedlich.",
     "director": "Chris Peckover",
@@ -2461,8 +2487,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796295420,
-    "isNew": true,
+    "timestamp": 1762729500,
+    "isNew": false,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
   },
@@ -2813,7 +2839,7 @@
     "original_title": "Bob, der Streuner",
     "year": "2016",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/04/210410_2015_sendung_nsf/1/210410_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/bob-der-streuner-movie-100/bob-der-streuner-100",
+    "url_website": "https://www.zdf.de/filme/bob-der-streuner-movie-100",
     "plot": "Das Letzte was James gebrauchen kann, ist ein Haustier! Er schlägt sich von Tag zu Tag als Straßenmusiker durch und sein mageres Einkommen reicht gerade, um sich selbst über Wasser zu halten. Und jetzt auch noch das: Als er eines Abends einen abgemagerten, verletzten Kater vor seiner Tür findet, scheint er sein tierisches Ebenbild zu treffen. Obwohl knapp bei Kasse beschließt er, den aufgeweckten Kater aufzupäppeln, um ihn dann wieder seines Weges ziehen zu lassen. Doch Bob hat seinen eigenen Kopf und denkt gar nicht daran, James zu verlassen. Er folgt ihm auf Schritt und Tritt. Für James ist nichts mehr wie es war. Bob und er werden unzertrennliche Freunde und James findet Dank Bob nach und nach den Weg zurück ins Leben….",
     "mediathek_desc": "James ist Straßenmusiker und seit einer Weile obdachlos. Erfolglos versucht er, von den Drogen wegzukommen. Als ihm der rot-getigerte Kater Bob zuläuft, ändert sich einiges in James' Leben.",
     "director": "Roger Spottiswoode",
@@ -2829,8 +2855,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1618078500,
-    "isNew": false,
+    "timestamp": 1796827312,
+    "isNew": true,
     "tmdb_id": 404378,
     "tmdb_type": "movie"
   },
@@ -5306,31 +5332,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1725710400,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://pd-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5351,6 +5352,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1725710400,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -7081,7 +7107,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796245702,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 451955,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/129839-000-A/der-andere-liebhaber/"
@@ -8207,8 +8233,8 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1795160325,
-    "isNew": false,
+    "timestamp": 1797139879,
+    "isNew": true,
     "tmdb_id": 422154,
     "tmdb_type": "movie"
   },
@@ -8269,7 +8295,7 @@
     "original_title": "Die Highligen Drei Könige",
     "year": "2015",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261205_sony_2315_sendung_nsf/1/261205_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/die-highligen-drei-koenige-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/die-highligen-drei-koenige-movie-100/die-highligen-drei-koenige-100",
     "plot": "Drei ewig befreundete Kumpel, Ethan, Isaac und Chris, wollen wie immer zu Heiligabend - seitdem Ethans Eltern vor 14 Jahren an diesem Tag tödlich verunglückt sind - ein ordentliches Fass aufmachen. Ein Päckchen, das High Times garantiert, gibt Betsy ihrem Mann Isaac dazu mit auf den Weg. Nun gilt es nur noch den Nutcracka Ball zu finden - den Heiligen Gral unter den Weihnachtsfeten. Nebenbei versucht Ethan, sich mit seiner Exfreundin zu versöhnen und trifft dabei unter anderem auf Miley Cyrus.",
     "mediathek_desc": "Seit Kindertagen sind Ethan, Isaac und Chris unzertrennlich. Eine gemeinsame Weihnachtstradition verbindet sie seit Jahren. Doch nun steht ihr letztes gemeinsames Fest an.",
     "director": "Kyle Hunter",
@@ -8286,7 +8312,7 @@
       "Fantasy"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796716427,
+    "timestamp": 1796508900,
     "isNew": true,
     "tmdb_id": 296100,
     "tmdb_type": "movie"
@@ -10455,6 +10481,32 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-schwarze-spinne-100.html"
   },
   {
+    "title": "Die verlorene Ehre der Katharina Blum",
+    "search": "Die verlorene Ehre der Katharina Blum",
+    "original_title": "Die verlorene Ehre der Katharina Blum",
+    "year": "1975",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/3b206774-2e11-467e-8d8a-6750b1a03671/VOA/XQ+KS+CHEV1/009345-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/009345-000-A/die-verlorene-ehre-der-katharina-blum/",
+    "plot": "Im Jahr 1974 lernt die 27 Jahre alte Haushälterin Katharina Blum auf einer Karnevalsfeier Ludwig Götten kennen und verliebt sich in ihn. Sie verbringen gemeinsam die Nacht in Katharinas Wohnung. Götten wird verdächtigt, einen Bankraub und Mord verübt zu haben. Er wird deshalb von der Polizei beschattet, die seine Kontaktpersonen ermitteln will. Am Morgen stürmt die Polizei Katharina Blums Wohnung. Da diese Götten in der Nacht zur Flucht verholfen haben soll, wird sie vorläufig festgenommen und verhört …",
+    "mediathek_desc": "Köln, 1975: Katharina Blum nimmt von einem Karnevalsball einen Fremden mit nach Hause. Sie ahnt nicht, dass er Deserteur ist und als mutmaßlicher Terrorist observiert wird. Am nächsten Morgen dringt ein Sondereinsatzkommando in ihre Wohnung ein, der Mann ist verschwunden. Katharina wird Opfer von Polizei, Justiz und Sensationspresse. Verfilmung der Erzählung von Heinrich Böll",
+    "director": "Volker Schlöndorff",
+    "actors": [
+      "Angela Winkler",
+      "Mario Adorf",
+      "Dieter Laser"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6ImWuNXUQ3beoCE6TD0qjp2bZxn.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797275700,
+    "isNew": true,
+    "tmdb_id": 4762,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die weiße Rose",
     "search": "Die weiße Rose",
     "original_title": "Die weiße Rose",
@@ -12080,7 +12132,7 @@
     "original_title": "Ein Ticket für zwei",
     "year": "1987",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/08/210820_2135_sendung_nsf/1/210820_2135_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/ein-ticket-fuer-zwei-movie-100/ein-ticket-fuer-zwei-100",
+    "url_website": "https://www.zdf.de/filme/ein-ticket-fuer-zwei-movie-100",
     "plot": "Manch ein Reisender verspätet sich. Wieder andere müssen Umleitungen in Kauf nehmen. Die Unglücklichsten unter den Reisenden allerdings treffen auf Del Griffith, einem Verkäufer für Duschvorhangringe. So auch der Geschäftsmann Neal Page auf seinem Nachhauseweg von New York nach Chicago. Eigentlich wollte er mit seiner Familie Thanksgiving feiern. Doch ein Schneesturm sorgt dafür, daß das Flugzeug umgeleitet wird. Griffith bietet sich Page als Reisehelfer an, was die beiden von einem Desaster in's andere treibt. Ob im Flugzeug, per Anhalter auf einem Kühlschranktransporter, in einem Taxi mit einem verrückten Chauffeur, im Zug oder im Motel, in dem sie schließlich auch noch das Bett teilen müssen - das Chaos scheint perfekt...",
     "mediathek_desc": "Der New Yorker Manager Neal Page möchte Thanksgiving bei seiner Familie in Chicago verbringen. Doch die Reise steht von Anfang an unter einem schlechten Stern.",
     "director": "John Hughes",
@@ -12095,8 +12147,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1629488100,
-    "isNew": false,
+    "timestamp": 1796647309,
+    "isNew": true,
     "tmdb_id": 2609,
     "tmdb_type": "movie"
   },
@@ -12755,33 +12807,6 @@
     "tmdb_id": 1753126,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/eine-wingwoman-verliebt-sich-nicht-movie-100"
-  },
-  {
-    "title": "Eine bessere Welt",
-    "search": "Eine bessere Welt",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/03/260323_2015_sendung_fdw/1/260323_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Als Wissenschaftlerin Elena ein Buch über die Klimakrise in einer TV-Show vorstellt, bricht ein Shitstorm über sie herein. In einer Doku versucht sie, sich gegen den Frauenhass im Netz zu wehren. Doch die virtuelle Gefahr droht, real zu werden. Ein Unbekannter verfolgt Elena und weitere Ereignisse richten sich gegen ihre Familie. Oder bildet sie sich das nur ein?",
-    "mediathek_desc": "Wissenschaftlerin Elena gerät nach einem polarisierenden Talkshow-Auftritt in einen heftigen Shitstorm, der sich zu einer Bedrohung für ihre ganze Familie entwickelt.",
-    "director": "Sebastian Hilger",
-    "actors": [
-      "Peri Baumeister",
-      "Serkan Kaya",
-      "Kayla Shyx"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/alYmSXa5aKwJ7tNZF2ijMxaHqmg.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Thriller",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1787653306,
-    "isNew": false,
-    "tmdb_id": 1503103,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/eine-bessere-welt-movie-100"
   },
   {
     "title": "Eine fast perfekte Bescherung",
@@ -14316,7 +14341,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796212500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 531491,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzdiYzEzOTQzLWJmYTgtNDM1MS05ZjEwLWE2YTllOWExODE2NV9nYW56ZVNlbmR1bmc"
@@ -15219,6 +15244,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2YzNDEwNDEwLTNmMDctNDgxNi04NDI5LTExMWM2ODljY2E0NV9nYW56ZVNlbmR1bmc"
   },
   {
+    "title": "Geschenkt",
+    "search": "Geschenkt",
+    "original_title": "Geschenkt",
+    "year": "2018",
+    "video_url": "https://cdn-storage.br.de/72/41/724187ea-fb4b-4ce1-8019-8352a8469b65/724187ea-fb4b-4ce1-8019-8352a8469b65_X.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxOVdPMDA0ODEzQTA",
+    "plot": "Gerold Plassek ist erfolgloser Journalist bei einem Gratisblatt. Als eine Ex-Freundin, die überraschend ins Ausland muss, ihm kurzerhand ihren Sohn Manuel anvertraut, ändert sich sein Alltag schlagartig. Der kritische 14-Jährige wird zu einer echten Herausforderung. Manuel ahnt nicht, dass dieser Versager sein Vater ist – „Geri“ fehlt jeglicher Antrieb, die Stammkneipe ist sein Wohnzimmer und der Alkohol sein verlässlichster Freund. Doch es kommt Bewegung in sein misanthropisches Leben.",
+    "mediathek_desc": "Gerold Plassek ist erfolgloser Journalist bei einem Gratisblatt. Ihm gegenüber sitzt ein skeptischer 14-Jähriger - Manuel, dessen Mutter gerade Entwicklungshilfe leistet. Manuel ahnt nicht, dass dieser \"Versager\" sein Vater ist - \"Geri\" fehlt jeglicher Antrieb, die Stammkneipe ist sein Wohnzimmer und der Alkohol sein verlässlichster Freund....",
+    "director": "Daniel Prochaska",
+    "actors": [
+      "Thomas Stipsits",
+      "Tristan Göbel",
+      "Julia Koschitz"
+    ],
+    "rating": "5.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/wYJW8Ftl5XUiT5kZpGxwL1XH6C9.jpg",
+    "genres_list": [
+      "Komödie",
+      "Drama"
+    ],
+    "channel": "BR",
+    "timestamp": 1797204300,
+    "isNew": true,
+    "tmdb_id": 518636,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Gestern waren wir Fremde",
     "search": "Gestern waren wir Fremde",
     "year": "2012",
@@ -16083,31 +16135,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/hannes-102.html"
   },
   {
-    "title": "Harry nervt",
-    "search": "Harry nervt",
-    "year": "2013",
-    "video_url": "https://pd-videos.daserste.de/int/2023/09/13/057efeff-8c02-4063-8674-5d1de9406a28/JOB_525246__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Weil der Fotograf Harry Wegener Tiere und die Natur liebt ist er viel auf Reisen und hatte dementsprechend wenig Zeit für seine Familie. Seine Frau Katharina hat beireits die Scheidung eingereicht, bisher nur versäumt die Papiere zu unterschreiben und mit seiner älteren Tochter Julia hat er es sich auch verscherzt. Nur sein Liebling Fritzi hält noch zu ihm. Nach einem Herzinfarkt ist er gezwungen aus Afrika nach Deutschland zurück zu kehren. Bei Fritzi kann er nicht unterkommen da ihre Wohnung zu klein ist. Deshalb bleibt ihm nichts anderes übrig als bei seiner Gattin aufzukreuzen...",
-    "mediathek_desc": "Spielfilm Deutschland 2013\r\n\r\nVon einem Herzinfarkt geschwächt, muss Wildnis-Fotograf Harry nach vielen Jahren aus der \"weiten Welt\" nach Deutschland zurückkehren. Katharina, seine Frau, ist davon ebenso wenig begeistert wie seine älteste Tochter Julia.\r\n\r\nMit Günther Maria Halmer, Angela Roy, Susanna Simon, Claudia Eisinger, Christine Schorn u. a. | Regie: Bruno Grass",
-    "director": "Bruno Grass",
-    "actors": [
-      "Günther Maria Halmer",
-      "Oliver Bröcker",
-      "Angela Roy"
-    ],
-    "rating": "6.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/u0dRQBAggYAxMUv3nAke57IouaE.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1695470400,
-    "isNew": false,
-    "tmdb_id": 296812,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0yM18xNC0wMC1NRVNa"
-  },
-  {
     "title": "Harrys Insel",
     "search": "Harrys Insel",
     "year": "2017",
@@ -16298,7 +16325,7 @@
     "original_title": "Haywire - Ein mörderischer Auftrag",
     "year": "None",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/17/04/170408_0250_sendung_nsf/1/170408_0250_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/haywire---ein-moerderischer-auftrag-movie-100/haywire---ein-moerderischer-auftrag-100",
+    "url_website": "https://www.zdf.de/filme/haywire---ein-moerderischer-auftrag-movie-100",
     "plot": "Spezialagentin Mallory erledigt ihre Jobs zur vollsten Zufriedenheit ihrer Auftraggeber. Doch eines Tages wird die eiskalte Jägerin selbst zur Gejagten und muss um ihr Leben kämpfen.",
     "mediathek_desc": "Spezialagentin Mallory erledigt ihre Jobs zur vollsten Zufriedenheit ihrer Auftraggeber. Doch eines Tages wird die eiskalte Jägerin selbst zur Gejagten und muss um ihr Leben kämpfen.",
     "director": "",
@@ -16309,8 +16336,8 @@
       "Sonstige"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1491612600,
-    "isNew": false
+    "timestamp": 1796891553,
+    "isNew": true
   },
   {
     "title": "Heartbeast",
@@ -21288,6 +21315,33 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Magic Mike",
+    "search": "Magic Mike",
+    "original_title": "Magic Mike",
+    "year": "2012",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261010_2015_sendung_nsf/3/261010_2015_sendung_nsf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/magic-mike-movie-100/magic-mike-100",
+    "plot": "Wenn die Sonne untergeht, geht die Party im Xquisite, dem Stripclub von Dallas, erst richtig los. Der ehemalige Tänzer hat sich mit dem Club einen Traum erfüllt und Xquisite zu einer exqusiten Anlaufstelle für Nachtschwärmer aufgebaut. Sein bestes Pferd im Stall ist Magic Mike, der eigentlich Mike Martingano heißt und den Club mit seinem Waschbrettbauch regelmäßig zum Beben bringt. Heimlich träumt Mike, der nebenbei als Dachdecker arbeitet, jedoch davon, sich als Handwerker selbständig zu machen. Eines Tages lernt er auf einer Baustelle The Kid kennen, einen rastlosen Jungen, der nichts mit sich anzufangen weiß und bei seiner älteren Schwester Paige lebt. Mike nimmt The Kid unter seine Fittiche und führt ihn in die Welt des Strippens, des exklusiven Partymachens und des schnellen Geldes ein. Doch diese Welt hat auch ihre Schattenseiten...",
+    "mediathek_desc": "Der 19-jährige Adam ist von Mike ziemlich beeindruckt. Als erfolgreicher Stripper verdient er sich als Magic Mike im \"Xquisite\" eine goldene Nase und nimmt ihn schnell unter seine Fittiche.",
+    "director": "Steven Soderbergh",
+    "actors": [
+      "Channing Tatum",
+      "Matthew McConaughey",
+      "Alex Pettyfer"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/3PcJtJxLWS6RAkY3o9yw3hQ4hSP.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1791656100,
+    "isNew": false,
+    "tmdb_id": 77930,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Maigret und das tote Mädchen",
     "search": "Maigret und das tote Mädchen",
     "year": "2021",
@@ -21863,32 +21917,6 @@
     "tmdb_id": 328632,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2MwMDYzNGM1LTQ5MzEtNGY4OS1hOWUxLTNhYzVkYjllYjlmNV9nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "Mein Herz in Malaysia",
-    "search": "Mein Herz in Malaysia",
-    "year": "2011",
-    "video_url": "https://pd-videos.daserste.de/dach/2023/09/08/94ae6e00-2907-41bd-a22b-ba94a6d62150/JOB_515879__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Die Kunsthändlerin Juliane Wenzel hat sich auf asiatische Antiquitäten spezialisiert. Doch ohne ihren Mann, der nach einem Bootsunfall verschollen ist, gehen die Geschäfte schlecht. Jetzt muss sie wegen eines seltsamen Einbruchs in ihrer asiatischen Filiale auch noch nach Malakka fliegen. Dabei stößt sie auf Hinweise, dass ihr Mann in illegale Geschäfte verwickelt war. Schon bald schwebt Juliane in großer Gefahr.",
-    "mediathek_desc": "Spielfilm Deutschland/Malaysia 2012 \r\n\r\nDie Kunsthändlerin Juliane Wenzel hat sich auf asiatische Antiquitäten spezialisiert. Doch ohne ihren Mann Jürgen, der nach einem Bootsunfall vor der malaiischen Küste verschollen ist, gehen die Geschäfte schlecht. \r\n\r\nMit Ursula Karven, Oliver Stritzel, Max Felder, Carmen Soo, Steve Yap u. a. | Buch: Thomas Hernadi | Regie: Helmut Metzger",
-    "director": "Helmut Metzger",
-    "actors": [
-      "Ursula Karven",
-      "Oliver Stritzel",
-      "Max Felder"
-    ],
-    "rating": "6.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/pdx877oizJwhTFpRyw2YOLrAELN.jpg",
-    "genres_list": [
-      "Romanze",
-      "TV-Film"
-    ],
-    "channel": "ARD",
-    "timestamp": 1694957400,
-    "isNew": false,
-    "tmdb_id": 153044,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0xN18xNS0zMC1NRVNa"
   },
   {
     "title": "Mein Kind",
@@ -23088,7 +23116,7 @@
     "title": "Monsieur Pierre geht online",
     "search": "Monsieur Pierre geht online",
     "year": "2017",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/04/19/DEGSM851040/DEGSM851040_15803_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/18/DEGSM528479/DEGSM528479_32436_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Pierre, ein verwitweter Rentner hat seit zwei Jahren das Haus nicht mehr verlassen. Dank Alex, einem jungen Mann, den seine Tochter angeschleppt hat, um ihrem Vater mit dem Computer zu helfen entdeckt Pierre die Freuden des Internets und vor allem die Vorzüge von Dating-Seiten. Dort stolpert er eines Tages über dass Profil der schönen und jungen flora63, die ebenfalls von ihrem Gegenüber angetan ist und die irgendwann ein Treffen vorschlägt. Das Dumme ist dabei nur: Pierre hat als Profilbild ein Foto von Alex online gestellt - und deshalb soll der sich nun mit der jungen Frau treffen …",
     "mediathek_desc": "Spielfilm Frankreich/Belgien/Deutschland/Österreich 2017 Der Pariser Rentner Pierre (Pierre Richard) lebt seit dem Tod seiner geliebten Frau zurückgezogen, verlässt nie die Wohnung und möchte von der Welt eigentlich nichts mehr wissen. Um ihn ein wenig aus seiner Isolation zu holen, schenkt ihm seine pragmatisch veranlagte Tochter Sylvie (Stéphane Bissot) einen Computer mitsamt Schulung....",
     "director": "Stéphane Robelin",
@@ -23105,7 +23133,7 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1777674000,
+    "timestamp": 1795394700,
     "isNew": false,
     "tmdb_id": 434273,
     "tmdb_type": "movie",
@@ -23288,7 +23316,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796307677,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 3432,
     "tmdb_type": "movie"
   },
@@ -25035,34 +25063,6 @@
     "tmdb_id": 363186,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNC0yN18wMS01MC1NRVNa"
-  },
-  {
-    "title": "Panic Room",
-    "search": "Panic Room",
-    "original_title": "Panic Room",
-    "year": "2002",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251129_sony_2320_sendung_nsf/1/251129_sony_2320_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/panic-room-movie-100/panic-room-100",
-    "plot": "Meg Altman ist geschieden und hat die Tochter mitgenommen und sucht nun eine Wohnung. Der Ex ist ein reicher, industrieller Pharmazeutiker, deshalb soll etwas Teures her. Ihnen wird das Gebäude eines verstorbenen Millionärs angeboten. Das Besondere ist der Panikraum – wenn er verschlossen ist, ist er nur von den Personen im Inneren zu öffnen, nicht von außen. Kurzfristig nimmt Meg an und zieht noch am gleichen Tag ein. Nachts brechen drei Diebe ein und Meg flieht mit ihrer Tochter in den „Panic Room“ des Hauses. Doch das, was die Diebe wollen, befindet sich IN diesem Raum ...",
-    "mediathek_desc": "Die frisch geschiedene Meg und ihre Tochter Sarah werden in ihrem New Yorker Stadthaus von Einbrechern überrascht und flüchten sich in einen Schutzraum.",
-    "director": "David Fincher",
-    "actors": [
-      "Jodie Foster",
-      "Kristen Stewart",
-      "Forest Whitaker"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/g0QKf4bQmG4lkuadfjJ6A5fIQlk.jpg",
-    "genres_list": [
-      "Krimi",
-      "Drama",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1764454800,
-    "isNew": false,
-    "tmdb_id": 4547,
-    "tmdb_type": "movie"
   },
   {
     "title": "Papa Moll",
@@ -27692,7 +27692,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796238948,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 12405,
     "tmdb_type": "movie"
   },
@@ -28795,32 +28795,31 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Süßer September",
-    "search": "Süßer September",
-    "year": "2015",
-    "video_url": "https://pd-videos.daserste.de/int/2023/09/06/6b579144-1a2f-4b58-aa50-fcfc67696d62/JOB_512918__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Männer haben einen schweren Stand bei Rebecca, Paare sowieso. In einer Bar trifft sie auf den Seelenverwandten Bruno, der auch schon lange mit der Liebe abgeschlossen zu haben scheint. Rebecca und Bruno werden Freunde.  Im sicheren Glauben, jeweils nicht der Typ des anderen zu sein, philosophieren sie über die Liebe und die unzumutbaren Opfer, die eine Paarbeziehung fordert. Nur, können Männer und Frauen wirklich einfach Freunde sein?  Bevor sie die Frage abschließend klären können, mischt sich die Vergangenheit ein: Brunos Ex tritt wieder in sein Leben und Rebecca kommt mit ihrem \"besten Freund\" Johann zusammen. Aber irgendetwas stimmt nicht.  Desillusioniert bricht sie kurzerhand nach New York auf, entschlossen, nicht zurückzukehren. Doch dann ist es die Distanz, die sie erkennen lässt, was sie glücklich macht.",
-    "mediathek_desc": "Spielfilm Deutschland 2015\r\n\r\nMänner haben einen schweren Stand bei Rebecca, Paare sowieso. In einer Bar trifft sie auf den Seelenverwandten Bruno, der auch schon lange mit der Liebe abgeschlossen zu haben scheint. Rebecca und Bruno werden Freunde. Im sicheren Glauben, jeweils nicht der Typ des anderen zu sein, philosophieren sie über die Liebe und die unzumutbaren Opfer, die eine Paarbeziehung fo\n.....",
-    "director": "Florian Froschmayer",
+    "title": "Süßer die Lügen nie klingen",
+    "search": "Süßer die Lügen nie klingen",
+    "original_title": "Süßer die Lügen nie klingen",
+    "year": "2026",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261206_2015_sendung_sof/3/261206_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/suesser-die-luegen-nie-klingen-movie-100",
+    "plot": "Ein gemeinsames Weihnachtsfest in den Bergen bringt mehr als nur festliche Stimmung: Als Andrea mit ihrer Familie und den Eltern des Freundes ihrer Tochter zusammenkommt, prallen unterschiedliche Vorstellungen von Weihnachten aufeinander. Doch die wahre Herausforderung liegt in der Vergangenheit, denn einer der Gäste verbindet Andrea mit einem schmerzhaften Geheimnis aus ihrer Jugend. Während alle versuchen, das Fest harmonisch zu gestalten, drohen alte Gefühle und lange verdrängte Wahrheiten ans Licht zu kommen – und Weihnachten gerät aus den Fugen.",
+    "mediathek_desc": "Zwei völlig gegensätzliche Familien wollen gemeinsam das schönste Weihnachten feiern. Doch schon bald fliegen nicht nur die Fetzen, sondern auch ihre bestgehüteten Geheimnisse auf.",
+    "director": "Alex Schmidt",
     "actors": [
-      "Caroline Peters",
-      "Mišel Matičević",
-      "Regula Grauwiller"
+      "Barbara Philipp",
+      "Simone Thomalla",
+      "Thomas Sarbacher"
     ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/d62640ldv4DVa6sDo9DWm7O4WRa.jpg",
+    "rating": "4.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/k0EZqdsX0kdzD1IXMUUvc0y2FTl.jpg",
     "genres_list": [
       "TV-Film",
-      "Komödie",
-      "Drama",
-      "Romanze"
+      "Komödie"
     ],
-    "channel": "ARD",
-    "timestamp": 1694871000,
-    "isNew": false,
-    "tmdb_id": 361577,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0xNl8xNS0zMC1NRVNa"
+    "channel": "ZDF",
+    "timestamp": 1796767776,
+    "isNew": true,
+    "tmdb_id": 1588939,
+    "tmdb_type": "movie"
   },
   {
     "title": "Tage am Strand",
@@ -30040,6 +30039,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/tokio-bebt-100.html"
   },
   {
+    "title": "Tokyo Godfathers",
+    "search": "Tokyo Godfathers",
+    "original_title": "Tokyo Godfathers",
+    "year": "2003",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/12/241208_sony_2140_sendung_nsf/3/241208_sony_2140_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/tokyo-godfathers-movie-100/tokyo-godfathers-100",
+    "plot": "Der Alkoholiker Gin, die ehemalige Drag Queen Hana und die Ausreißerin Miyuki leben auf den Straßen Tokyos und davon, was der Müll des Nobelbezirks Shinjuku hergibt. An Heiligabend finden sie auf einer dieser Streiftouren hinter Müllsäcken ein ausgesetztes Mädchen im Säuglingsalter. Sie machen sich auf die Suche nach den Eltern, in deren Verlauf sie immer wieder mit ihrer eigenen Vergangenheit konfrontiert werden.",
+    "mediathek_desc": "An Heiligabend finden drei Obdachlose – der Alkoholiker Gin, die Transfrau Hana und die jugendliche Ausreißerin Miyuki – ein verlassenes Baby und machen sich auf die Suche nach dessen Eltern.",
+    "director": "Satoshi Kon",
+    "actors": [
+      "Aya Okamoto",
+      "Yoshiaki Umegaki",
+      "Tohru Emori"
+    ],
+    "rating": "7.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/uNLYIhmiU1TfyWrZcd2zSbU16ZH.jpg",
+    "genres_list": [
+      "Animation",
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1733690400,
+    "isNew": false,
+    "tmdb_id": 13398,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Tom Sawyer & Huckleberry Finn",
     "search": "Tom Sawyer & Huckleberry Finn",
     "year": "2013",
@@ -30269,7 +30296,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796298900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 268359,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2YwODcwMDgxLWQ3NzYtNDJiNC1hZmU2LTZiOWQ3OWI5MDI1Yl9nYW56ZVNlbmR1bmc"
@@ -30487,7 +30514,7 @@
     "original_title": "Umständlich verliebt",
     "year": "2010",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/09/250927_2015_sendung_nsf/1/250927_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/umstaendlich-verliebt-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/umstaendlich-verliebt-movie-100/umstaendlich-verliebt-100",
     "plot": "Die Single-Frau Kassie entschließt sich, trotz Einwände ihres besten, durchaus neurotischen Freundes Wally schwanger zu werden - auch wenn das bedeutet, es auf eigene Faust zu tun und zwar mit Hilfe eines sympathischen und überaus gutaussehenden Samenspenders. Ohne dass Kassie es ahnt, läuft bei der Befruchtung jedoch etwas schief, was allerdings erst sieben Jahre später ans Licht tritt, als Wally den süßen - durchaus leicht neurotischen - Sohn von Kassie kennenlernt…",
     "mediathek_desc": "Kassie will ein Kind – ohne Partner. Ihr bester Freund Wally soll sie dabei unterstützen. Doch eine chaotische Nacht bringt alles durcheinander.",
     "director": "Josh Gordon",
@@ -30504,8 +30531,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796534361,
-    "isNew": true,
+    "timestamp": 1758996900,
+    "isNew": false,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
   },
@@ -31318,8 +31345,8 @@
       "Mystery"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795161313,
-    "isNew": false,
+    "timestamp": 1797117300,
+    "isNew": true,
     "tmdb_id": 15472,
     "tmdb_type": "movie"
   },
@@ -32859,7 +32886,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796259600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 51966,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMi0yMl8wMi0zNS1NRVo"
@@ -33537,7 +33564,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796296200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 424403,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0yMF8xNC0wMC1NRVNa"
@@ -34661,7 +34688,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1796258737,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1187092,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/092946-000-A/zwischen-uns/"
