@@ -499,34 +499,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/aftersun-100.html"
   },
   {
-    "title": "Alice im Weihnachtsland",
-    "search": "Alice im Weihnachtsland",
-    "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/12/211212_2015_sendung_sof/4/211212_2015_sendung_sof_a1a2_3360k_p36v15.mp4",
-    "plot": "Alice Cordes soll Weihnachten bei der Familie ihres Freundes Nicolas Huber in Oberbayern verbringen. Obwohl die Hamburger Köchin selbst keine Eltern mehr hat, reagiert sie zunächst zögerlich auf die Einladung: ein Familienfest? Dabei kennen sie sich doch noch gar nicht so lange. Aus der gemeinsamen Anreise wird leider nichts: Nicolas wird durch die Arbeit aufgehalten und muss nachkommen. Das erfährt Alice allerdings erst am Bahnhof im winterlich verschneiten Bayern.",
-    "mediathek_desc": "Weihnachten verbringt die Hamburger Köchin Alice bei der Familie ihres Freundes in Bayern, doch dessen Bruder Jakob macht ihr das Ankommen in der fremden Umgebung alles andere als leicht.",
-    "director": "Petra Katharina Wagner",
-    "actors": [
-      "Aybi Era",
-      "Jochen Matschke",
-      "Daniel Gawlowski"
-    ],
-    "rating": "4.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/28TdKwlThPSg90l9xqDhNamagrk.jpg",
-    "genres_list": [
-      "Romanze",
-      "Komödie",
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795966200,
-    "isNew": false,
-    "tmdb_id": 820800,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/alice-im-weihnachtsland-movie-100"
-  },
-  {
     "title": "Alle Kinder brauchen Liebe",
     "search": "Alle Kinder brauchen Liebe",
     "original_title": "Alle Kinder brauchen Liebe",
@@ -1352,6 +1324,35 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0wNS0yMl8xNS0zMC1NRVNa"
   },
   {
+    "title": "Ambulance",
+    "search": "Ambulance",
+    "original_title": "Ambulance",
+    "year": "2022",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261214_2215_sendung_spf/1/261214_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/ambulance-movie-100/ambulance-102",
+    "plot": "Will Sharp sieht sich in einer ausweglosen Lage: Um seiner schwerkranken Frau eine lebensrettende Operation bezahlen zu können, benötigt er finanzielle Unterstützung. In seiner Verzweiflung wendet er sich an seinen Adoptivbruder Danny, der ihn zu einer riskanten Aktion überredet. Gemeinsam beabsichtigen sie einen Bankraub durchzuziehen, an dessen Ende satte 32 Millionen Dollar warten. Der Plan scheint nahezu perfekt zu sein. Allerdings laufen die Dinge kurz vor der finalen Flucht aus dem Ruder. In einem Rettungswagen wollen Will und Danny vor ihren Verfolgern fliehen und ahnen nicht, dass sie einen angeschossenen Cop und Rettungssanitäterin Cam an Bord haben. Die Hetzjagd durch Los Angeles entwickelt sich für alle Beteiligten zum wahren Überlebenskampf, in dem es um Leben und Tod geht - und die Polizei sowie das FBI sind ihnen stets auf den Fersen.",
+    "mediathek_desc": "Wegen seiner Geldsorgen lässt sich Ex-Marine Will auf einen Bankraub mit seinem kriminellen Bruder Danny ein. Doch als der Plan krachend scheitert, müssen sie schnell improvisieren.",
+    "director": "Michael Kase",
+    "actors": [
+      "Jake Gyllenhaal",
+      "Yahya Abdul-Mateen II",
+      "Eiza González"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/uIzr1sBCob7RFSvqoheMQuhEXq.jpg",
+    "genres_list": [
+      "Action",
+      "Krimi",
+      "Drama",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797282900,
+    "isNew": true,
+    "tmdb_id": 763285,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "American Hustle",
     "search": "American Hustle",
     "year": "2013",
@@ -1543,8 +1544,8 @@
     "search": "Anna und die Apokalypse",
     "original_title": "Anna und die Apokalypse",
     "year": "2018",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/10/241004_0025_sendung_spf/3/241004_0025_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/anna-und-die-apokalypse-movie-100/anna-und-die-apokalypse-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/10/241004_0025_sendung_spf/3/241004_0025_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/anna-und-die-apokalypse-movie-100",
     "plot": "Anna kann es gar nicht erwarten, dass sie endlich mit der Schule fertig ist, denn sie will unbedingt aus ihrer kleinen Heimatstadt Little Haven weg. Sie möchte die Welt sehen und etwas erleben, gerade auch weil ihr Vater andere Plänen für seine Tochter hat. Ihr bester Freund John hat indes andere Probleme, denn er ist in Anna verliebt und weiß nicht, wie er ihr das sagen soll. Doch all das rückt auf einmal in den Hintergrund, als ihr Leben durch eine Zombie-Invasion auf den Kopf gestellt wird.",
     "mediathek_desc": "Ausgerechnet am Weihnachtsvorabend bricht weltweit eine Zombie-Epidemie aus. Teenager Anna und ihre Freunde müssen um ihr Leben kämpfen – und zwar mit äußerst ungewöhnlichen Mitteln.",
     "director": "John McPhail",
@@ -1561,8 +1562,8 @@
       "Fantasy"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1727994600,
-    "isNew": false,
+    "timestamp": 1796602501,
+    "isNew": true,
     "tmdb_id": 461928,
     "tmdb_type": "movie"
   },
@@ -1754,7 +1755,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796419620,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1073,
     "tmdb_type": "movie"
   },
@@ -1934,7 +1935,7 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1791203400,
+    "timestamp": 1793439000,
     "isNew": false,
     "tmdb_id": 345591,
     "tmdb_type": "movie",
@@ -2433,8 +2434,8 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1796031921,
-    "isNew": false,
+    "timestamp": 1797241766,
+    "isNew": true,
     "tmdb_id": 243739,
     "tmdb_type": "movie"
   },
@@ -5332,31 +5333,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://pd-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1724500800,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5377,6 +5353,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://pd-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1724500800,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -6421,7 +6422,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796481000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 243095,
     "tmdb_type": "movie"
   },
@@ -7080,9 +7081,36 @@
       "Mystery"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796198568,
-    "isNew": false,
+    "timestamp": 1797237937,
+    "isNew": true,
     "tmdb_id": 1663,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Der alte Mann und das Kind",
+    "search": "Der alte Mann und das Kind",
+    "original_title": "Der alte Mann und das Kind",
+    "year": "1967",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/98f609b5-0b26-4f13-b404-7dd1b674b6c7/VA-STA/XQ+KS+CHEV1/036191-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/036191-000-A/der-alte-mann-und-das-kind/",
+    "plot": "Frankreich, 1944: Während der letzten Monate der deutschen Besatzung wird der jüdische Junge Claude unter falschem Namen aufs Land geschickt, wo er bei einem älteren Ehepaar Unterschlupf findet. Der alte Mann, Antisemit und Pétain-Anhänger, hat keine Ahnung von der Herkunft des Kindes und schon bald empfindet er tiefe Zuneigung für den Enkel, den er sich so sehnlich gewünscht hat",
+    "mediathek_desc": "Frankreich, 1944: Während der letzten Monate der deutschen Besatzung wird der jüdische Junge Claude unter falschem Namen aufs Land geschickt, wo er bei einem älteren Ehepaar Unterschlupf findet. Der alte Mann, Antisemit und Pétain-Anhänger, ahnt nichts von der Herkunft des Kindes ... – Ein autobiografisch geprägter Film (1967) des französischen Filmemachers Claude Berri",
+    "director": "Claude Berri",
+    "actors": [
+      "Michel Simon",
+      "Alain Cohen",
+      "Charles Denner"
+    ],
+    "rating": "7.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/lHg03L7LMejqqPDfLYLKhppi1kW.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1442859341,
+    "isNew": false,
+    "tmdb_id": 62570,
     "tmdb_type": "movie"
   },
   {
@@ -7237,8 +7265,8 @@
       "Krimi"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796198505,
-    "isNew": false,
+    "timestamp": 1797237916,
+    "isNew": true,
     "tmdb_id": 5631,
     "tmdb_type": "movie"
   },
@@ -8313,7 +8341,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796508900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 296100,
     "tmdb_type": "movie"
   },
@@ -8920,7 +8948,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796463000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 297406,
     "tmdb_type": "movie"
   },
@@ -9530,33 +9558,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-schwarzen-brueder-100.html"
   },
   {
-    "title": "Die Schweizermacher",
-    "search": "Die Schweizermacher",
-    "year": "1978",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/3sat/26/02/260222_schweizermacher/1/260222_schweizermacher_3360k_p36v17.mp4",
-    "plot": "„Die Schweizermacher“ nimmt die schweizerische Einbürgerungspraxis aufs Korn. Ausländer müssen beweisen, dass sie „schweizerischer“ als Schweizer sind; Einbürgerungsbeamte zeigen sich als gnadenlose Bürokraten.",
-    "mediathek_desc": "Max Bodmer und Moritz Fischer gehören zu jenen Beamten der Kantonspolizei, die einbürgerungswillige Ausländer unter die Lupe nehmen müssen. Nicht jeder eignet sich zum Schweizer.",
-    "director": "Rolf Lyssy",
-    "actors": [
-      "Emil Steinberger",
-      "Walo Lüönd",
-      "Beatrice Kessler"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/cWEJjqK1nYHWYR1xVKKn9N5c3SM.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze",
-      "Drama"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1441568160,
-    "isNew": false,
-    "tmdb_id": 34666,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/die-schweizermacher-100.html"
-  },
-  {
     "title": "Die Schäferin",
     "search": "Die Schäferin",
     "year": "2011",
@@ -9713,7 +9714,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796558767,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 25848,
     "tmdb_type": "movie"
   },
@@ -9769,31 +9770,6 @@
     "isNew": false,
     "tmdb_id": 4467,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Die Tochter",
-    "search": "Die Tochter",
-    "year": "2017",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/19/03/190319_0015_sendung_dks/7/190319_0015_sendung_dks_3360k_p36v15.mp4",
-    "plot": "Um ihr Ferienhaus zu renovieren, fahren Jimmy und Hannah nach Griechenland. Hier haben sie sich vor zwei Jahren getrennt. Hier streiten sie nun um die Liebe ihrer Tochter Luca. Doch dann geschieht etwas, womit keiner mehr gerechnet hätte: Hannah und Jimmy verlieben sich wieder ineinander. Vorsichtig wagen sie einen Neunanfang als Liebespaar. Doch ausgerechnet ihre siebenjährige Tochter Luca setzt alles daran, genau dies zu verhindern.",
-    "mediathek_desc": "Eifersüchtig kämpft die siebenjährige Luca vor der Kulisse einer griechischen Ferieninsel gegen die wieder aufflammende Liebe ihrer getrennten Eltern.",
-    "director": "Mascha Schilinski",
-    "actors": [
-      "Helena Zengel",
-      "Karsten Mielke",
-      "Artemis Chalkidou"
-    ],
-    "rating": "7.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/lXH6nlqeCNKsRVqOFyie9YjXzNW.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790060401,
-    "isNew": false,
-    "tmdb_id": 441396,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/die-tochter-movie-102"
   },
   {
     "title": "Die Trapp-Familie - Ein Leben für die Musik",
@@ -11272,8 +11248,8 @@
       "Mystery"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796198629,
-    "isNew": false,
+    "timestamp": 1797237922,
+    "isNew": true,
     "tmdb_id": 6699,
     "tmdb_type": "movie"
   },
@@ -11328,8 +11304,8 @@
       "Mystery"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796198553,
-    "isNew": false,
+    "timestamp": 1797238006,
+    "isNew": true,
     "tmdb_id": 9632,
     "tmdb_type": "movie"
   },
@@ -11615,7 +11591,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796385300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 264669,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzE5NTM1YjdmLWNjMWItNDBmNy1hYWU1LWZmMzIxYjMwMjY5Y19nYW56ZVNlbmR1bmc"
@@ -11724,7 +11700,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796546406,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 673737,
     "tmdb_type": "movie"
   },
@@ -11859,7 +11835,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796320600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 492390,
     "tmdb_type": "movie"
   },
@@ -12832,7 +12808,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796471100,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1580654,
     "tmdb_type": "movie"
   },
@@ -15629,7 +15605,7 @@
       "Drama"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796843700,
+    "timestamp": 1796843732,
     "isNew": true,
     "tmdb_id": 1121956,
     "tmdb_type": "movie"
@@ -17269,7 +17245,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796380500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1390619,
     "tmdb_type": "movie"
   },
@@ -17821,6 +17797,32 @@
     "tmdb_id": 19198,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/im-reiche-des-silbernen-loewen-100.html"
+  },
+  {
+    "title": "Im Rosengarten",
+    "search": "Im Rosengarten",
+    "original_title": "Im Rosengarten",
+    "year": "2025",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/54aa6f7d-f7c6-4a34-a0cb-e3e9ae72bbdc/VOA-STA/XQ+KS+CHEV1/103486-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/103486-000-A/im-rosengarten/",
+    "plot": "Yak, ein Popmusiker mit Problemen, erhält eine schockierende Nachricht. Sein Vater, der vor Jahrzehnten in sein Heimatland Syrien zurückgekehrt war und den Yak fast vergessen hatte, liegt im Koma in einem Kölner Krankenhaus. Es gibt noch eine weitere Überraschung: Yak hat eine 15-jährige Halbschwester namens Latifa, die nur Arabisch spricht. Die Umstände zwingen ihn, mit ihr durch Deutschland zu reisen.",
+    "mediathek_desc": "Der Berliner Popstar Yak, 38, bekommt eine Nachricht, dass sein syrischer Vater, zu dem er keinen Kontakt mehr hat, im Koma liegt. An seiner Seite ist Yaks 15-jährige Halbschwester Latifa, die nur Arabisch spricht. Unfreiwillig vereint begibt sich das Geschwisterpaar auf eine Odyssee quer durch Deutschland. – Leis Bagdachs Regiedebüt (2024) mit Kostja Ullmann und Safinaz Sattar",
+    "director": "Leis Bagdach",
+    "actors": [
+      "Kostja Ullmann",
+      "Safinaz Sattar",
+      "Artus-Maria Matthiessen"
+    ],
+    "rating": "N/A",
+    "thumb": "https://image.tmdb.org/t/p/w342/y8Yse1DMHaX3VxfXq3k1R8rOi3r.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797547170,
+    "isNew": true,
+    "tmdb_id": 1305725,
+    "tmdb_type": "movie"
   },
   {
     "title": "Im Schatten der Wälder",
@@ -18405,7 +18407,7 @@
     "original_title": "Incarnate - Teuflische Besessenheit",
     "year": "2016",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/10/211030_2220_sendung_nsf/1/211030_2220_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/incarnate---teuflische-besessenheit-movie-100/incarnate---teuflische-besessenheit-100",
+    "url_website": "https://www.zdf.de/filme/incarnate---teuflische-besessenheit-movie-100",
     "plot": "Der unkonventionelle Exorzist Dr. Ember (Aaron Eckhart) hat die Fähigkeit, in die unbewusste Gedankenwelt von Menschen einzutauchen, die von Dämonen besessen sind. So kann er die finsteren Mächte von innen heraus bekämpfen und austreiben, ohne sich kirchlicher Rituale zu bedienen. Doch als er sich um den elfjährigen Jungen Cameron (David Mazouz) kümmern und ihn aus den Fängen der Besessenheit befreien muss, droht er an seine Grenzen zu stoßen: Er wird mit dem Dämon Maggie aus seiner Vergangenheit konfrontiert, der ihn schon damals vor einer großen Herausforderung stellte, indem er seineFrau und seinen Sohn bei einem Autounfall getötet hat. Das teuflische Wesen ist mit Kräften ausgestattet, die alles bisher Gesehene übertreffen und mit denen er droht, den Teufelsaustreiber ins Verderben zu stürzen.",
     "mediathek_desc": "Seit seine Frau und sein Sohn bei einem Autounfall durch die von einem Dämon besessene Maggie Grant getötet wurden, ist Dr. Ember auf der Jagd nach diesem von ihm \"Maggie\" getauften Dämon.",
     "director": "Brad Peyton",
@@ -18421,8 +18423,8 @@
       "Thriller"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1635625200,
-    "isNew": false,
+    "timestamp": 1796612700,
+    "isNew": true,
     "tmdb_id": 241258,
     "tmdb_type": "movie"
   },
@@ -20493,8 +20495,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1793543400,
-    "isNew": false,
+    "timestamp": 1799155800,
+    "isNew": true,
     "tmdb_id": 291652,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0wMV8xNS0xNS1NRVNa"
@@ -21080,6 +21082,34 @@
     "tmdb_id": 271714,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/love--mercy-100.html"
+  },
+  {
+    "title": "Love Lies Bleeding",
+    "search": "Love Lies Bleeding",
+    "original_title": "Love Lies Bleeding",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261215_0240_sendung_spf/1/261215_0240_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/love-lies-bleeding-movie-100/love-lies-bleeding-104",
+    "plot": "Lou arbeitet in der Fitnesshalle ihres Vaters und ist dort das Mädchen für alles. Eines Tages sieht sie Jackie trainieren und direkt bringt es sie um den Verstand. Die beiden verlieben sich und haben die beste Zeit ihres Lebens. Jackie bereitet sich mit Steroiden auf einen Bodybuilding Wettkampf vor, während Lou mit ansehen muss wie ihre Schwester schwer zusammengeschlagen im Krankenhaus landet. Jackie will Lou helfen und tritt damit eine Lawine los, an dessem Ende nur Blut wartet.",
+    "mediathek_desc": "Lou beginnt eine Beziehung mit der Bodybuilderin Jackie, die nach Verstrickungen von Jackie mit Lous krimineller Familie zerbricht. Doch dann begeht Jackie zum Beweis ihrer Liebe einen Mord.",
+    "director": "Rose Glass",
+    "actors": [
+      "Kristen Stewart",
+      "Katy O'Brian",
+      "Ed Harris"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/lQm2Wy56PQmA9ArZiCDNWrvqgMs.jpg",
+    "genres_list": [
+      "Krimi",
+      "Romanze",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797298800,
+    "isNew": true,
+    "tmdb_id": 948549,
+    "tmdb_type": "movie"
   },
   {
     "title": "Luises Versprechen",
@@ -21678,7 +21708,7 @@
       "Historie"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797016500,
+    "timestamp": 1797016508,
     "isNew": true,
     "tmdb_id": 480857,
     "tmdb_type": "movie"
@@ -22226,8 +22256,8 @@
       "Romanze"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795555800,
-    "isNew": false,
+    "timestamp": 1797237820,
+    "isNew": true,
     "tmdb_id": 1597,
     "tmdb_type": "movie"
   },
@@ -24586,34 +24616,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/nymphomaniac-2-100.html"
   },
   {
-    "title": "Obendrüber, da schneit es",
-    "search": "Obendrüber, da schneit es",
-    "original_title": "Obendrüber, da schneit es",
-    "year": "2012",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/16/12/161225_sendung_fdw/18/161225_sendung_fdw_a1a2_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/obendrueber-da-schneit-es-movie-100",
-    "plot": "Miriam hat Bammel vorm ersten Heiligabend ohne Julchens Vater. Nicht nur bei ihr kriselt es: Nachbarin Waldi streikt, weil ihr Gatte die Gans vergessen hat, der Alleinerziehende aus dem Stock darüber wirft den Christbaum raus, weil seine Tochter nicht mitzieht, und das Pärchen von oben hat sich wegen eines zerbrochenen Goldengels verkracht. Derweil bereitet sich \"Ersatzpfarrer\" Gregor auf seine erste Weihnachtspredigt vor…",
-    "mediathek_desc": "Weihnachten! Alle Jahre wieder sind die Erwartungen hoch. Und gerade deshalb wird aus einer kleinen Unzufriedenheit schnell tiefste Verzweiflung.",
-    "director": "Vivian Naefe",
-    "actors": [
-      "Diana Amft",
-      "Wotan Wilke Möhring",
-      "Gisela Schneeberger"
-    ],
-    "rating": "6.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/5ePJGwA3WNW8X9zaAfSKxgmHV34.jpg",
-    "genres_list": [
-      "Drama",
-      "TV-Film",
-      "Romanze"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796031924,
-    "isNew": false,
-    "tmdb_id": 245481,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Offenes Geheimnis",
     "search": "Offenes Geheimnis",
     "year": "2018",
@@ -24671,7 +24673,7 @@
     "title": "Oh Tannenbaum",
     "search": "Oh Tannenbaum",
     "year": "2007",
-    "video_url": "https://pd-videos.daserste.de/int/2019/12/17/be663059-ffe2-4180-85e2-1b80ca894b72/JOB_392667_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2019/12/17/be663059-ffe2-4180-85e2-1b80ca894b72/JOB_392667_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Rohrbruch. An Heiligabend setzt der Anwalt und Hausbesitzer Wagner die Wohnungen seiner Mieter unter Wasser. Rita, ihre verkalkte Mutter und der schwule Nachbar quartieren sich kurzerhand im Penthouse des entnervten Ekelpakets ein",
     "mediathek_desc": "Spielfilm Deutschland 2007\r\n\r\nWeihnachten steht vor der Tür. Für den Rechtsanwalt Dr. Wagner (Günther Maria Halmer) ist das kein Grund zum Feiern – der alleinstehende Eigenbrötler ist ein Menschenfeind, wie er im Buche steht. Egal ob es sich um Geschäftspartner, Angestellte oder die Bewohner seines Mietshauses handelt: Für niemanden hat der sarkastische Pedant auch nur ein freundliches Wort übrig.\n.....",
     "director": "Matthias Tiefenbacher",
@@ -24687,7 +24689,7 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1702816200,
+    "timestamp": 1766403000,
     "isNew": false,
     "tmdb_id": 6335,
     "tmdb_type": "movie",
@@ -24716,7 +24718,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796429100,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 785663,
     "tmdb_type": "movie"
   },
@@ -25556,7 +25558,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1796342282,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1009248,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/083853-000-A/plan-a/"
@@ -26562,6 +26564,32 @@
     "tmdb_id": 378340,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wNV8wMC0xNS1NRVNa"
+  },
+  {
+    "title": "Satanische Sau",
+    "search": "Satanische Sau",
+    "original_title": "Satanische Sau",
+    "year": "2025",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/15639062-b751-4018-ba32-ee4322f4f17b/VOA/XQ+KS+CHEV1/135101-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/135101-000-A/satanische-sau/",
+    "plot": "Ein trashiges Durcheinander ist der Essay-Film „Satanische Sau“ von Rosa von Praunheim. Sprunghaft blickt der Filmemacher und Aktivist auf seine Karriere zurück, denkt über das Altern nach, tröstet den verwitweten Nachbarn.",
+    "mediathek_desc": "Kaum ein deutscher Filmemacher hat das queere Kino so sehr geprägt wie er. Rosa von Praunheim war Autor, Aktivist, Provokateur und Pionier. Seit Ende der 1960er-Jahre thematisiert er in seinen Filmen Sexualität, Ausgrenzung und gesellschaftliche Tabus....",
+    "director": "Rosa von Praunheim",
+    "actors": [
+      "Armin Dallapiccola",
+      "Emanuela von Frankenberg",
+      "Anton Andreew"
+    ],
+    "rating": "N/A",
+    "thumb": "https://image.tmdb.org/t/p/w342/krLAFrlc8Sp8FAXoKxBTDDhRyEC.jpg",
+    "genres_list": [
+      "Doku"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1796813339,
+    "isNew": true,
+    "tmdb_id": 1424569,
+    "tmdb_type": "movie"
   },
   {
     "title": "Saturday Night Fever - Nur Samstag Nacht",
@@ -30537,33 +30565,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Unaufhaltsam",
-    "search": "Unaufhaltsam",
-    "original_title": "Unaufhaltsam",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260911_0245_sendung_spf/1/260911_0245_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/unaufhaltsam-movie-100",
-    "plot": "Erzählt die inspirierende, wahre Geschichte von Anthony Robles, der mit nur einem Bein geboren wurde. Mit unbeirrbarem Kampfgeist und wilder Entschlossenheit trotzt er allen Hindernissen, um seine Träume zu verwirklichen.",
-    "mediathek_desc": "Der junge Ringer Anthony möchte seinen Traum verwirklichen und eine Karriere im Profisport starten. Im Gegensatz zu seinen zahlreichen Konkurrenten hat er allerdings nur ein Bein.",
-    "director": "William Goldenberg",
-    "actors": [
-      "Jharrel Jerome",
-      "Anthony Robles",
-      "Jennifer Lopez"
-    ],
-    "rating": "5.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/kBYvOf8mZ31NtvqMtOkUdrkCmlJ.jpg",
-    "genres_list": [
-      "Drama",
-      "Historie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794780787,
-    "isNew": false,
-    "tmdb_id": 1101448,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Und dann steht einer auf und öffnet das Fenster",
     "search": "Und dann steht einer auf und öffnet das Fenster",
     "year": "2022",
@@ -31320,35 +31321,6 @@
     "tmdb_id": 280845,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0wOF8wMS00NS1NRVo"
-  },
-  {
-    "title": "Verblendung",
-    "search": "Verblendung",
-    "original_title": "Verblendung",
-    "year": "2009",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/06/250621_sony_2340_sendung_spf/1/250621_sony_2340_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/verblendung-movie-100",
-    "plot": "Harriet Vanger verschwindet spurlos während eines Familientreffens. Jahrzehnte bleibt ihr Schicksal ungeklärt. Was ist nur damals mit Harriet geschehen? Mittlerweile 82 Jahre alt, lässt Henrik Vanger diese Frage keine Ruhe. Ein letztes Mal versucht er, doch noch eine Antwort zu finden, und kontaktiert den renommierten Enthüllungsjournalisten Mikael Blomkvist. Gemeinsam mit der ebenso genialen wie kompromisslosen Hackerin Lisbeth Salander, von der er unerwartet Unterstützung erhält, stößt Blomkvist schnell auf erste Spuren. Schon bald tauchen die beiden immer tiefer in die Geschichte der einflussreichen Industriellenfamilie Vanger ein – und entdecken dabei Grausames.",
-    "mediathek_desc": "Nach einem Presse-Skandal reist Journalist Mikael Blomkvist in Schwedens Norden, wo die Familie Vanger residiert. Mikael soll herausfinden, was mit Harriet Vanger passiert ist.",
-    "director": "Niels Arden Oplev",
-    "actors": [
-      "Michael Nyqvist",
-      "Noomi Rapace",
-      "Lena Endre"
-    ],
-    "rating": "7.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/9m1zNnNR7YFIIwDCTweLidKABPG.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller",
-      "Krimi",
-      "Mystery"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797117300,
-    "isNew": true,
-    "tmdb_id": 15472,
-    "tmdb_type": "movie"
   },
   {
     "title": "Verdammt in alle Ewigkeit",
@@ -32200,8 +32172,8 @@
     "search": "Weekend in Taipei",
     "original_title": "Weekend in Taipei",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/weekend-in-taipei-movie-100/weekend-in-taipei-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261207_2215_sendung_spf/1/261207_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/weekend-in-taipei-movie-100",
     "plot": "John Lawlor ist ein engagierter DEA-Agent, der keinen Verbrecher ungestraft lassen und nichts für einen Fall ungeschehen lassen würde. Joey Kwang, eine Top-Transporterin aus Taipeh, die schnell handelt und denkt, ist schwer zu stoppen und unmöglich einzufangen. Eine Liebesbeziehung zwischen ihnen sollte nicht bestehen, aber das Schicksal führt sie zusammen, bevor sie von kriminellen und korrupten Mächten getrennt werden. Nun, 15 Jahre später, führt das Schicksal Joey und John während eines Wochenendes in Taipeh wieder in eine Konfrontation. Sie werden erkennen, dass es schwieriger ist, sich erneut zu verlieben als das erste Mal...",
     "mediathek_desc": "DEA-Agent John Lawlor reist auf eigene Faust nach Taipeh. Sein Ziel ist es, endlich den von dort aus operierenden Drogenbaron Kwang hochzunehmen.",
     "director": "George Huang",
@@ -32218,9 +32190,36 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1796678100,
+    "timestamp": 1796854180,
     "isNew": true,
     "tmdb_id": 1167271,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Weihnachten ... ohne mich, mein Schatz!",
+    "search": "Weihnachten ... ohne mich, mein Schatz!",
+    "original_title": "Weihnachten ... ohne mich, mein Schatz!",
+    "year": "2012",
+    "video_url": "https://ctv-videos.daserste.de/int/2020/12/15/56d3619f-4688-4afd-a2d5-43f928908904/JOB_510232__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0xMV8xNS0zMC1NRVo",
+    "plot": "Bügeln, Kaffee kochen, Weihnachtskarpfen organisieren! Der Hamburger Architekt Ruprecht kommandiert seine Frau Johanna nur noch herum. Als er sie nach dem Urlaub am Flughafen \"vergisst\", hat Johanna die Faxen dicke und quartiert sich kurzerhand bei der chaotischen Taxifahrerin Ellie ein. Die wohnt ausgerechnet in einem Haus, das für ein Bauprojekt von Ruprecht abgerissen werden soll…",
+    "mediathek_desc": "Spielfilm Deutschland 2011 Nach fast 30 Ehejahren, die Johanna Welser (Jutta Speidel) als brave Hausfrau, Mutter und Gattin an der Seite ihres Mannes Ruprecht (Henry Hübchen) verbrachte, ist das Maß voll: Nicht nur vergisst der erfolgreiche Hamburger Architekt seine Frau einfach am Taxistand des Flughafens, als sie von einer gemeinsamen Urlaubsreise zurückkehren, er zeigt auch keinerlei Reue und ist nur daran interessiert, rechtzeitig zur Vergabe eines wichtigen Bauprojektes zu kommen....",
+    "director": "Dennis Satin",
+    "actors": [
+      "Jutta Speidel",
+      "Henry Hübchen",
+      "Stephan Kampwirth"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/bRnJzMZ5s5M04Y1fxkCDaVT8HWY.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Komödie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798176600,
+    "isNew": true,
+    "tmdb_id": 239158,
     "tmdb_type": "movie"
   },
   {
@@ -32247,37 +32246,9 @@
       "Krimi"
     ],
     "channel": "ARD",
-    "timestamp": 1797420600,
+    "timestamp": 1797723840,
     "isNew": true,
     "tmdb_id": 306986,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Weihnachten im Olymp",
-    "search": "Weihnachten im Olymp",
-    "original_title": "Weihnachten im Olymp",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/12/251225_2015_sendung_sof/1/251225_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/weihnachten-im-olymp-movie-100",
-    "plot": "Inmitten des Weihnachtsrummels treffen verschiedene Menschen aufeinander, darunter ein Finanzbuchhalter und eine alleinerziehende Putzfrau. Ein schicksalhafter Heiligabend im Luxus-Kaufhaus Olymp wird für die langjährige Geschäftsführerin Lale zum einschneidenden Erlebnis, als diese nach 40 Jahren ihre erste Liebe wiedersieht.",
-    "mediathek_desc": "Ein schicksalhafter Heiligabend im Luxus-Kaufhaus Olymp wird für die langjährige Geschäftsführerin Lale zum einschneidenden Erlebnis, als diese nach 40 Jahren ihre erste Liebe wiedersieht.",
-    "director": "Felix Fuchssteiner",
-    "actors": [
-      "Mariele Millowitsch",
-      "Joachim Król",
-      "Eric Cordes"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/wcEpLXgXwPwiBHSb0PSykovSh8P.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Romanze",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796800877,
-    "isNew": true,
-    "tmdb_id": 1580660,
     "tmdb_type": "movie"
   },
   {
@@ -33383,7 +33354,7 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1797852600,
+    "timestamp": 1798070700,
     "isNew": true,
     "tmdb_id": 1088483,
     "tmdb_type": "movie",
