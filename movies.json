@@ -50,34 +50,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNy0zMF8xNC0wMy1NRVNa"
   },
   {
-    "title": "2 Guns",
-    "search": "2 Guns",
-    "original_title": "2 Guns",
-    "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/23/12/231228_sony_2225_sendung_spf/1/231228_sony_2225_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/2-guns-movie-100",
-    "plot": "Seit 12 Monaten müssen der DEA Agent Bobby Trench und der U.S. Naval Intelligence Officer Michael Stigman nun schon gegen ihren Willen zusammenarbeiten, denn die beiden wurden undercover in ein Drogen-Syndikat eingeschleust. Jeder der beiden misstraut seinem Partner mindestens genauso sehr wie den Kriminellen, die sie zur Strecke bringen sollen. Als ihr Versuch, ein mexikanisches Drogenkartell zu unterwandern und Millionen von Dollar sicher zu stellen, schief geht, werden Trench und Stigman plötzlich von ihren Vorgesetzten fallen gelassen. Jetzt, da jeder sie im Gefängnis oder tot sehen will, gibt es nur noch eine Person, auf die sie sich verlassen können – auf den jeweils anderen. Zum Leidwesen ihrer Verfolger. Denn die müssen bald feststellen, dass gute Jungs, die jahrelang so getan haben, als wären sie böse Jungs, nebenbei auch ein paar entsprechende Tricks aufgeschnappt haben ...",
-    "mediathek_desc": "Zwei Undercover-Agenten rächen sich am Boss eines mexikanischen Drogenkartells, geraten dabei aber auch einem korrupten CIA-Mann in die Quere.",
-    "director": "Baltasar Kormákur",
-    "actors": [
-      "Denzel Washington",
-      "Mark Wahlberg",
-      "Paula Patton"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/kzDEuMbyaD3sv6y5mUP6Rcyg2yL.jpg",
-    "genres_list": [
-      "Action",
-      "Komödie",
-      "Krimi"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794698100,
-    "isNew": false,
-    "tmdb_id": 136400,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "2 Sturköpfe im Dreivierteltakt",
     "search": "2 Sturköpfe im Dreivierteltakt",
     "year": "2017",
@@ -688,7 +660,7 @@
     "title": "Alle unter eine Tanne",
     "search": "Alle unter eine Tanne",
     "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2024/11/29/07bdcd59-34ea-4a69-a636-f75823351516/JOB_572472__sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/11/29/07bdcd59-34ea-4a69-a636-f75823351516/JOB_572472__sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Seit drei Jahren sind Elli und Robert schon geschieden. Aber zum Fest spielen sie den Kindern das glückliche Paar vor, während der krisengebeutelte Nachwuchs seinerseits den Eltern Harmonie vorgaukelt. In diesem Jahr wird der Baum brennen: Roberts neue Geliebte und Ellis Lover sind nicht eingeladen, kommen aber trotzdem…",
     "mediathek_desc": "Spielfilm Deutschland 2014\r\n\r\nIrgendwann ist es einfach passiert: Nach 40 Jahren ging die Ehe von Elli und Robert in die Brüche. Aus den wilden Zeiten war Routine geworden. Erst fing er eine Affäre an, dann stürzte sie sich in die Arme ihres Fahrlerers. +++ Die Weihnachtsnacht mag eine heilige sein, aber still ist sie nicht in dieser mit emotionalen Turbulenzen reich gesegneten Jahresendkomödie üb\n.....",
     "director": "Oliver Schmitz",
@@ -705,8 +677,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1734958980,
-    "isNew": false,
+    "timestamp": 1797944580,
+    "isNew": true,
     "tmdb_id": 311028,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yM18xNC0wMy1NRVo"
@@ -1563,7 +1535,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796602501,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 461928,
     "tmdb_type": "movie"
   },
@@ -1914,7 +1886,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -2434,7 +2406,7 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1797241766,
+    "timestamp": 1797311239,
     "isNew": true,
     "tmdb_id": 243739,
     "tmdb_type": "movie"
@@ -6340,7 +6312,7 @@
       "Mystery"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797189300,
+    "timestamp": 1797189285,
     "isNew": true,
     "tmdb_id": 192,
     "tmdb_type": "movie"
@@ -6739,6 +6711,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMC0wNl8xNC0wMy1NRVNa"
   },
   {
+    "title": "Der Sommer mit Anaïs",
+    "search": "Der Sommer mit Anaïs",
+    "original_title": "Der Sommer mit Anaïs",
+    "year": "2021",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/60d92061-5bd8-443c-a0de-bec3259d1f86/VA-STA/XQ+KS+CHEV1/109066-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/109066-000-A/der-sommer-mit-anais/",
+    "plot": "Anaïs ist dreißig und pleite. Sie hat einen Liebhaber, aber sie ist sich nicht sicher, ob sie ihn noch liebt. Sie lernt Daniel kennen, der sich sofort in sie verliebt. Doch Daniel lebt mit Émilie zusammen, in die sich Anaïs ebenfalls verliebt. Dies ist die Geschichte einer rastlosen jungen Frau. Und die Geschichte einer tiefen Sehnsucht.",
+    "mediathek_desc": "Die Liebesbeziehungen der jungen Französin Anaïs sind intensiv, aber von kurzer Dauer. Als sie eines Tages den älteren Daniel kennenlernt, erwächst aus der Affäre mit ihm schnell ein näheres Interesse an seiner Frau Emilie ... – Temporeiche Liebeskomödie (2020) der französischen Regisseurin und Schauspielerin Charline Bourgeois-Tacquet",
+    "director": "Charline Bourgeois-Tacquet",
+    "actors": [
+      "Anaïs Demoustier",
+      "Valeria Bruni Tedeschi",
+      "Denis Podalydès"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/cTR9M1EGHMmztqPFjE5f54hgyr0.jpg",
+    "genres_list": [
+      "Drama",
+      "Romanze",
+      "Komödie"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797448500,
+    "isNew": true,
+    "tmdb_id": 781453,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der Sonnenhof",
     "search": "Der Sonnenhof",
     "year": "2007",
@@ -7006,6 +7006,35 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-wein-und-der-wind-100.html"
   },
   {
+    "title": "Der Wunschzettel",
+    "search": "Der Wunschzettel",
+    "original_title": "Der Wunschzettel",
+    "year": "2018",
+    "video_url": "https://ctv-videos.daserste.de/int/2020/12/15/39408eec-b045-4f2c-806f-a856464486cc/JOB_575436__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMi0yM18yMS01NS1NRVo",
+    "plot": "Pauline Schwebe ist Ordnungsbeamtin und Single. Sie ist gerührt, als sie an einer Ampel den handgeschriebenen Wunschzettel von Leo Golombeck entdeckt. In dem lädt der Siebenjährige eine einsame Seele zur Weihnachtsfeier im Kreis seiner Familie ein. Im Gegenzug hätte er nichts dagegen, wenn die einsame Seele ein paar Geschenke mitbringt. Pauline besucht Leo, der mit seiner Schwester Lotte und seinem Papa Daniel in einfachen Verhältnissen lebt. Da Paulines Eltern sie ständig damit nerven, dass sie immer noch Single ist, lädt sie kurzerhand Daniel mit Kindern zur familiären Weihnachtsfeier ein und stellt ihn als neuen Freund vor.",
+    "mediathek_desc": "Spielfilm Deutschland 2018 Ordnungsbeamtin Pauline Schwebe (Anne Schäfer) wünscht sich das Weihnachtsgefühl aus glücklichen Kindertagen zurück....",
+    "director": "Marc Rensing",
+    "actors": [
+      "Anne Schäfer",
+      "Sebastian Ströbel",
+      "Lena Stolze"
+    ],
+    "rating": "7.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/nZWcMv3TvKzUvX7dnlC1x78xxNP.jpg",
+    "genres_list": [
+      "Komödie",
+      "Drama",
+      "Familie",
+      "Romanze"
+    ],
+    "channel": "ARD",
+    "timestamp": 1766592000,
+    "isNew": false,
+    "tmdb_id": 567324,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der Zauber des Regenbogens",
     "search": "Der Zauber des Regenbogens",
     "year": "2007",
@@ -7108,7 +7137,7 @@
       "Komödie"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1442859341,
+    "timestamp": 1219086003,
     "isNew": false,
     "tmdb_id": 62570,
     "tmdb_type": "movie"
@@ -12288,6 +12317,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wNS0zMF8xMi00MC1NRVNa"
   },
   {
+    "title": "Ein möglicher Härtefall",
+    "search": "Ein möglicher Härtefall",
+    "original_title": "Ein möglicher Härtefall",
+    "year": "2003",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261223_ein_unmoeglicher_haertefall_spielfilm/1/261223_ein_unmoeglicher_haertefall_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/ein-unmoeglicher-haertefall-100.html",
+    "plot": "Obwohl es sicher ist, dass ein Mann seine Frau betrogen hat, bekommt diese bei der Scheidung keinen Cent. Gute Anwaltsarbeit nennt man das! Um zu beweisen, dass auch sie nicht treu ist, fängt der Anwalt eine Affäre mit ihr an. Als sie Wind von seinen Absichten bekommt, will sie sich natürlich an ihm rächen und ihn tatsächlich heiraten – um so an seine Dollarscheinchen zu kommen.",
+    "mediathek_desc": "Der Ehevertrag von Scheidungsanwalt Massey gilt als nicht zu knacken. Geschützt wird stets der reichere Partner. Doch dann trifft Massey auf eine ihm ebenbürtige Gegnerin.",
+    "director": "Sean Daniel",
+    "actors": [
+      "George Clooney",
+      "Catherine Zeta-Jones",
+      "Geoffrey Rush"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/zf8G7P6iMyn21gJonj25CXbFHjq.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1580613300,
+    "isNew": false,
+    "tmdb_id": 11775,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Ein mörderischer Sommer",
     "search": "Ein mörderischer Sommer",
     "year": "1983",
@@ -15851,7 +15907,7 @@
     "original_title": "Haben Sie das von den Morgans gehört?",
     "year": "2009",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/04/240409_sony_2155_sendung_sp/1/240409_sony_2155_sendung_sp_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/haben-sie-das-von-den-morgans-gehoert-movie-100/haben-sie-das-von-den-morgans-gehoert-100",
+    "url_website": "https://www.zdf.de/filme/haben-sie-das-von-den-morgans-gehoert-movie-100",
     "plot": "Seit drei Monaten lebt das einst glückliche Ehepaar Morgan getrennt, weil Jurist Paul Immobilienmaklerin Meryl mit einer anderen Frau betrogen hat. Alle folgenden Entschuldigungen und Liebesbeteuerungen von Paul kommen bei seiner Frau nicht an. Bis beide zufällig Zeugen eines Mordes werden und deswegen vom FBI zu ihrem eigenen Schutz auf dem Land untergebracht werden. Unter der Betreuung von Sheriff Wheeler und seiner Frau kommen die New Yorker Workaholics den speziellen Reizen des Lebens in Wyoming und dabei auch sich selbst wieder näher.",
     "mediathek_desc": "Zwei erfolgreiche New Yorker, Paul und Meryl, wissen nicht mehr, wie sie ihre zerrüttete Ehe noch retten sollen. Da gibt ein völlig unerwartetes Ereignis ihrer Beziehung eine neue Richtung.",
     "director": "Anthony Katagas",
@@ -15868,8 +15924,8 @@
       "Romanze"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1694202900,
-    "isNew": false,
+    "timestamp": 1796770501,
+    "isNew": true,
     "tmdb_id": 24438,
     "tmdb_type": "movie"
   },
@@ -16604,7 +16660,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17803,7 +17859,7 @@
     "search": "Im Rosengarten",
     "original_title": "Im Rosengarten",
     "year": "2025",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/54aa6f7d-f7c6-4a34-a0cb-e3e9ae72bbdc/VOA-STA/XQ+KS+CHEV1/103486-000-A.m3u8",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/5e1e50b5-a1c3-41f2-9c41-46d5885c5dd2/VOA-STA/XQ+KS+CHEV1/103486-000-A.m3u8",
     "url_website": "https://www.arte.tv/de/videos/103486-000-A/im-rosengarten/",
     "plot": "Yak, ein Popmusiker mit Problemen, erhält eine schockierende Nachricht. Sein Vater, der vor Jahrzehnten in sein Heimatland Syrien zurückgekehrt war und den Yak fast vergessen hatte, liegt im Koma in einem Kölner Krankenhaus. Es gibt noch eine weitere Überraschung: Yak hat eine 15-jährige Halbschwester namens Latifa, die nur Arabisch spricht. Die Umstände zwingen ihn, mit ihr durch Deutschland zu reisen.",
     "mediathek_desc": "Der Berliner Popstar Yak, 38, bekommt eine Nachricht, dass sein syrischer Vater, zu dem er keinen Kontakt mehr hat, im Koma liegt. An seiner Seite ist Yaks 15-jährige Halbschwester Latifa, die nur Arabisch spricht. Unfreiwillig vereint begibt sich das Geschwisterpaar auf eine Odyssee quer durch Deutschland. – Leis Bagdachs Regiedebüt (2024) mit Kostja Ullmann und Safinaz Sattar",
@@ -18083,7 +18139,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1797053993,
+    "timestamp": 1797338589,
     "isNew": true,
     "tmdb_id": 863604,
     "tmdb_type": "movie"
@@ -18424,7 +18480,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796612700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 241258,
     "tmdb_type": "movie"
   },
@@ -22178,7 +22234,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796559600,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 375297,
     "tmdb_type": "movie"
   },
@@ -23324,33 +23380,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL21vcmRuYWNodC8yMDI1LTA4LTA5XzIxLTQ1LU1FU1o"
   },
   {
-    "title": "Mr. Brooks - Der Mörder in dir",
-    "search": "Mr. Brooks - Der Mörder in dir",
-    "original_title": "Mr. Brooks - Der Mörder in dir",
-    "year": "2007",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/11/201129_2315_sendung_nsf/1/201129_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/mr-brooks---der-moerder-in-dir-movie-100",
-    "plot": "Mr. Brooks führt seit Jahren unerkannt ein Doppelleben als Killer. Tagsüber ist er erfolgreicher Geschäftsmann und Nachts ein eiskalter Serienmörder. Doch als Mr. Brooks bei einem Mord von einem Fotografen beobachtet wird, zwingt dieser ihn auf seinem nächsten Mord zu begleiten. Langsam aber sicher bröckelt Mr. Brooks Fassade und sein Leben gerät außer Kontrolle.",
-    "mediathek_desc": "Earl Brooks ist ein Serienkiller, der auf seinen nächtlichen Streifzügen willkürlich fremde Menschen tötet. Ihm eng auf den Fersen ist die couragierte Polizistin Tracy Atwood.",
-    "director": "Bruce A. Evans",
-    "actors": [
-      "Kevin Costner",
-      "Demi Moore",
-      "Dane Cook"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/zzWkEjuBL9RCOSflQFyc7ChAjXy.jpg",
-    "genres_list": [
-      "Krimi",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1796307677,
-    "isNew": false,
-    "tmdb_id": 3432,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Mr. Holmes",
     "search": "Mr. Holmes",
     "year": "2015",
@@ -23765,7 +23794,7 @@
       "Krieg"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1796907900,
+    "timestamp": 1796907641,
     "isNew": true,
     "tmdb_id": 967153,
     "tmdb_type": "movie"
@@ -24272,33 +24301,6 @@
     "tmdb_id": 6215,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2ZkYjgzODc3LTNlZTgtNDI4Yi1hNGIxLTU4ODI5YTkzZjhmZV9nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "Nightwatch - Nachtwache",
-    "search": "Nightwatch - Nachtwache",
-    "original_title": "Nightwatch - Nachtwache",
-    "year": "1994",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/09/250922_0225_sendung_spf/4/250922_0225_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/nightwatch--nachtwache-movie-100",
-    "plot": "Der Student Martin jobbt als Nachtwächter in der gerichtsmedizinischen Abteilung eines Kopenhagener Krankenhauses, sprich: Er passt auf die Leichen Ermordeter auf. Als Martin die Prostituierte Joyce kennenlernt, verrät ihm diese, dass derzeitig ein Serienmörder in der Stadt sein Unwesen treibt. Nach und nach werden die Opfer des Killers in die Pathologie eingeliefert. Von da an häufen sich die unheimlichen Zwischenfälle an Martins Arbeitsplatz. Doch es kommt noch schlimmer: Der Student gerät selbst in den Verdacht, der Mörder der Prostituierten zu sein. Schließlich beginnen sogar seine Freundin Kalinka und sein Kumpel Jens an ihm zu zweifeln. Und auch für den ermittelnden Polizisten Inspektor Wörmer steht bald fest, dass nur Martin der Täter sein kann...",
-    "mediathek_desc": "Für einen Jurastudenten scheint die Stelle als Nachtwächter in der Gerichtsmedizin der ideale Nebenjob zu sein. Doch dann häufen sich äußerst beunruhigende Ereignisse.",
-    "director": "Ole Bornedal",
-    "actors": [
-      "Nikolaj Coster-Waldau",
-      "Sofie Gråbøl",
-      "Kim Bodnia"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/yZzWFrTRnMlXdWtPlgeCzs4mtdT.jpg",
-    "genres_list": [
-      "Horror",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1794867040,
-    "isNew": false,
-    "tmdb_id": 6498,
-    "tmdb_type": "movie"
   },
   {
     "title": "Nikita",
@@ -27058,7 +27060,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796602800,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 13914,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzM1MmJmYTViLTg4M2EtNDU4MC05ZTY1LTVmNDc2YjI4YTM4Nl9nYW56ZVNlbmR1bmc"
@@ -27637,8 +27639,8 @@
       "Thriller"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795768004,
-    "isNew": false,
+    "timestamp": 1797329095,
+    "isNew": true,
     "tmdb_id": 187,
     "tmdb_type": "movie"
   },
@@ -28818,7 +28820,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1796596140,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 347031,
     "tmdb_type": "movie"
   },
@@ -34512,8 +34514,8 @@
     "search": "Zwei zu Eins",
     "original_title": "Zwei zu Eins",
     "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ce27f048-f06a-4795-a243-93af69fabb71/VOA/XQ+KS+CHEV1/112793-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/112793-000-A/zwei-zu-eins/",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261215_2015_sendung_nsf/1/261215_2015_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/zwei-zu-eins-movie-100/zwei-zu-eins-100",
     "plot": "Halberstadt im Sommer 1990. Maren, Robert und Volker kennen und lieben sich seit ihrer Kindheit. Eher zufällig finden sie in einem alten Schacht die Millionen der DDR, die dort eingelagert wurden, um zu verrotten. Die Drei schmuggeln Rucksäcke voll Geld heraus. Gemeinsam mit ihren Freunden und Nachbarn entwickeln sie ein ausgeklügeltes System, um das inzwischen wertlose Geld in Waren zu tauschen und den anrauschenden Westlern und ihrem Kapitalismus ein Schnippchen zu schlagen. Denn wenn man jetzt ein bisschen schlau ist, kann dieser Sommer nicht nur ein großes Abenteuer, sondern auch der endgültige Wendepunkt in ihrem Leben sein.",
     "mediathek_desc": "Sommer 1990: Maren, Robert und Volker kennen und lieben sich seit ihrer Kindheit. Eher zufällig finden sie in einem alten Stollen die Millionen der DDR, die dort eingelagert wurden. Kurzerhand schmieden die drei einen Plan, das scheinbar wertlose Geld doch zu nutzen – und ziehen dabei bald ihre gesamte Nachbarschaft mit ins Abenteuer. Eine Heist-Komödie von Natja Brunckhorst",
     "director": "Natja Brunckhorst",
@@ -34531,8 +34533,8 @@
       "Romanze"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1793992493,
-    "isNew": false,
+    "timestamp": 1797362100,
+    "isNew": true,
     "tmdb_id": 1208284,
     "tmdb_type": "movie"
   },
