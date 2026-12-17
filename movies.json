@@ -498,34 +498,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Alle Mörder sind schon da",
-    "search": "Alle Mörder sind schon da",
-    "original_title": "Alle Mörder sind schon da",
-    "year": "1985",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/d0e0de31-f59e-4888-961d-42340a370cfd/VA-STA/XQ+KS+CHEV1/080085-000-B.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/080085-000-A/alle-moerder-sind-schon-da/",
-    "plot": "Das weltberühmte Brettspiel Cluedo stand Pate für diese mörderische Komödie. Hat Colonel Mustard den Mord im Arbeitszimmer mit dem Revolver begangen? War es Miss Scarlet im Billard-Zimmer mit einem Strick oder gar Wadsworth, der Butler?",
-    "mediathek_desc": "Sechs Personen erhalten eine geheimnisvolle Einladung in eine Villa. Alle Gäste haben etwas gemeinsam: Sie haben etwas zu vertuschen und werden erpresst. In der Nacht kommt es zu einem Mord. Wo hat er stattgefunden, wer war der Täter und welche Tatwaffe wurde benutzt? – Eine auf dem Gesellschaftsspiel \"Cluedo\" basierende Krimikomödie von Jonathan Lynn aus dem Jahr 1985",
-    "director": "Peter Guber",
-    "actors": [
-      "Tim Curry",
-      "Eileen Brennan",
-      "Madeline Kahn"
-    ],
-    "rating": "7.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/4NfclD815SjdWjieXkVUYFLzUc5.jpg",
-    "genres_list": [
-      "Komödie",
-      "Krimi",
-      "Mystery"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1794424503,
-    "isNew": false,
-    "tmdb_id": 15196,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Alle Nadeln an der Tanne",
     "search": "Alle Nadeln an der Tanne",
     "original_title": "Alle Nadeln an der Tanne",
@@ -1649,34 +1621,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/apocalypse-now-final-cut-francis-ford-coppola-102.html"
   },
   {
-    "title": "Arabeske",
-    "search": "Arabeske",
-    "year": "1966",
-    "video_url": "https://secure-manifest-arte.akamaized.net/api/manifest/v1/Generate/6cb4ffb2-ea61-4bf6-b347-f2c3420afb18/de/XQ+KS+CHEV1/102939-000-B.m3u8",
-    "plot": "Professor Ragheeb will sich beim Augenarzt nur die Sehstärke kontrollieren lassen. In der Praxis ist allerdings nur seine Vertretung, ein Mr. Sloane, der etwas anderes im Sinne hat: Er pustet Ragheeb nicht nur das Augenlicht für immer aus. Denn in seinem Brillenbügel hat der Prof. einen Zettel mit Hieroglyphen stecken, den Sloane im Auftrag seines Arbeitgebers, dem Reeder Beshraavi beschaffen soll. Kurz darauf besucht Sloane einen anderen Professor: David Pollock  ist Experte für alte Schriftzeichen und soll das Papier entziffern.",
-    "mediathek_desc": "Der Sprachwissenschaftler David Pollock soll eine Geheimbotschaft in alten Schriftzeichen entschlüsseln. Dabei gerät er in die Schusslinie zwischen dem Reeder Beshraavi und einem arabischen Premier, die ihn beide engagieren wollen. Beshraavis Geliebte verbündet sich mit David. Doch kann er ihr trauen? Agententhriller (1966) in Hitchcock-Manier. Mit Sophia Loren und Gregory Peck.",
-    "director": "Stanley Donen",
-    "actors": [
-      "Gregory Peck",
-      "Sophia Loren",
-      "Alan Badel"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/p2oRAFIs7WlAAo49tCyycCKNEbW.jpg",
-    "genres_list": [
-      "Thriller",
-      "Komödie",
-      "Mystery",
-      "Action"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1791979204,
-    "isNew": false,
-    "tmdb_id": 23030,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/102939-000-A/arabeske/"
-  },
-  {
     "title": "Arctic",
     "search": "Arctic",
     "year": "2018",
@@ -1886,7 +1830,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -5251,6 +5195,34 @@
     "url_website": "https://www.zdf.de/filme/das-verschwundene-kind-movie-100"
   },
   {
+    "title": "Davon stirbt man nicht",
+    "search": "Davon stirbt man nicht",
+    "original_title": "Davon stirbt man nicht",
+    "year": "2002",
+    "video_url": "https://ctv-videos.daserste.de/int/2026/12/02/2601/2601_33562_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2FlMTVjYjQ1LTMzOWQtNGIwOS1hYmM4LTI3MTEyMDk3MzlmY19nYW56ZVNlbmR1bmc",
+    "plot": "Kleiner Betrug mit großen Folgen: Weil Internatsschülerin Dorian, Tochter aus schwerreichem amerikanischem Hause, in den Ferien lieber ein bisschen mit Lehrer Schürmann turteln will, stattet sie ihre gleichfalls blonde Freundin Anna mit ihren Klamotten und dem flotten Sportwagen aus und schickt sie an ihrer Stelle nach Venedig. Dort aber wird Anna nie ankommen: Entführer lauern der jungen Frau auf. Schürmann hingegen, ein richtig schlimmer Finger, traut seinen Augen nicht, als Dorian plötzlich bei ihm auftaucht; damit ihr Vater doch noch zahlt, muss Dorian erneut verschwinden...",
+    "mediathek_desc": "Spielfilm Deutschland 2001 Nach dem Unfalltod ihrer Eltern hat die Internatslehrerin Laura Melzer (Suzanne von Borsody) gegenüber ihrer jüngeren Schwester Anna (Bernadette Heerwagen) die Mutterrolle übernommen. Als Laura nun auch noch mit Anna in Urlaub fahren will, fühlt die 18-Jährige sich von der Fürsorge ihrer Schwester förmlich erdrückt. Da kommt das verlockende Angebot von Annas Freundin Dorian (Zora Holt) wie gerufen....",
+    "director": "Christine Hartmann",
+    "actors": [
+      "Suzanne von Borsody",
+      "Jürgen Prochnow",
+      "Mathieu Carrière"
+    ],
+    "rating": "4.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/xwkhDbvTBoAgfQE4F3Ruy5Y8SEo.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Drama",
+      "Krimi"
+    ],
+    "channel": "ARD",
+    "timestamp": 1797548100,
+    "isNew": true,
+    "tmdb_id": 318510,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Dem Himmel sei Dank",
     "search": "Dem Himmel sei Dank",
     "year": "2005",
@@ -7227,7 +7199,7 @@
     "title": "Der gezähmte Widerspenstige",
     "search": "Der gezähmte Widerspenstige",
     "year": "1980",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/09/05/DEGSM302862/DEGSM302862_3838541_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/18/DEGSM302862/DEGSM302862_32457_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Elia ist ein wohlhabender Winzer, doch man merkt es ihm nicht an, denn er ist eigensinnig, starrköpfig, schräg und ungehobelt noch dazu. Die Versuche seiner Haushälterin Mamie, eine passende Braut für den widerstrebenden Junggesellen zu finden, enden in Katastrophen. So ist es nicht ungewöhnlich, dass auch die schöne Lisa, die eines Nachts regennaß vor seiner Tür steht, nicht eben willkommen ist. Doch das Mädchen ist nicht die schicke Modepuppe, als die sie erscheint. Wild entschlossen, diesen ungehobelten Typen zu knacken, gibt sie ihr Bestes.",
     "mediathek_desc": "Spielfilm Italien 1980 Der 40-jährige Weinbauer Elia (Adriano Celentano) ist ein begehrter Junggeselle. Allerdings interessiert sich der bodenständige Einzelgänger mehr für seine Arbeit, die Tiere und das einfache Landleben als für romantische Zweisamkeit....",
     "director": "Pipolo",
@@ -9954,7 +9926,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796643627,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 910365,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/die-wannseekonferenz-movie-100"
@@ -10484,6 +10456,32 @@
     "tmdb_id": 916283,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-schwarze-spinne-100.html"
+  },
+  {
+    "title": "Die schönste Bescherung",
+    "search": "Die schönste Bescherung",
+    "original_title": "Die schönste Bescherung",
+    "year": "2024",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/12/11/DEGSM677031/DEGSM677031_3150683_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1zY2hvZW5zdGUtYmVzY2hlcnVuZy8yMDI0LTEyLTEzXzIwLTE1LU1FWg",
+    "plot": "Früher war mehr Vorfreude! Weihnachten steht zwar vor der Tür, dennoch ist Familie Rigi nicht nach Festlichkeit. Leonie und Kian, Eltern von zwei Kindern, stehen vor der Trennung: Ein letztes Mal unterm Baum, dann zieht der Papa aus!",
+    "mediathek_desc": "Spielfilm Deutschland 2024 Früher war mehr Vorfreude! Weihnachten steht zwar vor der Tür, dennoch ist Familie Rigi nicht nach Festlichkeit zumute. Leonie (Anna Unterberger) und Kian (Reza Brojerdi), Eltern von zwei Kindern, stehen vor der Trennung: Ein letztes Mal für ein paar Stunden unterm Baum, dann zieht der Papa aus! Zwischendurch möchte Leonie mit ihrem Neuen, dem Studenten Jesper (Joshua Hupfauer), natürlich auch feiern....",
+    "director": "Karin Heberlein",
+    "actors": [
+      "Anna Unterberger",
+      "Jutta Speidel",
+      "Reza Brojerdi"
+    ],
+    "rating": "4.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/7ZXchaYBRtRJnUQJMHqQox8gsm9.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798070100,
+    "isNew": true,
+    "tmdb_id": 1228295,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die verlorene Ehre der Katharina Blum",
@@ -12153,7 +12151,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796647309,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 2609,
     "tmdb_type": "movie"
   },
@@ -12550,33 +12548,6 @@
     "tmdb_id": 517358,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMS0zMF8xNS0zMC1NRVo"
-  },
-  {
-    "title": "Eine Liebe im Zeichen des Drachen",
-    "search": "Eine Liebe im Zeichen des Drachen",
-    "year": "2008",
-    "video_url": "https://pd-videos.daserste.de/dach/2023/10/25/e6c25715-7030-404f-b83c-dc95c89de73d/JOB_576571__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Anna ist sauer: Der Hochzeitstermin steht, doch Alexander geht nach Singapur, um Geschäfte für die Firma ihres Papas zu tätigen. Die Chinesin Lilin wird seine Assistentin, und der schnulzenerprobte Zuschauer weiß, was kommt. Aber Lilin wird von Annas Bruder Philip zu einer Intrige gegen Alexander erpresst…",
-    "mediathek_desc": "Spielfilm Deutschland/Singapur 2008 \r\n\r\nKurz vor seiner Hochzeit wird Alexander von seinem Chef und künftigem Schwiegervater nach Singapur geschickt. Als ihm die hübsche Lilin als Assistentin zur Seite gestellt wird, entspinnt sich zwischen ihnen eine innige Liebe. \r\n\r\nMit Erol Sander, Li Lin Wong, Denise Zich, Steffen Wink, Fang Rong u. a. | Buch: Thomas Hernadi | Regie: Helmut Metzger",
-    "director": "Helmut Metzger",
-    "actors": [
-      "Erol Sander",
-      "Denise Zich",
-      "Wong Lilin"
-    ],
-    "rating": "2.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/pF9QLM8phJfJ9zkwTAJ02Gm0kmj.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ARD",
-    "timestamp": 1699194600,
-    "isNew": false,
-    "tmdb_id": 243439,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMS0wNV8xNS0zMC1NRVo"
   },
   {
     "title": "Eine Liebe in Kuba",
@@ -12996,7 +12967,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796642641,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 339655,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/eine-wie-diese-movie-100"
@@ -13716,7 +13687,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796650200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 332073,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNy0yN18wMi0zNS1NRVNa"
@@ -14013,7 +13984,7 @@
     "search": "Fast perfekte Weihnachten",
     "original_title": "Fast perfekte Weihnachten",
     "year": "2023",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/11/18/5150/5150_32443_originalversion_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/18/5150/5150_32443_sendeton_1280x720-50p-3200kbit.mp4",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2U5ZjM2YTVmLWQ2ZjMtNDlmOS05NWE4LTVhYmVkMzdmZWRkMl9nYW56ZVNlbmR1bmc",
     "plot": "Weihnachten ist für die Barands ein heiliges Fest! Vor allem für Vincent, der sich freut, seine ganze Familie um sich zu haben. Als seine Kinder jedoch im letzten Moment absagen, möchte er die Feiertage nicht alleine mit seiner Frau Beatrice verbringen. Daher beschließt er, ins Altenheim zu gehen und eine einsame Bewohnerin zu bitten, Weihnachten mit ihnen zu feiern. Als Monique und ihre beste Freundin Jeanne auftauchen, wird es schnell gemütlich und ein fröhliches Durcheinander entsteht. Der 24. Dezember wird für alle vier zu einem chaotischen und unerwarteten Tag!",
     "mediathek_desc": "Spielfilm Frankreich 2023 Der wohlsituierte Geschäftsmann Vincent Barand liebt die Perfektion. Selbst das Weihnachtsfest im Kreise seiner Lieben muss höchsten Ansprüchen genügen – von der Deko bis zum Truthahn! Leider machen ihm seine Kinder mit Absagen in letzter Minute einen Strich durch die Rechnung. Keine Gäste, kein Schnee – wie soll das etwas werden?...",
@@ -15902,34 +15873,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMS0wNF8xNC0wMC1NRVo"
   },
   {
-    "title": "Haben Sie das von den Morgans gehört?",
-    "search": "Haben Sie das von den Morgans gehört?",
-    "original_title": "Haben Sie das von den Morgans gehört?",
-    "year": "2009",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/04/240409_sony_2155_sendung_sp/1/240409_sony_2155_sendung_sp_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/haben-sie-das-von-den-morgans-gehoert-movie-100",
-    "plot": "Seit drei Monaten lebt das einst glückliche Ehepaar Morgan getrennt, weil Jurist Paul Immobilienmaklerin Meryl mit einer anderen Frau betrogen hat. Alle folgenden Entschuldigungen und Liebesbeteuerungen von Paul kommen bei seiner Frau nicht an. Bis beide zufällig Zeugen eines Mordes werden und deswegen vom FBI zu ihrem eigenen Schutz auf dem Land untergebracht werden. Unter der Betreuung von Sheriff Wheeler und seiner Frau kommen die New Yorker Workaholics den speziellen Reizen des Lebens in Wyoming und dabei auch sich selbst wieder näher.",
-    "mediathek_desc": "Zwei erfolgreiche New Yorker, Paul und Meryl, wissen nicht mehr, wie sie ihre zerrüttete Ehe noch retten sollen. Da gibt ein völlig unerwartetes Ereignis ihrer Beziehung eine neue Richtung.",
-    "director": "Anthony Katagas",
-    "actors": [
-      "Hugh Grant",
-      "Sarah Jessica Parker",
-      "Sam Elliott"
-    ],
-    "rating": "5.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/uyAxCMtgT24SsYo65uQad6zlCuD.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1796770501,
-    "isNew": true,
-    "tmdb_id": 24438,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Hacked - Kein Leben ist sicher",
     "search": "Hacked - Kein Leben ist sicher",
     "year": "2016",
@@ -16660,7 +16603,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17509,7 +17452,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1796913942,
+    "timestamp": 1797435642,
     "isNew": true,
     "tmdb_id": 433272,
     "tmdb_type": "movie"
@@ -21823,6 +21766,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMC0xMF8yMC0yNS1NRVNa"
   },
   {
+    "title": "Martin Eden",
+    "search": "Martin Eden",
+    "original_title": "Martin Eden",
+    "year": "2019",
+    "video_url": "https://cdn-storage.br.de/geo/ac/fe/acfe659c-276c-4784-9b8a-0349ebafb007/acfe659c-276c-4784-9b8a-0349ebafb007_X.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMFdPMDAxMDI2QTA",
+    "plot": "Als sich der Matrose Martin Eden in die großbürgerliche Elena Orsini verliebt, ist ihm klar, dass sein Charme allein nicht reichen wird, um ihr Herz und das ihrer Eltern zu erobern. Ungestüm beginnt er, seine bescheidene Bildung zu erweitern. Er liest, was ihm in die Finger kommt, von Baudelaire bis Herbert Spencer. Das Schreiben wird zu seiner großen Leidenschaft. Martin will Schriftsteller werden. Kaum einer glaubt an Martin, selbst Elena verfolgt seine Arbeit mit nachsichtiger Herablassung. Nur der Bohemien und Sozialist Russ Brissenden erkennt sein ungeheures Talent – und die Gefahren, die auf ihn warten. Ist die Liebe wirklich eine Kraft, die Klassengegensätze überwindet? Kann Martin, der Proletarier, in die Sphären des Großbürgertums aufsteigen, ohne sich selbst zu verleugnen? Wie muss man schreiben, um auch im Moment des Erfolgs bei sich zu sein? Für wen? Martin Eden ist jung. Er will die Welt beschreiben. Er will Elena lieben. Er will ihre Welt erobern.",
+    "mediathek_desc": "Als sich der Matrose Martin Eden in die großbürgerliche Elena Orsini verliebt, ist ihm klar, dass sein Charme allein nicht reichen wird, um ihr Herz und das ihrer Eltern zu erobern. Ungestüm beginnt er, seine bescheidene Bildung zu erweitern. Er liest, was ihm in die Finger kommt, von Baudelaire bis Herbert Spencer. Das Schreiben wird zu seiner großen Leidenschaft. Martin will Schriftsteller werden....",
+    "director": "Pietro Marcello",
+    "actors": [
+      "Luca Marinelli",
+      "Jessica Cressy",
+      "Carlo Cecchi"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/jBsJke7GYGEnlx3bqyMBgbxofEX.jpg",
+    "genres_list": [
+      "Romanze",
+      "Drama"
+    ],
+    "channel": "BR",
+    "timestamp": 1797463200,
+    "isNew": true,
+    "tmdb_id": 582873,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Match Point",
     "search": "Match Point",
     "year": "2005",
@@ -22801,8 +22771,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1795937118,
-    "isNew": false,
+    "timestamp": 1797427720,
+    "isNew": true,
     "tmdb_id": 671043,
     "tmdb_type": "movie"
   },
@@ -25147,32 +25117,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0wMV8xMy01MC1NRVNa"
   },
   {
-    "title": "Papa hat keinen Plan",
-    "search": "Papa hat keinen Plan",
-    "year": "2019",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/int/2023/10/06/DEGSM851004/DEGSM851004_2759769_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Der Berliner Klavierbauer Jan Epstein weiß genau, was zu tun ist, wenn es um die Restaurierung hochsensibler Instrumente geht. Als Kleinunternehmer ist er jedoch mindestens so erfolglos wie in seiner Rolle als Familienvater. Insgeheim trauert Jan der gescheiterten Ehe mit Serafina nach und bei seiner Tochter Mia hat er einiges gutzumachen. Eine unverhoffte Gelegenheit dazu bietet sich, als ihn Mia überraschend bei der Lieferung eines Klaviers nach Italien unbedingt begleiten möchte.",
-    "mediathek_desc": "Spielfilm Deutschland 2018 Als charmanter, aber unzuverlässiger Vater kämpft Klavierbauer Jan um einen Neuanfang mit seiner Tochter, die er nach der Trennung von seiner Frau vernachlässigt hat. Gemeinsam mit ihr begibt er sich auf eine turbulente Italienreise. Mit Lucas Gregorowicz, Bianca Nawrath, Clelia Sarto, Tim Bergmann, Johanna Christine Gehlen u. a. | Buch: Marek Helsner | Regie: Matthias Steurer",
-    "director": "Matthias Steurer",
-    "actors": [
-      "Lucas Gregorowicz",
-      "Bianca Nawrath",
-      "Clelia Sarto"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/z38usLfLwhxrONreTA366yMqib3.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1696685400,
-    "isNew": false,
-    "tmdb_id": 594369,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMC0wN18xNS0zMC1NRVNa"
-  },
-  {
     "title": "Papa und die Braut aus Kuba",
     "search": "Papa und die Braut aus Kuba",
     "year": "2016",
@@ -25542,7 +25486,7 @@
     "title": "Plan A - Was würdest du tun?",
     "search": "Plan A - Was würdest du tun?",
     "year": "2021",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/0668ce50-daa1-49b2-8276-1037f3f54fea/VOA/XQ+KS+CHEV1/083853-000-A.m3u8",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/03/260313_plan_a_mit_ad_spielfilm/1/260313_plan_a_mit_ad_spielfilm_a1a2_3360k_p36v17.mp4",
     "plot": "Deutschland, 1945: Max hat das Konzentrationslager überlebt, aber seine Frau und seinen Sohn verloren. In seiner Verzweiflung schließt er sich einer jüdischen Brigade an, die Nazi-Verbrecher jagt und tötet. Bald landet er in Nürnberg bei einer Gruppe von Holocaust-Überlebenden um die trauernde Anna und den charismatischen Anführer Abba. Max findet heraus, dass diese die größte Racheaktion der Geschichte planen: Mit einem Giftanschlag soll für jeden ermordeten Juden ein Deutscher sterben. Max muss sich fragen, ob er Teil dieses mörderischen Racheplans werden will …",
     "mediathek_desc": "Deutschland, 1945: Max hat das Konzentrationslager überlebt, aber seine Frau und seinen Sohn verloren. In seiner Verzweiflung schließt er sich einer jüdischen Brigade an, die Nazi-Verbrecher jagt und tötet. Bald landet er in Nürnberg bei einer Gruppe von Holocaust-Überlebenden um die trauernde Anna und den charismatischen Anführer Abba. Max findet heraus, dass diese die größte Racheaktion der Geschichte planen: Mit einem Giftanschlag soll für jeden ermordeten Juden ein Deutscher sterben. Max muss sich fragen, ob er Teil dieses mörderischen Racheplans werden will …",
     "director": "Doron Paz",
@@ -25559,11 +25503,11 @@
       "Historie"
     ],
     "channel": "3Sat",
-    "timestamp": 1796342282,
+    "timestamp": 1773429300,
     "isNew": false,
     "tmdb_id": 1009248,
     "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/083853-000-A/plan-a/"
+    "url_website": "https://www.3sat.de/film/spielfilm/plan-a-was-wuerdest-du-tun-100.html"
   },
   {
     "title": "Platoon",
@@ -25906,6 +25850,34 @@
     "timestamp": 1344283857,
     "isNew": false,
     "tmdb_id": 9682,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Quarantäne",
+    "search": "Quarantäne",
+    "original_title": "Quarantäne",
+    "year": "2008",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/01/240105_sony_quarantaene_spf/1/240105_sony_quarantaene_spf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/quarantaene-movie-100/quarantaene-156",
+    "plot": "Ein Einsatzteam der Feuerwehr wird in ein Mietshaus gerufen - für Reporterin Angela und ihren Kameramann die Gelegenheit, für das TV-Format \"The Night Shift\" Feuerwehrmann Jake und seine Kollegen im nächtlichen Routine-Einsatz zu filmen. Ein Polizist führt den Trupp zu einer alten und sehr verwirrten Dame, die ihn zum Dank niederbeißt. Als sie den Schwerverletzten notversorgen wollen, sind die Ausgänge verrammelt, denn die Polizei hat das mehrstöckige Gebäude abgeriegelt und unter Quarantäne gestellt.",
+    "mediathek_desc": "Ein Notruf führt eine Truppe Feuerwehrmänner mit einem TV-Team zu einem kleinen Apartmenthaus. Aus einem der Apartments sind furchterregende Schreie zu hören.",
+    "director": "John Erick Dowdle",
+    "actors": [
+      "Jennifer Carpenter",
+      "Steve Harris",
+      "Columbus Short"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/mdbQi5Q1lTq9Ltg1SxGQofr2zfN.jpg",
+    "genres_list": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1704421800,
+    "isNew": false,
+    "tmdb_id": 13812,
     "tmdb_type": "movie"
   },
   {
@@ -26353,6 +26325,34 @@
     "tmdb_id": 271,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/ronja-die-raeubertochter-110.html"
+  },
+  {
+    "title": "Rosalinde",
+    "search": "Rosalinde",
+    "original_title": "Rosalinde",
+    "year": "2022",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261217_0035_sendung_spf/1/261217_0035_sendung_spf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/spielfilm-104/rosalinde-100",
+    "plot": "Alle kennen die Geschichte von Romeo und Julia. Doch niemand kennt die Geschichte aus der Sicht von Julias Cousine Rosalinde (Kaitlyn Dever), die die ursprüngliche Geliebte von Romeo (Kyle Allen) war. Rosalinde ist Hals über Kopf in Rob verliebt und sie ist sich sicher, dass sie füreinander bestimmt sind. Jahrelang träumt sie von einem Kuss von ihm und dann passiert es wirklich und alles scheint perfekt. Doch dann zieht ihre ehemals beste Freundin Juliet (Isabela Merced) zurück in die Stadt und gewinnt Robs Herz für sich. Doch damit nicht genug erfährt Rosalinde von Juliets und Robs finsteren Selbstmordplänen. Kann sie die beiden aufhalten?",
+    "mediathek_desc": "Rosalinde und Romeo sind ein heimliches Liebespaar, doch dann verliebt sich Romeo in Rosalindes Cousine Julia. Rosalindes Versuch, das Liebesglück zu sabotieren, hat ungeahnte Folgen.",
+    "director": "Karen Maine",
+    "actors": [
+      "Kaitlyn Dever",
+      "Isabela Merced",
+      "Kyle Allen"
+    ],
+    "rating": "7.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/2gz74sn0ywgXC8sdqxL3pmuhx7a.jpg",
+    "genres_list": [
+      "Romanze",
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1797464100,
+    "isNew": true,
+    "tmdb_id": 826769,
+    "tmdb_type": "movie"
   },
   {
     "title": "Rosannas Tochter",
@@ -29137,34 +29137,6 @@
     "tmdb_id": 605931,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/the-florida-project-100.html"
-  },
-  {
-    "title": "The Game",
-    "search": "The Game",
-    "original_title": "The Game",
-    "year": "1997",
-    "video_url": "https://secure-manifest-arte.akamaized.net/api/manifest/v1/Generate/ee99d899-0664-42cb-81d6-b2fc76cf3bbc/VA-STA/XQ+KS+CHEV1/042694-000-B.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/042694-000-A/the-game/",
-    "plot": "Nicholas Van Orton ist reich, intelligent und erfolgreich. Ein knallharter Geschäftsmann mit Prinzipien und Selbstdisziplin. Er hat die absolute Kontrolle über sein Leben und seine Geschäfte - bis ihm sein Bruder Conrad zu seinem 48.Geburtstag die Eintrittskarte für ein geheimnisvolles Spiel schenkt. Ein Spiel ohne Spielregeln, aber mit höchstem Einsatz. Nur zögernd lässt Van Orten sich auf \"The Game\" ein - und erlebt den Alptraum seines Lebens: Erst verliert er die Kontrolle, dann seinen Besitz und schließlich geht es nur noch um's nackte Überleben...",
-    "mediathek_desc": "Der Multimillionär Nicholas Van Orton überlässt nichts dem Zufall. Als ihm jedoch sein Bruder Conrad einen Teilnahmegutschein für ein Erlebnisspiel schenkt, gerät Nicholas' geordnete Existenz aus den Fugen. Regisseur David Fincher inszenierte den suggestiven Thriller mit Michael Douglas, Deborah Kara Unger und Sean Penn in den Hauptrollen.",
-    "director": "David Fincher",
-    "actors": [
-      "Michael Douglas",
-      "Sean Penn",
-      "Deborah Kara Unger"
-    ],
-    "rating": "7.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/bnxXqCAinEI0WQtHId2SeyEMBye.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller",
-      "Mystery"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1793214957,
-    "isNew": false,
-    "tmdb_id": 2649,
-    "tmdb_type": "movie"
   },
   {
     "title": "The Informer - Wettlauf gegen die Zeit",
@@ -34645,7 +34617,7 @@
     "title": "Zwischen uns der Fluss",
     "search": "Zwischen uns der Fluss",
     "year": "2023",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/a2feabbc-4fff-4420-ab7e-8f756ca8caee/VOA/XQ+KS+CHEV1/092946-000-A.m3u8",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/25/11/251115_zwischen_uns_der_fluss_spielfilm/1/251115_zwischen_uns_der_fluss_spielfilm_a1a2_3360k_p36v17.mp4",
     "plot": ".\"Alice wurde nach einer Umweltaktion des zivilen Ungehorsams beschuldigt und zum Sozialdienst verurteilt.",
     "mediathek_desc": "Alice wird zu Sozialstunden verurteilt und muss sich um die traumatisierte Cam kümmern. Im Dresdener Villenviertel entspinnt sich eine zarte Freundschaft zwischen den ungleichen Frauen.",
     "director": "Michael Klier",
@@ -34660,11 +34632,11 @@
       "Drama"
     ],
     "channel": "3Sat",
-    "timestamp": 1796258737,
+    "timestamp": 1763245920,
     "isNew": false,
     "tmdb_id": 1187092,
     "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/092946-000-A/zwischen-uns/"
+    "url_website": "https://www.3sat.de/film/spielfilm/zwischen-uns-der-fluss-100.html"
   },
   {
     "title": "Zwischen zwei Herzen",
