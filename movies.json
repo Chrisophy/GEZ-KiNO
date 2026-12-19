@@ -2068,6 +2068,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2JhcmZ1c3MtZHVyY2gtYXVzdHJhbGllbi8yMDI1LTA4LTI3XzIxLTQ1LU1FU1o"
   },
   {
+    "title": "Beate Uhse - Das Recht auf Liebe",
+    "search": "Beate Uhse - Das Recht auf Liebe",
+    "original_title": "Beate Uhse - Das Recht auf Liebe",
+    "year": "2011",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/02/210222_0140_sendung_sof/4/210222_0140_sendung_sof_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/beate-uhse---das-recht-auf-liebe-movie-100",
+    "plot": "Ihr Name steht für Herausforderung und Provokation. Sie gehört zu den großen Persönlichkeiten der jungen Bundesrepublik Deutschland, zu denen, die das Land und die Menschen ihrer Zeit geprägt haben. Sie war eine Abenteuerin, eine Kämpferin, Ehefrau und Mutter - vor allem aber war sie eine herausragende Unternehmerin, die die Welt verändern wollte. Heute ist \"Beate Uhse\" eine Weltmarke in Sachen \"sex sells\". Der Film erzählt von einer Frau, die ihr Leben dem Aufbau einer legendären Firma gewidmet hat und anhand von Ratgebern und Produkten den Menschen ihrer Zeit zur lustvolleren, freieren Sexualität verhelfen wollte. Die Produktion spannt einen Bogen vom Ende des Zweiten Weltkriegs über den Beginn von Beate Uhses Karriere, die legendäre \"Schrift X\" und den Verkauf der ersten Präservative bis zum Jahr 1972.",
+    "mediathek_desc": "In den letzten Tagen des Zweiten Weltkriegs landet Beate Uhse mit ihrem zweijährigen Sohn Klaus auf dem englisch besetzten Flughafen Leck in Schleswig-Holstein.",
+    "director": "Hansjörg Thurn",
+    "actors": [
+      "Franka Potente",
+      "Hans-Werner Meyer",
+      "Henry Hübchen"
+    ],
+    "rating": "6.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/gD8O3uo5vlqnzVluzWoPV8W3yw3.jpg",
+    "genres_list": [
+      "Drama",
+      "TV-Film"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797617700,
+    "isNew": true,
+    "tmdb_id": 76934,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Beautiful Girl",
     "search": "Beautiful Girl",
     "year": "2015",
@@ -6284,8 +6311,8 @@
       "Mystery"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797189285,
-    "isNew": true,
+    "timestamp": 1324235719,
+    "isNew": false,
     "tmdb_id": 192,
     "tmdb_type": "movie"
   },
@@ -6705,7 +6732,7 @@
       "Komödie"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797448500,
+    "timestamp": 1797448525,
     "isNew": true,
     "tmdb_id": 781453,
     "tmdb_type": "movie"
@@ -11224,34 +11251,6 @@
     "timestamp": 1797237922,
     "isNew": true,
     "tmdb_id": 6699,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Edgar Wallace: Der Mann mit dem Glasauge",
-    "search": "Edgar Wallace: Der Mann mit dem Glasauge",
-    "original_title": "Edgar Wallace: Der Mann mit dem Glasauge",
-    "year": "1969",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250103_0435_sendung_ewa/1/250103_0435_sendung_ewa_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-mann-mit-dem-glasauge-movie-100",
-    "plot": "In einem Londoner Hotel wird ein Mann tot aufgefunden. Das Messer steckt noch fest in der Brust des Opfers, in der Jackentasche findet Inspektor Perkins merkwürdigerweise ein Glasauge. Kurt darauf geschieht ein zweiter, rätselhafter Mord: Eine stadtbekannte Tänzerin des Las Vegas Girls, die im Londoner Odeon-Theater auftreten, wird vergiftet. Gibt es einen Zusammenhang zwischen der hübschen Tänzerin und dem Hotelgast? Inspektor Perkins und seine Kollegen stehen unter Zeitdruck. Der \"Mann mit dem Glasauge\" schlägt immer wieder tödlich zu. Eine erste Spur führt Scotland Yard in einen Billardclub, wo man als Eintrittsberechtigung ein Glasauge vorweisen muss...",
-    "mediathek_desc": "Die Tänzerin Leila stirbt im Theater durch eine giftige Maske. Inspektor Perkins schaltet sich ein.",
-    "director": "Alfred Vohrer",
-    "actors": [
-      "Horst Tappert",
-      "Karin Hübner",
-      "Hubert von Meyerinck"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/oXPCqvQQRlNwwsqQGBI0qBzLm0Y.jpg",
-    "genres_list": [
-      "Krimi",
-      "Drama",
-      "Horror"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1796198535,
-    "isNew": false,
-    "tmdb_id": 100124,
     "tmdb_type": "movie"
   },
   {
@@ -21812,7 +21811,7 @@
       "TV-Film"
     ],
     "channel": "ZDF",
-    "timestamp": 1797054008,
+    "timestamp": 1797599421,
     "isNew": true,
     "tmdb_id": 601490,
     "tmdb_type": "movie"
@@ -22750,31 +22749,6 @@
     "tmdb_id": 266682,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wM18wMi0wNS1NRVNa"
-  },
-  {
-    "title": "Merz gegen Merz - Hochzeiten",
-    "search": "Merz gegen Merz - Hochzeiten",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/23/09/230928_2015_sendung_fis/1/230928_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Nach ihrer Scheidung kämpfen Anne und Erik leidenschaftlich um die Poleposition im Rennen um das glücklichere Leben. Anne legt gut vor, sie hat sich einen jüngeren Lover geangelt.",
-    "mediathek_desc": "Nach ihrer Scheidung kämpfen Anne und Erik leidenschaftlich um die Poleposition im Rennen um das glücklichere Leben. Anne legt gut vor, sie hat sich einen jüngeren Lover geangelt.",
-    "director": "Felix Stienz",
-    "actors": [
-      "Annette Frier",
-      "Christoph Maria Herbst",
-      "Claudia Rieschel"
-    ],
-    "rating": "7.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/4f7fitQQx94EDvfqaMRAW0zI88Z.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788493226,
-    "isNew": false,
-    "tmdb_id": 1175046,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/merz-gegen-merz---hochzeiten-movie-100"
   },
   {
     "title": "Michael Clayton",
@@ -30304,7 +30278,7 @@
     "original_title": "Umständlich verliebt",
     "year": "2010",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/09/250927_2015_sendung_nsf/1/250927_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/umstaendlich-verliebt-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/umstaendlich-verliebt-movie-100/umstaendlich-verliebt-100",
     "plot": "Die Single-Frau Kassie entschließt sich, trotz Einwände ihres besten, durchaus neurotischen Freundes Wally schwanger zu werden - auch wenn das bedeutet, es auf eigene Faust zu tun und zwar mit Hilfe eines sympathischen und überaus gutaussehenden Samenspenders. Ohne dass Kassie es ahnt, läuft bei der Befruchtung jedoch etwas schief, was allerdings erst sieben Jahre später ans Licht tritt, als Wally den süßen - durchaus leicht neurotischen - Sohn von Kassie kennenlernt…",
     "mediathek_desc": "Kassie will ein Kind – ohne Partner. Ihr bester Freund Wally soll sie dabei unterstützen. Doch eine chaotische Nacht bringt alles durcheinander.",
     "director": "Josh Gordon",
@@ -30321,8 +30295,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1797345402,
-    "isNew": true,
+    "timestamp": 1758996900,
+    "isNew": false,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
   },
@@ -31794,7 +31768,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796670889,
-    "isNew": false,
+    "isNew": true,
     "tmdb_id": 42145,
     "tmdb_type": "movie"
   },
@@ -32762,7 +32736,7 @@
     "original_title": "Wild Christmas",
     "year": "2000",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/18/12/181229_2335_sendung_nsf/1/181229_2335_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/wild-christmas-movie-100",
+    "url_website": "https://www.zdf.de/video/filme/wild-christmas-movie-100/wild-christmas-106",
     "plot": "Nick Mason freut sich. Nicht, weil Weihnachten vor der Tür steht, sondern weil er und sein Knastkumpel Rudy in drei Tagen wieder freie Männer sind. Nick kann es kaum erwarten: Er hatte vor einigen Monaten eine Brieffreundschaft mit der schönen Ashley begonnen – nun wird er sie endlich kennenlernen. Doch kurz vor der Entlassung stirbt er. Rudy kann der Versuchung nicht widerstehen und nimmt kurzerhand Nicks Identität an. Der Ärger ist vorprogrammiert. Er verbringt zwar einige schöne Tage mit Ashley, doch dann taucht plötzlich ihr Bruder auf. Er plant einen Überfall auf das Casino, in dem Nick früher arbeitete und setzt nun auf dessen Hilfe. Für wen Rudy sich jetzt auch ausgibt, er sitzt in der Falle.",
     "mediathek_desc": "Nach seiner Haftentlassung wechselt der Autodieb Rudy Duncan seine Identität, um an die hübsche Brieffreundin seines verstorbenen Zellengenossen heranzukommen.",
     "director": "John Frankenheimer",
@@ -32779,7 +32753,7 @@
       "Krimi"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796681384,
+    "timestamp": 1543717500,
     "isNew": false,
     "tmdb_id": 2155,
     "tmdb_type": "movie"
