@@ -544,8 +544,8 @@
       "Sonstige"
     ],
     "channel": "ZDF",
-    "timestamp": 1795163681,
-    "isNew": false,
+    "timestamp": 1797677896,
+    "isNew": true,
     "tmdb_id": 770409,
     "tmdb_type": "movie"
   },
@@ -815,35 +815,6 @@
     "tmdb_id": 579245,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/spielfilm-highlights/alles-ausser-gewoehnlich-118.html"
-  },
-  {
-    "title": "Alles für die Katz - Neun Leben sind nicht genug",
-    "search": "Alles für die Katz - Neun Leben sind nicht genug",
-    "original_title": "Alles für die Katz - Neun Leben sind nicht genug",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/tivi/26/10/261006_alles_fuer_die_katz_kfi/5/261006_alles_fuer_die_katz_kfi_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/animation/alles-fuer-die-katz---neun-leben-sind-nicht-genug-movie-100/alles-fuer-die-katz-neun-leben-sind-nicht-genug-100",
-    "plot": "Beckett ist ein verwöhnter und egoistischer Kater, der die liebevolle Fürsorge seines Frauchens Rose für selbstverständlich nimmt und einfach das beste aller Katzenleben lebt. Während die engagierte Studentin Rose dafür kämpft, die weltweite Bienenpopulation zu retten, verliert Beckett bei einem seiner unbedachten Streiche sein neuntes und letztes Leben. Im Himmel erhält er jedoch eine göttliche Chance:  Er bekommt neun weitere Leben gewährt. Doch Beckett freut sich zu früh, denn: Er wird nicht als Katze in seinen gewohnten Komfort zurückkehren!  Für ihn beginnt eine Reise durch neun tierisch aufregende Leben, die ihm ungeahnte Erkenntnisse verschaffen. Manchmal liegt die beste Version von einem selbst eben noch in der Zukunft … und nicht faul auf dem Sofa.",
-    "mediathek_desc": "Der verwöhnte Kater Beckett verliert sein letztes Leben. Doch eine himmlische zweite Chance verändert alles.",
-    "director": "Christopher Jenkins",
-    "actors": [
-      "Mo Gilligan",
-      "Simone Ashley",
-      "Sophie Okonedo"
-    ],
-    "rating": "7.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/gXpTRTfk0gSYqEFI9X2ppdWVOhr.jpg",
-    "genres_list": [
-      "Animation",
-      "Komödie",
-      "Familie",
-      "Fantasy"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1797618600,
-    "isNew": true,
-    "tmdb_id": 567811,
-    "tmdb_type": "movie"
   },
   {
     "title": "Alles für meine Tochter",
@@ -1732,7 +1703,7 @@
     "original_title": "Arthur Weihnachtsmann",
     "year": "2011",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/animation/arthur-weihnachtsmann-movie-100/arthur-weihnachtsmann-100",
+    "url_website": "https://www.zdf.de/animation/arthur-weihnachtsmann-movie-100",
     "plot": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
     "mediathek_desc": "Der Weihnachtsmann ist inzwischen recht betagt und es fällt ihm immer schwerer, alle Geschenke an nur einem Abend in der ganzen Welt zu verteilen. Seine Söhne wollen das Geschäft übernehmen.",
     "director": "Sarah Smith",
@@ -1750,7 +1721,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1671822900,
+    "timestamp": 1796647304,
     "isNew": false,
     "tmdb_id": 51052,
     "tmdb_type": "movie"
@@ -1852,7 +1823,7 @@
       "Romanze"
     ],
     "channel": "RBB",
-    "timestamp": 1798075800,
+    "timestamp": 1798078200,
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
@@ -2380,33 +2351,6 @@
     "tmdb_id": 340163,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOC0wNC0wMV8xNC0xMC1NRVNa"
-  },
-  {
-    "title": "Beste Bescherung",
-    "search": "Beste Bescherung",
-    "original_title": "Beste Bescherung",
-    "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/20/12/201226_161220_2015_sendung_fdw/4/201226_161220_2015_sendung_fdw_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/beste-bescherung-movie-100",
-    "plot": "Im dritten Teil der Mailinger Reihe will Miriam mit ihren 3 Geschwistern auf dem Bauernhof ihres Freundes ein beschauliches Weihnachtsfest feiern. Doch unerwartet taucht auch ihr schwieriger Vater Karl auf, der mit einem Koffer Schwarzgeld auf der Flucht vor der Steuerfahndung ist. Damit hat sich das besinnliche Weihnachtsfest erledigt.",
-    "mediathek_desc": "Kurz vor Heiligabend herrscht bei Großfamilie Maillinger Adventstrubel der etwas anderen Art: Es geht um eine Steuerhinterziehung.",
-    "director": "Rainer Kaufmann",
-    "actors": [
-      "Sophie von Kessel",
-      "Friedrich von Thun",
-      "Mišel Matičević"
-    ],
-    "rating": "4.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/zn3UmSvnlKBzI0s7VNlq47JCFXx.jpg",
-    "genres_list": [
-      "Komödie",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1797311239,
-    "isNew": true,
-    "tmdb_id": 243739,
-    "tmdb_type": "movie"
   },
   {
     "title": "Besuch für Emma",
@@ -6374,7 +6318,7 @@
     "search": "Der Nikolaus im Haus",
     "original_title": "Der Nikolaus im Haus",
     "year": "2008",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/12/05/DEGSM330555/DEGSM330555_3912502_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/14/3092/3092_34753_sendeton_1280x720-50p-3200kbit.mp4",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzU1ZWE2MmEzLTVkNjEtNDI2YS04YTZkLTY0YWQ3M2Q4YmI5Zl9nYW56ZVNlbmR1bmc",
     "plot": "Klaudia Wehmeyer, stolze Mitinhaberin einer Konditorei, muss sich vor Gericht verantworten, weil ihr Geschäftsführer Müller und ihr betrügerischer Kompagnon Lehmann sie beschuldigen, eine halbe Million Euro unterschlagen zu haben. Nachdem sie zu Unrecht zu einer Haftstrafe verurteilt wird, flieht die temperamentvolle Frau kurz entschlossen aus dem Gerichtssaal. Getarnt mit einem Nikolauskostüm will sie in Lehmanns Villa einbrechen, um auf eigene Faust Beweise für ihre Unschuld zu sammeln. Als der Plan missglückt, findet sie bei zwei Nachbarskindern Unterschlupf, die glauben, den echten Nikolaus vor sich zu haben. Der alleinerziehende Vater der beiden ist über den wildfremden Gast allerdings alles andere als erfreut. Erst als er Klaudia besser kennenlernt spürt er, dass mehr hinter dem Nikolauskostüm steckt als eine einfache Einbrecherin.",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2008 Die Bäckermeisterin Klaudia Wehmeyer (Christine Neubauer) liebt ihren Beruf über alles. Nun aber muss die temperamentvolle Inhaberin einer kleinen, feinen Konditorei sich vor Gericht verantworten: Roland Müller (Maximilian Krückl), der gewiefte Geschäftsführer des Unternehmens, und der schmierige Kompagnon Dr....",
@@ -6392,8 +6336,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1796481000,
-    "isNew": false,
+    "timestamp": 1797859800,
+    "isNew": true,
     "tmdb_id": 243095,
     "tmdb_type": "movie"
   },
@@ -6499,7 +6443,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796719398,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1073045,
     "tmdb_type": "movie"
   },
@@ -7351,6 +7295,60 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wMy0xN18xNC01NS1NRVo"
   },
   {
+    "title": "Der kleine Lord",
+    "search": "Der kleine Lord",
+    "original_title": "Der kleine Lord",
+    "year": "1995",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0735_sendung_nsf/1/251220_0735_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/der-kleine-lord-movie-100/der-kleine-lord-100",
+    "plot": "Der elfjährige Christian lebt mit seiner italienischen Mutter Gioia in armen Verhältnissen auf der Insel Ischia. Sein deutscher Vater starb während eines Rettungseinsatzes noch bevor Christian auf die Welt kam. Der freundliche Junge hatte ein unauffälliges und ruhiges Leben, bis ihn eines Tages sein Großvater Carl Schneibel findet. Carl Schneibel ist ein reicher Geschäftsmann, der Christian noch nie zuvor zu Gesicht bekommen hat.  Da der alte einsame Mann keinen Erben hat, entscheidet er, dass er Christian aufnimmt und ihm eine gute Ausbildung zukommen lässt. Da er auch nie einer Meinung mit seinem Sohn und der Wahl seiner Frau war, entscheidet er, dass Gioia nicht mitkommen kann. Trotzdem will Gioia nicht dem Glück ihres Sohnes im Weg stehen und lässt ihn gehen.  Dank seines großes Herzens und seiner netten Art gewinnt Christian das Herz seines Großvaters und verändert sein komplettes Leben",
+    "mediathek_desc": "Der elfjährige Christian wächst mit seiner Mutter in Italien auf. Als sein wohlhabender Großvater Carl Schneibel von seiner Existenz erfährt, lädt er ihn zu sich nach Bayern ein.",
+    "director": "Gianfranco Albano",
+    "actors": [
+      "Mario Adorf",
+      "Marianne Sägebrecht",
+      "Antonella Ponziani"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/fBZCC9T9EzJQ1KNVqFwYIMVYgiS.jpg",
+    "genres_list": [
+      "TV-Film",
+      "Familie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1766212500,
+    "isNew": false,
+    "tmdb_id": 377104,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Der kleine Lord - Retter in der Not",
+    "search": "Der kleine Lord - Retter in der Not",
+    "original_title": "Der kleine Lord - Retter in der Not",
+    "year": "2000",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0905_sendung_nsf/1/251220_0905_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/der-kleine-lord---retter-in-der-not-movie-100/der-kleine-lord---retter-in-der-not-100",
+    "plot": "Christian lebt seit dem Tod seines Vaters bei seinem Großvater, dem wohlhabenden Brauerei-Betreiber Carl Schneibel. Gemeinsam verbringen Großvater und Enkel die Ferien auf der Insel Ischia bei Christians italienischer Mama Gioia. Carl lernt dort die charmante Veronica kennen und lädt sie arglos ins heimische Schlösschen in Bayern. Was er nicht ahnt: Veronica ist eine international gesuchte Betrügerin, die den Unternehmer durch geschickte Computer-Manipulationen nach und nach um sein gesamtes Vermögen bringt. Verbittert und verarmt reist Carl erneut nach Ischia, um sich von dem Schock zu erholen. Enkel Christian nutzt derweil seinerseits die Möglichkeiten des Internets, um Veronica dingfest zu machen.",
+    "mediathek_desc": "Während eines Italienurlaubs mit Christian verliebt sich Carl Schneibel in die charmante Witwe Veronica Benetti – ohne zu ahnen, dass sie eine gesuchte Betrügerin ist.",
+    "director": "Giorgio Capitani",
+    "actors": [
+      "Mario Adorf",
+      "Marianne Sägebrecht",
+      "Antonella Ponziani"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/oFz3xm6naRMKQ0lj1bH4RR1k4EH.jpg",
+    "genres_list": [
+      "Familie",
+      "TV-Film"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1766217900,
+    "isNew": false,
+    "tmdb_id": 377137,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der letzte Mohikaner",
     "search": "Der letzte Mohikaner",
     "year": "1992",
@@ -8088,6 +8086,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-faust-im-nacken-100.html"
   },
   {
+    "title": "Die Feuerzangenbowle",
+    "search": "Die Feuerzangenbowle",
+    "original_title": "Die Feuerzangenbowle",
+    "year": "1944",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0555_sendung_nsf/3/251220_0555_sendung_nsf_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-feuerzangenbowle-movie-100/die-feuerzangenbowle-100",
+    "plot": "Als in einer angeheiterten Herrenrunde Anekdoten über die Schulzeit ausgetauscht werden, muss der junge und erfolgreiche Schriftsteller Dr. Johannes Pfeiffer feststellen, dass er während seines Privatunterrichts nie in den Genuss der köstlichen Pennälerstreiche seiner Freunde kam. Kurzerhand entschließt er sich, die nie gemachten Erlebnisse nachzuholen und tarnt sich als Gymnasiast. In der Schule treibt er mit seinen geistreichen Witzen die Lehrer auf die Palme und erhält die Gelegenheit einer kleinen Liebesaffäre.",
+    "mediathek_desc": "Bei einer geselligen Feuerzangenbowle-Runde stellt Dr. Pfeiffer fest, dass er keine \"richtige\" Schulzeit erlebt hat. Eine Idee soll ihm helfen, seine verpasste Jugend nachzuholen.",
+    "director": "Helmut Weiss",
+    "actors": [
+      "Heinz Rühmann",
+      "Karin Himboldt",
+      "Hilde Sessak"
+    ],
+    "rating": "7.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/yPklnEcziGaLCetKtLSwEJrecBe.jpg",
+    "genres_list": [
+      "Komödie",
+      "Familie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1766206500,
+    "isNew": false,
+    "tmdb_id": 878,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Fischerin",
     "search": "Die Fischerin",
     "year": "2014",
@@ -8659,32 +8684,6 @@
     "tmdb_id": 664423,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-kinder-von-windermere-100.html"
-  },
-  {
-    "title": "Die Kinderschwindlerin",
-    "search": "Die Kinderschwindlerin",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/06/250619_1001_sendung_fis/4/250619_1001_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Nina und ihr Freund Sammy verkrachen sich auf dem Geburtstag von Ninas Schwester Ariane. Nina zieht einen Schlussstrich unter die Beziehung und türmt aus der gemeinsamen Wohnung. Eine neue Bleibe muss her. Als ein Zufall sie zur Besichtigung ihrer Traumwohnung führt, soll diese nur an Familien vermietet werden. Nina geht in die Offensive und gibt an, zwei Kinder zu haben.",
-    "mediathek_desc": "Um an ihre Traumwohnung zu kommen, muss die feierfreudige Nina bei einem besonders familienfreundlichen Vermieter punkten. Dazu leiht sie sich kurzerhand die Kinder ihrer Schwester aus.",
-    "director": "Tini Tüllmann",
-    "actors": [
-      "Laura Storz",
-      "Eko Fresh",
-      "Jasmin Schwiers"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/zRaVVMc5t57tf62jxwSYtrtyedx.jpg",
-    "genres_list": [
-      "Komödie",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788498800,
-    "isNew": false,
-    "tmdb_id": 1471651,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/die-kinderschwindlerin-movie-100"
   },
   {
     "title": "Die Klapperschlange",
@@ -10451,7 +10450,7 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1798070100,
+    "timestamp": 1798072800,
     "isNew": true,
     "tmdb_id": 1228295,
     "tmdb_type": "movie"
@@ -11726,7 +11725,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796684700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 264546,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY1ODg2MmY3LWJmNzUtNDAzMS04MmVmLTE3N2I2OTNhOWZlNF9nYW56ZVNlbmR1bmc"
@@ -13316,7 +13315,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796768400,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 553085,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0xOV8xNC0yNS1NRVNa"
@@ -14320,7 +14319,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796809574,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 652614,
     "tmdb_type": "movie"
   },
@@ -14716,33 +14715,6 @@
     "isNew": true,
     "tmdb_id": 807630,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Für immer Freibad",
-    "search": "Für immer Freibad",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/06/250619_1002_sendung_fis/1/250619_1002_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Sommer 1999: Simon  hat gerade sein Abitur bestanden. Nach den Ferien soll der Plan in Kraft treten, den sein Vater Rainer für ihn geschmiedet hat: Juravorbereitungskurs, ein \"vernünftiges\" Studium, Karriere, Heirat, Kinder, Pension, Tod – nicht aufregend, aber eine sichere Angelegenheit. Als Simon im Freibad auf die coole Rettungsschwimmerin Mira trifft, ist es um ihn geschehen. Um in ihrer Nähe sein zu können, sucht er sich einen Aushilfsjob im Freibad,",
-    "mediathek_desc": "Es ist 1999: Simon hat das Abi in der Tasche und ein Jurastudium vor sich, zumindest laut Vater Rainer. Stattdessen verbringt er den Sommer seines Lebens im Freibad. Grund dafür ist Mira.",
-    "director": "Laura Fischer",
-    "actors": [
-      "Tyrell Otoo",
-      "Anouk Elias",
-      "Benno Fürmann"
-    ],
-    "rating": "5.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/cq4kJCeDDgIO8PavJud7sYHnuXb.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Romanze",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788498801,
-    "isNew": false,
-    "tmdb_id": 1357373,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/fuer-immer-freibad-movie-100"
   },
   {
     "title": "Für immer Venedig",
@@ -15764,60 +15736,6 @@
     "tmdb_id": 340677,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/hacked---kein-leben-ist-sicher-100.html"
-  },
-  {
-    "title": "Hafen der Düfte",
-    "search": "Hafen der Düfte",
-    "year": "2013",
-    "video_url": "https://pd-videos.daserste.de/int/2024/01/12/58e604e6-ba03-4d55-bd4e-5441fd847ff0/JOB_546281__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Hongkong, 2012. Seit 15 Jahren gehört die einstige britische Kronkolonie wieder zur Volksrepublik. Anlässlich des Jubiläums soll die Haiman-Sammlung, eine Kollektion prachtvoller Kunstschätze, erstmals der Öffentlichkeit präsentiert werden. Kuratorin der mit Spannung erwarteten Ausstellung ist die Berliner Kunstexpertin Victoria Philips.  In der Nacht nach ihrer Ankunft werden jedoch alle Exponate gestohlen. Victoria muss hochwertigen Ersatz finden, doch die chinesischen Sammler sind einer Europäerin gegenüber abweisend. Unerwartete Hilfe erhält Victoria von dem prominenten Nachtklubbesitzer Edward Lim, der sie leidenschaftlich umwirbt. Als Kommissar Braddock den Verdacht äußert, dass der Geschäftsmann in den Raub der Haiman-Sammlung verwickelt ist, gerät Victoria in ein emotionales Dilemma...",
-    "mediathek_desc": "Krimi/Drama Deutschland 2013\r\n\r\nDie Organisation einer Kunstausstellung in Hongkong wird für Kuratorin Victoria Philips zum Desaster: Die Exponate werden gestohlen, ihr Mann Peter betrügt sie und die Hilfe des Nachtklubbesitzers Edward bringt Victoria in tödliche Gefahr.\r\n\r\nMit Veronica Ferres, Russell Wong, Herbert Knaup u.a. I Buch: Philip LaZebnik I Regie: Peter Gersina",
-    "director": "Peter Gersina",
-    "actors": [
-      "Veronica Ferres",
-      "Russell Wong",
-      "Herbert Knaup"
-    ],
-    "rating": "4.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/c3JW7sutXJnD7ZP8NWOQ9LkJmXQ.jpg",
-    "genres_list": [
-      "Thriller",
-      "TV-Film",
-      "Krimi"
-    ],
-    "channel": "ARD",
-    "timestamp": 1706230200,
-    "isNew": false,
-    "tmdb_id": 265504,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMS0yNl8wMS01MC1NRVo"
-  },
-  {
-    "title": "Hallo Spencer - Der Film",
-    "search": "Hallo Spencer - Der Film",
-    "original_title": "Hallo Spencer - Der Film",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/24/12/241225_2015_sendung_fis/1/241225_2015_sendung_fis_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/hallo-spencer---der-film-movie-100",
-    "plot": "Jakob Sesam (Rainer Bock), früher ein gefeierter Erfinder und Schöpfer der Spencer-Geschichten, lebt 20 Jahre später ein ganz anderes Leben. In der alten Disco \"Coconut Cave\" kümmert er sich hingebungsvoll um seine Puppen und tritt bei Kindergeburtstagen und Familienfeiern auf. Doch seine Idylle wird jäh von Peggy (Victoria Trauttmansdorff), der Besitzerin der Disco, bedroht. Sie hat ein lukratives Angebot für das Grundstück erhalten und nun beschlossen, dass die Disco einem Altenheim weichen soll, das ihr einen Millionengewinn einbringen würde. Das bedeutet jedoch, dass Jakob samt seinen Puppen ausziehen muss. Zusammen mit seiner langjährigen Freundin Luise (Margarita Broich) schmiedet Jakob einen verzweifelten Plan, um die Abrisspläne zu durchkreuzen. Da kommt ihm die rettende Idee: Er beschließt, einen Film zu drehen, um die zehn Millionen zusammenzukriegen. Doch leichter gesagt als getan, denn seine Idee stellt ihn vor ungeahnte Herausforderungen.",
-    "mediathek_desc": "Jakob Sesam, einstmals erfolgreicher Erfinder und das Mastermind hinter den Geschichten der Puppenserie \"Hallo Spencer\", lebt mit seinen Puppen in einer alten Disco.",
-    "director": "Timo Schierhorn",
-    "actors": [
-      "Rainer Bock",
-      "Victoria Trauttmansdorff",
-      "Margarita Broich"
-    ],
-    "rating": "6.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/nN1dMRu8aSFTAFKqqmz2we1bWxN.jpg",
-    "genres_list": [
-      "Komödie",
-      "Familie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796803521,
-    "isNew": true,
-    "tmdb_id": 1371536,
-    "tmdb_type": "movie"
   },
   {
     "title": "Halt nicht an!",
@@ -16876,35 +16794,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Hook",
-    "search": "Hook",
-    "original_title": "Hook",
-    "year": "1991",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/04/220415_sony_2200_sendung_nsf/1/220415_sony_2200_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/hook-movie-100/hook-106",
-    "plot": "Peter Pan hat Nimmerland den Rücken gekehrt. Schon vor Jahren ist der Junge, der niemals erwachsen werden wollte, in die „normale“ Welt zurückgekehrt. Peter Banning ist mittlerweile ein seriöser und leicht reizbarer Anwalt. An seine Kindheit als verwegener Held kann er sich kein bisschen mehr erinnern. Sein alter Erzfeind Captain Hook jedoch hat nichts vergessen. Noch immer sinnt er auf Rache, seit er im Kampf gegen Peter eine Hand an ein gefräßiges Krokodil verloren hat. Hook entführt die beiden Kinder von Peter in die verborgene Welt. Fee Glöckchen gelingt es, Peter zurück nach Nimmerland zu führen. Zunächst ist er völlig überfordert mit der Situation. Doch mit Hilfe der „verlorenen Jungs“ gewinnt er schließlich seine kindliche Fantasie zurück. Gemeinsam stellen sie sich dem entscheidenden Kampf gegen den schurkischen Piratenkapitän.",
-    "mediathek_desc": "Peter Pan, der kindliche Abenteurer, ist erwachsen geworden. Als Peter Banning kümmert er sich mehr um seine Karriere als Anwalt als um seine Familie. Bis seine Kinder entführt werden.",
-    "director": "Steven Spielberg",
-    "actors": [
-      "Dustin Hoffman",
-      "Robin Williams",
-      "Julia Roberts"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/6iDJqvrTwKQ4rAaEzxWT71FW5A5.jpg",
-    "genres_list": [
-      "Abenteuer",
-      "Fantasy",
-      "Komödie",
-      "Familie"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1650052800,
-    "isNew": false,
-    "tmdb_id": 879,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Hopfensommer",
     "search": "Hopfensommer",
     "year": "2011",
@@ -17087,33 +16976,6 @@
     "tmdb_id": 241066,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/047881-000-A/ich-fuehl-mich-disco/"
-  },
-  {
-    "title": "Ich hab den Weihnachtsmann geküsst",
-    "search": "Ich hab den Weihnachtsmann geküsst",
-    "original_title": "Ich hab den Weihnachtsmann geküsst",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/24/12/241208_2015_sendung_sof/1/241208_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/ich-hab-den-weihnachtsmann-gekuesst-movie-100",
-    "plot": "Weihnachtshasserin Laura absolviert ihren alljährlichen Pflichtbesuch über die Feiertage bei ihrer Familie. Doch dieses Mal entwickelt sich das \"Fest der Liebe\" völlig anders und verrückt. Am Morgen des ersten Weihnachtstages ist Oma verschwunden, im gesamten Ort sind seltsame Dinge passiert, und in Lauras Elternhaus herrscht komplettes Chaos. Was ist in dieser scheinbar unheiligen Nacht passiert? Und was hatte Laura damit zu tun? Laura hat noch nie verstanden, warum man sich jährlich dem Weihnachtsstress aussetzt. Das stete Wettrennen, wer sich unter dem toten Baum bei Mama und Papa als Erstes in die Haare bekommt. Dazu die immer gleichen Traditionen und Rituale. Alles nix für Laura. Aber ihre kleine Tochter Miri liebt Weihnachten, und so kommen sie wie jedes Jahr aus der Großstadt zurück ins beschauliche Bad Seefeld.",
-    "mediathek_desc": "Weihnachtshasserin Laura absolviert ihren alljährlichen Pflichtbesuch über die Feiertage bei ihrer Familie. Doch dieses Mal entwickelt sich das \"Fest der Liebe\" völlig anders.",
-    "director": "Alex Schmidt",
-    "actors": [
-      "Henriette Richter-Röhl",
-      "Leonard Lansink",
-      "Birge Schade"
-    ],
-    "rating": "3.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/8C25PPNKMIfWu1q43pmu2XmJAPT.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796380500,
-    "isNew": false,
-    "tmdb_id": 1390619,
-    "tmdb_type": "movie"
   },
   {
     "title": "Ich heirate meine Frau",
@@ -18344,6 +18206,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMi0xMl8xNC0wMy1NRVo"
   },
   {
+    "title": "Inspektor Clouseau - Der beste Mann bei Interpol",
+    "search": "Inspektor Clouseau - Der beste Mann bei Interpol",
+    "original_title": "Inspektor Clouseau - Der beste Mann bei Interpol",
+    "year": "1976",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/3629ec14-3fb0-4606-a7e0-ee2e722c8774/VA-STA/XQ+KS+CHEV1/109753-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/109753-000-A/inspektor-clouseau-der-beste-mann-bei-interpol/",
+    "plot": "Inspektor Dreyfus, der Chef von Clouseau, ist in einer Nervenklinik – Clouseau hat ihn wahnsinnig gemacht. Als eben dieser ihn in der Klink besucht, ist das entschieden zu viel für die sowieso schon gereizten Nerven: Dreyfus bricht aus und will Clouseau ans Leder. Um ihn zu bekommen konstruiert er eine riesige Vernichtungsmaschine und stellt ein Ultimatum: Entweder er bekommt Clouseau ausgeliefert, oder er versenkt England im Meer. Ausgerechnet der Mann, den Dreyfus erpressen will, wird von Interpol auf den Fall angesetzt.",
+    "mediathek_desc": "Inspektor Clouseau hat es zum Chefinspektor der Sûreté gebracht, nachdem er seinen früheren Chef Dreyfus mit seiner Tollpatschigkeit an den Rand des Wahnsinns trieb. Blake Edwards vierter Clouseau-Film (1976) mit Peter Sellers wartet wieder mit Slapstick-Komik auf.",
+    "director": "Blake Edwards",
+    "actors": [
+      "Peter Sellers",
+      "Herbert Lom",
+      "Leonard Rossiter"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/qPSN95ZkbLUGgsIfxyo7sayXbPM.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797768231,
+    "isNew": true,
+    "tmdb_id": 12268,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Iris - Rendezvous mit dem Tod",
     "search": "Iris - Rendezvous mit dem Tod",
     "year": "2016",
@@ -18445,6 +18334,62 @@
     "timestamp": 1795819500,
     "isNew": false,
     "tmdb_id": 1001026,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Der Spion, der mich liebte",
+    "search": "James Bond 007 - Der Spion, der mich liebte",
+    "original_title": "James Bond 007 - Der Spion, der mich liebte",
+    "year": "1977",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_spion_der_mich_liebte_spf/10/261201_1000_007_der_spion_der_mich_liebte_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---der-spion-der-mich-liebte-movie-100/james-bond-007---der-spion-der-mich-liebte-100",
+    "plot": "Ein russisches und ein amerikanisches U-Boot mit Atomraketen an Bord verschwinden spurlos von der Bildfläche. Amerikaner und Russen beschuldigen sich gegenseitig. James Bond soll das Rätsel der verschwundenen U-Boote lösen. Aber auch der KGB hat schon einen Agenten losgeschickt.",
+    "mediathek_desc": "Nachdem britische und sowjetische U-Boote mit Nuklearraketen spurlos verschwunden sind, wird James Bond nach Ägypten entsandt.",
+    "director": "Lewis Gilbert",
+    "actors": [
+      "Roger Moore",
+      "Barbara Bach",
+      "Curd Jürgens"
+    ],
+    "rating": "6.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/3z50Zw7ryke1e8BZOoCqTmlfsLt.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1482792600,
+    "isNew": false,
+    "tmdb_id": 691,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - GoldenEye",
+    "search": "James Bond 007 - GoldenEye",
+    "original_title": "James Bond 007 - GoldenEye",
+    "year": "1995",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_goldeneye_spf/1/261201_1000_007_goldeneye_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---goldeneye-movie-100/james-bond-007---goldeneye-102",
+    "plot": "Die russische Mafia-Gruppe Janus hat “Goldeneye”, zwei Satelliten, deren elektromagnetische Strahlen alle elektrischen Geräte im Umkreis eines anvisierten Ziels zerstören, in ihre Kontrolle gebracht. Der Chef dieser kriminellen Bande ist Ex-”006″ Alec Trevelyan, James Bonds ehemaliger Kollege. Zusammen mit der Computerspezialistin Natalya Simonova setzt sich 007 auf die Spuren des Verräters.",
+    "mediathek_desc": "Im Jahr 1986 infiltrieren James Bond und sein Partner 006, Alec Trevelyan, eine sowjetische Waffenfabrik.",
+    "director": "Martin Campbell",
+    "actors": [
+      "Pierce Brosnan",
+      "Sean Bean",
+      "Izabella Scorupco"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/dlim5SqnaPVuTAinwc4mhLLRyxR.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1476130500,
+    "isNew": false,
+    "tmdb_id": 710,
     "tmdb_type": "movie"
   },
   {
@@ -20897,6 +20842,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/local-hero-100.html"
   },
   {
+    "title": "Looper",
+    "search": "Looper",
+    "original_title": "Looper",
+    "year": "2012",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261220_0035_sendung_nsf/1/261220_0035_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/looper-movie-100/looper-100",
+    "plot": "Man befindet sich im Jahre 2040: In der zukünftigen Welt von \"Looper\" sind Zeitreisen kein Problem. Allerdings sind sie gesetzlich verboten. Nichtsdestotrotz macht sich ein Verbrecher-Syndikat die Technologie zunutze und schickt ihre Auftragskiller in die Vergangenheit, um die unvorbereiteten Zielpersonen dort zu töten und die Spuren in der Vergangenheit auch gleich zu beseitigen. Einer dieser Killer ist Joe. Der junge Mann ist einer der besten seines Fachs, eiskalt und effizient. Auf seinen neuen Auftrag ist er allerdings nicht vorbereitet. Was sich zunächst nach Routine anhört, entpuppt sich als Selbstmordkommando, als er der Zielperson gegenübersteht und feststellt: das Opfer ist sein 30 Jahre älteres Ich.  Joe zögert einen kurzen Augenblick. Zu lang! Es beginnt eine Jagd auf Leben und Tod...",
+    "mediathek_desc": "Im Jahr 2074 sind Zeitreisen verboten, werden aber illegal von Syndikaten genutzt: Sie schicken Opfer ins Jahr 2044, wo \"Looper\" als Auftragsmörder auf sie warten und sie sofort töten.",
+    "director": "Joseph Gordon-Levitt",
+    "actors": [
+      "Joseph Gordon-Levitt",
+      "Bruce Willis",
+      "Emily Blunt"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/tUnwVfAfEM63UbdNSEj2D3Sz9ct.jpg",
+    "genres_list": [
+      "Action",
+      "Thriller",
+      "Sci-Fi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1797723300,
+    "isNew": true,
+    "tmdb_id": 59967,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Lottoschein ins Glück",
     "search": "Lottoschein ins Glück",
     "year": "2003",
@@ -22697,6 +22670,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/memory---sein-letzter-auftrag-100.html"
   },
   {
+    "title": "Men in Black 3",
+    "search": "Men in Black 3",
+    "original_title": "Men in Black 3",
+    "year": "2012",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/06/250607_sony_2015_sendung_spf/1/250607_sony_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/men-in-black-3-movie-100/men-in-black-3-104",
+    "plot": "Die Vergangenheit droht Agent K einzuholen. Denn vor mittlerweile 40 Jahren hat er den gefährlichen Alien-Verbrecher Boris verhaftet, wobei dieser seinen Arm verlor. Seitdem sitzt Boris in einem geheimen Gefängnis am Mond und sinnt auf Rache. Doch mit Hilfe der hübschen Lilly gelingt Boris die Flucht und er macht sich rasch auf die Jagd nach K. Doch er will ihn nicht etwa einfach töten, sondern in die Vergangenheit reisen, K umbringen und gleichzeitig seinen Arm retten. Da K plötzlich wie vom Erdboden verschwunden ist und sich nur sein Partner Agent J an ihn erinnern kann scheint das unterfangen auch gelungen zu sein - doch J lässt das natürlich nicht auf sich sitzen, reist ebenfalls in die Vergangenheit und arbeitet mit dem jungen K zusammen um Boris aufzuhalten...",
+    "mediathek_desc": "Der Erde droht die Zerstörung durch einen Alien-Angriff. Drahtzieher ist Boris, die Bestie. Um seine Pläne zu verwirklichen, muss Boris Agent K in der Vergangenheit töten.",
+    "director": "Barry Sonnenfeld",
+    "actors": [
+      "Will Smith",
+      "Tommy Lee Jones",
+      "Josh Brolin"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/kCJY3HF44LzAdb8A0J8eM8x6kU4.jpg",
+    "genres_list": [
+      "Action",
+      "Komödie",
+      "Sci-Fi"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1662833700,
+    "isNew": false,
+    "tmdb_id": 41154,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Mensch Mama!",
     "search": "Mensch Mama!",
     "original_title": "Mensch Mama!",
@@ -23525,7 +23526,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796730900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 337732,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0wMl8xNC0wMC1NRVNa"
@@ -25532,8 +25533,8 @@
     "search": "Powder Girl",
     "original_title": "Powder Girl",
     "year": "2011",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/26/02/260202_0035_sendung_spf/1/260202_0035_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/powder-girl-movie-100/powder-girl-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/26/02/260202_0035_sendung_spf/1/260202_0035_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/powder-girl-movie-100",
     "plot": "Gestatten: Kim, 19 Jahre alt, lässig, smart und voller Verve. Eigentlich Skateboard-Profi, vergeudet sie ihr Talent in einem Burger-Restaurant, um sich und ihren Dad zu finanzieren. Auf der Suche nach einem lukrativeren Job, nimmt sie ein Angebot als 'Chalet Girl' im noblen Ski-Ort St. Anton an. Ihre Tätigkeit besteht darin, das luxuriöse Chalet der vermögenden Familie Madsen in Ordnung zu halten und sie bei ihren vereinzelten Wochenendbesuchen rundum zu bedienen. Die burschikose Kim fühlt sich, als wäre sie auf einem andern Stern gelandet. Soviel Eitelkeit im Überfluss ist unerträglich - wäre da nicht Jonny, der smarte Sohn der Familie, in den sie sich sofort ein wenig verguckt. Zudem entdeckt sie eine neue Leidenschaft: Snowboarden. Sehr schnell entpuppt sich ihr Talent, und sie beginnt zusammen mit dem durchgeknallten Finnen Mikki für den großen 'Roxy-Slopestyle' Wettbewerb zu trainieren, bei dem ein üppiges Preisgeld winkt.",
     "mediathek_desc": "Kim braucht dringend Geld, daher kommt ihr ein Saisonjob als Hausmädchen in einem Chalet in den Alpen gerade recht. Dabei kommt sie Jonny aus der Familie ihres reichen Arbeitgebers näher.",
     "director": "Phil Traill",
@@ -25549,8 +25550,8 @@
       "Romanze"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1769988900,
-    "isNew": false,
+    "timestamp": 1797099300,
+    "isNew": true,
     "tmdb_id": 58232,
     "tmdb_type": "movie"
   },
@@ -25828,7 +25829,7 @@
     "title": "Rehragout-Rendezvous",
     "search": "Rehragout-Rendezvous",
     "year": "2023",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/04/20/DEGSM679123/DEGSM679123_15831_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/30/DEGSM679123/DEGSM679123_33321_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Im Hause Eberhofer hat die Anarchie Einzug gehalten: Oma hat beschlossen, die Hausarbeit künftig den restlichen Hausbewohnern zu überlassen, um ihre Rente genießen zu können. Während das Familienleben der Familie zunehmend chaotischer wird, muss Susi nun auch noch für den verhinderten Bürgermeister einspringen. Franz steht derweil vor einem neuen Mordfall, nachdem ein abgetrenntes Ohr und weitere Leichenteile auf einem nahgelegenen Acker entdeckt wurden.",
     "mediathek_desc": "Spielfilm Deutschland 2023 Papa Eberhofer (Eisi Gulp), Franz (Sebastian Bezzel), Leopold (Gerhard Wittmann) und Susi (Lisa Maria Potthoff) sollen doch bitteschön endlich mal lernen, sich selbst zu versorgen....",
     "director": "Ed Herzog",
@@ -25844,8 +25845,8 @@
       "Krimi"
     ],
     "channel": "ARD",
-    "timestamp": 1778782500,
-    "isNew": false,
+    "timestamp": 1797891600,
+    "isNew": true,
     "tmdb_id": 1024176,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2U3ZWRkNDFlLWUwNzItNDE2Yi05Yzc4LTE2ODVkNDJkMjhjMF9nYW56ZVNlbmR1bmc"
@@ -27110,8 +27111,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1792447200,
-    "isNew": false,
+    "timestamp": 1798324200,
+    "isNew": true,
     "tmdb_id": 638686,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMi0zMF8xNC0wMy1NRVo"
@@ -28634,7 +28635,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796767776,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1588939,
     "tmdb_type": "movie"
   },
@@ -29355,6 +29356,34 @@
     "url_website": "https://www.3sat.de/film/spielfilm/the-rider-100.html"
   },
   {
+    "title": "The Shallows - Gefahr aus der Tiefe",
+    "search": "The Shallows - Gefahr aus der Tiefe",
+    "original_title": "The Shallows - Gefahr aus der Tiefe",
+    "year": "2016",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261219_sony_2315_sendung_nsf/1/261219_sony_2315_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/the-shallows---gefahr-aus-der-tiefe-movie-100/the-shallows---gefahr-aus-der-tiefe-100",
+    "plot": "Für die junge Nancy gibt es nichts Schöneres als auf einem Surfbrett im Wasser zu sein und die Wellen des Meeres zu erobern. Als sie sich eines Tages alleine an einem verlassenen Strand auf ihr Brett schwingt, scheint alles wie immer zu sein. Doch im Meer lauern tödliche Gefahren und plötzlich wird sie von einem Weißen Hai angegriffen. Nancy gelingt es, sich gerade noch rechtzeitig auf einem einsamen Felsen im Meer in Sicherheit zu bringen. Dort muss sie schnell feststellen, dass sie auf diesem bis auf Weiteres festsitzt: Zwar ist das rettende Ufer nur wenige hundert Meter von ihr entfernt, doch der große Weiße wartet noch immer auf seine Gelegenheit, nach ihr zu schnappen. Für Nancy wird der Weg zurück ans Festland zu einem enormen Willenstest. Wird sie das Risiko auf sich nehmen?",
+    "mediathek_desc": "Bei einem Surftrip an einem abgelegenen Strand Mexikos wird Nancy Adams von einem weißen Hai angegriffen. Verletzt und auf einem Felsen gestrandet, kämpft sie um ihr Leben.",
+    "director": "Jaume Collet-Serra",
+    "actors": [
+      "Blake Lively",
+      "Óscar Jaenada",
+      "Brett Cullen"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/bZ35CTpiexGj5NQS6mFF8NMpG3F.jpg",
+    "genres_list": [
+      "Horror",
+      "Drama",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797718500,
+    "isNew": true,
+    "tmdb_id": 332567,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "The Straight Story - Eine wahre Geschichte",
     "search": "The Straight Story - Eine wahre Geschichte",
     "year": "1999",
@@ -29510,34 +29539,6 @@
     "tmdb_id": 11973,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/thirteen-days-102.html"
-  },
-  {
-    "title": "This Christmas",
-    "search": "This Christmas",
-    "original_title": "This Christmas",
-    "year": "2007",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251208_sony_0510_sendung_nsf/1/251208_sony_0510_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/this-christmas-movie-100/this-christmas-100",
-    "plot": "Zum ersten Mal seit Jahren sind alle Kinder der Familie Whitfield nach Hause gekommen, um gemeinsam mit ihrer Mutter und deren Freund Joe Weihnachten zu feiern. Jeder einzelne von ihnen hat reichlich Probleme im Gepäck mitgebracht. Während sie die Lichter aufhängen und den Baum schmücken, werden Geheimnisse enthüllt und Bindungen auf eine harte Belastungsprobe gestellt. Doch als die einzelnen Mitglieder der Familie sich wieder einander annähern, finden sie einen neuen Zusammenhalt, der ihnen hilft, das wunderbare Geschenk der Familienbande neu zu entdecken und zu feiern.",
-    "mediathek_desc": "Während sich die Familie Whitfield nach Jahren erstmals wieder zu Weihnachten unter einem Dach versammelt, prallen alte Konflikte, neue Geheimnisse und jede Menge Emotionen aufeinander.",
-    "director": "Preston A. Whitmore II",
-    "actors": [
-      "Delroy Lindo",
-      "Idris Elba",
-      "Loretta Devine"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/dBuLAw4mRlO83LPA2s4zOlVesUe.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1765166700,
-    "isNew": false,
-    "tmdb_id": 15250,
-    "tmdb_type": "movie"
   },
   {
     "title": "Tian - Das Geheimnis der Schmuckstraße",
@@ -31059,6 +31060,32 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0wOF8wMS00NS1NRVo"
   },
   {
+    "title": "Venus im vierten Haus",
+    "search": "Venus im vierten Haus",
+    "original_title": "Venus im vierten Haus",
+    "year": "2018",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/18/03/180325_2015_sendung_sof/8/180325_2015_sendung_sof_a1a2_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/venus-im-vierten-haus-movie-100",
+    "plot": "Lektorin Gitti Kronlechner trifft die Nachricht wie ein Schlag: Ihr Ex-Mann Robert, mit dem sie seit ihrer Scheidung eigentlich nichts mehr zu tun haben möchte, plant mit ihrem gemeinsamen Sohn Jonas eine Doppelhochzeit. Eine Teilnahme an den Feierlichkeiten kommt für sie nicht infrage, auch wenn Mediator und Ehespezialist Dr. Bechtelle bemüht ist, sie umzustimmen. Dass ihre besten Freundinnen Pia und Ulrike nach jahrelangem Single-Dasein nun vergeben sind und weniger Zeit für sie haben, macht ihre Lage auch nicht gerade besser. Um eine radikale Veränderung in ihrem Leben vorzunehmen und neue Kraft zu schöpfen, beschließt Gitti daher kurzerhand, an einem  „Wildnis Survival Extrem Camp“ teilzunehmen.",
+    "mediathek_desc": "Die Münchner Lektorin Gitti Kronlechner hat nach ihrer Scheidung ihr Leben auf Eis gelegt, bis sie sich, angefeuert von einer günstigen Sternenkonstellation, in ein Survival-Camp stürzt.",
+    "director": "Sebastian Grobler",
+    "actors": [
+      "Adele Neuhauser",
+      "Jean-Yves Berteloot",
+      "Karin Thaler"
+    ],
+    "rating": "2.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/rkAittfP62I9fIl1Qvk3kOhAMSI.jpg",
+    "genres_list": [
+      "Komödie"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797675300,
+    "isNew": true,
+    "tmdb_id": 505270,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Verdammt in alle Ewigkeit",
     "search": "Verdammt in alle Ewigkeit",
     "year": "1953",
@@ -31768,7 +31795,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796670889,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 42145,
     "tmdb_type": "movie"
   },
@@ -31993,7 +32020,7 @@
     "original_title": "Weihnachten in Conway",
     "year": "2013",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251210_sony_2315_sendung_nsf/1/251210_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/weihnachten-in-conway-movie-100/weihnachten-in-conway-100",
+    "url_website": "https://www.zdf.de/filme/weihnachten-in-conway-movie-100",
     "plot": "Weihnachten steht vor der Tür und gerade rechtzeitig wird Suzy aus dem Krankenhaus entlassen. Damit sie auch zu Hause unterstützt wird, greift ihr Krankenschwester Natalie unter die Arme. Suzys Mann Duncan ist von der Hilfskraft nicht gerade begeistert und ignoriert sie weitestgehend. Er hält es für die beste Medizin, Suzy ein perfektes Weihnachtsfest zu bereiten, inklusive passendem Geschenk: eine Fahrt mit einem Riesenrad im eigenen Garten. Auf einem solchen hatte Duncan ihr vor vielen Jahren einen Heiratsantrag gemacht. Seine Suche nach einem Riesenrad führt ihn zu einem stillgelegten Vergnügungspark, wo er auf Henry trifft, einem ehemaligen Mitarbeiter des Parks und Schüler von Suzy. Henry beschließt, Duncan bei seinem Vorhaben zu unterstützen und hilft ihm beim Aufbau des Gefährts. Die Nachbarn können sich mit dem überdimensionalen Geschenk nicht so recht anfreunden...",
     "mediathek_desc": "Pünktlich zu Weihnachten wird Suzy aus dem Krankenhaus entlassen. Ihr Mann Duncan möchte ihr ein unvergessliches Fest bescheren und hat dafür auch schon das perfekte Geschenk.",
     "director": "Shawn McClaren",
@@ -32010,8 +32037,8 @@
       "TV-Film"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1765404900,
-    "isNew": false,
+    "timestamp": 1797256294,
+    "isNew": true,
     "tmdb_id": 240820,
     "tmdb_type": "movie"
   },
@@ -33621,31 +33648,6 @@
     "tmdb_id": 297052,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMi0wN18xMy0zMC1NRVo"
-  },
-  {
-    "title": "Zitronenherzen",
-    "search": "Zitronenherzen",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/12/241216_2015_sendung_fdw/1/241216_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Die Journalistin Carla soll ihre entfremdete Mutter, eine erfolgreiche Groschenroman-Autorin, interviewen. Plötzlich findet sie sich in einem malerischen Bergdorf als Alpenbäckerin Lilia LeClerk wieder – eine Romanfigur",
-    "mediathek_desc": "Carla und Paolo sollen einen Weihnachtsbeitrag über die berühmte Groschenromanautorin Marlene von Osterburken erstellen, ausgerechnet Carlas Mutter, zu der sie keinen Kontakt hat.",
-    "director": "Jan Haering",
-    "actors": [
-      "Paula Kalenberg",
-      "Leslie Malton",
-      "Diana Amft"
-    ],
-    "rating": "4.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/jDOTJEu8gY0CoEqjxS3KYflP1jn.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795169565,
-    "isNew": false,
-    "tmdb_id": 1390285,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/zitronenherzen-movie-100"
   },
   {
     "title": "Zu guter Letzt",
