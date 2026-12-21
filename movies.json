@@ -629,32 +629,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Alle nicht ganz dicht",
-    "search": "Alle nicht ganz dicht",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/24/09/240926_alle_nicht_ganz_dicht_fis/1/240926_alle_nicht_ganz_dicht_fis_a1a2_3360k_p36v17.mp4",
-    "plot": "Was passiert, wenn „alte“ und „neue\" Arbeit aufeinanderprallen? Barbara Lucke war jahrzehntelang die Grande Dame des Betriebsrats im Versandhaus Sander. Nun wird sie nach 30 Jahren überraschend abgewählt, verliert ihre Freistellung und muss kurz vor der Rente auf ihren ehemaligen Arbeitsplatz als Sachbearbeiterin zurückkehren – ausgerechnet in die Abteilung ihres Sohnes Bastian, der als aufstrebender Abteilungsleiter mit moderner Führung überzeugen will und muss.",
-    "mediathek_desc": "Jahrzehntelang Betriebsrätin, plötzlich abgesägt und in die Abteilung ihres Sohnes versetzt: Barbara hadert mit ihrem Job, doch plötzlich geht es für die ganze Abteilung um alles.",
-    "director": "Lars Jessen",
-    "actors": [
-      "Ulrike Kriener",
-      "Tim Oliver Schultz",
-      "Sevda Polat"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/4lWWCtMb4yhAwL8K29ifmoF9X1Z.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788758703,
-    "isNew": false,
-    "tmdb_id": 1299025,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/alle-nicht-ganz-dicht-movie-100"
-  },
-  {
     "title": "Alle unter eine Tanne",
     "search": "Alle unter eine Tanne",
     "year": "2014",
@@ -1209,7 +1183,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796823000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 262941,
     "tmdb_type": "movie"
   },
@@ -1318,31 +1292,6 @@
     "tmdb_id": 168672,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/american-hustle-100.html"
-  },
-  {
-    "title": "An einem Tag im September",
-    "search": "An einem Tag im September",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/09/250915_2015_sendung_fdw/1/250915_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "14. September 1958: Im Privathaus des französischen Ministerpräsidenten Charles de Gaulle wartet man auf den deutschen Kanzler Konrad Adenauer. Es ist die erste Begegnung der beiden. Mit Verzögerung beginnt das delikate, vor der Öffentlichkeit klein gehaltene Treffen, das die Erbfeindschaft zwischen Frankreich und Deutschland beenden soll.",
-    "mediathek_desc": "An einem Tag im September treffen sich der französische Ministerpräsident Charles de Gaulle und der deutsche Kanzler Konrad Adenauer, um sich politisch anzunähern.",
-    "director": "Kai Wessel",
-    "actors": [
-      "Burghart Klaußner",
-      "Jean-Yves Berteloot",
-      "Vincent Lecuyer"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/jgosmTHqfcm6g4QAcP2eQsWNr03.jpg",
-    "genres_list": [
-      "Historie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789027951,
-    "isNew": false,
-    "tmdb_id": 1533390,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/an-einem-tag-im-september-movie-100"
   },
   {
     "title": "An einem schönen Morgen",
@@ -1479,6 +1428,34 @@
     "tmdb_id": 100562,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMS0xNV8wMy0yNS1NRVo"
+  },
+  {
+    "title": "Anna Karenina",
+    "search": "Anna Karenina",
+    "original_title": "Anna Karenina",
+    "year": "2012",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/20e10607-2b2f-4b27-9052-c6bba4140be7/VA-STA/XQ+KS+CHEV1/132581-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/132581-000-A/anna-karenina/",
+    "plot": "Im Jahre 1874 in Russland: Die schöne Anna Karenina hat mit 18 Jahren den Regierungsbeamten Alexej Karenin geheiratet und sie haben einen Sohn. Anerkannt in der St. Petersburger Gesellschaft lebt sie in vorhersehbaren Bahnen. Dann lernt sie bei einer Reise zu ihrem Bruder den Kavallerie-Offizier Alexej Wronskij kennen und fühlt sich zu ihm hingezogen. Zögernd gibt sie ihrem Begehren nach – und beginnt eine leidenschaftliche Affäre, für die sie einen hohen Preis zahlen muss.",
+    "mediathek_desc": "Anna Karenina, eine verheiratete Adlige im Russland des 19. Jahrhunderts, reist nach Moskau, um die Ehe ihres Bruders zu retten. Dort begegnet sie dem hübschen Grafen Wronskij und verliebt sich in ihn. Die leidenschaftliche Affäre mit dem Offizier gefährdet zunehmend ihre Ehe mit Fürst Alexej Karenin … Joe Wrights Verfilmung des Leo-Tolstoi-Klassikers mit Keira Knightley",
+    "director": "Joe Wright",
+    "actors": [
+      "Keira Knightley",
+      "Jude Law",
+      "Aaron Taylor-Johnson"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/MREbRYPLtprtGL748nfPQ0vDbX.jpg",
+    "genres_list": [
+      "Drama",
+      "Romanze",
+      "Historie"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797794100,
+    "isNew": true,
+    "tmdb_id": 96724,
+    "tmdb_type": "movie"
   },
   {
     "title": "Anna und die Apokalypse",
@@ -1703,7 +1680,7 @@
     "original_title": "Arthur Weihnachtsmann",
     "year": "2011",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/animation/arthur-weihnachtsmann-movie-100",
+    "url_website": "https://www.zdf.de/video/animation/arthur-weihnachtsmann-movie-100/arthur-weihnachtsmann-100",
     "plot": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
     "mediathek_desc": "Der Weihnachtsmann ist inzwischen recht betagt und es fällt ihm immer schwerer, alle Geschenke an nur einem Abend in der ganzen Welt zu verteilen. Seine Söhne wollen das Geschäft übernehmen.",
     "director": "Sarah Smith",
@@ -1721,7 +1698,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796647304,
+    "timestamp": 1671822900,
     "isNew": false,
     "tmdb_id": 51052,
     "tmdb_type": "movie"
@@ -2384,7 +2361,7 @@
     "original_title": "Better Watch Out",
     "year": "2017",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/11/251110_0000_sendung_nsf/1/251110_0000_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/better-watch-out-movie-100/better-watch-out-100",
+    "url_website": "https://www.zdf.de/filme/better-watch-out-movie-100",
     "plot": "Weihnachten steht vor der Tür und auch in einem kleinen, ruhigen Vorort stimmt man sich schon mal auf die Festzeit ein. Die beiden Jungs Luke und Garrett haben jedoch anderes im Sinn: Die möchten am liebsten gruselige Horrorfilme mit ihrer Babysitterin Ashley schauen, als sie für einen Abend allein gelassen werden. Und alles deutet darauf hin, dass der Abend tatsächlich so verläuft, wie sie es sich vorgestellt haben. Doch dann verschafft sich ein ungebetener Gast Zugang zum Haus und droht damit, für Chaos zu sorgen. Der Eindringling hat allerdings die Rechnung ohne Luke und Garrett gemacht – die zwei Knirpse drehen nämlich den Spieß kurzerhand um und nehmen ihn gefangen. Kurz darauf verwandelt sich das festlich dekorierte Heim in ein blutiges Schlachtfeld voll tückischer Fallen…",
     "mediathek_desc": "Luke ist heimlich in seine Babysitterin Ashley verliebt, die am Abend vor Weihnachten auf ihn aufpassen soll. Doch die Nacht verläuft alles andere als friedlich.",
     "director": "Chris Peckover",
@@ -2401,8 +2378,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1762729500,
-    "isNew": false,
+    "timestamp": 1797202800,
+    "isNew": true,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
   },
@@ -2770,7 +2747,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796827312,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 404378,
     "tmdb_type": "movie"
   },
@@ -3590,33 +3567,6 @@
     "tmdb_id": 1081663,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0yNF8yMC0xNS1NRVNa"
-  },
-  {
-    "title": "Dahlmanns letzte Bescherung",
-    "search": "Dahlmanns letzte Bescherung",
-    "original_title": "Dahlmanns letzte Bescherung",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251222_2015_sendung_fdw/1/251222_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/dahlmanns-letzte-bescherung-movie-100",
-    "plot": "Alfons Dahlmann erfolgreicher Unternehmer und Gründer der Fleisch- und Wurstwarenfabrik Dahlmann, lädt seine drei erwachsenen Kinder Leander, Therese und Jochen samt Anhang über die Weihnachtsfeiertage in sein Jagdschloss in den Bergen ein. Zur Überraschung aller steht auch Alfons' ärgster Konkurrent, Leonard Windemeyer auf der Gästeliste. Alfons verkündet den Anwesenden, dass er sich zum Jahresende aus der Firma zurückziehen wird",
-    "mediathek_desc": "Alle Jahre wieder versammelt Unternehmer Alfons Dahlmann die Familie in der verschneiten Villa. Dieses Weihnachten will er seine Nachfolge verkünden. Doch am nächsten Morgen ist er tot.",
-    "director": "Isabel Braak",
-    "actors": [
-      "Heino Ferch",
-      "Ulrike C. Tscharre",
-      "Jürgen Vogel"
-    ],
-    "rating": "6.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/mAlHjuEzD9Xx9fa9ShEVY0vLtWl.jpg",
-    "genres_list": [
-      "Komödie",
-      "Krimi"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796194784,
-    "isNew": false,
-    "tmdb_id": 1476281,
-    "tmdb_type": "movie"
   },
   {
     "title": "Dampfnudelblues. Ein Eberhoferkrimi",
@@ -5527,33 +5477,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMS0wNV8xMi0xNS1NRVo"
   },
   {
-    "title": "Der Eid",
-    "search": "Der Eid",
-    "year": "2016",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/21/05/210514_der_eid_spielfilm/2/210514_der_eid_spielfilm_2360k_p35v15.mp4",
-    "plot": "Finnur ist ein liebevoller Familienvater und ein erfolgreicher Herzchirurg in Reykjavík. Nur seine volljährige Tochter Anna macht ihm Sorgen; sie wohnt nicht mehr zu Hause und konzentriert sich lieber auf rauschende Partys als auf ihre Ausbildung. Als Anna sich dann auch noch in den äußerst zwielichtigen Óttar verliebt, droht sie noch tiefer abzurutschen. Der besorgte Finnur versucht alles, um Anna von Óttars schädlichem Einfluss fernzuhalten, doch gerät er dadurch selbst ins Fadenkreuz des Drogendealers Óttar und dessen Machenschaften. Unausweichlich sieht sich Finnur vor die Frage gestellt, wie weit er gehen muss, um seine Familie zu beschützen.",
-    "mediathek_desc": "Das Leben des Herzchirurgen Finnur gerät aus den Fugen, als sich seine Tochter Anna in einen Drogendealer verliebt. Bei dem Versuch, sie zu beschützen, gerät Finnur an seine Grenzen.",
-    "director": "Baltasar Kormákur",
-    "actors": [
-      "Baltasar Kormákur",
-      "Hera Hilmar",
-      "Gísli Örn Garðarsson"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/hYrPlsFlKIZT6SFbMSlHw59Xgms.jpg",
-    "genres_list": [
-      "Drama",
-      "Krimi",
-      "Thriller"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1574113500,
-    "isNew": false,
-    "tmdb_id": 346658,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-eid-100.html"
-  },
-  {
     "title": "Der Eisenhans",
     "search": "Der Eisenhans",
     "original_title": "Der Eisenhans",
@@ -6574,32 +6497,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-schatz-der-azteken-100.html"
   },
   {
-    "title": "Der Schatz im Silbersee",
-    "search": "Der Schatz im Silbersee",
-    "year": "1962",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/23/11/231112_der_schatz_im_silbersee_spielfilm/1/231112_der_schatz_im_silbersee_spielfilm_a1a2_3360k_p36v17.mp4",
-    "plot": "Winnetou und Old Shatterhand jagen hinter dem skrupellosen Ganoven Brinkley her, der mit aller Gewalt versucht, den sagenhaften Schatz im Silbersee zu finden. Mit Mord und Entführungen war es ihm gelungen, den Geheimplan für den Schatz in seine Hände zu bekommen. Die beiden Blutsbrüder nehmen die Verfolgung auf.",
-    "mediathek_desc": "Die beiden Freunde Winnetou und Old Shatterhand haben ihr erstes gemeinsames Abenteuer zu bestehen: Sie müssen den skrupellosen Colonel Brinkley und dessen Männer zur Strecke bringen.",
-    "director": "Harald Reinl",
-    "actors": [
-      "Lex Barker",
-      "Pierre Brice",
-      "Götz George"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/vvK9KaiZ9ZKdbjefN3KaUtKuLB3.jpg",
-    "genres_list": [
-      "Western",
-      "Abenteuer"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1654516500,
-    "isNew": false,
-    "tmdb_id": 5636,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/der-schatz-im-silbersee-100.html"
-  },
-  {
     "title": "Der Schut",
     "search": "Der Schut",
     "year": "1964",
@@ -6900,7 +6797,7 @@
     "original_title": "Der Weihnachtsstreik",
     "year": "2010",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251210_sony_0040_sendung_nsf/1/251210_sony_0040_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-weihnachtsstreik-movie-100/der-weihnachtsstreik-100",
+    "url_website": "https://www.zdf.de/filme/der-weihnachtsstreik-movie-100",
     "plot": "Nach Jahren, in denen sie alles für ihre Familie perfekt gemacht hat, sagt Joy Robertson \"Es reicht!\" und beschließt, über die Weihnachtszeit in den Streik zu treten.",
     "mediathek_desc": "Nach Jahren, in denen sie alles für ihre Familie perfekt gemacht hat, sagt Joy Robertson \"Es reicht!\" und beschließt, über die Weihnachtszeit in den Streik zu treten.",
     "director": "Robert Iscove",
@@ -6917,8 +6814,8 @@
       "TV-Film"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1765323600,
-    "isNew": false,
+    "timestamp": 1797341205,
+    "isNew": true,
     "tmdb_id": 74424,
     "tmdb_type": "movie"
   },
@@ -7080,7 +6977,7 @@
       "Komödie"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1219086003,
+    "timestamp": 1442859341,
     "isNew": false,
     "tmdb_id": 62570,
     "tmdb_type": "movie"
@@ -8348,7 +8245,7 @@
     "original_title": "Die Highligen Drei Könige",
     "year": "2015",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261205_sony_2315_sendung_nsf/1/261205_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/die-highligen-drei-koenige-movie-100/die-highligen-drei-koenige-100",
+    "url_website": "https://www.zdf.de/filme/die-highligen-drei-koenige-movie-100",
     "plot": "Drei ewig befreundete Kumpel, Ethan, Isaac und Chris, wollen wie immer zu Heiligabend - seitdem Ethans Eltern vor 14 Jahren an diesem Tag tödlich verunglückt sind - ein ordentliches Fass aufmachen. Ein Päckchen, das High Times garantiert, gibt Betsy ihrem Mann Isaac dazu mit auf den Weg. Nun gilt es nur noch den Nutcracka Ball zu finden - den Heiligen Gral unter den Weihnachtsfeten. Nebenbei versucht Ethan, sich mit seiner Exfreundin zu versöhnen und trifft dabei unter anderem auf Miley Cyrus.",
     "mediathek_desc": "Seit Kindertagen sind Ethan, Isaac und Chris unzertrennlich. Eine gemeinsame Weihnachtstradition verbindet sie seit Jahren. Doch nun steht ihr letztes gemeinsames Fest an.",
     "director": "Kyle Hunter",
@@ -8365,8 +8262,8 @@
       "Fantasy"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796508900,
-    "isNew": false,
+    "timestamp": 1797198000,
+    "isNew": true,
     "tmdb_id": 296100,
     "tmdb_type": "movie"
   },
@@ -9006,31 +8903,6 @@
     "tmdb_id": 371357,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0xMC0yNV8wMi0xMC1NRVNa"
-  },
-  {
-    "title": "Die Meute der Erben",
-    "search": "Die Meute der Erben",
-    "year": "2001",
-    "video_url": "https://ctv-videos.daserste.de/int/2024/01/08/db16fe2c-4a89-476b-91e7-9732d7712b97/JOB_582468__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Der auf den ersten Blick etwas grantig wirkende, aber im Grunde doch recht liebenswerte Ex-Bauunternehmer Arno Adelmann lebt förmlich auf, als er seine Nachbarin, die junge Apothekerin Ina, und deren kleine Tochter Caro vorübergehend in seiner Villa aufnimmt. Adelmanns intrigante Töchter und deren Ehegatten sind jedoch überzeugt, dass der eigensinnige Alte lediglich im Begriff ist, sein Vermögen an eine ausgekochte Erbschleicherin zu verschleudern. Und so beantragen sie vor Gericht seine Entmündigung. Doch der alte Adelmann ist nicht auf den Kopf gefallen.",
-    "mediathek_desc": "Spielfilm Deutschland 2000 Ex-Bauunternehmer Arno Adelmann lebt auf, als er seine Nachbarin Ina,und deren kleine Tochter Caro vorübergehend in seiner Villa aufnimmt. Doch seine intriganten Töchter haben Angst um ihr Erbe und beantragen vor Gericht seine Entmündigung. Mit Günter Pfitzmann, Catherine Flemming, Henriette Confurius u.a. | Buch: Scarlett Kleint und Michael Illner | Regie: Ulrich König",
-    "director": "Ulrich König",
-    "actors": [
-      "Günter Pfitzmann",
-      "Catherine Flemming",
-      "Veronika Fitz"
-    ],
-    "rating": "4.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/aig4XylYDsP72tD9c6duuYNT9HT.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1707965521,
-    "isNew": false,
-    "tmdb_id": 298733,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMS0xOV8wMS01MC1NRVo"
   },
   {
     "title": "Die Misswahl",
@@ -10476,7 +10348,7 @@
       "Drama"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797275700,
+    "timestamp": 1797275680,
     "isNew": true,
     "tmdb_id": 4762,
     "tmdb_type": "movie"
@@ -10710,32 +10582,6 @@
     "tmdb_id": 268550,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/dora-heldt-herzlichen-glueckwunsch-sie-haben-gewonnen-movie-100"
-  },
-  {
-    "title": "Dora Heldt: Unzertrennlich",
-    "search": "Dora Heldt: Unzertrennlich",
-    "year": "2014",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/05/210501_1215_sendung_sof/4/210501_1215_sendung_sof_3360k_p36v15.mp4",
-    "plot": "Buchhändlerin Christine hat den Blues: Ihr 40. Geburtstag steht bevor, und ihre Affäre mit Richard läuft auch nicht rund. Richard ist verheiratet und macht keinerlei Anstalten, sich von seiner Frau zu trennen. Zu allem Überfluss kann Christine ihren Kummer nicht einmal mit ihrer besten Freundin Doro teilen, weil sie die Affäre vor ihr geheim hält.",
-    "mediathek_desc": "Buchhändlerin Christine hat den Blues: Ihr 40. Geburtstag steht bevor, und ihre Affäre läuft auch nicht rund. Er ist verheiratet und macht keine Anstalten, daran etwas zu ändern.",
-    "director": "Mark von Seydlitz",
-    "actors": [
-      "Julia Stinshoff",
-      "Markus Majowski",
-      "Judy Winter"
-    ],
-    "rating": "3.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/4DQm5Zbyripc5Gqol1x0sSztlu4.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789214400,
-    "isNew": false,
-    "tmdb_id": 260777,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/dora-heldt-unzertrennlich-movie-100"
   },
   {
     "title": "Dora Heldt: Wind aus West mit starken Böen",
@@ -12123,7 +11969,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796854171,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1824857,
     "tmdb_type": "movie"
   },
@@ -12539,7 +12385,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796817300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 34149,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzVmNjY5OWVhLTMxNWQtNGVhOC05ODE3LTZkZGFiMTc1MGYxN19nYW56ZVNlbmR1bmc"
@@ -12729,34 +12575,6 @@
     "tmdb_id": 384392,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOS0xM18wMC01NS1NRVNa"
-  },
-  {
-    "title": "Eine fast perfekte Bescherung",
-    "search": "Eine fast perfekte Bescherung",
-    "original_title": "Eine fast perfekte Bescherung",
-    "year": "2025",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/25/12/251214_2015_sendung_sof/1/251214_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/eine-fast-perfekte-bescherung-movie-100",
-    "plot": "Als an Heiligabend eine Weltkriegsbombe entschärft werden muss, werden die Leute aus der Umgebung in einer Turnhalle untergebracht. Dort treffen nun Menschen aufeinander, die sich sonst nie begegnet wären. Aufgrund der vielen Schicksale etwas episodisch, aber gerade wegen des gut zusammengestellten Ensembles  sehenswert.",
-    "mediathek_desc": "Ausgerechnet an Weihnachten müssen die Anwohner des Berliner Landwehrkanals wegen eines Bombenfunds evakuiert werden und Heiligabend in einer kalten Turnhalle verbringen.",
-    "director": "Ulli Baumann",
-    "actors": [
-      "Christine Eixenberger",
-      "Steve Windolf",
-      "Andrea L'Arronge"
-    ],
-    "rating": "8.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/rRgh3cOwkZG6MVrLmsEMHOWHRtG.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796471100,
-    "isNew": false,
-    "tmdb_id": 1580654,
-    "tmdb_type": "movie"
   },
   {
     "title": "Eine ganz private Affäre",
@@ -13560,6 +13378,32 @@
     "url_website": "https://www.3sat.de/film/spielfilm/es-ist-nur-eine-phase-hase-100.html"
   },
   {
+    "title": "Es kommt noch besser",
+    "search": "Es kommt noch besser",
+    "original_title": "Es kommt noch besser",
+    "year": "2015",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/18/09/180916_2146_sendung_fis/3/180916_2146_sendung_fis_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/es-kommt-noch-besser-movie-100",
+    "plot": "Die Firma \"Mode Pirsch\" hat alle Trends verschlafen, der Onlineauftritt kommt Jahre zu spät. Leidtragende sind die Mitarbeiter. Es trifft nach dreißig Jahren Betriebszugehörigkeit auch Chefsekretärin Ina Becker. Der Gang ins Jobcenter ist für die nicht sehr selbstbewusste Fünzigjährige demütigend. Vom Mann für eine Jüngere verlassen und hoch verschuldet, muss sie Geld verdienen. Im Kurs \"B.1.3.\" bei Sven Selig soll sie lernen, wie man sich bewirbt, neu orientiert und den Marktwert steigert. Hier prallt sie auf \"Hartzer\" wie Enno die weder etwas zu verlieren, noch etwas zu gewinnen haben - und auf ihren Exchef Walter, der rechtzeitig seine Schäfchen ins Trockene gebracht hat und nur mal schauen will, wie man Zeit sinnvoller totschlägt…",
+    "mediathek_desc": "Die 55-jährige Chefsekretärin Ina Becker verliert durch Insolvenz ihres Unternehmens ihren langjährigen Job und muss sich beruflich neu orientieren. Alles scheint aussichtslos.",
+    "director": "Florian Froschmayer",
+    "actors": [
+      "Andrea Sawatzki",
+      "Florence Kasumba",
+      "Maximilian Brückner"
+    ],
+    "rating": "10.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/judGx1sL4h2rQPrb2r1D0DM35qQ.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1796556685,
+    "isNew": false,
+    "tmdb_id": 339633,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Eureka",
     "search": "Eureka",
     "original_title": "Eureka",
@@ -13871,6 +13715,92 @@
     "tmdb_id": 399733,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yOF8xNS0xNS1NRVo"
+  },
+  {
+    "title": "Fantomas",
+    "search": "Fantomas",
+    "original_title": "Fantomas",
+    "year": "1964",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1525_sendung_ftm/1/220604_1525_sendung_ftm_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/video/filme/fantomas-movie-100/fantomas-104",
+    "plot": "Als Mann mit tausend Masken narrt Verbrechergenie Fantomas die französische Öffentlichkeit. Kommissar Juve beruhigt die Bevölkerung in einer TV-Ansprache. Als Journalist Fandor in einem imaginären Interview Fantomas lächerlich macht, reagiert der auf seine Art und begeht in der Maske Juves und Fandors mehrere Verbrechen. Der Kommissar und der Journalist landen hinter Gittern, wo sie Fantomas persönlich befreit. Juve und Fandor drehen den Spieß um und jagen Fantomas, der in einem Flugboot entkommt.",
+    "mediathek_desc": "Der geheimnisvolle und zugleich geniale Verbrecher Fantomas treibt in Paris sein Unwesen. Dicht auf seinen Fersen befindet sich der chaotische, aber hartnäckige Kommissar Juve.",
+    "director": "André Hunebelle",
+    "actors": [
+      "Jean Marais",
+      "Louis de Funès",
+      "Mylène Demongeot"
+    ],
+    "rating": "6.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/7elwq2lR1IqjXNqfZKwki9PJoG0.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi",
+      "Abenteuer"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1654349100,
+    "isNew": false,
+    "tmdb_id": 1871,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Fantomas bedroht die Welt",
+    "search": "Fantomas bedroht die Welt",
+    "original_title": "Fantomas bedroht die Welt",
+    "year": "1967",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1840_sendung_ftm/1/220604_1840_sendung_ftm_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/video/filme/fantomas-bedroht-die-welt-movie-100/fantomas-bedroht-die-welt-100",
+    "plot": "Fantomas-Alarm bei Scotland Yard! Fantomas, der Mann mit den tausend Masken, hat sich auf einem Schloss am schottischen Loch Ness niedergelassen, von dem aus er seine kriminellen Machenschaften steuert: Er erpresst von den reichsten Männern der Welt eine \"Sondersteuer\" - Diamanten. Der erste Zahlungsverweigerer wird sogleich eiskalt umgebracht und die Herren von Scotland Yard sind gezwungen, seinen erbittertsten und erfahrensten Gegner - Kommissar Juve und sein Team zu Hilfe zu rufen. Schon am ersten Abend wird der Kriminalist Juve Zeuge eines unglaublichen Vorfalls, der ihn an seinem Verstand zweifeln lässt und ihn wieder mal an den Rand des Wahnsinns treibt ... Diesmal soll ihm Fantomas nicht entkommen!",
+    "mediathek_desc": "Fantomas-Alarm bei Scotland Yard! Fantomas, der Mann mit den tausend Masken, hat sich auf einem schottischen Schloss niedergelassen, von dem aus er seine kriminellen Machenschaften steuert.",
+    "director": "André Hunebelle",
+    "actors": [
+      "Jean Marais",
+      "Louis de Funès",
+      "Mylène Demongeot"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/dyKn3VcnLQn61HfF26JOZ7qGgw4.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi",
+      "Abenteuer",
+      "Fantasy"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1654360800,
+    "isNew": false,
+    "tmdb_id": 1875,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Fantomas gegen Interpol",
+    "search": "Fantomas gegen Interpol",
+    "original_title": "Fantomas gegen Interpol",
+    "year": "1965",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1705_sendung_ftm/1/220604_1705_sendung_ftm_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/video/filme/fantomas-gegen-interpol-movie-100/fantomas-gegen-interpol-100",
+    "plot": "Ein Jahr nachdem Kommissar Juve dafür sorgte, dass Fantomas die Welt nicht mehr in Angst und Schrecken versetzt, wird er zum Ritter der Ehrenlegion geschlagen. Der Ruhm ist jedoch nur von kurzer Dauer, denn Fantomas schlägt nämlich wieder zu. Er entführt einen hochrangigen Wissenschaftler um die Weltmacht an sich zu reißen. Allerdings braucht er dazu auch Professor Lefèbvre, der den Journalisten Fandor auf eine Idee bringt. Er verkleidet sich als Lefèbvre um Fantomas in eine Falle zu locken. Anfangs wusste Juve jedoch nicht Bescheid, und so kommt es zu einigen Komplikationen, vor allem als alle Beteiligten plötzlich die Gefangenen von Fantomas sind.",
+    "mediathek_desc": "Noch immer ist Fantomas, der wahnsinnige Meister der Verwandlung, auf freiem Fuß und plant rücksichtslos, die alleinige Weltherrschaft an sich zu reißen.",
+    "director": "André Hunebelle",
+    "actors": [
+      "Jean Marais",
+      "Louis de Funès",
+      "Mylène Demongeot"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/gSgf9LrNG0G8kZSMU9rhu2gYOJy.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi",
+      "Abenteuer",
+      "Fantasy"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1654355100,
+    "isNew": false,
+    "tmdb_id": 1870,
+    "tmdb_type": "movie"
   },
   {
     "title": "Fast perfekte Weihnachten",
@@ -15472,7 +15402,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796843732,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1121956,
     "tmdb_type": "movie"
   },
@@ -16097,7 +16027,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1796891553,
-    "isNew": true
+    "isNew": false
   },
   {
     "title": "Heartbeast",
@@ -16388,7 +16318,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -16549,31 +16479,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS85MDMyY2ZiMC1hZjQ3LTRkM2UtYTJmNS03YWFkNTk5YTg4NjdfZ2FuemVTZW5kdW5n"
   },
   {
-    "title": "Hilfe, wir sind offline!",
-    "search": "Hilfe, wir sind offline!",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/04/210420_2015_sendung_fis/4/210420_2015_sendung_fis_3360k_p36v15.mp4",
-    "plot": "Heike ist genervt, dass ihr Gatte Klaus  und ihre beiden Kinder sich von Smartphones und Computern 24 Stunden am Tag abhängig machen. Nicht nur das Familienleben leidet, auch das Konto wird von Onlinediensten geplündert. Kurzerhand kassiert sie die Hardware und den Internet-Router ein und verbannt alles unter großem Protest der Familie für einen Monat lang im Heizungskeller. Unter diesen Umständen wird sich schon bald wieder ein „normales“ Familienleben einstellen, wenn auch das Konto dadurch nicht wieder gefüllt wird. Den Umfang ihrer Aktion bekommt Heike dann aber selbst zu spüren. Nix mehr mit schnellen Nachrichten von Smartphone zu Smartphone, die Kinder verlieren ihre sozialen Kontakte und müssen anderweitig beschäftigt werden. Erst als Klaus seinen Job verliert, weil er nicht mehr ständig erreichbar ist, lenkt Heike ein. Doch der Erfolg ist nicht ausgeblieben: am Rande von Berlin ist eine Art „gallisches Dorf“ entstanden – auch die Nachbarn gehen offline.",
-    "mediathek_desc": "Heike ist genervt, dass ihr Gatte Klaus und ihre beiden Kinder 24 Stunden am Tag abhängig sind von Smartphones und Computern. Darunter leidet das Familienleben ordentlich.",
-    "director": "Ingo Rasper",
-    "actors": [
-      "Nina Kunzendorf",
-      "Christoph M. Ohrt",
-      "Anna-Lena Schwing"
-    ],
-    "rating": "5.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/isTR2GhTVb0koEiScRfIP7kQ2hk.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788863456,
-    "isNew": false,
-    "tmdb_id": 368629,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/hilfe-wir-sind-offline-movie-100"
-  },
-  {
     "title": "Hochzeit auf Immenhof",
     "search": "Hochzeit auf Immenhof",
     "year": "1956",
@@ -16705,8 +16610,8 @@
       "Familie"
     ],
     "channel": "ARD",
-    "timestamp": 1777198500,
-    "isNew": false,
+    "timestamp": 1798372200,
+    "isNew": true,
     "tmdb_id": 337187,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMS0wNl8xNS0zNS1NRVo"
@@ -17393,7 +17298,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796901876,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 663991,
     "tmdb_type": "movie"
   },
@@ -18337,6 +18242,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - Der Morgen stirbt nie",
+    "search": "James Bond 007 - Der Morgen stirbt nie",
+    "original_title": "James Bond 007 - Der Morgen stirbt nie",
+    "year": "1997",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_der_morgen_stirbt_nie_spf/5/261201_1000_007_der_morgen_stirbt_nie_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---der-morgen-stirbt-nie-movie-100/james-bond-007---der-morgen-stirbt-nie-102",
+    "plot": "Der britische Medienmogul Carver will durch Manipulation und Intrigen England in einen Krieg mit China stürzen, denn schlechte Nachrichten bringen Geld. Nur James Bond kann ihn davon abhalten, durch seine Medienpräsenz einer der mächtigsten Männer der Welt zu werden.",
+    "mediathek_desc": "Während James Bond einen illegalen Waffenbasar von Terroristen überwacht, identifiziert er den sogenannten Techno-Terroristen Henry Gupta, der einen gestohlenen amerikanischen GPS-Encoder kauft.",
+    "director": "Roger Spottiswoode",
+    "actors": [
+      "Pierce Brosnan",
+      "Jonathan Pryce",
+      "Michelle Yeoh"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/tDfR8AXJO1MglZm1o1BewO22Y7u.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1476735300,
+    "isNew": false,
+    "tmdb_id": 714,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "James Bond 007 - Der Spion, der mich liebte",
     "search": "James Bond 007 - Der Spion, der mich liebte",
     "original_title": "James Bond 007 - Der Spion, der mich liebte",
@@ -18365,6 +18298,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - Die Welt ist nicht genug",
+    "search": "James Bond 007 - Die Welt ist nicht genug",
+    "original_title": "James Bond 007 - Die Welt ist nicht genug",
+    "year": "1999",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_007_die_welt_ist_nicht_genug_spf/4/261201_007_die_welt_ist_nicht_genug_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---die-welt-ist-nicht-genug-movie-100/james-bond-007---die-welt-ist-nicht-genug-102",
+    "plot": "Im Hauptquartier des britischen Geheimdienstes kommt Öl-Multi Sir Robert King bei einem Bombenanschlag ums Leben. Agent 007 soll den Mörder entlarven und gleichzeitig Elektra, die bildhübsche Erbin des Milliarden-Imperiums, vor berüchtigten internationalen Terroristen beschützen.",
+    "mediathek_desc": "Nach der Ermordung ihres Vaters, des Ölmagnaten Sir Robert King, wird Elektra King unter den Schutz von James Bond gestellt.",
+    "director": "Michael Apted",
+    "actors": [
+      "Pierce Brosnan",
+      "Sophie Marceau",
+      "Robert Carlyle"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/fdWolbQxwloXsoAlTpn9NlbwrO3.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1477340100,
+    "isNew": false,
+    "tmdb_id": 36643,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "James Bond 007 - GoldenEye",
     "search": "James Bond 007 - GoldenEye",
     "original_title": "James Bond 007 - GoldenEye",
@@ -18390,6 +18351,34 @@
     "timestamp": 1476130500,
     "isNew": false,
     "tmdb_id": 710,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "search": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "original_title": "James Bond 007 - Im Geheimdienst Ihrer Majestät",
+    "year": "1969",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_im_geheimdienst_spf/11/261201_1000_007_im_geheimdienst_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---im-geheimdienst-ihrer-majestaet-movie-100/james-bond-007---im-geheimdienst-ihrer-majestaet-102",
+    "plot": "Im Urlaub kann James Bond die junge Tracy Draco gerade noch davon abbringen, sich umzubringen. Ihr Vater, ein mächtiger Gangsterboss macht daraufhin 007 ein Angebot. Er erhält wichtige Informationen über seinen Erzfeind Blofeld, sollte er Tracy heiraten.",
+    "mediathek_desc": "Während James Bond seinen Erzfeind Ernst Stavro Blofeld, den Anführer von Spectre, verfolgt, rettet er die junge Tracy vor dem Ertrinken.",
+    "director": "Peter R. Hunt",
+    "actors": [
+      "George Lazenby",
+      "Diana Rigg",
+      "Telly Savalas"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/6DBLzErXDrPSqUEXSUDk0IQslLv.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1452117600,
+    "isNew": false,
+    "tmdb_id": 668,
     "tmdb_type": "movie"
   },
   {
@@ -21025,7 +21014,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796855707,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 10697,
     "tmdb_type": "movie"
   },
@@ -21188,8 +21177,8 @@
     "search": "Magic Mike",
     "original_title": "Magic Mike",
     "year": "2012",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261010_2015_sendung_nsf/3/261010_2015_sendung_nsf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/magic-mike-movie-100/magic-mike-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261010_2015_sendung_nsf/3/261010_2015_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/magic-mike-movie-100",
     "plot": "Wenn die Sonne untergeht, geht die Party im Xquisite, dem Stripclub von Dallas, erst richtig los. Der ehemalige Tänzer hat sich mit dem Club einen Traum erfüllt und Xquisite zu einer exqusiten Anlaufstelle für Nachtschwärmer aufgebaut. Sein bestes Pferd im Stall ist Magic Mike, der eigentlich Mike Martingano heißt und den Club mit seinem Waschbrettbauch regelmäßig zum Beben bringt. Heimlich träumt Mike, der nebenbei als Dachdecker arbeitet, jedoch davon, sich als Handwerker selbständig zu machen. Eines Tages lernt er auf einer Baustelle The Kid kennen, einen rastlosen Jungen, der nichts mit sich anzufangen weiß und bei seiner älteren Schwester Paige lebt. Mike nimmt The Kid unter seine Fittiche und führt ihn in die Welt des Strippens, des exklusiven Partymachens und des schnellen Geldes ein. Doch diese Welt hat auch ihre Schattenseiten...",
     "mediathek_desc": "Der 19-jährige Adam ist von Mike ziemlich beeindruckt. Als erfolgreicher Stripper verdient er sich als Magic Mike im \"Xquisite\" eine goldene Nase und nimmt ihn schnell unter seine Fittiche.",
     "director": "Steven Soderbergh",
@@ -21205,8 +21194,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1791656100,
-    "isNew": false,
+    "timestamp": 1797192300,
+    "isNew": true,
     "tmdb_id": 77930,
     "tmdb_type": "movie"
   },
@@ -21863,6 +21852,34 @@
     "tmdb_id": 290894,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzg2YWNmYmY4LTVjNWYtNGNiYS05ODRhLWZhN2Y1ZmI0Y2ZlMV9nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Mein Schwiegervater, der Camper",
+    "search": "Mein Schwiegervater, der Camper",
+    "original_title": "Mein Schwiegervater, der Camper",
+    "year": "2019",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/12/26/DEGSM853905/DEGSM853905_3939048_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzNlOGQ4ZDFhLWYzNmMtNDBkOC05ZTE3LTY2MWYxNDUxMjkzZF9nYW56ZVNlbmR1bmc",
+    "plot": "Der erfolgreiche Anwalt für Familienrecht Markus  träumt schon lange von einer eigenen Familie. Als er von der Schwangerschaft seiner Urlaubsliebe Lena erfährt, scheint dieser Traum auch zum Greifen nahe, doch da kennt Markus noch nicht Lenas Vater Hartmut. Dem „König“ vom Campingplatz kann es der Familienanwalt nämlich von vorneherein nicht recht machen, gibt es für Hartmut doch keinen besseren Schwiegersohn als Lenas Ex Rolf dem Sohn des verstorbenen Campingplatzbesitzers. Und niemand schlechteren als so einen ollen Winkeladvokaten. Bei der Feier zu Hartmuts 50. Geburtstag kommt es schlussendlich zum Showdown zwischen dem scheinbar perfekten Camper, Gärtner und Vater auf der einen Seite und dem jungen, unsicheren Familienanwalt, der sich, um besser zu wirken, unaufhörlich in Notlügen verstrickt.",
+    "mediathek_desc": "Spielfilm Deutschland 2019 Markus (Oliver Wnuk) ist der manngewordene Traum vieler Schwiegermütter: Er sieht gut aus, ist ein erfolgreicher Anwalt und wünscht sich eine Familie. Als seine neue Flamme Lena (Birte Hanusrichter) auf Anhieb ungeplant schwanger wird, wähnt sich Markus unverhofft am Ziel....",
+    "director": "Holger Haase",
+    "actors": [
+      "Henning Baum",
+      "Oliver Wnuk",
+      "Birte Hanusrichter"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/yAKPi16XOfkyfVv7XfxlwphLvan.jpg",
+    "genres_list": [
+      "Komödie",
+      "TV-Film",
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798389000,
+    "isNew": true,
+    "tmdb_id": 649348,
+    "tmdb_type": "movie"
   },
   {
     "title": "Mein Schwiegervater, der Stinkstiefel",
@@ -23370,8 +23387,8 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1770723000,
-    "isNew": false,
+    "timestamp": 1798383000,
+    "isNew": true,
     "tmdb_id": 989739,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL211dHRlci1rdXR0ZXIta2luZC8yMDI1LTA2LTEzXzIwLTE1LU1FU1o"
@@ -23724,7 +23741,7 @@
     "original_title": "Nenn' mich einfach Nikolaus",
     "year": "2001",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251209_sony_0115_sendung_nsf/1/251209_sony_0115_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/nenn-mich-einfach-nikolaus-movie-100/nenn-mich-einfach-nikolaus-100",
+    "url_website": "https://www.zdf.de/filme/nenn-mich-einfach-nikolaus-movie-100",
     "plot": "Lucy Collins ist Produzentin bei einem Home-Shopping-Kanal. Das Weihnachtsfest steht vor der Tür und Lucy sucht den idealen Nikolaus-Darsteller. Als sie einen Schauspieler namens Nick verpflichtet, bekommt sie mehr als sie sich jemals vorgestellt hat. Nick ist nämlich der einzig wahre und wirkliche Nikolaus. Doch der hat ein Problem: Nach 200 Jahren steht seine Ablösung an und er muss dringend einen Nachfolger präsentieren. Schafft er es nicht, dann drohen unvorhersehbare Konsequenzen für die Welt. Aber Nick hat eine Idee: Wie wäre es, wenn Lucy seinen Job übernehmen würde?",
     "mediathek_desc": "Lucy Cullins, erfolgreiche Produzentin eines Home-Shopping-Kanals, engagiert kurz vor Weihnachten einen Schauspieler namens Nick als Nikolaus. Was sie nicht weiß: Er ist der echte Weihnachtsmann.",
     "director": "Lisa Sanderson",
@@ -23740,8 +23757,8 @@
       "Familie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1765239300,
-    "isNew": false,
+    "timestamp": 1797122100,
+    "isNew": true,
     "tmdb_id": 17007,
     "tmdb_type": "movie"
   },
@@ -25007,32 +25024,6 @@
     "tmdb_id": 4695,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/pappa-ante-portas-100.html"
-  },
-  {
-    "title": "Paradies 505. Ein Niederbayernkrimi",
-    "search": "Paradies 505. Ein Niederbayernkrimi",
-    "year": "2013",
-    "video_url": "https://cdn-storage.br.de/a2/26/a226a54b-d066-47ba-beed-c4a0b3200542/a226a54b-d066-47ba-beed-c4a0b3200542_X.mp4",
-    "plot": "Ein Zeh ragt aus der Erde: lackiert und zugehörig zu einer weiblichen Leiche, neben der Niedernussdorfer Gemeindegrenze verbuddelt. Das ganze Dorf ist in Aufruhr. Polizeihauptkommissarin Gisela Wegmeyer sieht sich erneut gezwungen, den Straubinger Kriminalhauptkommissar Lederer zu alarmieren. Die Spur führt ins \"Paradies 505\", ein Wellnesscenter. In die Ermittlungen eingebunden sind Giselas Männer vom Polizeirevier: Richie, Schorsch und Erwin, die Lederer einmal mehr zur Verzweiflung treiben.",
-    "mediathek_desc": "Die Polizisten Schorsch, Erwin und Richi trauen ihren Ohren nicht, als die Niedernussdorfer Jungs Olli und Beppo aufgeregt von ihrer Entdeckung im Wald berichten: einem aus der Erde ragenden Zeh. Zugehörig dazu: der Leichnam einer jungen Frau - und das zwei Meter neben der Gemeindegrenze....",
-    "director": "Max Färberböck",
-    "actors": [
-      "Johanna Bittenbinder",
-      "Florian Karlheim",
-      "Christiane Blumhoff"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/bRqitUKoY9LVaIsVrZQ0Lh1NJDa.jpg",
-    "genres_list": [
-      "Krimi",
-      "TV-Film"
-    ],
-    "channel": "BR",
-    "timestamp": 1788632100,
-    "isNew": false,
-    "tmdb_id": 290911,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxNldPMDA4OTA0QTA"
   },
   {
     "title": "Parasite",
@@ -26377,7 +26368,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796813339,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1424569,
     "tmdb_type": "movie"
   },
@@ -27835,7 +27826,7 @@
     "title": "Sophie kocht",
     "search": "Sophie kocht",
     "year": "2015",
-    "video_url": "https://pd-videos.daserste.de/int/2024/08/26/DEGSM546509/DEGSM546509_3050493_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2026/12/20/DEGSM546509/DEGSM546509_3927413_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Ihr Sexleben? Eingeschlafen! Ihre Tochter Nina und die Zwillinge Ben und Max? Schwer zu zähmen! Auch Hubertus steht eher im Weg als an ihrer Seite. Hallo Midlife-Crisis! Dabei bräuchte Sophie mehr als die Hilfe ihrer Mutter Ellen . Denn das, was sie in ihrer Catering-Küche kocht, finden die Reichen und Schönen echt lecker. Und Popcasanova Marc würde gern Sophie selbst vernaschen. Jetzt kocht Hubertus…",
     "mediathek_desc": "Spielfilm Deutschland 2015\r\n\r\nDrei Jahre noch, dann wird sie 40: Sophie (Annette Frier) packt langsam die Angst. Eigentlich sollte sie zufrieden sein und alles fest im Griff haben: drei heranwachsende Kinder, eine kleine Catering-Agentur, ein großes Bauernhaus und einen beruflich einigermaßen erfolgreichen Ehemann, Hubertus (Hans-Jochen Wagner). Doch irgendwie hat das Leben seine Spannung verloren\n.....",
     "director": "Ben Verbong",
@@ -27850,11 +27841,11 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1724796600,
-    "isNew": false,
+    "timestamp": 1797813000,
+    "isNew": true,
     "tmdb_id": 341418,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yOF8wMC0xMC1NRVNa"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzBlMTMwMTkyLTllMmUtNGI4OS04NDRlLTEzZDZhNGI3MGY5M19nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Sorry We Missed You",
@@ -29834,7 +29825,7 @@
     "original_title": "Tokyo Godfathers",
     "year": "2003",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/12/241208_sony_2140_sendung_nsf/3/241208_sony_2140_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/animation/tokyo-godfathers-movie-100/tokyo-godfathers-100",
+    "url_website": "https://www.zdf.de/animation/tokyo-godfathers-movie-100",
     "plot": "Der Alkoholiker Gin, die ehemalige Drag Queen Hana und die Ausreißerin Miyuki leben auf den Straßen Tokyos und davon, was der Müll des Nobelbezirks Shinjuku hergibt. An Heiligabend finden sie auf einer dieser Streiftouren hinter Müllsäcken ein ausgesetztes Mädchen im Säuglingsalter. Sie machen sich auf die Suche nach den Eltern, in deren Verlauf sie immer wieder mit ihrer eigenen Vergangenheit konfrontiert werden.",
     "mediathek_desc": "An Heiligabend finden drei Obdachlose – der Alkoholiker Gin, die Transfrau Hana und die jugendliche Ausreißerin Miyuki – ein verlassenes Baby und machen sich auf die Suche nach dessen Eltern.",
     "director": "Satoshi Kon",
@@ -29851,8 +29842,8 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1733690400,
-    "isNew": false,
+    "timestamp": 1797175800,
+    "isNew": true,
     "tmdb_id": 13398,
     "tmdb_type": "movie"
   },
@@ -31033,33 +31024,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Vater werden ist nicht schwer",
-    "search": "Vater werden ist nicht schwer",
-    "year": "2004",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/int/2024/02/06/DEGSM867713/DEGSM867713_2869513_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Eigentlich hat der Oberstudienrat Frank Fauster allen Grund, zufrieden zu sein: Er hat einen verantwortungsvollen Job als Gymnasialdirektor, ein hübsches Haus mit Garten, eine verständnisvolle Frau und einen aufgeweckten Sohn. Dennoch wird er von den ersten Symptomen einer Midlifecrisis geplagt. Seine Ehe mit Elisabeth ist eingefahren, und mit seinem Sohn Noah versteht er sich nicht allzu gut.",
-    "mediathek_desc": "Spielfilm Deutschland 2005 \r\n\r\nEigentlich hat der Oberstudienrat Frank Fauster (August Zirner) allen Grund, zufrieden zu sein: Er hat einen verantwortungsvollen Job als Gymnasialdirektor, ein hübsches Haus mit Garten, eine verständnisvolle Frau (Eva Kryll) und einen aufgeweckten Sohn (Florian Stetter). Dennoch wird er von den ersten Symptomen einer Midlife-Crisis geplagt. Seine Ehe mit Elisabeth i\n.....",
-    "director": "René Heisig",
-    "actors": [
-      "Heinz Baumann",
-      "August Zirner",
-      "Eva Kryll"
-    ],
-    "rating": "8.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/2X4tO5o3lpnfvSZjMuFerxgZ7CW.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie",
-      "Familie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1707353100,
-    "isNew": false,
-    "tmdb_id": 280845,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0wOF8wMS00NS1NRVo"
-  },
-  {
     "title": "Venus im vierten Haus",
     "search": "Venus im vierten Haus",
     "original_title": "Venus im vierten Haus",
@@ -31926,7 +31890,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796854180,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1167271,
     "tmdb_type": "movie"
   },
@@ -33176,31 +33140,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/wir-monster-100.html"
   },
   {
-    "title": "Wir bleiben Freunde",
-    "search": "Wir bleiben Freunde",
-    "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/05/210523_2015_sendung_sof/4/210523_2015_sendung_sof_a1a2_3360k_p36v15.mp4",
-    "plot": "Doro kann mal wieder nicht Nein sagen, und so nimmt sie ihren Ex-Mann Volker als Pflegefall auf Zeit bei sich zu Hause auf. Dabei ist sie gerade frisch verliebt in Moritz. Kann das gut gehen? Volker hat Arm und Bein in Gips, liegt fortan auf dem Sofa im ehemals gemeinsamen Haus und fühlt sich überaus wohl. Doro aber ist hin- und hergerissen zwischen liebevoller Fürsorge für Volker und ihrem neuen Freund Moritz. Der findet den Ex immer unerträglicher. Dabei sollen es nur fünf Tage sein, die der ziemlich bewegungsunfähige Volker bei Doro verbringt. Danach geht sie mit Moritz auf Reisen. Das war der Deal mit ihrer Tochter Katinka, sonst hätte sie ihn gar nicht aufgenommen. Volkers Wohnung hat keinen Fahrstuhl, Regina, seine Freundin und damaliger Trennungsgrund, ist im Urlaub, also blieb nur Doro. Irgendwie sind sie ja immer noch Familie.",
-    "mediathek_desc": "Doro kann mal wieder nicht Nein sagen, und so nimmt sie ihren Ex-Mann Volker als Pflegefall bei sich zu Hause auf. Dabei ist sie gerade frisch verliebt in Moritz.",
-    "director": "Hansjörg Thurn",
-    "actors": [
-      "Ulrike Kriener",
-      "Henry Hübchen",
-      "Marcel Hensema"
-    ],
-    "rating": "4.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/pyR841EUumGa7HqURuXaDYI9rU4.jpg",
-    "genres_list": [
-      "Romanze"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1788752228,
-    "isNew": false,
-    "tmdb_id": 829876,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/wir-bleiben-freunde-movie-100"
-  },
-  {
     "title": "Wir haben einen Deal",
     "search": "Wir haben einen Deal",
     "year": "2023",
@@ -33589,7 +33528,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796851740,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1339234,
     "tmdb_type": "movie"
   },
