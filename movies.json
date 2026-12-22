@@ -102,6 +102,32 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0xMi0zMV8wMy0wNS1NRVo"
   },
   {
+    "title": "2 für alle Fälle - Manche mögen Mord",
+    "search": "2 für alle Fälle - Manche mögen Mord",
+    "original_title": "2 für alle Fälle - Manche mögen Mord",
+    "year": "2012",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/11/25/DEGSM336240/DEGSM336240_33032_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzY1MjM0NjZiLTJjNzctNDNjZi04Yjk5LTNjNzNhZTU4ODIyZV9nYW56ZVNlbmR1bmc",
+    "plot": "Exkommissar Piet  reist mit Anhang in den Harz, wo Halbbruder Hannes seiner Band einen Gig besorgt hat. Heiratsschwindler Hannes ist beunruhigt, als ein \"Berufskollege\" plötzlich stirbt: Beide waren an Millionärin Anette dran",
+    "mediathek_desc": "Spielfilm Deutschland 2011 Es gibt nicht viel, womit man den Husumer Ex-Kommissar Piet Becker (Jan Fedder) hinterm Deich hervorlocken kann....",
+    "director": "Christoph Schnee",
+    "actors": [
+      "Jan Fedder",
+      "Axel Milberg",
+      "Nina Petri"
+    ],
+    "rating": "2.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/wZr3Uj6KurDwahvHocQ66h43QZ.jpg",
+    "genres_list": [
+      "Krimi"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798024200,
+    "isNew": true,
+    "tmdb_id": 306925,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "22 Kugeln - Die Rache des Profis",
     "search": "22 Kugeln - Die Rache des Profis",
     "year": "2010",
@@ -544,7 +570,7 @@
       "Sonstige"
     ],
     "channel": "ZDF",
-    "timestamp": 1797677896,
+    "timestamp": 1797890896,
     "isNew": true,
     "tmdb_id": 770409,
     "tmdb_type": "movie"
@@ -1243,8 +1269,8 @@
     "search": "Ambulance",
     "original_title": "Ambulance",
     "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261214_2215_sendung_spf/1/261214_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/ambulance-movie-100/ambulance-102",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261214_2215_sendung_spf/1/261214_2215_sendung_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/ambulance-movie-100",
     "plot": "Will Sharp sieht sich in einer ausweglosen Lage: Um seiner schwerkranken Frau eine lebensrettende Operation bezahlen zu können, benötigt er finanzielle Unterstützung. In seiner Verzweiflung wendet er sich an seinen Adoptivbruder Danny, der ihn zu einer riskanten Aktion überredet. Gemeinsam beabsichtigen sie einen Bankraub durchzuziehen, an dessen Ende satte 32 Millionen Dollar warten. Der Plan scheint nahezu perfekt zu sein. Allerdings laufen die Dinge kurz vor der finalen Flucht aus dem Ruder. In einem Rettungswagen wollen Will und Danny vor ihren Verfolgern fliehen und ahnen nicht, dass sie einen angeschossenen Cop und Rettungssanitäterin Cam an Bord haben. Die Hetzjagd durch Los Angeles entwickelt sich für alle Beteiligten zum wahren Überlebenskampf, in dem es um Leben und Tod geht - und die Polizei sowie das FBI sind ihnen stets auf den Fersen.",
     "mediathek_desc": "Wegen seiner Geldsorgen lässt sich Ex-Marine Will auf einen Bankraub mit seinem kriminellen Bruder Danny ein. Doch als der Plan krachend scheitert, müssen sie schnell improvisieren.",
     "director": "Michael Kase",
@@ -1262,7 +1288,7 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1797282900,
+    "timestamp": 1797458928,
     "isNew": true,
     "tmdb_id": 763285,
     "tmdb_type": "movie"
@@ -1804,7 +1830,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -5224,31 +5250,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1774953000,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5269,6 +5270,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1774953000,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -5913,8 +5939,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1749420005,
-    "isNew": false,
+    "timestamp": 1798468200,
+    "isNew": true,
     "tmdb_id": 568971,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0wOV8xNi0wMC1NRVNa"
@@ -8240,34 +8266,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-herbstzeitlosen-102.html"
   },
   {
-    "title": "Die Highligen Drei Könige",
-    "search": "Die Highligen Drei Könige",
-    "original_title": "Die Highligen Drei Könige",
-    "year": "2015",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261205_sony_2315_sendung_nsf/1/261205_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/die-highligen-drei-koenige-movie-100",
-    "plot": "Drei ewig befreundete Kumpel, Ethan, Isaac und Chris, wollen wie immer zu Heiligabend - seitdem Ethans Eltern vor 14 Jahren an diesem Tag tödlich verunglückt sind - ein ordentliches Fass aufmachen. Ein Päckchen, das High Times garantiert, gibt Betsy ihrem Mann Isaac dazu mit auf den Weg. Nun gilt es nur noch den Nutcracka Ball zu finden - den Heiligen Gral unter den Weihnachtsfeten. Nebenbei versucht Ethan, sich mit seiner Exfreundin zu versöhnen und trifft dabei unter anderem auf Miley Cyrus.",
-    "mediathek_desc": "Seit Kindertagen sind Ethan, Isaac und Chris unzertrennlich. Eine gemeinsame Weihnachtstradition verbindet sie seit Jahren. Doch nun steht ihr letztes gemeinsames Fest an.",
-    "director": "Kyle Hunter",
-    "actors": [
-      "Joseph Gordon-Levitt",
-      "Seth Rogen",
-      "Anthony Mackie"
-    ],
-    "rating": "6.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/qq1nXeSbR0XjArSNdgJQz04nP5O.jpg",
-    "genres_list": [
-      "Komödie",
-      "Abenteuer",
-      "Fantasy"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797198000,
-    "isNew": true,
-    "tmdb_id": 296100,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Die Hochzeit meiner Schwester",
     "search": "Die Hochzeit meiner Schwester",
     "year": "2014",
@@ -9564,6 +9562,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Die Strohpuppe",
+    "search": "Die Strohpuppe",
+    "original_title": "Die Strohpuppe",
+    "year": "1964",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e6329dbd-3bd0-4aed-b176-ec709299667e/VA-STA/XQ+KS+CHEV1/010729-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/010729-000-A/die-strohpuppe/",
+    "plot": "Die Krankenpflegerin eines gelähmten Industriellen heiratet den Patienten, lässt sich von einem Verführer benutzen und gerät nach dem plötzlichem Tod des Industriellen in Mordverdacht. Langsam anlaufende spannende Geschichte eines fast perfekten Verbrechens.",
+    "mediathek_desc": "Charles Richmond, ein tyrannischer, aber hilfsbedürftiger Tycoon, entwickelt Zuneigung für seine attraktive italienische Krankenschwester. Die verliebt sich jedoch in Anthony, den Neffen von Charles, der plant, die Kontrolle über das Vermögen seines Onkels zu übernehmen. Ein britischer Kriminalfilm aus dem Jahr 1964 von Basil Dearden mit Gina Lollobrigida und Sean Connery",
+    "director": "Basil Dearden",
+    "actors": [
+      "Gina Lollobrigida",
+      "Sean Connery",
+      "Ralph Richardson"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/kTz1JU3uQPBd1MsobkFVhpQy3hx.jpg",
+    "genres_list": [
+      "Krimi",
+      "Drama",
+      "Thriller"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1797944700,
+    "isNew": true,
+    "tmdb_id": 4999,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Stunde des Killers",
     "search": "Die Stunde des Killers",
     "year": "2017",
@@ -9769,8 +9795,8 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1796643627,
-    "isNew": false,
+    "timestamp": 1797839976,
+    "isNew": true,
     "tmdb_id": 910365,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/die-wannseekonferenz-movie-100"
@@ -10430,6 +10456,33 @@
     "tmdb_id": 192149,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-zwei-gesichter-des-januars-100.html"
+  },
+  {
+    "title": "Die Überlebenskünstler",
+    "search": "Die Überlebenskünstler",
+    "original_title": "Die Überlebenskünstler",
+    "year": "1983",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/01/260111_sony_0010_sendung_nsf/1/260111_sony_0010_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-ueberlebenskuenstler-movie-100/die-ueberlebenskuenstler-100",
+    "plot": "Donald Quinelle wird entlassen. Er lernt in einem Laden den ebenfalls arbeitslosen Sonny Paluso kennen. Beide Männer verhindern den Raubüberfall von Jack Locke auf das Geschäft.  Quinelle, Paluso und Locke verbünden sich, um den Unternehmer Wes Huntley zu bestehlen.",
+    "mediathek_desc": "Donald und Sonny, vom Pech verfolgt, sitzen in einer Raststätte. Als ein maskierter Räuber auftaucht, überwältigen sie ihn heldenhaft. Die beiden finden Geschmack an diesem Gefühl.",
+    "director": "Michael Ritchie",
+    "actors": [
+      "Robin Williams",
+      "Walter Matthau",
+      "Jerry Reed"
+    ],
+    "rating": "5.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/bKg2lzKVH2YvLA5n3qf0HJZJduv.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1768086600,
+    "isNew": false,
+    "tmdb_id": 28466,
+    "tmdb_type": "movie"
   },
   {
     "title": "Dimitrios Schulze",
@@ -15016,33 +15069,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2YzNDEwNDEwLTNmMDctNDgxNi04NDI5LTExMWM2ODljY2E0NV9nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Geschenkt",
-    "search": "Geschenkt",
-    "original_title": "Geschenkt",
-    "year": "2018",
-    "video_url": "https://cdn-storage.br.de/72/41/724187ea-fb4b-4ce1-8019-8352a8469b65/724187ea-fb4b-4ce1-8019-8352a8469b65_X.mp4",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAxOVdPMDA0ODEzQTA",
-    "plot": "Gerold Plassek ist erfolgloser Journalist bei einem Gratisblatt. Als eine Ex-Freundin, die überraschend ins Ausland muss, ihm kurzerhand ihren Sohn Manuel anvertraut, ändert sich sein Alltag schlagartig. Der kritische 14-Jährige wird zu einer echten Herausforderung. Manuel ahnt nicht, dass dieser Versager sein Vater ist – „Geri“ fehlt jeglicher Antrieb, die Stammkneipe ist sein Wohnzimmer und der Alkohol sein verlässlichster Freund. Doch es kommt Bewegung in sein misanthropisches Leben.",
-    "mediathek_desc": "Gerold Plassek ist erfolgloser Journalist bei einem Gratisblatt. Ihm gegenüber sitzt ein skeptischer 14-Jähriger - Manuel, dessen Mutter gerade Entwicklungshilfe leistet. Manuel ahnt nicht, dass dieser \"Versager\" sein Vater ist - \"Geri\" fehlt jeglicher Antrieb, die Stammkneipe ist sein Wohnzimmer und der Alkohol sein verlässlichster Freund....",
-    "director": "Daniel Prochaska",
-    "actors": [
-      "Thomas Stipsits",
-      "Tristan Göbel",
-      "Julia Koschitz"
-    ],
-    "rating": "5.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/wYJW8Ftl5XUiT5kZpGxwL1XH6C9.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "BR",
-    "timestamp": 1797204300,
-    "isNew": true,
-    "tmdb_id": 518636,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Gestern waren wir Fremde",
     "search": "Gestern waren wir Fremde",
     "year": "2012",
@@ -15092,6 +15118,34 @@
     "tmdb_id": 620,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/ghostbusters---die-geisterjaeger-100.html"
+  },
+  {
+    "title": "Ghostbusters - Frozen Empire",
+    "search": "Ghostbusters - Frozen Empire",
+    "original_title": "Ghostbusters - Frozen Empire",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261221_sony_2215_sendung_spf/1/261221_sony_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/ghostbusters---frozen-empire-movie-100/ghostbusters-frozen-empire-100",
+    "plot": "Die Spengler-Familie kehrt dahin zurück, wo alles begann: in die ikonische New Yorker Feuerwache. Dort tun sie sich mit den originalen Ghostbusters zusammen, die ein streng geheimes Forschungslabor eingerichtet haben, um die Geisterjagd auf das nächste Level zu heben. Doch als die Entdeckung eines antiken Artefakts eine böse Macht freisetzt, müssen die alten und die neuen Ghostbusters gemeinsame Sache machen, um ihr Zuhause zu beschützen und die ganze Welt vor einer zweiten Eiszeit zu bewahren.",
+    "mediathek_desc": "Familie Spengler ist wieder in New York, lebt in der alten Feuerwache. Es ist Sommer. Doch Todeskälte bedroht die Stadt und ihre Menschen. Ein Dämon der Vergangenheit will Rache.",
+    "director": "JoAnn Perritano",
+    "actors": [
+      "Mckenna Grace",
+      "Paul Rudd",
+      "Carrie Coon"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/3u26Yv7zcBCIz09DRtytwO8lsGw.jpg",
+    "genres_list": [
+      "Fantasy",
+      "Abenteuer",
+      "Komödie"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797887700,
+    "isNew": true,
+    "tmdb_id": 967847,
+    "tmdb_type": "movie"
   },
   {
     "title": "Ghostbusters II",
@@ -16318,7 +16372,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17086,7 +17140,7 @@
       "Drama"
     ],
     "channel": "ZDF",
-    "timestamp": 1797435642,
+    "timestamp": 1797862701,
     "isNew": true,
     "tmdb_id": 433272,
     "tmdb_type": "movie"
@@ -17452,7 +17506,7 @@
       "Drama"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797547170,
+    "timestamp": 1797547778,
     "isNew": true,
     "tmdb_id": 1305725,
     "tmdb_type": "movie"
@@ -18239,6 +18293,34 @@
     "timestamp": 1795819500,
     "isNew": false,
     "tmdb_id": 1001026,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "search": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "original_title": "James Bond 007 - Der Mann mit dem goldenen Colt",
+    "year": "1974",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_mann_mit_dem_goldenen_colt_spf/5/261201_1000_007_mann_mit_dem_goldenen_colt_spf_a3a4_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---der-mann-mit-dem-goldenen-colt-movie-100/james-bond-007---der-mann-mit-dem-goldenen-colt-102",
+    "plot": "Eine goldene Pistolenkugel, auf der 007 eingraviert ist, trifft im Hauptquartier des Secret Service ein. Absender ist der Profikiller Scaramanga, und Scaramanga hat noch nie ein Ziel verfehlt. James Bond versucht den Killer rechtzeitig zu stoppen.",
+    "mediathek_desc": "James Bond erhält eine goldene Kugel mit der Gravur \"007\" – eine Warnung des berüchtigten Auftragsmörders Francisco Scaramanga, bekannt als \"Der Mann mit dem goldenen Colt\".",
+    "director": "Guy Hamilton",
+    "actors": [
+      "Roger Moore",
+      "Christopher Lee",
+      "Britt Ekland"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/pBS0mJTBAFmdzn0UNV4uNe9M4u5.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1473548400,
+    "isNew": false,
+    "tmdb_id": 682,
     "tmdb_type": "movie"
   },
   {
@@ -22037,33 +22119,6 @@
     "tmdb_id": 73758,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS80MTUzODVkNy1hOTk5LTQ3YzEtYjM1YS1kOTNkNDI3ZjA5NDVfZ2FuemVTZW5kdW5n"
-  },
-  {
-    "title": "Mein gebrauchter Mann",
-    "search": "Mein gebrauchter Mann",
-    "original_title": "Mein gebrauchter Mann",
-    "year": "2015",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/15/10/151029_2015_sendung_fis/1/151029_2015_sendung_fis_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/mein-gebrauchter-mann-movie-100",
-    "plot": "Die 30-jährige, erfolgreiche Lektorin Sophie ist scheinbar eine überzeugte Singledame, die kein Bedürfnis nach einem Mann und einer eigenen Familie hat. Doch tief in ihr sieht es anders aus. Insgeheim wünscht sie sich genau das, was sie nach außen hin so verabscheut: eine eigene kleine Familie. Das wird besonders deutlich, als sie sich in den frisch geschiedenen Zahnarzt Fritz Mertens verliebt. Der hat mit Anfang 40 die Nase voll vom Familienleben und ist nur noch offen für eine kinderlose Beziehung mit Sophie. Zudem hat er schon einen Sohn. Der zwölfjährige Vincent verbringt die Wochenenden seit der Scheidung seiner Eltern immer bei seinem Vater und lebt unter der Woche bei seiner Mutter Nina. Hat die Beziehung trotz der unterschiedlichen Zukunftsvorstellungen eine Chance oder zerbricht sie an Sophies Traum von eigenen Kindern?",
-    "mediathek_desc": "Sophie, Anfang 40, erfolgreiche Lektorin eines Hamburger Verlags, lernt Fritz kennen: Zahnarzt, ebenfalls Anfang 40, frisch geschieden und offen für eine neue Beziehung. Alles erscheint perfekt.",
-    "director": "Lars Jessen",
-    "actors": [
-      "Christiane Paul",
-      "Fritz Karl",
-      "Ursula Strauss"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/iXnUsjGohLrEOBD2uWyLg4kY3YI.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Familie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1796559600,
-    "isNew": false,
-    "tmdb_id": 375297,
-    "tmdb_type": "movie"
   },
   {
     "title": "Mein süßes Geheimnis",
@@ -27397,33 +27452,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/silverado-100.html"
   },
   {
-    "title": "Sin City",
-    "search": "Sin City",
-    "original_title": "Sin City",
-    "year": "2005",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/01/260102_2345_sendung_nsf/1/260102_2345_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/sin-city-movie-100",
-    "plot": "Basin City, genannt Sin City, ist ein düsteres Metropolis, in dem nichts und niemand wirklich sicher ist, in dem die Gewalt allgegenwärtig ist und die Schicksale sich kreuzen. Drei Geschichten aus den dunklen Winkeln der Stadt werden hier erzählt: da ist der muskulöse Schläger Marv, der sich auf einen beispiellosen Rachefeldzug begibt, als die einzige von ihm geliebte Frau Goldie nach einer gemeinsamen Nacht von einem Killer getötet wird. Dwight, der aus Gefühlsgründen für die nicht ganz so wehrlosen Prostituierten und Tänzerinnen eintritt, als ein brutaler Cop sie bedroht und damit selbst in immer gewalttätigere Schwierigkeiten gerät und schließlich und endlich die Story des ehrlichen Cops Hartigan, der allmählich seines Jobs müde geworden ist, aber noch einmal zur Tat schreiten muss...",
-    "mediathek_desc": "In dieser brutalen Comicverfilmung wird in drei Kapiteln das Leben unterschiedlicher Charaktere in der düsteren Basin City begleitet, wo Gewalt und Verbrechen an der Tagesordnung stehen.",
-    "director": "Robert Rodriguez",
-    "actors": [
-      "Bruce Willis",
-      "Jessica Alba",
-      "Clive Owen"
-    ],
-    "rating": "7.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/bYT76Gqo58fNugswfzD2WtOfl8c.jpg",
-    "genres_list": [
-      "Krimi",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797329095,
-    "isNew": true,
-    "tmdb_id": 187,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Sinn und Sinnlichkeit",
     "search": "Sinn und Sinnlichkeit",
     "year": "1995",
@@ -28708,33 +28736,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Tatami",
-    "search": "Tatami",
-    "original_title": "Tatami",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/09/260915_0230_sendung_spf/1/260915_0230_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/tatami-movie-100",
-    "plot": "Die iranischen Judokas Leila und ihre Trainerin Maryam reisen zur Judo-Weltmeisterschaft mit der Absicht, Irans erste Goldmedaille mit nach Hause zu holen. Mitten in der Judo-Weltmeisterschaft erhalten sie von der Islamischen Republik ein Ultimatum, in dem Leila angewiesen wird, eine Verletzung vorzutäuschen und zu verlieren, sonst wird sie als Staatsverräterin gebrandmarkt. Da ihre eigene Freiheit und die ihrer Familie auf dem Spiel stehen, steht Leila vor einer unmöglichen Wahl: Sie muss sich dem iranischen Regime fügen, während ihre Trainerin Maryam sie anfleht, Gold zu gewinnen oder weiterzukämpfen.",
-    "mediathek_desc": "Die iranische Judoka Leila hat bei der WM gute Chancen auf Gold, doch als sich ein Duell mit der israelischen Favoritin abzeichnet, soll Leila auf Befehl ihres Landes das Turnier abbrechen.",
-    "director": "Guy Nattiv",
-    "actors": [
-      "Arienne Mandi",
-      "Zar Amir Ebrahimi",
-      "Jaime Ray Newman"
-    ],
-    "rating": "7.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/k6rkXQLATrhdO9GGZJh44jnxnr1.jpg",
-    "genres_list": [
-      "Thriller",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795385448,
-    "isNew": false,
-    "tmdb_id": 1084066,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Tausche Firma gegen Haushalt",
     "search": "Tausche Firma gegen Haushalt",
     "year": "2003",
@@ -29818,34 +29819,6 @@
     "tmdb_id": 785199,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/tokio-bebt-100.html"
-  },
-  {
-    "title": "Tokyo Godfathers",
-    "search": "Tokyo Godfathers",
-    "original_title": "Tokyo Godfathers",
-    "year": "2003",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/12/241208_sony_2140_sendung_nsf/3/241208_sony_2140_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/animation/tokyo-godfathers-movie-100",
-    "plot": "Der Alkoholiker Gin, die ehemalige Drag Queen Hana und die Ausreißerin Miyuki leben auf den Straßen Tokyos und davon, was der Müll des Nobelbezirks Shinjuku hergibt. An Heiligabend finden sie auf einer dieser Streiftouren hinter Müllsäcken ein ausgesetztes Mädchen im Säuglingsalter. Sie machen sich auf die Suche nach den Eltern, in deren Verlauf sie immer wieder mit ihrer eigenen Vergangenheit konfrontiert werden.",
-    "mediathek_desc": "An Heiligabend finden drei Obdachlose – der Alkoholiker Gin, die Transfrau Hana und die jugendliche Ausreißerin Miyuki – ein verlassenes Baby und machen sich auf die Suche nach dessen Eltern.",
-    "director": "Satoshi Kon",
-    "actors": [
-      "Aya Okamoto",
-      "Yoshiaki Umegaki",
-      "Tohru Emori"
-    ],
-    "rating": "7.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/uNLYIhmiU1TfyWrZcd2zSbU16ZH.jpg",
-    "genres_list": [
-      "Animation",
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797175800,
-    "isNew": true,
-    "tmdb_id": 13398,
-    "tmdb_type": "movie"
   },
   {
     "title": "Tom Sawyer & Huckleberry Finn",
@@ -31044,7 +31017,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1797675300,
+    "timestamp": 1797843413,
     "isNew": true,
     "tmdb_id": 505270,
     "tmdb_type": "movie"
@@ -31682,34 +31655,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzRjYzRjNTgwLTVkNzEtNDdhNC05ODllLTM4YmM3ODc4ZWRiMl9nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Vulkanherzen",
-    "search": "Vulkanherzen",
-    "original_title": "Vulkanherzen",
-    "year": "2026",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261227_2015_sendung_sof/1/261227_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/vulkanherzen-movie-100",
-    "plot": "Auf Teneriffa begegnet der Vulkanologe Marc Steinhauer nach 20 Jahren seiner Ex-Freundin Stella wieder. Damals hatte sie ihm das Herz gebrochen, jetzt bittet sie ihn um Hilfe, denn ihre Tochter Mia ist verschwunden. Offenbar wurden Mia und ihr Freund Alejandro an einer Ausgrabungsstätte von der Großgrundbesitzerin Carmen Salazar entführt. Um sie zu retten, müssen Marc und Stella einen Piratenschatz finden.",
-    "mediathek_desc": "Als seine frühere große Liebe Stella ihn um Hilfe bittet, erfährt Vulkanforscher Marc Steinhauer, dass die verschwundene Mia nicht nur ihre, sondern auch seine Tochter ist.",
-    "director": "Holger Haase",
-    "actors": [
-      "Sebastian Ströbel",
-      "Laura Osswald",
-      "Josie Hermer"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/3ajmdNPMFzvcBhzasZBVRCv3Knz.jpg",
-    "genres_list": [
-      "Romanze",
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1798395300,
-    "isNew": true,
-    "tmdb_id": 1589108,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "W. E. - Die Romanze des Jahrhunderts",
     "search": "W. E. - Die Romanze des Jahrhunderts",
     "year": "2011",
@@ -32269,8 +32214,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1797851400,
-    "isNew": true,
+    "timestamp": 1734694200,
+    "isNew": false,
     "tmdb_id": 295264,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yMF8xMi0zMC1NRVo"
@@ -33474,8 +33419,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1790073000,
-    "isNew": false,
+    "timestamp": 1798462980,
+    "isNew": true,
     "tmdb_id": 458327,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wOC0wMl8yMC0xNS1NRVNa"
