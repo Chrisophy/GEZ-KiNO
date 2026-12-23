@@ -1830,7 +1830,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -3224,34 +3224,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJkNjQ2YjUzLWZkOGQtNGNhMC05YzlmLWU5ZDI0ZWUxYTI5MV9nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Cash Truck - Montagskino Adrenalin",
-    "search": "Cash Truck - Montagskino Adrenalin",
-    "original_title": "Cash Truck - Montagskino Adrenalin",
-    "year": "2021",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/23/10/231009_2215_sendung_spf/2/231009_2215_sendung_spf_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/cash-truck-movie-100",
-    "plot": "Er nennt sich einfach nur „H“ und arbeitet bei einer Geldtransportfirma, die jede Woche Hunderte von Millionen Dollar in Los Angeles hin und her transportiert. Überfälle auf die rollenden Safes sind fast schon an der Tagesordnung. H und seine Kollegen dürfen dann nicht zimperlich sein, wenn es darum geht, das ihnen anvertraute Geld zu beschützen. Doch den wahren Grund, warum der so verschlossen wirkende H bei der Firma angeheuert hat, verrät er zunächst niemandem: Er hat eine ganz persönliche Motivation, die Drahtzieher hinter einer Reihe besonders brutaler Raubüberfälle, die zusammenhängen zu scheinen, zu finden. Und so genau, wie die Täter über die Routen der Transporter Bescheid wussten, müssen sie Insider-Infos aus dem Unternehmen bekommen. H nimmt die Sache in die eigene Hand, um die Kriminellen zur Strecke zu bringen. Er schürt mit seinen Alleingängen aber auch das Misstrauen seiner Kollegen …",
-    "mediathek_desc": "Ein wortkarger Einzelgänger heuert bei einer jüngst von einem schweren Raub getroffenen Sicherheitsfirma an. Bald vereitelt er mit ungeahnten Fertigkeiten einen neuerlichen Überfall.",
-    "director": "Steven Chasman",
-    "actors": [
-      "Jason Statham",
-      "Holt McCallany",
-      "Rocci Williams"
-    ],
-    "rating": "7.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/3fJQeeF6sJ2xMtrVZecw1QowHdG.jpg",
-    "genres_list": [
-      "Thriller",
-      "Krimi",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1795317000,
-    "isNew": false,
-    "tmdb_id": 637649,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Casino",
     "search": "Casino",
     "year": "1995",
@@ -3963,6 +3935,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0yOF8wMi01MC1NRVo"
   },
   {
+    "title": "Das Geheimnis des gelben Zimmers",
+    "search": "Das Geheimnis des gelben Zimmers",
+    "original_title": "Das Geheimnis des gelben Zimmers",
+    "year": "2003",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/24c3332b-9e30-4774-aaf8-8cd2a4bf345e/VA-STA/XQ+KS+CHEV1/041219-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/041219-000-A/das-geheimnis-des-gelben-zimmers/",
+    "plot": "Wer hat versucht, Mathilde zu töten, die Tochter von Professor Stangerson? Wie kam er ins Zimmer und wieder hinaus, obwohl die Tür verschlossen war und das Fenster vergittert?",
+    "mediathek_desc": "Auf Schloss Glandier ereignen sich mysteriöse Dinge. Auf Mathilde, die schöne Tochter des angesehenen Professors Stangerson, wird ein Mordversuch verübt. Doch wie kam der Täter in ein Schloss, das ständig bewacht wird? Und außerdem: Wie konnte er aus dem gelben Zimmer fliehen, in das Mathilde sich eingeschlossen hatte? Französisch-belgischer Kriminalfilm von Bruno Podalydès",
+    "director": "Bruno Podalydès",
+    "actors": [
+      "Denis Podalydès",
+      "Jean-Noël Brouté",
+      "Claude Rich"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/qplUrqB5sYZhHVsXPH18ZGW1Ody.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi",
+      "Mystery"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1798053300,
+    "isNew": true,
+    "tmdb_id": 37351,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Das Geheimnis meiner Schwester",
     "search": "Das Geheimnis meiner Schwester",
     "year": "2007",
@@ -4139,8 +4139,8 @@
       "Romanze"
     ],
     "channel": "ZDF",
-    "timestamp": 1796194921,
-    "isNew": false,
+    "timestamp": 1797918141,
+    "isNew": true,
     "tmdb_id": 284061,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/das-glueck-der-anderen-movie-100"
@@ -6818,34 +6818,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-untertan-100.html"
   },
   {
-    "title": "Der Weihnachtsstreik",
-    "search": "Der Weihnachtsstreik",
-    "original_title": "Der Weihnachtsstreik",
-    "year": "2010",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251210_sony_0040_sendung_nsf/1/251210_sony_0040_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-weihnachtsstreik-movie-100",
-    "plot": "Nach Jahren, in denen sie alles für ihre Familie perfekt gemacht hat, sagt Joy Robertson \"Es reicht!\" und beschließt, über die Weihnachtszeit in den Streik zu treten.",
-    "mediathek_desc": "Nach Jahren, in denen sie alles für ihre Familie perfekt gemacht hat, sagt Joy Robertson \"Es reicht!\" und beschließt, über die Weihnachtszeit in den Streik zu treten.",
-    "director": "Robert Iscove",
-    "actors": [
-      "Daphne Zuniga",
-      "David Sutcliffe",
-      "Evan Williams"
-    ],
-    "rating": "4.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/k0iXcNLdIsH18zooJMoCXQmgHel.jpg",
-    "genres_list": [
-      "Drama",
-      "Familie",
-      "TV-Film"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797341205,
-    "isNew": true,
-    "tmdb_id": 74424,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der Wein und der Wind",
     "search": "Der Wein und der Wind",
     "year": "2016",
@@ -8903,6 +8875,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0xMC0yNV8wMi0xMC1NRVNa"
   },
   {
+    "title": "Die Maske des Zorro",
+    "search": "Die Maske des Zorro",
+    "original_title": "Die Maske des Zorro",
+    "year": "1998",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/21/12/211216_sony_2225_sendung_spf/1/211216_sony_2225_sendung_spf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-maske-des-zorro-movie-100/die-maske-des-zorro-102",
+    "plot": "Don Diego de la Vega ist Zorro. Sein Markenzeichen, das „Z“, lässt die Mächtigen erzittern und die Unterdrückten hoffen. Nach 20 Jahren Gefangenschaft im Verlies von Gouverneur Don Rafael Montero gelingt Zorro endlich die Flucht. Beseelt von dem Gedanken an Rache für seine ermordete Frau und die entführte Tochter Elena will er Montero töten – und findet in dem ungeschliffenen Banditen Alejandro Murrieta einen idealen Nachfolger. Er trainiert den jungen Wilden, lehrt ihn den Umgang mit Degen und Peitsche. Dieser wird seine neue Waffe gegen Montero sein! Doch der Weg zur entscheidenden Schlacht ist steinig und Monteros Handlanger sind unerbittlich. Es ist ein gewaltiger Kampf für Freiheit und Gerechtigkeit, aber auch ein Kampf um Elena, den vier Männer gleichermaßen leidenschaftlich fechten.",
+    "mediathek_desc": "Zwei Männer wollen sich an ihrem Peiniger rächen. Sie tun sich zusammen, der Alte lehrt den Jungen seine Geheimnisse. Ihr Gesicht verbergen sie hinter einer Maske – der Maske des Zorro.",
+    "director": "Martin Campbell",
+    "actors": [
+      "Antonio Banderas",
+      "Anthony Hopkins",
+      "Catherine Zeta-Jones"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/5vmKY0rfkdTuV5N3CuXHQMFgziu.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1639689900,
+    "isNew": false,
+    "tmdb_id": 9342,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die Misswahl",
     "search": "Die Misswahl",
     "year": "2020",
@@ -9426,33 +9425,6 @@
     "tmdb_id": 330239,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0yMl8xNC0wMy1NRVNa"
-  },
-  {
-    "title": "Die Spiegel-Affäre",
-    "search": "Die Spiegel-Affäre",
-    "year": "2014",
-    "video_url": "https://cdn-storage.br.de/geo/55/18/55189229-d30f-45ee-97e7-432ae3a5dcf2/55189229-d30f-45ee-97e7-432ae3a5dcf2_X.mp4",
-    "plot": "Unter dem Menetekel des Wettrüstens der Supermächte, das 1962 in der Kubakrise eskaliert und die Welt an den Rand eines Atomkriegs führt, fechten zwei exemplarische Männergestalten der Nachkriegszeit eine beinahe archaisch anmutende Fehde aus: der Verteidigungsminister Franz Josef Strauß  und der Journalist Rudolf Augstein.",
-    "mediathek_desc": "1962: Die Welt steht mit der Kubakrise am Rand eines Atomkrieges, in dessen strategischem Zentrum Deutschland läge. Bundesverteidigungsminister Franz Josef Strauß will den drohenden Dritten Weltkrieg verhindern, indem er die neu geschaffene Bundeswehr atomar bewaffnet, um die Bundesrepublik auch ohne Unterstützung der USA gegen Warschauer Pakt verteidigen zu können....",
-    "director": "Roland Suso Richter",
-    "actors": [
-      "Sebastian Rudolph",
-      "Francis Fulton-Smith",
-      "David Rott"
-    ],
-    "rating": "4.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/vvcP9RrhXrNo3zUCW0R32hyppyH.jpg",
-    "genres_list": [
-      "Drama",
-      "TV-Film",
-      "Historie"
-    ],
-    "channel": "BR",
-    "timestamp": 1789237080,
-    "isNew": false,
-    "tmdb_id": 267198,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC81NTE4OTIyOS1kMzBmLTQ1ZWUtOTdlNy00MzJhZTNhNWRjZjJfb25saW5lYnJvYWRjYXN0"
   },
   {
     "title": "Die Spionin",
@@ -13326,32 +13298,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzI4NWFkMTI3LTdkNTgtNGUyMy1hZGMzLTllZTJlYTBhNmJkM19nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Erwartung – Der Marco-Effekt",
-    "search": "Erwartung",
-    "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/24/02/240212_erwartung_film_jao/3/240212_erwartung_film_jao_a3a4_3360k_p36v17.mp4",
-    "plot": "Der 14-jährige Roma-Junge Marco will aus seinem kriminellen Familienclan aussteigen und wird in Dänemark festgenommen. Er hat den Reisepass eines vermissten, korrupten Regierungsbeamten bei sich. Carl Mørck und sein Team rollen den Fall neu auf und stoßen auf eine gefährliche politische Verschwörung.",
-    "mediathek_desc": "Was hat der aufgegriffene Roma-Junge Marco mit einem fünf Jahre zuvor verschwundenen Regierungsbeamten zu tun? Bei dem Jugendlichen wird der Pass des mutmaßlich Toten gefunden.",
-    "director": "Martin Zandvliet",
-    "actors": [
-      "Ulrich Thomsen",
-      "Zaki Youssef",
-      "Sofie Torp",
-      "Lubos Oláh"
-    ],
-    "rating": "2.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/wj1fPhzgP3wA8VZ5NdUY3vuAbQF.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789339800,
-    "isNew": false,
-    "tmdb_id": 757039,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/erwartung-movie-100"
-  },
-  {
     "title": "Es geschah am hellichten Tag",
     "search": "Es geschah am hellichten Tag",
     "year": "1958",
@@ -14441,7 +14387,7 @@
     "title": "Freundschaft auf den zweiten Blick",
     "search": "Freundschaft auf den zweiten Blick",
     "year": "2022",
-    "video_url": "https://pd-videos.daserste.de/int/2025/04/17/DEGSM156002/DEGSM156002_3274243_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2025/04/17/DEGSM156002/DEGSM156002_3274243_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Nach dem Tod seiner Frau fehlt dem 69-Jährigen Elmar Kern der Antrieb für einen Neuanfang. Doch seine verstorbene Ehefrau hat für diesen Fall bereits vorgesorgt - zu Lebzeiten.",
     "mediathek_desc": "Spielfilm Deutschland 2021 Elmar Kern (Jürgen Heinrich) mag keine Veränderungen. Nach dem Tod seiner Frau fehlt dem 69-Jährigen jeglicher Antrieb für einen Neuanfang....",
     "director": "Holger Haase",
@@ -14457,8 +14403,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1744974000,
-    "isNew": false,
+    "timestamp": 1798554600,
+    "isNew": true,
     "tmdb_id": 952193,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNC0xOF8xMy0wMC1NRVNa"
@@ -17770,7 +17716,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1797338589,
+    "timestamp": 1797918375,
     "isNew": true,
     "tmdb_id": 863604,
     "tmdb_type": "movie"
@@ -18186,7 +18132,7 @@
       "Krimi"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797768231,
+    "timestamp": 1797768753,
     "isNew": true,
     "tmdb_id": 12268,
     "tmdb_type": "movie"
@@ -20565,7 +20511,7 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1778927400,
+    "timestamp": 1746568812,
     "isNew": false,
     "tmdb_id": 419687,
     "tmdb_type": "movie",
@@ -20961,7 +20907,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796903700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 290278,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0xMi0yN18xMy00MC1NRVo"
@@ -20999,7 +20945,7 @@
     "original_title": "Love Lies Bleeding",
     "year": "2024",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261215_0240_sendung_spf/1/261215_0240_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/love-lies-bleeding-movie-100/love-lies-bleeding-104",
+    "url_website": "https://www.zdf.de/filme/love-lies-bleeding-movie-100",
     "plot": "Lou arbeitet in der Fitnesshalle ihres Vaters und ist dort das Mädchen für alles. Eines Tages sieht sie Jackie trainieren und direkt bringt es sie um den Verstand. Die beiden verlieben sich und haben die beste Zeit ihres Lebens. Jackie bereitet sich mit Steroiden auf einen Bodybuilding Wettkampf vor, während Lou mit ansehen muss wie ihre Schwester schwer zusammengeschlagen im Krankenhaus landet. Jackie will Lou helfen und tritt damit eine Lawine los, an dessem Ende nur Blut wartet.",
     "mediathek_desc": "Lou beginnt eine Beziehung mit der Bodybuilderin Jackie, die nach Verstrickungen von Jackie mit Lous krimineller Familie zerbricht. Doch dann begeht Jackie zum Beweis ihrer Liebe einen Mord.",
     "director": "Rose Glass",
@@ -21016,7 +20962,7 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1797298800,
+    "timestamp": 1797458931,
     "isNew": true,
     "tmdb_id": 948549,
     "tmdb_type": "movie"
@@ -23680,7 +23626,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1796907641,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 967153,
     "tmdb_type": "movie"
   },
@@ -23788,33 +23734,6 @@
     "timestamp": 1794556803,
     "isNew": false,
     "tmdb_id": 1390109,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Nenn' mich einfach Nikolaus",
-    "search": "Nenn' mich einfach Nikolaus",
-    "original_title": "Nenn' mich einfach Nikolaus",
-    "year": "2001",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251209_sony_0115_sendung_nsf/1/251209_sony_0115_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/nenn-mich-einfach-nikolaus-movie-100",
-    "plot": "Lucy Collins ist Produzentin bei einem Home-Shopping-Kanal. Das Weihnachtsfest steht vor der Tür und Lucy sucht den idealen Nikolaus-Darsteller. Als sie einen Schauspieler namens Nick verpflichtet, bekommt sie mehr als sie sich jemals vorgestellt hat. Nick ist nämlich der einzig wahre und wirkliche Nikolaus. Doch der hat ein Problem: Nach 200 Jahren steht seine Ablösung an und er muss dringend einen Nachfolger präsentieren. Schafft er es nicht, dann drohen unvorhersehbare Konsequenzen für die Welt. Aber Nick hat eine Idee: Wie wäre es, wenn Lucy seinen Job übernehmen würde?",
-    "mediathek_desc": "Lucy Cullins, erfolgreiche Produzentin eines Home-Shopping-Kanals, engagiert kurz vor Weihnachten einen Schauspieler namens Nick als Nikolaus. Was sie nicht weiß: Er ist der echte Weihnachtsmann.",
-    "director": "Lisa Sanderson",
-    "actors": [
-      "Whoopi Goldberg",
-      "Nigel Hawthorne",
-      "Victor Garber"
-    ],
-    "rating": "5.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/gLhvzMLIhLATibjDBPpDW4awLg1.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Familie"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797122100,
-    "isNew": true,
-    "tmdb_id": 17007,
     "tmdb_type": "movie"
   },
   {
@@ -25599,6 +25518,33 @@
     "timestamp": 1797099300,
     "isNew": true,
     "tmdb_id": 58232,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Pretty Woman",
+    "search": "Pretty Woman",
+    "original_title": "Pretty Woman",
+    "year": "1990",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/15/12/151217_0155_sendung_spf/1/151217_0155_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/pretty-woman-movie-100/pretty-woman-108",
+    "plot": "Der Spekulant Edward Lewis stolpert bei einer Geschäftsreise in Los Angeles über die naive Prostituierte Vivian. Vivian scheint ihm sympathisch, und so heuert der smarte Millionär das Mädchen für eine Woche als Begleitung an. In dieser Zeit entwickelt sich aus dem Gossengirl eine junge Frau, die nach anfänglichen Schwierigkeiten in der High Society anerkannt wird. Doch auch Edward wandelt sich in Gegenwart der Traumfrau vom Finanzhai zum Finanzier mit sozialem Bewusstsein.",
+    "mediathek_desc": "Ein Paar ohne Zukunft? Der einsame Geschäftsmann und die kleine Prostituierte vom Hollywood-Boulevard: Richard Gere und Julia Roberts im Liebesfilm-Klassiker \"Pretty Woman\".",
+    "director": "Garry Marshall",
+    "actors": [
+      "Julia Roberts",
+      "Richard Gere",
+      "Ralph Bellamy"
+    ],
+    "rating": "7.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/bPmMtOhywC8reIMNajAptfpjMZ4.jpg",
+    "genres_list": [
+      "Romanze",
+      "Komödie"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1450313700,
+    "isNew": false,
+    "tmdb_id": 114,
     "tmdb_type": "movie"
   },
   {
@@ -30790,7 +30736,7 @@
     "title": "Unterwegs mit Elsa",
     "search": "Unterwegs mit Elsa",
     "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/de/2024/12/11/47026184-5ff8-4084-88ce-d72db1cc0536/JOB_524431__sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2024/12/11/47026184-5ff8-4084-88ce-d72db1cc0536/JOB_524431__sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Haufenweise Schulden und eine baufällige Villa in Kroatien: Mehr ist Elsa vom Vermögen ihres verstorbenen Gatten nicht geblieben. Soll sie das marode Anwesen renovieren oder lieber gleich verkaufen? Um das herauszufinden, macht die Witwe sich mit ihrer gestressten Tochter Fanny und ihrer jungen Enkelin Clara auf den Weg ins ehemalige Jugoslawien. Dank Pleiten, Pech und Pannen ufert der geplante Kurztrip zur stürmischen Odyssee aus, auf der die konfliktfreudigen Frauen so manchen Streit ausfechten, bis die ganze Unternehmung zu scheitern droht. Ob es den Dreien gelingt, sich zusammenzuraufen?",
     "mediathek_desc": "Spielfilm Deutschland 2014\r\n\r\nElsa (Michaela May) ist fassungslos: Ihr verblichener Mann hat sein Vermögen an der Börse verjubelt und ihr neben einem Berg Schulden nur eine abbruchreife Villa in Kroatien hinterlassen. Sofort verkaufen, rät ihre pragmatische Tochter Fanny (Ulrike C. Tscharre), während ihre Enkelin Clara (Alicia von Rittberg) sich das ominöse Haus vorher gerne ansehen würde – vielle\n.....",
     "director": "Bettina Woernle",
@@ -30806,8 +30752,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1735486500,
-    "isNew": false,
+    "timestamp": 1798549380,
+    "isNew": true,
     "tmdb_id": 327742,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yOV8xNi0zNS1NRVo"
@@ -31017,7 +30963,7 @@
       "Komödie"
     ],
     "channel": "ZDF",
-    "timestamp": 1797843413,
+    "timestamp": 1797918378,
     "isNew": true,
     "tmdb_id": 505270,
     "tmdb_type": "movie"
@@ -31413,8 +31359,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1772292600,
-    "isNew": false,
+    "timestamp": 1798551000,
+    "isNew": true,
     "tmdb_id": 306936,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0zMF8xNS0zMC1NRVNa"
@@ -34135,8 +34081,8 @@
     "search": "Zwei zu Eins",
     "original_title": "Zwei zu Eins",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/12/261215_2015_sendung_nsf/1/261215_2015_sendung_nsf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/zwei-zu-eins-movie-100/zwei-zu-eins-100",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ce27f048-f06a-4795-a243-93af69fabb71/VOA/XQ+KS+CHEV1/112793-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/112793-000-A/zwei-zu-eins/",
     "plot": "Halberstadt im Sommer 1990. Maren, Robert und Volker kennen und lieben sich seit ihrer Kindheit. Eher zufällig finden sie in einem alten Schacht die Millionen der DDR, die dort eingelagert wurden, um zu verrotten. Die Drei schmuggeln Rucksäcke voll Geld heraus. Gemeinsam mit ihren Freunden und Nachbarn entwickeln sie ein ausgeklügeltes System, um das inzwischen wertlose Geld in Waren zu tauschen und den anrauschenden Westlern und ihrem Kapitalismus ein Schnippchen zu schlagen. Denn wenn man jetzt ein bisschen schlau ist, kann dieser Sommer nicht nur ein großes Abenteuer, sondern auch der endgültige Wendepunkt in ihrem Leben sein.",
     "mediathek_desc": "Sommer 1990: Maren, Robert und Volker kennen und lieben sich seit ihrer Kindheit. Eher zufällig finden sie in einem alten Stollen die Millionen der DDR, die dort eingelagert wurden. Kurzerhand schmieden die drei einen Plan, das scheinbar wertlose Geld doch zu nutzen – und ziehen dabei bald ihre gesamte Nachbarschaft mit ins Abenteuer. Eine Heist-Komödie von Natja Brunckhorst",
     "director": "Natja Brunckhorst",
@@ -34154,8 +34100,8 @@
       "Romanze"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797362100,
-    "isNew": true,
+    "timestamp": 1793992493,
+    "isNew": false,
     "tmdb_id": 1208284,
     "tmdb_type": "movie"
   },
