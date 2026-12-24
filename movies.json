@@ -2671,33 +2671,6 @@
     "url_website": "https://www.zdf.de/filme/blindspot-movie-100"
   },
   {
-    "title": "Bloß nicht Liebe",
-    "search": "Bloß nicht Liebe",
-    "year": "2026",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/26/09/260913_2015_sendung_sof/1/260913_2015_sendung_sof_a1a2_3360k_p36v17.mp4",
-    "plot": "Die verwitwete Innenarchitektin Viola Berger zieht nach dem wiederholten Scheitern einer neuen Beziehung endgültig einen Schlussstrich unter ihr Liebesleben. Allerdings hat sie die Rechnung nicht mit dem Universum gemacht: Dieses scheint sie von der Unentrinnbarkeit der Liebe überzeugen zu wollen.",
-    "mediathek_desc": "Viola Berger zieht nach dem erneuten Scheitern einer Beziehung endgültig einen Schlussstrich unter ihr Liebesleben. Doch das Universum stellt sich quer.",
-    "director": "Sebastian Stern",
-    "actors": [
-      "Christina Große",
-      "Heino Ferch",
-      "Tim Bergmann"
-    ],
-    "rating": "5.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/p5RxM5Z0YJdjVj2uDpunMF86bdo.jpg",
-    "genres_list": [
-      "Romanze",
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789503026,
-    "isNew": false,
-    "tmdb_id": 1530096,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/bloss-nicht-liebe-movie-100"
-  },
-  {
     "title": "Bluff",
     "search": "Bluff",
     "original_title": "Bluff",
@@ -3858,6 +3831,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/das-duell-100.html"
   },
   {
+    "title": "Das Ende der Wahrheit",
+    "search": "Das Ende der Wahrheit",
+    "original_title": "Das Ende der Wahrheit",
+    "year": "2019",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/22/09/220912_2355_sendung_dks/4/220912_2355_sendung_dks_a1a2_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/das-ende-der-wahrheit-movie-102",
+    "plot": "Martin Behrens ist Nahost-Experte für den BND und erhält Informationen, die zu einem U.S.-Drohnenangriff auf einen gesuchten Terroristen in Zahiristan führen.  Einige Tage später wird ein Anschlag auf ein Restaurant verübt - Das Bekennervideo nennt Rache für den Drohnenangriff als Motiv.  Die freie Journalistin Aurice, mit der Martin eine Affäre hatte, ist unter den Opfern - sie untersuchte Korruption im BND.  Martin muss erkennen, dass Gut und Böse in einer Welt, in der große Konzerne von Waffendeals sowie Terrorabwehr profitieren, schwer zu trennen sind.",
+    "mediathek_desc": "Martin Behrens ist Experte für Zentralasien beim Bundesnachrichtendienst und glaubt, dass er mit seiner Arbeit einen Beitrag zur Erhaltung der nationalen Sicherheit leistet.",
+    "director": "Philipp Leinemann",
+    "actors": [
+      "Ronald Zehrfeld",
+      "Alexander Fehling",
+      "Claudia Michelsen"
+    ],
+    "rating": "5.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/AeJkLzC7vSB5f5BRGTI8JtuKnmw.jpg",
+    "genres_list": [
+      "Drama",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797453647,
+    "isNew": true,
+    "tmdb_id": 493522,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Das Ende einer Affäre",
     "search": "Das Ende einer Affäre",
     "year": "1999",
@@ -3957,7 +3957,7 @@
       "Mystery"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1798053300,
+    "timestamp": 1798485300,
     "isNew": true,
     "tmdb_id": 37351,
     "tmdb_type": "movie"
@@ -5250,31 +5250,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1725710400,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5297,6 +5272,31 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
   },
   {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1725710400,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
+  },
+  {
     "title": "Dennstein & Schwarz - Schuldenfalle",
     "search": "Dennstein & Schwarz - Schuldenfalle",
     "year": "2020",
@@ -5315,8 +5315,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1785234600,
-    "isNew": false,
+    "timestamp": 1800792900,
+    "isNew": true,
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0wNS0xNF8xMy0wMC1NRVNa"
@@ -5762,6 +5762,34 @@
     "tmdb_id": 459326,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/hamster-102.html"
+  },
+  {
+    "title": "Der Hauptmann von Köpenick",
+    "search": "Der Hauptmann von Köpenick",
+    "original_title": "Der Hauptmann von Köpenick",
+    "year": "1997",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/12/2879/2879_31994_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS8xZDI0MWM1MS0wMGQ4LTQ4MmMtOGZhYy1kOGI5OTJiOWFjNjNfZ2FuemVTZW5kdW5n",
+    "plot": "Beides ist jeweils vom anderen abhängig. Er bricht in die Passbehörde ein, um zu einem Pass zu gelangen. Dabei wird er überrascht und gelangt wieder ins Gefängnis, wo er im militärischen Drill geschult wird. Nach seiner Entlassung quartiert er sich erneut bei Verwandten, seiner Schwester und seinem Schwager, ein. In einer Hauptmannsuniform aus zweiter Hand nimmt er zunächst einen Wachtrupp in Beschlag und besetzt mit dessen Hilfe das Rathaus von Köpenick, wo sich  sämtliche Mitarbeiter der Stadtverwaltung dem vermeintlichen Hauptmann unterordnen. So wird der Bürgermeister nach Berlin befördert und Voigt stellt sich einige Tage später den Behörden. Zunächst lachen alle Anwesenden über den Streich, dann aber wird Voigt die juristische Konsequenz vor Augen geführt. Er kommt wieder ins Gefängnis, kurz danach wird er jedoch vom Kaiser begnadigt.",
+    "mediathek_desc": "Spielfilm Deutschland 1956 Wilhelm Voigt (Heinz Rühmann) hat viele Jahre seines Lebens hinter Zuchthausmauern verbracht. Wegen Posturkundenfälschung brummte man ihm schon als jungem Mann 15 Jahre Zuchthaus auf; später versuchte er sein Glück im Ausland, aber das Heimweh trieb ihn zurück. Ein Passvergehen brachte ihn erneut hinter Gitter. Nach seiner Entlassung versucht er nunmehr, als Schuhmacher eine neue Existenzgrundlage zu finden....",
+    "director": "Frank Beyer",
+    "actors": [
+      "Harald Juhnke",
+      "Elisabeth Trissenaar",
+      "Katharina Thalbach"
+    ],
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/vKqvLj3NXidKgcu3acidPWS9TcJ.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie",
+      "TV-Film"
+    ],
+    "channel": "ARD",
+    "timestamp": 1777520341,
+    "isNew": false,
+    "tmdb_id": 265118,
+    "tmdb_type": "movie"
   },
   {
     "title": "Der Himmel über Berlin",
@@ -7367,8 +7395,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1791462600,
-    "isNew": false,
+    "timestamp": 1800299700,
+    "isNew": true,
     "tmdb_id": 300643,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0wNl8xMy0wMC1NRVo"
@@ -9503,7 +9531,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1796911382,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 946706,
     "tmdb_type": "movie"
   },
@@ -10558,32 +10586,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0yNl8xNS0zMC1NRVNa"
   },
   {
-    "title": "Dora Heldt: Bei Hitze ist es wenigstens nicht kalt",
-    "search": "Dora Heldt: Bei Hitze ist es wenigstens nicht kalt",
-    "original_title": "Dora Heldt: Bei Hitze ist es wenigstens nicht kalt",
-    "year": "2012",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/07/210710_1210_sendung_sof/4/210710_1210_sendung_sof_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/dora-heldt-bei-hitze-ist-es-wenigstens-nicht-kalt-movie-100",
-    "plot": "Doris gerät ins Schwitzen: Ihr 50. Geburtstag naht, und sie sieht keinen Grund zum Jubilieren. Sie ist nervös, leidet unter Hitzewallungen und ist unzufrieden. Auf gar keinen Fall will sie eine spießige Familienfeier. Als Doris erfährt, dass ihr Mann Torsten eine Überraschungsparty plant, hilft nur eins: die Flucht.  Kurzerhand fährt Doris mit ihren besten Freundinnen Katja und Anke für ein paar Tage in ein Wellness-Hotel. Dort möchte sie ganz entspannt in den leidigen Geburtstag hineinfeiern. Die Freundinnen sind gar nicht begeistert, als sie erfahren, dass Doris den Aufenthalt zur Sinnsuche nutzen will und dafür auch noch für alle den \"Lifecoach\" Georg engagiert hat. Auch sonst läuft nicht alles wie geplant.",
-    "mediathek_desc": "Doris gerät ins Schwitzen: Ihr 50. Geburtstag naht, und sie sieht keinen Grund zum Jubilieren. Sie ist nervös, hat Hitzewallungen und ist unzufrieden.",
-    "director": "Mark von Seydlitz",
-    "actors": [
-      "Christine Neubauer",
-      "Birge Schade",
-      "Gesine Cukrowski"
-    ],
-    "rating": "4.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/3hhdF5r1rY6cg5hFeJ02NYlfOG0.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789982003,
-    "isNew": false,
-    "tmdb_id": 163089,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Dora Heldt: Herzlichen Glückwunsch, Sie haben gewonnen!",
     "search": "Dora Heldt: Herzlichen Glückwunsch, Sie haben gewonnen!",
     "year": "2014",
@@ -10881,7 +10883,7 @@
       "Doku"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797457152,
+    "timestamp": 1797457468,
     "isNew": true,
     "tmdb_id": 1366235,
     "tmdb_type": "movie"
@@ -11354,7 +11356,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797053981,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 458377,
     "tmdb_type": "movie"
   },
@@ -12343,7 +12345,7 @@
     "title": "Eine Hochzeit platzt selten allein",
     "search": "Eine Hochzeit platzt selten allein",
     "year": "2018",
-    "video_url": "https://pd-videos.daserste.de/int/2024/11/29/DEGSM676984/DEGSM676984_3140343_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/11/29/DEGSM676984/DEGSM676984_3140343_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Als der reiche Bierbrauer Dillinger 100.000 Euro in bar abheben will, weigert sich Volkskassen-Leiter Gerhard Schwegler, das Geld auszuzahlen: Dillingers Sohn Daniel hat Schweglers Tochter Marie zwei Tage vor der Hochzeit sitzengelassen. Dillinger schäumt, Schwegler bleibt hart und, weil Teenager Lea das Ganze auch noch für ihren Videoblog filmt, verbreitet sich in Windeseile das Gerücht, dass die Volkskasse Oberhopfingen kein Geld mehr auszahlt und pleite ist.",
     "mediathek_desc": "Spielfilm Deutschland 2018\r\n\r\nDas Wort \"Bankenkrise\" ist im schwäbischen Städtchen Hopfingen eigentlich ein Fremdwort. In der Unterhopfinger Bank sowieso, denn dort schwört der designierte Leiter Andreas Bühler (Oliver Wnuk) auf Geldgeschäfte, bei denen der Mensch im Mittelpunkt steht. Die Risiken sind überschaubar. Bei der Oberhopfinger Volkskasse geht es moderner und somit anonymer zu, aber auch\n.....",
     "director": "Lancelot von Naso",
@@ -12358,8 +12360,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1732977000,
-    "isNew": false,
+    "timestamp": 1798632600,
+    "isNew": true,
     "tmdb_id": 517358,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMS0zMF8xNS0zMC1NRVo"
@@ -12383,7 +12385,7 @@
       "Familie"
     ],
     "channel": "ARD",
-    "timestamp": 1786177800,
+    "timestamp": 1784716200,
     "isNew": false,
     "tmdb_id": 456479,
     "tmdb_type": "movie",
@@ -12733,31 +12735,6 @@
     "tmdb_id": 339655,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/eine-wie-diese-movie-100"
-  },
-  {
-    "title": "Eine zweimalige Frau",
-    "search": "Eine zweimalige Frau",
-    "year": "2004",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/int/2024/02/20/DEGSM867717/DEGSM867717_2881931_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Eine Intrige - zweifelsfrei! Anders kann sich die erfolgreiche Anwältin Rebekka Butt die Fotos im Boulevardblatt \"Sonne\", die sie angeblich im Rotlichtmilieu in pikanten Situationen zeigen, nicht erklären. Mitten in ihrem Wahlkampf zur Justizsenatorin erscheinen die Bilder. Eine äußerst diffizile Angelegenheit, die ihre politischen Mitstreiter für bare Münze nehmen. Doch wer ist diese Frau, die ihr zum verwechseln ähnlich sieht?  Für Tatjana Laake zeigt sich das Leben selten von der sonnigen Seite. Als allein erziehende Mutter hält sie sich und ihren Sohn Lukas mit zwei Jobs über Wasser: Abends arbeitet sie in einem Nachtclub. Als Tatjana ihr zum verwechseln ähnliches Konterfei auf einem Wahlplakat von Rebekka Butt entdeckt, steigt sie in die große Politik ein...",
-    "mediathek_desc": "Spielfilm Deutschland 2004\r\n\r\nEs herrscht freizügige Feierstimmung im Nachtklub der \"Roten Rita\" (Doris Kunstmann). Ausgelassen tanzen die angetrunkenen Gäste mit den angestellten Damen durchs Lokal. Am nächsten Morgen ziert ein großes Farbfoto der Party die Titelseite des Boulevardblattes „Sonne“. Der Grund: Im Mittelpunkt des feuchtfröhlichen Geschehens ist angeblich die erfolgreiche Anwältin Re\n.....",
-    "director": "Karen Müller",
-    "actors": [
-      "Christine Neubauer",
-      "Marek Erhardt",
-      "Michael Fitz"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/eXpuDO6Yh6ddFRZD9uvU5882y7N.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1708563000,
-    "isNew": false,
-    "tmdb_id": 285591,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0yMl8wMS01MC1NRVo"
   },
   {
     "title": "Einer nach dem anderen",
@@ -13960,7 +13937,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796948700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 788633,
     "tmdb_type": "movie"
   },
@@ -13988,7 +13965,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796943300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 782719,
     "tmdb_type": "movie"
   },
@@ -14543,7 +14520,7 @@
     "title": "Für eine Handvoll Dollar",
     "search": "Für eine Handvoll Dollar",
     "year": "1965",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/21/11/211112_fuer_eine_handvoll_dollar_neu_spielfilm/1/211112_fuer_eine_handvoll_dollar_neu_spielfilm_2360k_p35v15.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/21/11/211112_fuer_eine_handvoll_dollar_neu_spielfilm/1/211112_fuer_eine_handvoll_dollar_neu_spielfilm_3360k_p36v15.mp4",
     "plot": "Das kleine und abgelegen Dorf San Miguel in Mexiko ist von zwei rivalisierenden Gangsterfamilien gespalten. Die angloamerikanische Baxter- und die mexikanische Rojo-Familie liefert sich einen Bandenkrieg, unter dem alle Einwohner des beschaulichen Städtchens zu leiden haben. Doch dann betritt ein einsamer Reiter namens Joe die Stadt, der mit dem Colt umzugehen weiß, wie kein Zweiter und bietet den beiden Klans an, für sie zu arbeiten. Ohne das sie davon wissen, kassiert der Fremde von beiden Seiten ein dicken Batzen Geld ein, doch als Ramón, der Anführer der Rojos-Familie, hinter den Bluff kommt, lässt er den Cowboy brutal foltern. In letzter Sekunde schafft es Joe sich zu befreien und zu fliehen. Nachdem er sich einige Zeit in einer entlegenen Höhle regeneriert hat, kehrt der Revolverheld zurück, um mit dem Klan und insbesondere mit Ramón abzurechnen.",
     "mediathek_desc": "In dem Wüstenkaff San Miguel in New Mexico tobt ein erbitterter Bandenkrieg. Zwischen den Fronten: ein wortkarger Fremder, der sich mal für den einen, mal für den anderen Clan verdingt.",
     "director": "Sergio Leone",
@@ -14558,7 +14535,7 @@
       "Western"
     ],
     "channel": "3Sat",
-    "timestamp": 1544736420,
+    "timestamp": 1590350580,
     "isNew": false,
     "tmdb_id": 391,
     "tmdb_type": "movie",
@@ -15217,8 +15194,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1793107800,
-    "isNew": false,
+    "timestamp": 1800011100,
+    "isNew": true,
     "tmdb_id": 355427,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOC0xNF8xNS0zMC1NRVNa"
@@ -15961,7 +15938,7 @@
     "title": "Hausbau mit Hindernissen",
     "search": "Hausbau mit Hindernissen",
     "year": "2017",
-    "video_url": "https://pd-videos.daserste.de/int/2024/09/20/DEGSM878021/DEGSM878021_3072781_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/09/20/DEGSM878021/DEGSM878021_3072781_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Der Traum vom eigenen Häuschen im Grünen wird für eine Familie mit zwei Kindern durch Zufall wahr. Die Eltern ersteigern „ein leicht renovierungsbedürftiges Haus“, haben sich aber offensichtlich in mehrfacher Hinsicht übernommen. Ausgerechnet der vermeintliche Haken an diesem dennoch günstig erstandenen Haus, zwei alte seltsame Nachbarn, erweisen sich bald als Segen für die Familie...",
     "mediathek_desc": "Spielfilm Deutschland 2017\r\n\r\nEndlich raus aus der viel zu kleinen Wohnung und genug Platz für alle vier: Davon träumen die Seewalds - Martin (Hans Löw) und Karla (Katharina Schüttler) mit ihren Kindern Mats (Arne Wichert) und Finja (Lilli Ray) – schon lange. Leider ist das in Berlin mit dem Einkommen eines Fliesenlegers und einer Krankenschwester geradezu illusorisch. Mit allerlei Tricks und auf \n.....",
     "director": "Till Franzen",
@@ -15977,8 +15954,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1726920000,
-    "isNew": false,
+    "timestamp": 1798635780,
+    "isNew": true,
     "tmdb_id": 488946,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0yMV8xNC0wMC1NRVNa"
@@ -16318,7 +16295,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -17930,6 +17907,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "In The Line Of Fire - Die zweite Chance",
+    "search": "In The Line Of Fire - Die zweite Chance",
+    "original_title": "In The Line Of Fire - Die zweite Chance",
+    "year": "1993",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/07/250702_sony_2310_sendung_nsf/1/250702_sony_2310_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/in-the-line-of-fire---die-zweite-chance-movie-100/in-the-line-of-fire---die-zweite-chance-100",
+    "plot": "Secret-Service-Agent Frank Horrigan hat ein Trauma: Dallas. Bis heute fühlt sich Frank als Ex-Sicherheitsbeamter J.F. Kennedys mitschuldig an dessen gewaltsamen Tod. Um so heftiger reagiert Frank, als ihm ein Attentäter telefonisch die Ermordung des gegenwärtigen Präsidenten ankündigt. Das Weiße Haus hält Frank für einen Wichtigtuer. Doch Franks schlimmste Befürchtungen werden wahr. Der Attentäter ist eine menschliche Killer-Maschine, ausgerüstet mit modernster Technik und kaltblütiger Skrupellosigkeit.",
+    "mediathek_desc": "Einst musste Secret-Service-Agent Frank Horrigan zusehen, wie Präsident Kennedy vor seinen Augen erschossen wurde. 30 Jahre später erhält der Sicherheitsmann eine zweite Chance.",
+    "director": "Wolfgang Petersen",
+    "actors": [
+      "Clint Eastwood",
+      "John Malkovich",
+      "Rene Russo"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/AqjVHC6sS3TUQ6V0fleFgV2LHhu.jpg",
+    "genres_list": [
+      "Action",
+      "Thriller",
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1691271300,
+    "isNew": false,
+    "tmdb_id": 9386,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "In aller Freundschaft - Was wirklich zählt",
     "search": "In aller Freundschaft - Was wirklich zählt",
     "year": "2011",
@@ -18438,6 +18443,34 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "James Bond 007 - Stirb an einem anderen Tag",
+    "search": "James Bond 007 - Stirb an einem anderen Tag",
+    "original_title": "James Bond 007 - Stirb an einem anderen Tag",
+    "year": "2002",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_stirb_an_einem_anderen_tag_spf/1/261201_1000_007_stirb_an_einem_anderen_tag_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/james-bond-007---stirb-an-einem-anderen-tag-movie-100/james-bond-007---stirb-an-einem-anderen-tag-102",
+    "plot": "Auf der Jagd nach dem größenwahnsinnigen Schurken Gustav Graves und seinem gnadenlosen Erfüllungsgehilfen Zao reist Bond in die Höhle des Löwen bis nach Island. In einem fantastischen, vollkommen aus Eis erbauten Palast muss er am eigenen Leib die durchschlagende Wirkung einer neuen Superwaffe kennen lernen. Das Geschehen spitzt sich zu, bis es schließlich, wieder am Ausgangsort Korea angelangt, zu einem explosiven Showdown – und einem unvergesslichen Schlussakt – kommt.",
+    "mediathek_desc": "In Nordkorea tötet James Bond Oberst Moon, der Waffen gegen afrikanische Blutdiamanten tauscht, und verletzt dessen Handlanger Zao schwer.",
+    "director": "Lee Tamahori",
+    "actors": [
+      "Pierce Brosnan",
+      "Halle Berry",
+      "Toby Stephens"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/tAWx4Ju69rzDTMkntblMRhuCy.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Action",
+      "Thriller"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1450732500,
+    "isNew": false,
+    "tmdb_id": 36669,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Januar",
     "search": "Januar",
     "year": "2022",
@@ -18514,57 +18547,6 @@
     "tmdb_id": 351809,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/spielfilm-highlights/jeder-gegen-jeden-112.html"
-  },
-  {
-    "title": "Jella jagt das Glück",
-    "search": "Jella jagt das Glück",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/17/08/170827_2015_sendung_sof/5/170827_2015_sendung_sof_3328k_p36v13.mp4",
-    "plot": "Jella ist mit ihrem Mann Klaus ganz in die Nähe ihrer erwachsenen Kinder gezogen und hofft jetzt wieder auf ein intensives Familienleben wie früher. Nur leider sehen die Kinder das anders. Denn Hilke, Momme und Fine haben ihre eigenen Probleme und denken gar nicht daran, sich von ihrer Mutter hineinreden zu lassen. Da hat Jella eine Idee: Enkelkinder müssen her! Dass sie mit ihren Plänen über die Stränge schlägt, begreift Jella jedoch erst zu spät.",
-    "mediathek_desc": "Jella ist mit ihrem Mann Klaus ganz in die Nähe ihrer erwachsenen Kinder gezogen und hofft jetzt wieder auf ein intensives Familienleben wie früher. Nur leider sehen die Kinder das anders.",
-    "director": "Enno Reese",
-    "actors": [
-      "Valerie Niehaus",
-      "Oliver Wnuk",
-      "Maren Kroymann"
-    ],
-    "rating": "2.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/kWoddWRLqsXxCsTSj9VdJ6LST70.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789385665,
-    "isNew": false,
-    "tmdb_id": 403898,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/jella-jagt-das-glueck-movie-100"
-  },
-  {
-    "title": "Jenseits der Angst",
-    "search": "Jenseits der Angst",
-    "year": "2019",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/19/09/190916_2015_sendung_fdw_neu/8/190916_2015_sendung_fdw_neu_a1a2_3328k_p36v14.mp4",
-    "plot": "Die renommierte Modedesignerin Lisa Hembach irritiert ihre Umgebung durch ihr Verhalten. Sie wirkt fahrig, unkonzentriert und fühlt sich verfolgt. Albträume, Panikattacken und Angstzustände quälen die eigentlich selbstbewusste, attraktive Frau. Ihr unterlaufen beruflich schwere Fehler, die die neue Kollektion und damit die Zukunft der Firma gefährden.",
-    "mediathek_desc": "Die renommierte Modedesignerin Lisa Hembach irritiert ihre Umgebung durch ihr Verhalten. Sie wirkt fahrig, unkonzentriert und fühlt sich verfolgt.",
-    "director": "Thorsten Näter",
-    "actors": [
-      "Anja Kling",
-      "Benjamin Sadler",
-      "Moritz Grove"
-    ],
-    "rating": "5.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/vdg5HaaQo42Hi5b5jRkvBIz6tY0.jpg",
-    "genres_list": [
-      "Drama",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1789762229,
-    "isNew": false,
-    "tmdb_id": 581516,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/jenseits-der-angst-movie-100"
   },
   {
     "title": "Jenseits des Regenbogens",
@@ -19271,7 +19253,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1797024420,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 980026,
     "tmdb_type": "movie"
   },
@@ -21565,7 +21547,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1797016508,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 480857,
     "tmdb_type": "movie"
   },
@@ -25633,34 +25615,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Quarantäne",
-    "search": "Quarantäne",
-    "original_title": "Quarantäne",
-    "year": "2008",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/01/240105_sony_quarantaene_spf/1/240105_sony_quarantaene_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/quarantaene-movie-100/quarantaene-156",
-    "plot": "Ein Einsatzteam der Feuerwehr wird in ein Mietshaus gerufen - für Reporterin Angela und ihren Kameramann die Gelegenheit, für das TV-Format \"The Night Shift\" Feuerwehrmann Jake und seine Kollegen im nächtlichen Routine-Einsatz zu filmen. Ein Polizist führt den Trupp zu einer alten und sehr verwirrten Dame, die ihn zum Dank niederbeißt. Als sie den Schwerverletzten notversorgen wollen, sind die Ausgänge verrammelt, denn die Polizei hat das mehrstöckige Gebäude abgeriegelt und unter Quarantäne gestellt.",
-    "mediathek_desc": "Ein Notruf führt eine Truppe Feuerwehrmänner mit einem TV-Team zu einem kleinen Apartmenthaus. Aus einem der Apartments sind furchterregende Schreie zu hören.",
-    "director": "John Erick Dowdle",
-    "actors": [
-      "Jennifer Carpenter",
-      "Steve Harris",
-      "Columbus Short"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/mdbQi5Q1lTq9Ltg1SxGQofr2zfN.jpg",
-    "genres_list": [
-      "Horror",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1704421800,
-    "isNew": false,
-    "tmdb_id": 13812,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Rabia - Der verlorene Traum",
     "search": "Rabia - Der verlorene Traum",
     "original_title": "Rabia - Der verlorene Traum",
@@ -27134,6 +27088,35 @@
     "tmdb_id": 53244,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/028123-000-A/sex-is-comedy/"
+  },
+  {
+    "title": "Shakespeare in Love",
+    "search": "Shakespeare in Love",
+    "original_title": "Shakespeare in Love",
+    "year": "1998",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/17d229c3-ef01-4f14-bbea-53dc1b64ac3b/VA-STA/XQ+KS+CHEV1/036710-000-A.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/036710-000-A/shakespeare-in-love/",
+    "plot": "Man schreibt den Sommer 1593 in London. Der junge William Shakespeare leidet unter einer Schreibblockade, ihm fehlt die Muse, die ihn wachküßt. Als er jedoch der ebenso hübschen wie intelligenten Lady Viola begegnet und sich in sie verliebt, findet er seine Inspiration wieder, und sein ursprünglich geplantes Lustspiel Romeo und Ethel, die Tochter des Piraten wandelt sich zum Meisterwerk Romeo und Julia. Doch aus Wills Liebe zu Viola soll sein ganz persönliches Liebesdrama entstehen. Alles fängt mit Violas Wunsch an, Schauspielerin zu werden. Da der Mimenberuf aber im elisabethanischen Zeitalter für Frauen strengstens untersagt war, schleicht sie sich als junger Mann verkleidet, ohne Wills Wissen in seine Theatergruppe ein und übernimmt die Rolle des Romeo. Und zu allem Übel soll die auch noch, auf Befehl von Königin Elizabeth, den unerträglichen Lord Wessex heiraten. Vorhang auf für das amüsanteste Chaos der Filmgeschichte.",
+    "mediathek_desc": "Der junge William Shakespeare verliebt sich in die schöne, bereits vergebene Viola, die Schauspielerin werden möchte. Weil ihr das als Frau verwehrt bleibt, gibt sie sich als Mann aus und bewirbt sich für Shakespeares Stück. Er erkennt sie nicht. Doch als die Wahrheit ans Licht kommt, kommt es zu einem Skandal. Siebenfacher Oscar-Gewinner mit Joseph Fiennes und Gwyneth Paltrow.",
+    "director": "John Madden",
+    "actors": [
+      "Joseph Fiennes",
+      "Gwyneth Paltrow",
+      "Geoffrey Rush"
+    ],
+    "rating": "6.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/otCFH4v1RwHcjDWjDjjI4wICG80.jpg",
+    "genres_list": [
+      "Romanze",
+      "Historie",
+      "Komödie",
+      "Drama"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1798226100,
+    "isNew": true,
+    "tmdb_id": 1934,
+    "tmdb_type": "movie"
   },
   {
     "title": "Shame",
@@ -28654,32 +28637,6 @@
     "tmdb_id": 567017,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/tagundnachtgleiche-100.html"
-  },
-  {
-    "title": "Tandem - In welcher Sprache träumst du?",
-    "search": "Tandem - In welcher Sprache träumst du?",
-    "original_title": "Tandem - In welcher Sprache träumst du?",
-    "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/921797a9-f0e5-4952-be65-86d2ae8846be/de/XQ+KS+CHEV1/112867-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/112867-000-A/tandem-in-welcher-sprache-traeumst-du/",
-    "plot": "Ein Sprachaustausch zwischen Frankreich und Deutschland bringt Fanny und Lena, zwei 16jährige Teenager, in Leipzig zusammen. Sie könnten Freundinnen werden, doch das fällt beiden schwerer, als es auf den ersten Blick scheint.",
-    "mediathek_desc": "Ein Schüleraustausch zwischen Deutschland und Frankreich: Fanny aus Straßburg begibt sich auf eine Sprachreise nach Leipzig zu Lena. Lena träumt davon, politische Aktivistin zu werden. Um ihre Aufmerksamkeit zu gewinnen, erfindet Fanny ein spannenderes Leben ... – Ein deutsch-französisch-belgischer Film, hochkarätig besetzt mit Nina Hoss und Chiara Mastroianni",
-    "director": "Luc Dardenne",
-    "actors": [
-      "Lilith Grasmug",
-      "Josefa Heinsius",
-      "Nina Hoss"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/xs0YgZetGP6YuZSJueoCyq1CAyd.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1795207760,
-    "isNew": false,
-    "tmdb_id": 803690,
-    "tmdb_type": "movie"
   },
   {
     "title": "Tausche Firma gegen Haushalt",
@@ -31178,34 +31135,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzM1ZmViYWRlLTU1NTYtNDUwYi1hMWVjLWJjMTAzYjBiZDZhNV9nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Verliebt in Valerie",
-    "search": "Verliebt in Valerie",
-    "year": "2019",
-    "video_url": "https://pd-videos.daserste.de/int/2024/02/02/5ef740b5-1236-4976-b444-e9f0fcfde8cd/JOB_580940__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Der autistische Florian arbeitet als Assistent des Facility-Managers Henk in einem Nobelhotel und ist heimlich in das Zimmermädchen Valerie verliebt. In Sachen Kommunikation hat der kluge Kopf jedoch so seine Probleme, weshalb ihm der Umgang mit anderen Menschen meist schwer fällt. Valerie, die im Gegensatz zu Florian überaus chaotisch ist, schenkt ihrem Verehrer derweil wenig Beachtung und hat ohnehin auch mit ganz anderen Problemen zu kämpfen: Sie versucht, das Sorgerecht für ihre Tochter zurückzugewinnen, droht im Zuge dessen aber schließlich, ihren Job zu verlieren. Florian ist sofort zur Stelle, um ihr zu helfen und wird dabei auch tatkräftig von seinem Chef unterstützt. Doch kann er so wirklich Valeries Herz erobern?",
-    "mediathek_desc": "Spielfilm Deutschland 2018\r\n\r\nFlorian ist Autist und arbeitet in einem Nobelhotel als Assistent des Facility-Managers. Es fällt ihm schwer, sich auf Neues einzulassen. Vor allem die Liebe erscheint Florian, der für das Zimmermädchen Valerie schwärmt, überaus komplex.\r\n\r\nMit Sebastian Zimmler, Mina Tander, Martin Wuttke, Therese Hämer u.a. I Buch: Markus B. Altmeyer I Regie: \tClaudia Garde",
-    "director": "Claudia Garde",
-    "actors": [
-      "Sebastian Zimmler",
-      "Mina Tander",
-      "Martin Wuttke"
-    ],
-    "rating": "6.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/pdbd0YnuX6jRPpxdSnxc4UiqVj4.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Komödie",
-      "Drama",
-      "Romanze"
-    ],
-    "channel": "ARD",
-    "timestamp": 1708125000,
-    "isNew": false,
-    "tmdb_id": 585251,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0xN18wMC0xMC1NRVo"
-  },
-  {
     "title": "Verliebte Diebe",
     "search": "Verliebte Diebe",
     "year": "2003",
@@ -32973,36 +32902,11 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1798070700,
+    "timestamp": 1798077300,
     "isNew": true,
     "tmdb_id": 1088483,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMi0wOF8yMC0xNS1NRVo"
-  },
-  {
-    "title": "Wir Kinder aus Bullerbü",
-    "search": "Wir Kinder aus Bullerbü",
-    "year": "1986",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/22/01/220123_wir_kinder_aus_bullerbue_spielfilm/1/220123_wir_kinder_aus_bullerbue_spielfilm_3360k_p36v15.mp4",
-    "plot": "Bullerbü - das ist ein kleiner Ort in Schweden, in dem die Kinder Lisa, Anna, Britta, Bosse, Lasse, Ole und die kleine Kerstin zu Hause sind. Wenn sogar die Schulzeit in Bullerbü (fast) nur angenehme Seiten hat, was soll man da erst von den endlos langen Sommerferien erwarten? Lisa, Britta und Anna, Lasse, Bosse und Ole wissen, was die Sommermonate für sie bedeuten: die schönste Zeit des Jahres. Wenn die Nächte nicht dunkel werden, kann man endlich den Wassergeist belauschen, kann in der Scheune übernachten oder Krebse fangen. Wenn die Tage endlos scheinen, dann ist sogar der weite Weg zum Krämer ein Erlebnis...",
-    "mediathek_desc": "Die Sommerferien haben begonnen. Langeweile kommt bei Lasse, Bosse, Ole und den Mädchen Lisa, Britta und Inga nie auf. Zumal da noch die kleine Kerstin ist, die immer für Aufregung sorgt.",
-    "director": "Lasse Hallström",
-    "actors": [
-      "Anna Sahlin",
-      "Henrik Larsson",
-      "Linda Bergström"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/25vnNsnMYPOkS7AhXU15u4PGXLH.jpg",
-    "genres_list": [
-      "Familie"
-    ],
-    "channel": "3Sat",
-    "timestamp": 1593839700,
-    "isNew": false,
-    "tmdb_id": 21394,
-    "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/wir-kinder-aus-bullerbue-100.html"
   },
   {
     "title": "Wir Monster",
@@ -33256,7 +33160,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1796990100,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 378430,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2E1NzdiYzhmLTc3YzItNDFmZC1iMzZmLTdjNjFmMDIxZTkxY19nYW56ZVNlbmR1bmc"
