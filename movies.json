@@ -3354,32 +3354,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/close-100.html"
   },
   {
-    "title": "Club der einsamen Herzen",
-    "search": "Club der einsamen Herzen",
-    "year": "2019",
-    "video_url": "https://ctv-videos.daserste.de/int/2024/03/01/DEGSM867721/DEGSM867721_2897069_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Maria, Helga und Kiki waren in Jugendtagen beste Freundinnen. Jetzt herrscht Funkstille zwischen ihnen seit vielen Jahren. Eines Tages treffen sich die Damen zufällig und es ist der erste Schritt in ein neues Leben.",
-    "mediathek_desc": "Spielfilm Deutschland 2019 Maria (Uschi Glas), Helga (Jutta Speidel) und Kiki (Hannelore Elsner) waren in Jugendtagen beste Freundinnen. Jetzt herrscht Funkstille zwischen ihnen seit vielen Jahren. Als sich Helga und Maria eines Tages zufällig begegnen, hält sich die Wiedersehensfreude eher in Grenzen....",
-    "director": "Christine Hartmann",
-    "actors": [
-      "Hannelore Elsner",
-      "Jutta Speidel",
-      "Uschi Glas"
-    ],
-    "rating": "5.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/pqvxGTRNQbjvLSO4mWtQajxMb3g.jpg",
-    "genres_list": [
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1709334023,
-    "isNew": false,
-    "tmdb_id": 591289,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0wMl8xNS0zMC1NRVo"
-  },
-  {
     "title": "Cop Land",
     "search": "Cop Land",
     "year": "1997",
@@ -3538,6 +3512,33 @@
     "tmdb_id": 1081663,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0yNF8yMC0xNS1NRVNa"
+  },
+  {
+    "title": "Dahlmanns letzte Bescherung",
+    "search": "Dahlmanns letzte Bescherung",
+    "original_title": "Dahlmanns letzte Bescherung",
+    "year": "2025",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/zdf/25/12/251222_2015_sendung_fdw/1/251222_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/dahlmanns-letzte-bescherung-movie-100",
+    "plot": "Alfons Dahlmann erfolgreicher Unternehmer und Gründer der Fleisch- und Wurstwarenfabrik Dahlmann, lädt seine drei erwachsenen Kinder Leander, Therese und Jochen samt Anhang über die Weihnachtsfeiertage in sein Jagdschloss in den Bergen ein. Zur Überraschung aller steht auch Alfons' ärgster Konkurrent, Leonard Windemeyer auf der Gästeliste. Alfons verkündet den Anwesenden, dass er sich zum Jahresende aus der Firma zurückziehen wird",
+    "mediathek_desc": "Alle Jahre wieder versammelt Unternehmer Alfons Dahlmann die Familie in der verschneiten Villa. Dieses Weihnachten will er seine Nachfolge verkünden. Doch am nächsten Morgen ist er tot.",
+    "director": "Isabel Braak",
+    "actors": [
+      "Heino Ferch",
+      "Ulrike C. Tscharre",
+      "Jürgen Vogel"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/mAlHjuEzD9Xx9fa9ShEVY0vLtWl.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797837174,
+    "isNew": true,
+    "tmdb_id": 1476281,
+    "tmdb_type": "movie"
   },
   {
     "title": "Dampfnudelblues. Ein Eberhoferkrimi",
@@ -4831,6 +4832,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS84N2M2OWZjYS1mZWRhLTRhMmYtOWZiNC1iYTYzZWM0NTI4N2ZfZ2FuemVTZW5kdW5n"
   },
   {
+    "title": "Das Wirtshaus im Spessart",
+    "search": "Das Wirtshaus im Spessart",
+    "original_title": "Das Wirtshaus im Spessart",
+    "year": "1958",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/11/25/2587/2587_33021_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9jZDA3Y2RhOS1iMTBkLTQzZjktODRmZS1kYTlmOGQ4NjE1OGNfZ2FuemVTZW5kdW5n",
+    "plot": "Auf ihrem Weg nach Würzburg muss die junge Komtess Franziska in einem Wirtshaus im Wald übernachten. Sie ahnt nicht, dass das Haus gleichzeitig der Unterschlupf einer Räuberbande ist, die von ihrem Vater 20.000 Gulden Lösegeld erpressen will. Sie tauscht ihre Kleider mit einem Wanderburschen und kann fliehen. Doch als ihr Vater das Militär schickt statt zu zahlen, kehrt sie zu den Räubern zurück.",
+    "mediathek_desc": "Spielfilm Deutschland 1957 Komtess Franziska (Liselotte Pulver) ist mit ihrem Verlobten Baron Sperling (Günther Lüders) unterwegs nach Würzburg, als ihre Kutsche im nächtlichen Spessart mit einem gebrochenen Rad liegen bleibt....",
+    "director": "Kurt Hoffmann",
+    "actors": [
+      "Liselotte Pulver",
+      "Carlos Thompson",
+      "Günther Lüders"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/k8VdtzO8nujAUxQ3iHVkm7dFHfn.jpg",
+    "genres_list": [
+      "Komödie",
+      "Abenteuer",
+      "Musik"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798045207,
+    "isNew": true,
+    "tmdb_id": 6914,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Das Wunder der Liebe",
     "search": "Das Wunder der Liebe",
     "year": "2007",
@@ -5396,32 +5425,6 @@
     "tmdb_id": 253447,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/der-atem-des-himmels-100.html"
-  },
-  {
-    "title": "Der Bankraub",
-    "search": "Der Bankraub",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/16/05/160509_der_bankraub_ps_fdw/6/160509_der_bankraub_ps_fdw_3328k_p36v12.mp4",
-    "plot": "Der verzweifelte Arbeiter Werner Kreye fährt mit seinem Auto in voller Absicht auf den Chefbanker Draeger zu, der seinem Sohn Martin zu einer internationalen Karriere verholfen hat. Rückblickend wird erzählt, wie dieser Mann mit dem Herzen am rechten Fleck von seinem Bankberater Harald Mertens zu immer riskanteren Geldgeschäften überredet wird. Sein Sohn Martin mausert sich währenddessen zum Investmentbanker mit fatalen Folgen",
-    "mediathek_desc": "Der verzweifelte Arbeiter Werner Kreye fährt mit seinem Auto in voller Absicht auf den Chefbanker Draeger zu, der seinem Sohn Martin zu einer internationalen Karriere verholfen hat.",
-    "director": "Urs Egger",
-    "actors": [
-      "Joachim Król",
-      "Franz Dinda",
-      "Justus von Dohnányi"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/mPiz5Ojmm9ggkqKenOCj40e1G9p.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790193736,
-    "isNew": false,
-    "tmdb_id": 397350,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/der-bankraub-movie-100"
   },
   {
     "title": "Der Baum",
@@ -6955,33 +6958,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0wNC0wNF8xNC0zMC1NRVNa"
   },
   {
-    "title": "Der Zinker",
-    "search": "Der Zinker",
-    "original_title": "Der Zinker",
-    "year": "1963",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200413_derzinker_ewa/10/200413_derzinker_ewa_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/der-zinker-movie-100",
-    "plot": "Unter Londons Dieben greifen Schlangengiftmorde um sich. Dahinter steckt „Der Zinker“, der von jedem Raubzug in der Stadt seinen Anteil fordert und keine Zeugen duldet. Inspektor Elford will ihm den Giftzahn ziehen.",
-    "mediathek_desc": "Dem \"Lord\" gelingt es, den \"Zinker\" zu stellen.",
-    "director": "Alfred Vohrer",
-    "actors": [
-      "Heinz Drache",
-      "Barbara Rütting",
-      "Günter Pfitzmann"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/vktJzwdCk5bpfUfAuoL6cuey2x7.jpg",
-    "genres_list": [
-      "Krimi",
-      "Mystery"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797237937,
-    "isNew": true,
-    "tmdb_id": 1663,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der alte Mann und das Kind",
     "search": "Der alte Mann und das Kind",
     "original_title": "Der alte Mann und das Kind",
@@ -7138,32 +7114,6 @@
     "tmdb_id": 304395,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/der-glaeserne-turm-100.html"
-  },
-  {
-    "title": "Der grüne Bogenschütze",
-    "search": "Der grüne Bogenschütze",
-    "original_title": "Der grüne Bogenschütze",
-    "year": "1961",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200412_dergruenebogenschuetze_ewa/10/200412_dergruenebogenschuetze_ewa_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/der-gruene-bogenschuetze-movie-100",
-    "plot": "Auf dem alten Schloss Garre Castle in der Nähe Londons ist der Amerikaner Abel Bellamy eingezogen, der eine dunkle Vergangenheit hat. Das Gerücht geht um, dass ein grüner Bogenschütze dort sein Unwesen treibt. Tatsächlich fallen einige Menschen seinen tödlichen Pfeilen zum Opfer. Nicht nur Featherstone von Scotland Yard untersucht den Fall, auch Bellamys hübsche Nichte Valerie stellt Nachforschungen an. Sie ist auf der Suche nach ihrer verschwundenen Mutter, von der Bellamy behauptet, sie sei tot. In Wirklichkeit hält er sie auf seinem Schloss gefangen. Da Bellamy die Anwesenheit von Valerie lästig wird, lässt er sie von einem seiner Handlanger kidnappen. Auch Featherstone tappt in die Falle …",
-    "mediathek_desc": "Inspektor Featherstone untersucht die Vorgänge auf einem Schloss.",
-    "director": "Jürgen Roland",
-    "actors": [
-      "Klausjürgen Wussow",
-      "Karin Dor",
-      "Gert Fröbe"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/a7LGyh9fAMyjlE7H3yTEYJXj6Ur.jpg",
-    "genres_list": [
-      "Krimi"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797237916,
-    "isNew": true,
-    "tmdb_id": 5631,
-    "tmdb_type": "movie"
   },
   {
     "title": "Der gute Hirte",
@@ -9140,33 +9090,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0xMS0wNV8xNC0wMy1NRVo"
   },
   {
-    "title": "Die Prinzessin von Cleve",
-    "search": "Die Prinzessin von Cleve",
-    "year": "1961",
-    "video_url": "https://arteptweb-a.akamaihd.net/am/ptweb/025000/025600/025621-000-B_EQ_0_VA-STA_11551160_MP4-1500_AMM-PTWEB-60693366246448_zLFXS10bfx8.mp4",
-    "plot": "Wenn ein junger Teenager den mehr als doppelt so alten Prinzen von Cleves heiratet, wird sie automatisch eine offizielle Prinzessin und nimmt sich ihre neue Position zu Herzen. Obwohl die Prinzessin von den am Hof gefundenen Elite-Unterhaltungen abgelenkt ist, muss sie um ihre unmögliche Liebe zum schneidigen Herzog von Nemours trauern.",
-    "mediathek_desc": "Frankreich im sechzehnten Jahrhundert: Auf der Feier ihrer eigenen Hochzeit lernt die junge Prinzessin von Cleve den Herzog von Nemours kennen. Die beiden verlieben sich noch beim ersten Tanz, ohne ihr Gegenüber zu kennen. Dem Prinzen von Cleve entgeht die Verwirrung seiner Frau nicht ... - Leinwandadaption (1961) des gleichnamigen Romans von Madame de La Fayette aus dem 17. Jahrhundert.",
-    "director": "Jean Delannoy",
-    "actors": [
-      "Jean Marais",
-      "Marina Vlady",
-      "Jean-François Poron"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/9qAwBageeuIKmpRamvuWX5mY8RC.jpg",
-    "genres_list": [
-      "Drama",
-      "Historie",
-      "Romanze"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1702322118,
-    "isNew": false,
-    "tmdb_id": 104305,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/025621-000-A/die-prinzessin-von-cleve/"
-  },
-  {
     "title": "Die Pyramide des Sonnengottes",
     "search": "Die Pyramide des Sonnengottes",
     "year": "1965",
@@ -9453,6 +9376,34 @@
     "tmdb_id": 330239,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0yMl8xNC0wMy1NRVNa"
+  },
+  {
+    "title": "Die Schöne und die Bestie",
+    "search": "Die Schöne und die Bestie",
+    "original_title": "Die Schöne und die Bestie",
+    "year": "1946",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/7c5c7c46-66c8-4d07-93c2-dc6ffcb05316/VA-STA/XQ+KS+CHEV1/010597-000-D.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/010597-000-A/die-schoene-und-die-bestie/",
+    "plot": "Es war einmal, vor langer Zeit..., da schrieb Madame Leprince de Beaumont das zeitlose Märchen über die wahre Schönheit – die Schönheit des Herzens. Es ist die Geschichte der Tochter eines verarmten Kaufmanns, die bereit ist, für ihren Vater ihr Leben aufzugeben. Um seine Schuld zu begleichen, zieht sie in das Schloss einer Bestie – halb Mensch, halb Tier. Doch bald schon erkennt sie, dass die Bestie eine gutmütige Natur hat und Menschen dagegen viel grausamer sein können.",
+    "mediathek_desc": "Um ihren Vater zu retten, begibt sich das Mädchen Belle in die Klauen eines rätselhaften Ungeheuers. Ihre Schönheit und Zuwendung brechen der Bestie das Herz – und lösen eine fantastische Verwandlung aus. Jean Cocteaus Meisterwerk des poetischen Films, nach einem klassischen Märchen von Jeanne-Marie Leprince de Beaumont inszeniert",
+    "director": "Jean Cocteau",
+    "actors": [
+      "Jean Marais",
+      "Josette Day",
+      "Marcel André"
+    ],
+    "rating": "7.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/vr0heFoaY6ijqMwHro1uRt9Kmau.jpg",
+    "genres_list": [
+      "Drama",
+      "Fantasy",
+      "Romanze"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1798233096,
+    "isNew": true,
+    "tmdb_id": 648,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Spionin",
@@ -11098,59 +11049,31 @@
     "url_website": "https://www.3sat.de/film/spielfilm/edgar-wallace-das-indische-tuch-106.html"
   },
   {
-    "title": "Edgar Wallace: Der Frosch mit der Maske",
-    "search": "Edgar Wallace: Der Frosch mit der Maske",
-    "original_title": "Edgar Wallace: Der Frosch mit der Maske",
-    "year": "1959",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/20/04/200412_derfroschmitdermaske_ewa/10/200412_derfroschmitdermaske_ewa_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/filme/der-frosch-mit-der-maske-movie-100",
-    "plot": "Seit Jahren versetzt der unheimlich maskierte Chef einer Verbrecherbande, der sogenannte „Frosch mit der Maske“, London in Angst und Schrecken. Weder Inspektor Elk noch seinem Assistenten Sergeant Balder ist es bisher gelungen, den furchterregenden Verbrecher und seine Bande zu fassen. Nach einem erneuten Juwelenraub und der Ermordung eines Kriminalbeamten, der versucht hatte, sich in die Froschbande einzuschleichen, interessiert sich auch Richard Gordon, der Neffe von Scotland-Yard-Chef Sir Archibald, für den Fall.",
-    "mediathek_desc": "\"Der Frosch mit der Maske\" ist Anführer einer Verbrecherorganisation.",
-    "director": "Harald Reinl",
-    "actors": [
-      "Joachim Fuchsberger",
-      "Siegfried Lowitz",
-      "Eddi Arent"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/vrf942VxNkcJPZoXWfH474IKELE.jpg",
-    "genres_list": [
-      "Krimi",
-      "Thriller",
-      "Mystery"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797237922,
-    "isNew": true,
-    "tmdb_id": 6699,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Edgar Wallace: Der Mönch mit der Peitsche",
-    "search": "Edgar Wallace: Der Mönch mit der Peitsche",
-    "original_title": "Edgar Wallace: Der Mönch mit der Peitsche",
-    "year": "1967",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250102_0220_sendung_ewa/1/250102_0220_sendung_ewa_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-moench-mit-der-peitsche-movie-100",
-    "plot": "Ein unheimlicher Mönch befördert mit gezielten Hieben diverse Herren ins Jenseits, im Mädcheninternat fallen Schülerinnen Giftgasattacken zum Opfer. Inspektor Higgins tappt im Dunkeln, bis er ein mögliches Mordmotiv findet: Schülerin Ann wird bald volljährig und erbt ein beträchtliches Vermögen.",
-    "mediathek_desc": "Ein Mönch mit einer Peitsche ermordet Dr. Cabble, den Erfinder eines Giftgases.",
+    "title": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "search": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "original_title": "Edgar Wallace: Der Mann mit dem Glasauge",
+    "year": "1969",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250103_0435_sendung_ewa/1/250103_0435_sendung_ewa_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/der-mann-mit-dem-glasauge-movie-100/edgar-wallace-der-mann-mit-dem-glasauge-100",
+    "plot": "In einem Londoner Hotel wird ein Mann tot aufgefunden. Das Messer steckt noch fest in der Brust des Opfers, in der Jackentasche findet Inspektor Perkins merkwürdigerweise ein Glasauge. Kurt darauf geschieht ein zweiter, rätselhafter Mord: Eine stadtbekannte Tänzerin des Las Vegas Girls, die im Londoner Odeon-Theater auftreten, wird vergiftet. Gibt es einen Zusammenhang zwischen der hübschen Tänzerin und dem Hotelgast? Inspektor Perkins und seine Kollegen stehen unter Zeitdruck. Der \"Mann mit dem Glasauge\" schlägt immer wieder tödlich zu. Eine erste Spur führt Scotland Yard in einen Billardclub, wo man als Eintrittsberechtigung ein Glasauge vorweisen muss...",
+    "mediathek_desc": "Die Tänzerin Leila wird Zeugin, wie der Mädchenhändler Jefferson erstochen wird. Kurz darauf stirbt auch Leila im Theater durch eine giftige Maske. Inspektor Perkins ermittelt.",
     "director": "Alfred Vohrer",
     "actors": [
-      "Joachim Fuchsberger",
-      "Uschi Glas",
-      "Grit Boettcher"
+      "Horst Tappert",
+      "Karin Hübner",
+      "Hubert von Meyerinck"
     ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/vsbc2lvijiWDdjfpFgeIAMSQvxg.jpg",
+    "rating": "5.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/oXPCqvQQRlNwwsqQGBI0qBzLm0Y.jpg",
     "genres_list": [
       "Krimi",
-      "Thriller",
-      "Mystery"
+      "Drama",
+      "Horror"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1797238006,
-    "isNew": true,
-    "tmdb_id": 9632,
+    "timestamp": 1735875300,
+    "isNew": false,
+    "tmdb_id": 100124,
     "tmdb_type": "movie"
   },
   {
@@ -11231,32 +11154,6 @@
     "tmdb_id": 9633,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/edgar-wallace-die-toten-augen-von-london-100.html"
-  },
-  {
-    "title": "Edgar Wallace: Im Banne des Unheimlichen",
-    "search": "Edgar Wallace: Im Banne des Unheimlichen",
-    "original_title": "Edgar Wallace: Im Banne des Unheimlichen",
-    "year": "1968",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/01/250103_0600_sendung_ewa/1/250103_0600_sendung_ewa_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/im-banne-des-unheimlichen-movie-100",
-    "plot": "Der bei einem Flugzeugabsturz verstorbene Sir Oliver Ramsey wird zu Grabe getragen, als ein unheimliches Lachen aus dem Sarg ertönt. Sein Bruder, Sir Cecil, glaubt nicht, dass sein Bruder wirklich tot ist, sondern hält ihn vielmehr für den Mörder des Familienanwalts Dr. Merryl und fürchtet um das eigene Leben. Inspektor Higgins und die Journalistin Peggy Ward entdecken einige Intrigen um Sir Cecil, der dem Wahnsinn immer näher ist.",
-    "mediathek_desc": "Als Sir Oliver Ramsey beerdigt wird, ertönt aus dem Sarg ein unheimliches Lachen.",
-    "director": "Alfred Vohrer",
-    "actors": [
-      "Joachim Fuchsberger",
-      "Siw Mattson",
-      "Hubert von Meyerinck"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/uXdlXaaRvMkyZKnbAcPfJMPsG4g.jpg",
-    "genres_list": [
-      "Krimi"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1796198589,
-    "isNew": false,
-    "tmdb_id": 70538,
-    "tmdb_type": "movie"
   },
   {
     "title": "Ehrbare Ganoven",
@@ -11356,7 +11253,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797053981,
-    "isNew": false,
+    "isNew": true,
     "tmdb_id": 458377,
     "tmdb_type": "movie"
   },
@@ -16295,7 +16192,7 @@
     "isNew": false,
     "tmdb_id": 265294,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmcvYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzgzNjQyNTY5LTdlNzMtNDZlNy1hYTQ4LTY0N2EzM2FkNDhkNl9nYW56ZVNlbmR1bmc"
   },
   {
     "title": "Herzlichen Glückwunsch",
@@ -19253,7 +19150,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1797024420,
-    "isNew": false,
+    "isNew": true,
     "tmdb_id": 980026,
     "tmdb_type": "movie"
   },
@@ -21547,7 +21444,7 @@
     ],
     "channel": "ARTE.DE",
     "timestamp": 1797016508,
-    "isNew": false,
+    "isNew": true,
     "tmdb_id": 480857,
     "tmdb_type": "movie"
   },
@@ -21603,33 +21500,6 @@
     "tmdb_id": 982281,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0xMC0xMF8yMC0yNS1NRVNa"
-  },
-  {
-    "title": "Martin Eden",
-    "search": "Martin Eden",
-    "original_title": "Martin Eden",
-    "year": "2019",
-    "video_url": "https://cdn-storage.br.de/geo/ac/fe/acfe659c-276c-4784-9b8a-0349ebafb007/acfe659c-276c-4784-9b8a-0349ebafb007_X.mp4",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyMFdPMDAxMDI2QTA",
-    "plot": "Als sich der Matrose Martin Eden in die großbürgerliche Elena Orsini verliebt, ist ihm klar, dass sein Charme allein nicht reichen wird, um ihr Herz und das ihrer Eltern zu erobern. Ungestüm beginnt er, seine bescheidene Bildung zu erweitern. Er liest, was ihm in die Finger kommt, von Baudelaire bis Herbert Spencer. Das Schreiben wird zu seiner großen Leidenschaft. Martin will Schriftsteller werden. Kaum einer glaubt an Martin, selbst Elena verfolgt seine Arbeit mit nachsichtiger Herablassung. Nur der Bohemien und Sozialist Russ Brissenden erkennt sein ungeheures Talent – und die Gefahren, die auf ihn warten. Ist die Liebe wirklich eine Kraft, die Klassengegensätze überwindet? Kann Martin, der Proletarier, in die Sphären des Großbürgertums aufsteigen, ohne sich selbst zu verleugnen? Wie muss man schreiben, um auch im Moment des Erfolgs bei sich zu sein? Für wen? Martin Eden ist jung. Er will die Welt beschreiben. Er will Elena lieben. Er will ihre Welt erobern.",
-    "mediathek_desc": "Als sich der Matrose Martin Eden in die großbürgerliche Elena Orsini verliebt, ist ihm klar, dass sein Charme allein nicht reichen wird, um ihr Herz und das ihrer Eltern zu erobern. Ungestüm beginnt er, seine bescheidene Bildung zu erweitern. Er liest, was ihm in die Finger kommt, von Baudelaire bis Herbert Spencer. Das Schreiben wird zu seiner großen Leidenschaft. Martin will Schriftsteller werden....",
-    "director": "Pietro Marcello",
-    "actors": [
-      "Luca Marinelli",
-      "Jessica Cressy",
-      "Carlo Cecchi"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/jBsJke7GYGEnlx3bqyMBgbxofEX.jpg",
-    "genres_list": [
-      "Romanze",
-      "Drama"
-    ],
-    "channel": "BR",
-    "timestamp": 1797463200,
-    "isNew": true,
-    "tmdb_id": 582873,
-    "tmdb_type": "movie"
   },
   {
     "title": "Match Point",
@@ -22099,33 +21969,6 @@
     "tmdb_id": 324397,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOC0wNy0yOV8xNS0wMC1NRVNa"
-  },
-  {
-    "title": "Meine Braut, ihr Vater und ich",
-    "search": "Meine Braut, ihr Vater und ich",
-    "original_title": "Meine Braut, ihr Vater und ich",
-    "year": "2000",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/03/260307_2150_sendung_nsf/1/260307_2150_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/meine-braut-ihr-vater-und-ich-movie-100",
-    "plot": "Der Krankenpfleger Greg und seine Freundin Pam sind auf dem Weg nach Long Island, um ihre Eltern zu besuchen und Greg vorzustellen. Greg plant bei dieser Gelegenheit um Pams Hand anzuhalten. Doch ihr Vater Jack entpuppt sich als autoritärer Ex-CIA-Agent, für den Greg alles darstellt, was er an einem künftigen Schwiegersohn hassenswert findet.",
-    "mediathek_desc": "Greg Focker möchte seiner Freundin Pamela einen Heiratsantrag machen. Beim Kennenlernen ihrer Eltern läuft jedoch nichts wie geplant.",
-    "director": "Jay Roach",
-    "actors": [
-      "Ben Stiller",
-      "Robert De Niro",
-      "Teri Polo"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/hbTnBCzB0fqskEgbUUrMosz4vci.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797237820,
-    "isNew": true,
-    "tmdb_id": 1597,
-    "tmdb_type": "movie"
   },
   {
     "title": "Meine Heimat Afrika",
@@ -26061,34 +25904,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/ronja-die-raeubertochter-110.html"
   },
   {
-    "title": "Rosalinde",
-    "search": "Rosalinde",
-    "original_title": "Rosalinde",
-    "year": "2022",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261217_0035_sendung_spf/1/261217_0035_sendung_spf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/rosalinde-movie-100/rosalinde-100",
-    "plot": "Alle kennen die Geschichte von Romeo und Julia. Doch niemand kennt die Geschichte aus der Sicht von Julias Cousine Rosalinde (Kaitlyn Dever), die die ursprüngliche Geliebte von Romeo (Kyle Allen) war. Rosalinde ist Hals über Kopf in Rob verliebt und sie ist sich sicher, dass sie füreinander bestimmt sind. Jahrelang träumt sie von einem Kuss von ihm und dann passiert es wirklich und alles scheint perfekt. Doch dann zieht ihre ehemals beste Freundin Juliet (Isabela Merced) zurück in die Stadt und gewinnt Robs Herz für sich. Doch damit nicht genug erfährt Rosalinde von Juliets und Robs finsteren Selbstmordplänen. Kann sie die beiden aufhalten?",
-    "mediathek_desc": "Rosalinde und Romeo sind ein heimliches Liebespaar, doch dann verliebt sich Romeo in Rosalindes Cousine Julia. Rosalindes Versuch, das Liebesglück zu sabotieren, hat ungeahnte Folgen.",
-    "director": "Karen Maine",
-    "actors": [
-      "Kaitlyn Dever",
-      "Isabela Merced",
-      "Kyle Allen"
-    ],
-    "rating": "7.1",
-    "thumb": "https://image.tmdb.org/t/p/w342/2gz74sn0ywgXC8sdqxL3pmuhx7a.jpg",
-    "genres_list": [
-      "Romanze",
-      "Drama",
-      "Komödie"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797464100,
-    "isNew": true,
-    "tmdb_id": 826769,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Rosannas Tochter",
     "search": "Rosannas Tochter",
     "year": "2010",
@@ -26351,6 +26166,33 @@
     "tmdb_id": 11009,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/saturday-night-fever---nur-samstag-nacht-100.html"
+  },
+  {
+    "title": "Sauerkrautkoma",
+    "search": "Sauerkrautkoma",
+    "original_title": "Sauerkrautkoma",
+    "year": "2018",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/12/24/DEGSM338056/DEGSM338056_3939044_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzZhZWRmNTc0LTkwNWItNDUwOC04OWVmLTRmZmYxMzZlNjdjN19nYW56ZVNlbmR1bmc",
+    "plot": "Dorfpolizist Franz Eberhofer hat mal wieder jede Menge Probleme, die ihn aus seinem Alltagstrott reißen: Er wird gegen seinen Willen befördert und muss deswegen in die große Stadt gehen, nach München, wo er in eine Wohngemeinschaft mit seinem exzentrischen Kumpel Rudi zieht und ausgerechnet seine Rivalin Thin Lizzy seine Vorgesetzte ist. Zum Glück gibt es bald wieder eine Ausrede, nach Niederkaltenkirchen zurückzukehren: Im Opel Admiral seines Vaters wird eine Leiche gefunden und ein alter Bekannter, der erfolgreiche Geschäftsmann Karl-Heinz Fleischmann, macht sich an Franz’ Freundin Susi ran. Vielleicht wird es also endlich Zeit für den Heiratsantrag, vor dem sich der Dorf-Cop schon so lange drückt …",
+    "mediathek_desc": "Spielfilm Deutschland 2018\n\nEberhofer wird neuen, nervenzerfetzenden Belastungen ausgesetzt: Er wird nach München \"strafversetzt\". Das bedeutet für ihn Wohngemeinschaft mit Rudi und seine Widersacherin Thin Lizzy als Chefin. Doch dann geschieht ein Mord in der Heimat. \n\nMit Sebastian Bezzel, Simon Schwarz, Lisa Maria Potthoff, Enzi Fuchs, Eisi Gulp u. a. | Regie: Ed Herzog",
+    "director": "Ed Herzog",
+    "actors": [
+      "Sebastian Bezzel",
+      "Simon Schwarz",
+      "Lisa Maria Potthoff"
+    ],
+    "rating": "7.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/xzpxIv0r2B51EMXiufrYOKo7kxu.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798324500,
+    "isNew": true,
+    "tmdb_id": 526997,
+    "tmdb_type": "movie"
   },
   {
     "title": "Sayonara Loreley - Wiedersehen in Rüdesheim",
@@ -31736,8 +31578,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1798176600,
-    "isNew": true,
+    "timestamp": 1766321100,
+    "isNew": false,
     "tmdb_id": 239158,
     "tmdb_type": "movie"
   },
@@ -34220,7 +34062,7 @@
     "title": "und dann kam Wanda",
     "search": "und dann kam Wanda",
     "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2025/07/02/DEGSM177369/DEGSM177369_3338687_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2025/07/02/DEGSM177369/DEGSM177369_3338687_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Der bodenständige Berliner Bauunternehmer Karlheinz schimpft lautstark auf polnische Schwarzarbeiter, die ihm angeblich alle Aufträge wegschnappen. Es sieht nicht gut aus für seine kleine Firma, der die Pleite droht. Gezwungenermaßen nimmt er den schlecht bezahlten Job eines zwielichtigen Unternehmers an. Dummerweise ist gerade Ferienzeit, weswegen der alleinerziehende Vater ein Kindermädchen für seine kleine Tochter engagieren muss. Die sympathische Wanda, alles andere als eine typische Hausfrau, wirbelt nicht nur sein Familienleben gehörig durcheinander - zwischen beiden funkt es gewaltig.",
     "mediathek_desc": "Spielfilm Deutschland 2014\r\n\r\nKarlheinz Kluss (Hannes Jaenicke), ein gestandener Bauunternehmer aus Berlin, schlittert mit seiner kleinen Firma unaufhaltsam in die Pleite. Nicht einmal den geplanten Urlaub mit seinen beiden Kindern kann der verwitwete Vater sich noch leisten. Für seine Misere macht er polnische Schwarzarbeiter verantwortlich, die ihm auf Großbaustellen alle Jobs vor der Nase wegsc\n.....",
     "director": "Holger Haase",
@@ -34238,8 +34080,8 @@
       "Familie"
     ],
     "channel": "ARD",
-    "timestamp": 1751544180,
-    "isNew": false,
+    "timestamp": 1798716000,
+    "isNew": true,
     "tmdb_id": 298938,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNy0wM18xNC0wMy1NRVNa"
