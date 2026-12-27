@@ -1179,8 +1179,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1777780800,
-    "isNew": false,
+    "timestamp": 1798882800,
+    "isNew": true,
     "tmdb_id": 73848,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wMy0xMV8wMy0yNS1NRVo"
@@ -3112,7 +3112,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054206,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 255508,
     "tmdb_type": "movie"
   },
@@ -3908,34 +3908,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/le-milieu-de-lhorizon-100.html"
   },
   {
-    "title": "Das Geheimnis des Rosengartens",
-    "search": "Das Geheimnis des Rosengartens",
-    "year": "2000",
-    "video_url": "https://ctv-videos.daserste.de/int/2024/03/07/c900922d-9884-416f-bd93-0d7c6450446e/JOB_539673__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Nach ihrer dritten Fehlgeburt hat die Landschaftsarchitektin Katharina Klante ihre Mutterpläne endgültig abgeschrieben. Katharina will sich künftig ganz auf ihre Karriere konzentrieren. Doch zunächst steht ein gemeinsamer Berlin-Urlaub mit ihrer Busenfreundin Monika auf dem Programm.  Auf dem Weg in die Hauptstadt haben die beiden im strömenden Regen eine ungemütliche Autopanne. Der zufällig vorbeikommende Geschäftsmann Christian Michels schlägt den beiden Frauen vor, ihn zum nahe gelegenen Schlosshotel zu begleiten. Der Schlossbesitzer Martin Vogt ist dabei, die beeindruckende Anlage nach alten Plänen zu renovieren. Da Vogt von Katharina fasziniert ist, bietet er ihr die reizvolle Aufgabe an, die verwilderten Parkanlagen nach authentischen Vorgaben zu restaurieren.",
-    "mediathek_desc": "Spielfilm Deutschland 2000 Nach ihrer dritten Fehlgeburt hat die Landschaftsarchitektin Katharina Klante ihre Mutterpläne endgültig abgeschrieben. Katharina will sich künftig ganz auf ihre Karriere konzentrieren. Doch zunächst steht ein gemeinsamer Berlin-Urlaub mit ihrer Busenfreundin Monika auf dem Programm. Auf dem Weg in die Hauptstadt haben die beiden im strömenden Regen eine ungemütliche Autopanne....",
-    "director": "Gabi Kubach",
-    "actors": [
-      "Barbara Wussow",
-      "Christian Kohlund",
-      "Lara-Joy Körner"
-    ],
-    "rating": "5.2",
-    "thumb": "https://image.tmdb.org/t/p/w342/w4actCZiUuMkJ7gEg7sci7XvuIq.jpg",
-    "genres_list": [
-      "Romanze",
-      "Drama",
-      "TV-Film",
-      "Familie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1711494018,
-    "isNew": false,
-    "tmdb_id": 308943,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0yOF8wMi01MC1NRVo"
-  },
-  {
     "title": "Das Geheimnis des gelben Zimmers",
     "search": "Das Geheimnis des gelben Zimmers",
     "original_title": "Das Geheimnis des gelben Zimmers",
@@ -4119,32 +4091,6 @@
     "tmdb_id": 200981,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yOV8wMS01MC1NRVNa"
-  },
-  {
-    "title": "Das Glück der Anderen",
-    "search": "Das Glück der Anderen",
-    "year": "2014",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/20/11/201121_1215_sendung_fdw/5/201121_1215_sendung_fdw_a1a2_3360k_p36v15.mp4",
-    "plot": "Die Standesbeamtin Ellen ist unglückliche Single-Frau - und muss tagtäglich verliebte Paare trauen. Nach einem Ladendiebstahl landet die kauf- und tablettensüchtige Ellen bei dem attraktiven Therapeuten Christian. Obwohl er kurz vor seiner Hochzeit steht, beginnen die beiden eine Affäre - bis er eines Tages mit seiner Verlobten ausgerechnet im Trauzimmer von Ellen landet.",
-    "mediathek_desc": "Nach der Trennung von ihrem Freund leidet Standesbeamtin Ellen darunter, glückliche Paare miteinander zu vermählen. Dann wird sie beim Ladendiebstahl erwischt und beginnt eine Therapie.",
-    "director": "Claudia Garde",
-    "actors": [
-      "Veronica Ferres",
-      "Dominic Raacke",
-      "Antoine Monot Jr."
-    ],
-    "rating": "4.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/thpZslG2BGnjijhA8nd5ShS3mMv.jpg",
-    "genres_list": [
-      "Komödie",
-      "Romanze"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1797918141,
-    "isNew": true,
-    "tmdb_id": 284061,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/das-glueck-der-anderen-movie-100"
   },
   {
     "title": "Das Glück ihres Lebens",
@@ -5307,31 +5253,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1774953000,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5352,6 +5273,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1774953000,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -6450,8 +6396,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1796719398,
-    "isNew": false,
+    "timestamp": 1798263875,
+    "isNew": true,
     "tmdb_id": 1073045,
     "tmdb_type": "movie"
   },
@@ -6479,6 +6425,32 @@
     "tmdb_id": 580175,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/der-rausch-102.html"
+  },
+  {
+    "title": "Der Rekordbeobachter",
+    "search": "Der Rekordbeobachter",
+    "original_title": "Der Rekordbeobachter",
+    "year": "2012",
+    "video_url": "https://ctv-videos.daserste.de/int/2026/12/02/DEGSM536957/DEGSM536957_33621_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2JhMjJkNzRkLWU5MDctNGQ5NS04MjBkLTkxMmIzMTBhMjQ3OF9nYW56ZVNlbmR1bmc",
+    "plot": "Marvin Feldmann hat einen ungewöhnlichen Job: Er arbeitet für das „Buch der Rekorde\". Sein neuer Auftrag führt den strengen und unbestechlichen Rekordbeobachter auf die finnische Insel Föglö. Dort soll es einen Jungen geben, der einen Stein 52 Mal auf dem Wasser springen lassen kann. Große Lust auf die mühselige Reise hat Marvin nicht, und als der zwölfjährige Elias bei seinem Rekordversuch knapp scheitert, will er sofort wieder abreisen. Marvin hat allerdings nicht mit den gewitzten Inselbewohnern gerechnet, die dem lebensbedrohlich kranken Jungen unbedingt eine zweite Chance ermöglichen wollen - allen voran Elias' Tante Fanny.",
+    "mediathek_desc": "Spielfilm Deutschland 2012 Marvin Feldmann hat einen ungewöhnlichen Job: Er arbeitet für das berühmte \"Buch der Rekorde\". Sein neuer Auftrag führt den strengen und absolut unbestechlichen Rekordbeobachter auf die finnische Insel Föglö. Dort soll es einen Jungen geben, der einen flachen Stein 52 Mal auf dem Wasser springen lassen kann....",
+    "director": "Karola Hattop",
+    "actors": [
+      "Axel Milberg",
+      "Ann-Kathrin Kramer",
+      "Sabine Vitua"
+    ],
+    "rating": "4.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/urEfKgArnuRIKZdyLh9AVRU6P8B.jpg",
+    "genres_list": [
+      "Komödie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798370400,
+    "isNew": true,
+    "tmdb_id": 324176,
+    "tmdb_type": "movie"
   },
   {
     "title": "Der Rosengarten von Madame Vernet",
@@ -7194,60 +7166,6 @@
     "tmdb_id": 370402,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wMy0xN18xNC01NS1NRVo"
-  },
-  {
-    "title": "Der kleine Lord",
-    "search": "Der kleine Lord",
-    "original_title": "Der kleine Lord",
-    "year": "1995",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0735_sendung_nsf/1/251220_0735_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-kleine-lord-movie-100/der-kleine-lord-100",
-    "plot": "Der elfjährige Christian lebt mit seiner italienischen Mutter Gioia in armen Verhältnissen auf der Insel Ischia. Sein deutscher Vater starb während eines Rettungseinsatzes noch bevor Christian auf die Welt kam. Der freundliche Junge hatte ein unauffälliges und ruhiges Leben, bis ihn eines Tages sein Großvater Carl Schneibel findet. Carl Schneibel ist ein reicher Geschäftsmann, der Christian noch nie zuvor zu Gesicht bekommen hat.  Da der alte einsame Mann keinen Erben hat, entscheidet er, dass er Christian aufnimmt und ihm eine gute Ausbildung zukommen lässt. Da er auch nie einer Meinung mit seinem Sohn und der Wahl seiner Frau war, entscheidet er, dass Gioia nicht mitkommen kann. Trotzdem will Gioia nicht dem Glück ihres Sohnes im Weg stehen und lässt ihn gehen.  Dank seines großes Herzens und seiner netten Art gewinnt Christian das Herz seines Großvaters und verändert sein komplettes Leben",
-    "mediathek_desc": "Der elfjährige Christian wächst mit seiner Mutter in Italien auf. Als sein wohlhabender Großvater Carl Schneibel von seiner Existenz erfährt, lädt er ihn zu sich nach Bayern ein.",
-    "director": "Gianfranco Albano",
-    "actors": [
-      "Mario Adorf",
-      "Marianne Sägebrecht",
-      "Antonella Ponziani"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/fBZCC9T9EzJQ1KNVqFwYIMVYgiS.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Familie"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1766212500,
-    "isNew": false,
-    "tmdb_id": 377104,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Der kleine Lord - Retter in der Not",
-    "search": "Der kleine Lord - Retter in der Not",
-    "original_title": "Der kleine Lord - Retter in der Not",
-    "year": "2000",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0905_sendung_nsf/1/251220_0905_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/der-kleine-lord---retter-in-der-not-movie-100/der-kleine-lord---retter-in-der-not-100",
-    "plot": "Christian lebt seit dem Tod seines Vaters bei seinem Großvater, dem wohlhabenden Brauerei-Betreiber Carl Schneibel. Gemeinsam verbringen Großvater und Enkel die Ferien auf der Insel Ischia bei Christians italienischer Mama Gioia. Carl lernt dort die charmante Veronica kennen und lädt sie arglos ins heimische Schlösschen in Bayern. Was er nicht ahnt: Veronica ist eine international gesuchte Betrügerin, die den Unternehmer durch geschickte Computer-Manipulationen nach und nach um sein gesamtes Vermögen bringt. Verbittert und verarmt reist Carl erneut nach Ischia, um sich von dem Schock zu erholen. Enkel Christian nutzt derweil seinerseits die Möglichkeiten des Internets, um Veronica dingfest zu machen.",
-    "mediathek_desc": "Während eines Italienurlaubs mit Christian verliebt sich Carl Schneibel in die charmante Witwe Veronica Benetti – ohne zu ahnen, dass sie eine gesuchte Betrügerin ist.",
-    "director": "Giorgio Capitani",
-    "actors": [
-      "Mario Adorf",
-      "Marianne Sägebrecht",
-      "Antonella Ponziani"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/oFz3xm6naRMKQ0lj1bH4RR1k4EH.jpg",
-    "genres_list": [
-      "Familie",
-      "TV-Film"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1766217900,
-    "isNew": false,
-    "tmdb_id": 377137,
-    "tmdb_type": "movie"
   },
   {
     "title": "Der letzte Mohikaner",
@@ -7991,8 +7909,8 @@
     "search": "Die Feuerzangenbowle",
     "original_title": "Die Feuerzangenbowle",
     "year": "1944",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251220_0555_sendung_nsf/3/251220_0555_sendung_nsf_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/video/filme/die-feuerzangenbowle-movie-100/die-feuerzangenbowle-100",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/02/DEGSM850568/DEGSM850568_33578_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzIxZTIxMGE1LTBhNTctNGZiYi04NzM1LWE1NGJkMTQxYzlkNF9nYW56ZVNlbmR1bmc",
     "plot": "Als in einer angeheiterten Herrenrunde Anekdoten über die Schulzeit ausgetauscht werden, muss der junge und erfolgreiche Schriftsteller Dr. Johannes Pfeiffer feststellen, dass er während seines Privatunterrichts nie in den Genuss der köstlichen Pennälerstreiche seiner Freunde kam. Kurzerhand entschließt er sich, die nie gemachten Erlebnisse nachzuholen und tarnt sich als Gymnasiast. In der Schule treibt er mit seinen geistreichen Witzen die Lehrer auf die Palme und erhält die Gelegenheit einer kleinen Liebesaffäre.",
     "mediathek_desc": "Bei einer geselligen Feuerzangenbowle-Runde stellt Dr. Pfeiffer fest, dass er keine \"richtige\" Schulzeit erlebt hat. Eine Idee soll ihm helfen, seine verpasste Jugend nachzuholen.",
     "director": "Helmut Weiss",
@@ -8008,8 +7926,8 @@
       "Familie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1766206500,
-    "isNew": false,
+    "timestamp": 1798733100,
+    "isNew": true,
     "tmdb_id": 878,
     "tmdb_type": "movie"
   },
@@ -8222,7 +8140,7 @@
     "title": "Die Herbstzeitlosen",
     "search": "Die Herbstzeitlosen",
     "year": "2006",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/22/11/221112_herbstzeitlosen/1/221112_herbstzeitlosen_2360k_p35v15.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/22/11/221112_herbstzeitlosen/1/221112_herbstzeitlosen_3360k_p36v15.mp4",
     "plot": "Martha lebt in dem kleinen schweizerischen Örtchen Trub, ist 80 Jahre alt und möchte seit dem Tod ihres Mannes eigentlich am liebsten sterben. Ihre Freundinnen versuchen sie indes aufzuheitern und erinnern Martha an ihren großen Traum aus Jugendjahren: eine eigene Dessous-Boutique! Als Martha diese dann tatsächlich eröffnet, sorgt die alte Dame für eine Menge Zündstoff. Erschwerend kommt noch hinzu, dass ihre Sohn Walter der Pfarrer der Gemeinde ist...",
     "mediathek_desc": "Das Leben der 80-jährigen Martha verlief bisher geruhsam. Doch nach dem Tod ihres Mannes eröffnet sie eine Boutique für edle Damenunterwäsche und sorgt damit für Wirbel in ihrem kleinen Dorf.",
     "director": "Bettina Oberli",
@@ -8237,7 +8155,7 @@
       "Komödie"
     ],
     "channel": "3Sat",
-    "timestamp": 1481462880,
+    "timestamp": 1607785260,
     "isNew": false,
     "tmdb_id": 30253,
     "tmdb_type": "movie",
@@ -8268,6 +8186,33 @@
     "tmdb_id": 375632,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNi0xMF8xNS0zMC1NRVNa"
+  },
+  {
+    "title": "Die Hochzeit meines besten Freundes",
+    "search": "Die Hochzeit meines besten Freundes",
+    "original_title": "Die Hochzeit meines besten Freundes",
+    "year": "1997",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261227_sony_die_hochzeit_meines_besten_freundes_spielfilm/1/261227_sony_die_hochzeit_meines_besten_freundes_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/die-hochzeit-meines-besten-freundes-100.html",
+    "plot": "Die Restaurantkritikerin Julianne hat dem Sportreporter Michael die ewige Treue geschworen – als beste Freundin wohlgemerkt. Sie ist sicher, dass sie, wenn überhaupt, nur einander heiraten werden. Entsprechend fühlt sich Julianne vor den Kopf geschlagen, als Michael sie aus heiterem Himmel zu seiner Hochzeit mit der Millionenerbin Kimmy einlädt. Für Julianne steht fest: Die Nebenbuhlerin muss aus dem Feld geschlagen werden – koste es, was es wolle. Dabei schreckt Julianne vor nichts zurück: Hinterlist, Lügen und E-Mail-Betrug sollen sie ans Ziel ihrer heimlichen Träume führen. Und tatsächlich: Kurz vor der Hochzeit scheint Michael langsam weich zu werden …",
+    "mediathek_desc": "Jules ist in ihren besten Freund Michael verliebt. Blöd nur, dass Michael seine Hochzeit plant – mit Kim, nicht mit Jules. Jules reist nach Chicago, um Michaels Hochzeit zu sabotieren.",
+    "director": "Gil Netter",
+    "actors": [
+      "Julia Roberts",
+      "Dermot Mulroney",
+      "Cameron Diaz"
+    ],
+    "rating": "6.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/7UkUJyDAjJvAZayxFk2e8vP0I2d.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1610306100,
+    "isNew": false,
+    "tmdb_id": 8874,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Hölle - Inferno",
@@ -8479,32 +8424,6 @@
     "tmdb_id": 370847,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wNi0wOF8xMi00NS1NRVNa"
-  },
-  {
-    "title": "Die Kinder meiner Tochter",
-    "search": "Die Kinder meiner Tochter",
-    "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/22/01/220108_1215_sendung_fis/1/220108_1215_sendung_fis_3360k_p36v15.mp4",
-    "plot": "Der pensionierte Richter Ernst Blessing ist recht allein auf der Welt. Vielleicht kommt das vom jahrzehntelangen Recht-Haben , vielleicht durch den frühen Tod seiner Frau, vielleicht durch zu viel Lektüre politischer Autoren. Seine einzige Tochter Christine hat ihm vor Jahren den Rücken gekehrt und den Kurden Baran geheiratet. Seitdem hat er nichts von ihrem Leben mitbekommen, bis zu dem schicksalhaften Tag, an dem Christine bei einem Verkehrsunfall ums Leben kommt.  Nun stehen auf einmal seine Enkelkinder vor ihm, die 8-jährige Hewi und der 15-jährige Dilo für die er die Verantwortung übernehmen muss.",
-    "mediathek_desc": "Ein konservativer Hamburger Richter wird jäh aus seinem Vorstadtfrieden gerissen, als plötzlich zwei islamisch erzogene Kinder seine Hilfe brauchen, die angeblich seine Enkel sind.",
-    "director": "Karola Meeder",
-    "actors": [
-      "Petra Kleinert",
-      "Jürgen Prochnow",
-      "Nadine Wrietz"
-    ],
-    "rating": "4.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/9iNGefSgCvUSNMAZolHzA1R74Ls.jpg",
-    "genres_list": [
-      "Drama",
-      "TV-Film"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790664513,
-    "isNew": false,
-    "tmdb_id": 198665,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/die-kinder-meiner-tochter-movie-100"
   },
   {
     "title": "Die Kinder meines Bruders",
@@ -9110,8 +9029,8 @@
       "Western"
     ],
     "channel": "3Sat",
-    "timestamp": 1779640800,
-    "isNew": false,
+    "timestamp": 1798302300,
+    "isNew": true,
     "tmdb_id": 19195,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/die-pyramide-des-sonnengottes-100.html"
@@ -9267,8 +9186,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1782129780,
-    "isNew": false,
+    "timestamp": 1798888500,
+    "isNew": true,
     "tmdb_id": 306549,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMi0xOF8wMi0xMC1NRVo"
@@ -9401,7 +9320,7 @@
       "Romanze"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1798233096,
+    "timestamp": 1798233183,
     "isNew": true,
     "tmdb_id": 648,
     "tmdb_type": "movie"
@@ -9511,6 +9430,34 @@
     "timestamp": 1796558767,
     "isNew": false,
     "tmdb_id": 25848,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Die Standesbeamtin",
+    "search": "Die Standesbeamtin",
+    "original_title": "Die Standesbeamtin",
+    "year": "2008",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/18/12/181211_standesbeamtin_online/5/181211_standesbeamtin_online_3328k_p36v13.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/die-standesbeamtin-102.html",
+    "plot": "Rahel ist verheiratet, arbeitet als Standesbeamtin in einem Schweizer Städtchen und hat den Glauben an die große Liebe verloren. Als ihr Jugendfreund Ben auftaucht, erinnert sie sich wie es war, verliebt zu sein - doch Ben ist verlobt und will heiraten. Rahels Freunde sehen in ihrer wieder aufgeblühten Liebe eine Zukunft. Als Rahel's Mann sie bei einem Seitensprung ertappt, ist das Chaos perfekt.",
+    "mediathek_desc": "Rahel ist längst verheiratet und Mutter. Sie hat sich mit ihrem wenig spektakulären Alltag als Gemeindemitarbeiterin und durchschnittliche Standesbeamtin abgefunden.",
+    "director": "Micha Lewinsky",
+    "actors": [
+      "Marie Leuenberger",
+      "Dominique Jann",
+      "Oriana Schrage"
+    ],
+    "rating": "4.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/oHkNy1ATeNX48I88J3mZmIqWaEq.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze",
+      "Drama"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1596386700,
+    "isNew": false,
+    "tmdb_id": 23405,
     "tmdb_type": "movie"
   },
   {
@@ -9962,32 +9909,6 @@
     "tmdb_id": 1000572,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2RpZS1laW5mYWNoZW4tZGluZ2UvMjAyNS0wNi0yM18yMC0xNS1NRVNa"
-  },
-  {
-    "title": "Die grünen Hügel von Wales",
-    "search": "Die grünen Hügel von Wales",
-    "year": "2010",
-    "video_url": "https://pd-videos.daserste.de/int/2024/03/06/09675220-3df3-4905-81ff-a989447081ab/JOB_554802__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Nach dem Tod ihres Mannes kehrt Alex Stapleton mit ihrem Sohn David von Südafrika nach Wales, wo sie aufwuchs, zurück. Sie träumt davon, in London ein Geschäft zu übernehmen, wo sie ihrem Beruf als Möbelrestauratorin nachgehen kann.",
-    "mediathek_desc": "Spielfilm Deutschland 2010 \r\n\r\nDie Möbelrestauratorin Alex Stapleton (Julia Richter) hat einen Traum: Sie möchte in London ein eigenes Geschäft eröffnen. Doch dafür braucht sie Geld. So kehrt die nach dem Tod ihres Mannes alleinerziehende Mutter gemeinsam mit ihrem Sohn David (Dominik Jahn) an den Ort ihrer Kindheit zurück: Das beschauliche Dorf in Wales hat sich kaum verändert, auch ihre kauzige \n.....",
-    "director": "Andi Niessner",
-    "actors": [
-      "Julia Richter",
-      "Christoph M. Ohrt",
-      "Heidelinde Weis"
-    ],
-    "rating": "5.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/3axSDvj1A2a702JfzF9OsPIRfvG.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1711290600,
-    "isNew": false,
-    "tmdb_id": 312851,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0yNF8xNS0zMC1NRVo"
   },
   {
     "title": "Die göttliche Ordnung",
@@ -10535,31 +10456,6 @@
     "tmdb_id": 268550,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/dora-heldt-herzlichen-glueckwunsch-sie-haben-gewonnen-movie-100"
-  },
-  {
-    "title": "Dora Heldt: Wind aus West mit starken Böen",
-    "search": "Dora Heldt: Wind aus West mit starken Böen",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/16/05/160508_2015_sendung_sof/4/160508_2015_sendung_sof_3360k_p36v15.mp4",
-    "plot": "Katharina kann zurzeit glücklicher nicht sein. Sie hat in einer Recherchefirma ihren Traumjob gefunden und ist seit fünf Jahren mit dem charmanten Jens liiert. Der extravagante Buchautor Bastian De Jong gibt ihr dann jedoch einen Auftrag, der ihre heile Welt ins Wanken bringen könnte: Sie soll auf der Insel Sylt für sein Buch recherchieren. Mit der Insel verbindet Katharina eine traumatische Erinnerung, denn ihr damaliger Fast-Ehemann Hannes ließ sie hier kurz vor der Trauung sitzen. Zu allem Überfluss lebt auf der Insel auch ihre chaotische Schwester Inken, die ihr keine ruhige Minute mehr lässt.",
-    "mediathek_desc": "Katharinas beneidenswertes Leben gerät durch ein einziges Wort durcheinander: Sylt. Für einen Bestsellerautor soll sie auf der Insel die Geschichte einer bemerkenswerten Frau recherchieren.",
-    "director": "Dirk Regel",
-    "actors": [
-      "Ann-Kathrin Kramer",
-      "Hannes Jaenicke",
-      "Lisa Kreuzer"
-    ],
-    "rating": "3.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/x7fSZeaXaTjLXblffld6asOo6XR.jpg",
-    "genres_list": [
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790597218,
-    "isNew": false,
-    "tmdb_id": 399331,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/dora-heldt-wind-aus-west-mit-starken-boeen-movie-100"
   },
   {
     "title": "Dr. Sommerfeld - Alte Träume, neue Liebe",
@@ -11175,7 +11071,7 @@
       "Romanze"
     ],
     "channel": "3Sat",
-    "timestamp": 1739236800,
+    "timestamp": 1735090200,
     "isNew": false,
     "tmdb_id": 256913,
     "tmdb_type": "movie",
@@ -11228,7 +11124,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797053981,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 458377,
     "tmdb_type": "movie"
   },
@@ -12078,7 +11974,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054083,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 435853,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/ein-schrecklich-reiches-paar-movie-100"
@@ -13353,7 +13249,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054032,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 822980,
     "tmdb_type": "movie"
   },
@@ -14490,7 +14386,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797053993,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 807630,
     "tmdb_type": "movie"
   },
@@ -15621,6 +15517,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/hammarskjoeld--kampf-fuer-den-frieden-100.html"
   },
   {
+    "title": "Hancock",
+    "search": "Hancock",
+    "original_title": "Hancock",
+    "year": "2008",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/10/261017_sony_2320_sendung_nsf/1/261017_sony_2320_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/hancock-movie-100/hancock-100",
+    "plot": "Der ausgebrannte Superheld Hancock fliegt nur noch mit Whiskeyflasche zum Einsatz. Wegen einigen misslungenen Heldentaten und seinen unkonventionellen Methoden ist die Stadt L.A. auf ihren Helden nicht gut zu sprechen. Der PR-Berater Ray möchte Hancocks Image aufpolieren.  Nun verliebt sich Hancock in Rays Frau Mary und das Chaos nimmt seinen Lauf …",
+    "mediathek_desc": "Hancock hat übermenschliche Kräfte. In Los Angeles rettet er Leben und richtet zugleich massive Schäden an. Die Bevölkerung verliert die Geduld mit dem rücksichtslosen Helfer.",
+    "director": "Richard Saperstein",
+    "actors": [
+      "Will Smith",
+      "Charlize Theron",
+      "Jason Bateman"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/qAvlfGGLjAQPtSGhOn9Hsq0Apkd.jpg",
+    "genres_list": [
+      "Fantasy",
+      "Action"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1792272000,
+    "isNew": false,
+    "tmdb_id": 8960,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Hangman - Spiel mit dem Tod",
     "search": "Hangman - Spiel mit dem Tod",
     "year": "2017",
@@ -16646,7 +16569,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054053,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 566923,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/hueftkreisen-mit-nancy-movie-100"
@@ -17332,32 +17255,6 @@
     "tmdb_id": 36069,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/040258-000-A/im-schatten-der-waelder/"
-  },
-  {
-    "title": "Im Schatten des Pferdemondes",
-    "search": "Im Schatten des Pferdemondes",
-    "year": "2010",
-    "video_url": "https://pd-videos.daserste.de/int/2024/03/12/850fb6e7-e072-42e7-a04d-ef01faa681f8/JOB_540782__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Tierarzt Eric Gustavson verfügt über ein besonderes Gespür im Umgang mit Pferden. Aus diesem Grund wird er von der verwitweten Gutsbesitzerin Jane Hamilton und ihrem Schwiegervater John engagiert, um die Zuchtstute Scarlett zu untersuchen: Das Tier verhält sich hochgradig aggressiv. Ganz allmählich gelingt es Eric, das verstörte Pferd zu beruhigen. In Dr. Elaine Mercury findet er zudem eine neue Liebe, womit er jedoch die Eifersucht von Jane weckt. Aber nicht nur in der Liebe gerät Eric zwischen die Fronten: Er wird auch in den erbitterten Streit zwischen John Hamilton und dessen Nachbarn, dem Schafzüchter Flatcher, hineingezogen.",
-    "mediathek_desc": "Spielfilm Deutschland 2010\r\n\r\nEs braucht ein ganz besonderes Gespür, um das Vertrauen von Tieren zu gewinnen. Das weiß auch der Tierarzt Eric Gustavson (Philipp Brenninkmeyer). Er verfügt über die seltene Gabe, seelisch verstörte Pferde zu verstehen und sie zu heilen. Nun aber wird er mit einem besonders schweren Fall konfrontiert: Die verwitwete Gutsbesitzerin Jane Hamilton (Catherine Flemming) u\n.....",
-    "director": "Michael Steinke",
-    "actors": [
-      "Philippe Brenninkmeyer",
-      "Suzan Anbeh",
-      "Volkert Kraeft"
-    ],
-    "rating": "3.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/ji7XLpccQCfG6fNVIyhx2bCaCiJ.jpg",
-    "genres_list": [
-      "TV-Film",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1711710600,
-    "isNew": false,
-    "tmdb_id": 115330,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0yOV8xMi0xMC1NRVo"
   },
   {
     "title": "Im Schwarzen Rössl",
@@ -19018,7 +18915,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797053990,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 760668,
     "tmdb_type": "movie"
   },
@@ -19097,7 +18994,7 @@
     ],
     "channel": "3Sat",
     "timestamp": 1797024420,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 980026,
     "tmdb_type": "movie"
   },
@@ -20713,6 +20610,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMC0xMi0yN18xMy00MC1NRVo"
   },
   {
+    "title": "Louis van Beethoven",
+    "search": "Louis van Beethoven",
+    "original_title": "Louis van Beethoven",
+    "year": "2020",
+    "video_url": "https://ctv-videos.daserste.de/dach/2026/12/02/7271/7271_33593_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS84MjA0YzhlMy00NjUzLTQ3ZWItOTg4MS1hODBkMWJhNGFmZjNfZ2FuemVTZW5kdW5n",
+    "plot": "Bonn, 1779. Der achtjährige Louis van Beethoven wächst im provinziellen Bonn auf und gilt als musikalisches Wunderkind. Die Versuche seines Vaters Jean den Jungen zu unterrichten, scheitern. Der Sänger und Schauspieler Tobias Pfeiffer und der Bonner Hoforganist Christian Gottlob Neefe nehmen sich des jungen Genies an und prägen es auf höchst unterschiedliche Weise. Ludwig lernt, eigene Wege zu gehen, eckt damit aber in der Gesellschaft an.",
+    "mediathek_desc": "Ludwig van Beethoven, dessen Geburtstag sich 2020 zum 250. Mal jährte, zählt zu den herausragenden Komponisten der Musikgeschichte. Seine Ode 'An die Freude' ist die Hymne der Europäischen Union. Hinter seinen Mythos blickt der aufwendig inszenierte, fiktionale Spielfilm 'Louis van Beethoven', der sich auf drei Lebensabschnitte fokussiert....",
+    "director": "Niki Stein",
+    "actors": [
+      "Tobias Moretti",
+      "Colin Pütz",
+      "Anselm Bresgott"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/qiMpBl1Ny5lyxlyTvOmYjpo0Lv4.jpg",
+    "genres_list": [
+      "Drama",
+      "Historie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798226108,
+    "isNew": true,
+    "tmdb_id": 761772,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Love & Mercy",
     "search": "Love & Mercy",
     "year": "2014",
@@ -21605,31 +21529,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2MwMDYzNGM1LTQ5MzEtNGY4OS1hOWUxLTNhYzVkYjllYjlmNV9nYW56ZVNlbmR1bmc"
   },
   {
-    "title": "Mein Kind",
-    "search": "Mein Kind",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/24/10/241028_2015_sendung_fdw/1/241028_2015_sendung_fdw_a1a2_3360k_p36v17.mp4",
-    "plot": "Judith und Niclas erfüllen sich ihren Kinderwunsch über eine Leihmutter in der Ukraine. Der Schock ist groß, als dort der Krieg ausbricht. Die Angst um Oksana und das Baby wächst.",
-    "mediathek_desc": "Judith und Niclas erfüllen sich ihren Kinderwunsch über eine Leihmutter in der Ukraine. Der Schock ist groß, als dort der Krieg ausbricht. Die Angst um Oksana und das Baby wächst.",
-    "director": "Christine Hartmann",
-    "actors": [
-      "Lisa Maria Potthoff",
-      "Maximilian Brückner",
-      "Alina Danko"
-    ],
-    "rating": "5.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/mTiRsMnkrkxvmyyCpQEaZ28BWmk.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1790588065,
-    "isNew": false,
-    "tmdb_id": 1195649,
-    "tmdb_type": "movie",
-    "url_website": "https://www.zdf.de/filme/mein-kind-movie-100"
-  },
-  {
     "title": "Mein Nachbar, sein Dackel & ich",
     "search": "Mein Nachbar, sein Dackel & ich",
     "year": "2009",
@@ -22434,34 +22333,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/memory---sein-letzter-auftrag-100.html"
   },
   {
-    "title": "Men in Black 3",
-    "search": "Men in Black 3",
-    "original_title": "Men in Black 3",
-    "year": "2012",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/06/250607_sony_2015_sendung_spf/1/250607_sony_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/men-in-black-3-movie-100/men-in-black-3-104",
-    "plot": "Die Vergangenheit droht Agent K einzuholen. Denn vor mittlerweile 40 Jahren hat er den gefährlichen Alien-Verbrecher Boris verhaftet, wobei dieser seinen Arm verlor. Seitdem sitzt Boris in einem geheimen Gefängnis am Mond und sinnt auf Rache. Doch mit Hilfe der hübschen Lilly gelingt Boris die Flucht und er macht sich rasch auf die Jagd nach K. Doch er will ihn nicht etwa einfach töten, sondern in die Vergangenheit reisen, K umbringen und gleichzeitig seinen Arm retten. Da K plötzlich wie vom Erdboden verschwunden ist und sich nur sein Partner Agent J an ihn erinnern kann scheint das unterfangen auch gelungen zu sein - doch J lässt das natürlich nicht auf sich sitzen, reist ebenfalls in die Vergangenheit und arbeitet mit dem jungen K zusammen um Boris aufzuhalten...",
-    "mediathek_desc": "Der Erde droht die Zerstörung durch einen Alien-Angriff. Drahtzieher ist Boris, die Bestie. Um seine Pläne zu verwirklichen, muss Boris Agent K in der Vergangenheit töten.",
-    "director": "Barry Sonnenfeld",
-    "actors": [
-      "Will Smith",
-      "Tommy Lee Jones",
-      "Josh Brolin"
-    ],
-    "rating": "6.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/kCJY3HF44LzAdb8A0J8eM8x6kU4.jpg",
-    "genres_list": [
-      "Action",
-      "Komödie",
-      "Sci-Fi"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1662833700,
-    "isNew": false,
-    "tmdb_id": 41154,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Mensch Mama!",
     "search": "Mensch Mama!",
     "original_title": "Mensch Mama!",
@@ -23221,7 +23092,7 @@
     "title": "Männer lügen nicht",
     "search": "Männer lügen nicht",
     "year": "2010",
-    "video_url": "https://pd-videos.daserste.de/int/2025/11/07/DEGSM162951/DEGSM162951_3499495_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2025/11/07/DEGSM162951/DEGSM162951_3499495_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Nach der schmerzhaften Trennung von ihrem Mann will die attraktive Mittvierzigerin Barbara auf andere Gedanken kommen und richtig ausspannen. Mit ihrer besten Freundin Silke fährt sie in einen schicken Skiort, um ihre neugewonnene Freiheit in vollen Zügen zu genießen. Kaum in dem noblen Skiort angekommen, glaubt Silke, in einem Hotelgast Hermann wiederzuerkennen, ihre große Liebe, die vor zwei Jahren unter ungeklärten Umständen ums Leben gekommen zu sein schien. Ist sie einem Heiratsschwindler aufgesessen? Silke überredet ihre Freundin Barbara, den wohlhabenden Lockvogel zu spielen.",
     "mediathek_desc": "Spielfilm Deutschland 2010\r\n\r\nEs gibt Momente im Leben, da will man einfach raus aus dem Alltag und weit weg von allen Sorgen und Problemen einen klaren Kopf bekommen. So ähnlich geht es Barbara (Maruschka Detmers) nach ihrer Scheidung. Um endlich wieder einmal durchatmen zu können und auf andere Gedanken zu kommen, überredet sie ihre beste Freundin Silke (Anna Stieblich), mit ihr in den Skiurlaub\n.....",
     "director": "Bettina Woernle",
@@ -23237,8 +23108,8 @@
       "Romanze"
     ],
     "channel": "ARD",
-    "timestamp": 1762606800,
-    "isNew": false,
+    "timestamp": 1798887600,
+    "isNew": true,
     "tmdb_id": 155854,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMS0wOF8xNC0wMC1NRVo"
@@ -23451,7 +23322,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054239,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 408828,
     "tmdb_type": "movie"
   },
@@ -23505,7 +23376,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054011,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 860995,
     "tmdb_type": "movie"
   },
@@ -24506,6 +24377,34 @@
     "tmdb_id": 1174931,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJiNmFkY2YzLTUzODItNGE4NC1iMGE0LTIzMWEyM2Q1YzdlNV9nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Out of Sight",
+    "search": "Out of Sight",
+    "original_title": "Out of Sight",
+    "year": "1998",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261227_out_of_sight_spielfilm/1/261227_out_of_sight_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/out-of-sight-100.html",
+    "plot": "Jack Foley ist der erfolgreichste Bankräuber im ganzen Land. An dem Tag, als er aus dem Gefängnis ausbricht, stiehlt er etwas, das viel wertvoller ist als Geld: das Herz von Karen Sisco. Sie ist klug, sie ist sexy, und unglücklicherweise - für Jack - ist sie Federal Marshal von Beruf. Die beiden wollen herausfinden, ob zwischen ihnen mehr ist... als nur das Gesetz.",
+    "mediathek_desc": "Ein notorischer Bankräuber flieht aus einem Bundesgefängnis. Er verliebt sich ausgerechnet in einen weiblichen US-Marshal, den er kurzfristig als Geisel nehmen musste.",
+    "director": "John Hardy",
+    "actors": [
+      "George Clooney",
+      "Jennifer Lopez",
+      "Ving Rhames"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/k8bQcO1tXzq0nskb6tJrkhi62yq.jpg",
+    "genres_list": [
+      "Romanze",
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1439662500,
+    "isNew": false,
+    "tmdb_id": 1389,
+    "tmdb_type": "movie"
   },
   {
     "title": "Paddington 2",
@@ -27226,6 +27125,33 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Snatch - Schweine und Diamanten",
+    "search": "Snatch - Schweine und Diamanten",
+    "original_title": "Snatch - Schweine und Diamanten",
+    "year": "2000",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251217_sony_2315_sendung_nsf/1/251217_sony_2315_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/snatch---schweine-und-diamanten-movie-100/snatch---schweine-und-diamanten-100",
+    "plot": "Diamantendieb und -kurier Franky Four Fingers, der im Auftrag des New Yorker Gangsters Avi in Antwerpen einen großen Stein geraubt hat, macht auf seinem Weg zurück nach Manhattan in London halt. Er soll kleinere Steine bei Avis Cousin Doug „The Head“ und anderen Juwelieren in Hatton Garden abliefern. Zur gleichen Zeit steht der unerfahrene Boxpromoter Turkish mit seinem Geschäftspartner Tommy vor seinem ersten großen Kampf, den er mit dem uneingeschränkten Boss der Gegend, dem Boxpromoter und Schweinefarmbesitzer Brick Top auf die Beine stellt. Ungünstig ist allerdings, dass Turkishs Kämpfer Gorgeous George zuvor bei einem anderen Fight von dem irischen Zigeuner Mickey O'Neil auf die Bretter geschickt worden ist. Kurzerhand setzen Turkish und Tommy ihren neuen Schützling Mickey für den abgekarteten Kampf ein ...",
+    "mediathek_desc": "In Antwerpen stiehlt \"Frankie Four Fingers\" für den New Yorker Gangsterboss Avi einen riesigen Diamanten. Doch bei einem Zwischenstopp in London erleichtern ihn andere Ganoven um die Beute.",
+    "director": "Guy Ritchie",
+    "actors": [
+      "Jason Statham",
+      "Alan Ford",
+      "Stephen Graham"
+    ],
+    "rating": "7.8",
+    "thumb": "https://image.tmdb.org/t/p/w342/xHoPeUUI0lveDOyCEjKhxv2BSGo.jpg",
+    "genres_list": [
+      "Krimi",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1600550700,
+    "isNew": false,
+    "tmdb_id": 107,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Snowpiercer",
     "search": "Snowpiercer",
     "year": "2013",
@@ -27616,6 +27542,34 @@
     "timestamp": 1795649700,
     "isNew": false,
     "tmdb_id": 716612,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Spider-Man 3",
+    "search": "Spider-Man 3",
+    "original_title": "Spider-Man 3",
+    "year": "2007",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/08/260801_sony_2015_sendung_nsf/1/260801_sony_2015_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/spider-man-3-movie-100/spider-man-3-100",
+    "plot": "Eigentlich könnte alles wunderbar laufen für Peter Parker, seit er seiner Freundin Mary Jane Watson seine Geheimidentität \"Spiderman\" offenbart hat. Doch am Horizont zeigen sich bald neue dunkle Wolken, als der Ausbrecher Flint Marko durch einen Unfall in den geheimnisvollen \"Sandman\" verwandelt wird, einen Mutanten, der seine Moleküle verändern kann. Peter ist bald persönlich betroffen, denn offenbar hat Marko etwas mit dem Mord an seinem Onkel zu tun. Doch es zeigt sich neues Unheil: eine außerirdische schwarze Substanz ergreift von Peter Besitz, die seine dunkle, machtstrebende Seite zum Vorschein bringt.",
+    "mediathek_desc": "Peter Parker ist als Spider-Man erfolgreich, doch private Konflikte spitzen sich zu: Harry Osborn will Rache, und mit dem Sandmann entsteht ein neuer Gegner.",
+    "director": "Sam Raimi",
+    "actors": [
+      "Tobey Maguire",
+      "Kirsten Dunst",
+      "James Franco"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/idzYppC7Qztelr7451Z0cWlvFFF.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Sci-Fi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1785608100,
+    "isNew": false,
+    "tmdb_id": 559,
     "tmdb_type": "movie"
   },
   {
@@ -29019,7 +28973,7 @@
     "original_title": "The Shallows - Gefahr aus der Tiefe",
     "year": "2016",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261219_sony_2315_sendung_nsf/1/261219_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/the-shallows---gefahr-aus-der-tiefe-movie-100/the-shallows---gefahr-aus-der-tiefe-100",
+    "url_website": "https://www.zdf.de/filme/the-shallows---gefahr-aus-der-tiefe-movie-100",
     "plot": "Für die junge Nancy gibt es nichts Schöneres als auf einem Surfbrett im Wasser zu sein und die Wellen des Meeres zu erobern. Als sie sich eines Tages alleine an einem verlassenen Strand auf ihr Brett schwingt, scheint alles wie immer zu sein. Doch im Meer lauern tödliche Gefahren und plötzlich wird sie von einem Weißen Hai angegriffen. Nancy gelingt es, sich gerade noch rechtzeitig auf einem einsamen Felsen im Meer in Sicherheit zu bringen. Dort muss sie schnell feststellen, dass sie auf diesem bis auf Weiteres festsitzt: Zwar ist das rettende Ufer nur wenige hundert Meter von ihr entfernt, doch der große Weiße wartet noch immer auf seine Gelegenheit, nach ihr zu schnappen. Für Nancy wird der Weg zurück ans Festland zu einem enormen Willenstest. Wird sie das Risiko auf sich nehmen?",
     "mediathek_desc": "Bei einem Surftrip an einem abgelegenen Strand Mexikos wird Nancy Adams von einem weißen Hai angegriffen. Verletzt und auf einem Felsen gestrandet, kämpft sie um ihr Leben.",
     "director": "Jaume Collet-Serra",
@@ -29036,7 +28990,7 @@
       "Thriller"
     ],
     "channel": "ZDF",
-    "timestamp": 1797718500,
+    "timestamp": 1797719700,
     "isNew": true,
     "tmdb_id": 332567,
     "tmdb_type": "movie"
@@ -29909,7 +29863,7 @@
     "original_title": "Umständlich verliebt",
     "year": "2010",
     "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/09/250927_2015_sendung_nsf/1/250927_2015_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/umstaendlich-verliebt-movie-100/umstaendlich-verliebt-100",
+    "url_website": "https://www.zdf.de/filme/umstaendlich-verliebt-movie-100",
     "plot": "Die Single-Frau Kassie entschließt sich, trotz Einwände ihres besten, durchaus neurotischen Freundes Wally schwanger zu werden - auch wenn das bedeutet, es auf eigene Faust zu tun und zwar mit Hilfe eines sympathischen und überaus gutaussehenden Samenspenders. Ohne dass Kassie es ahnt, läuft bei der Befruchtung jedoch etwas schief, was allerdings erst sieben Jahre später ans Licht tritt, als Wally den süßen - durchaus leicht neurotischen - Sohn von Kassie kennenlernt…",
     "mediathek_desc": "Kassie will ein Kind – ohne Partner. Ihr bester Freund Wally soll sie dabei unterstützen. Doch eine chaotische Nacht bringt alles durcheinander.",
     "director": "Josh Gordon",
@@ -29926,8 +29880,8 @@
       "Drama"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1758996900,
-    "isNew": false,
+    "timestamp": 1797345402,
+    "isNew": true,
     "tmdb_id": 41210,
     "tmdb_type": "movie"
   },
@@ -31743,8 +31697,8 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1789214400,
-    "isNew": false,
+    "timestamp": 1798922700,
+    "isNew": true,
     "tmdb_id": 1011864,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2E4NjVhYmI0LTQ5ZDktNDE1Yy1iNGFkLTM4ZGQxNDhkZDg1Ml9nYW56ZVNlbmR1bmc"
@@ -31781,7 +31735,7 @@
     "search": "Wenn der Vater mit dem Sohne",
     "original_title": "Wenn der Vater mit dem Sohne",
     "year": "1955",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/10/19/13840/13840_29959_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/16/13840/13840_35252_sendeton_1280x720-50p-3200kbit.mp4",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEX2U1OTVmMjhmLTdmMWUtNDI3ZC05YTViLTYxMzUyYWEyYWY5ZV9nYW56ZVNlbmR1bmc",
     "plot": "Teddy Lemke, ein ehemaliger Musikclown, kümmert sich aufopfernd um den kleinen Ulli, der glaubt, daß Teddy sein Vater ist. Ullis Mutter ging schon vor Jahren nach Amerika. Ulli kann Teddy dazu überreden, in einer gemeinsamen Clownnummer bei einem Zirkus aufzutreten. Sie haben großen Erfolg, bis sie die Nachricht erreicht, daß Ullis Mutter mit ihrem neuen Ehemann aus Amerika angereist ist, um ihren Sohn zurückzuholen. Teddy flieht mit dem kleinen Ulli ins Ausland. Doch bald sieht er ein, daß er das Recht der Mutter auf ihr Kind respektieren muß. Teddy trifft wieder als Musikclown auf. Allein macht er jetzt das, was er gemeinsam mit Ulli eingeübt hat.",
     "mediathek_desc": "Spielfilm Deutschland 1955 Teddy Lemke (Heinz Rühmann) wohnt als Untermieter bei Fräulein Biermann (Fita Benkhoff). Sie hat ein Auge auf ihn geworfen, aber das interessiert ihn wenig. Umso mehr ist ihm der sechsjährige Ulli (Oliver Grimm) ans Herz gewachsen, den Fräulein Biermann in Pflege nahm, als seine Mutter Gerti (Waltraut Haas) nach Amerika ging....",
@@ -33168,6 +33122,33 @@
     "tmdb_id": 317003,
     "tmdb_type": "movie",
     "url_website": "https://www.zdf.de/filme/zu-mir-oder-zu-dir-movie-100"
+  },
+  {
+    "title": "Zufällig verheiratet",
+    "search": "Zufällig verheiratet",
+    "original_title": "Zufällig verheiratet",
+    "year": "2008",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261227_zufaellig_verheiratet_spielfilm/1/261227_zufaellig_verheiratet_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/zufaellig-verheiratet-100.html",
+    "plot": "Was tun, wenn die Hochzeit mit dem Liebsten kurz bevor steht und man auf dem Papier bereits verheiratet ist - mit einem anderen? Emma Lloyd hat es geschafft: Dank ihres sensiblen und verantwortungsvollen Gespürs für Beziehungen moderiert sie eine erfolgreiche Radio-Talkshow, hat einen viel versprechenden Autorenvertrag an Land gezogen und führt eine glückliche Beziehung mit ihrem Verlobten Richard. Mit seiner konservativen Art verkörpert er alles, was Emma sich von ihrem Partner wünscht. Als Richard ihr einen Antrag macht, scheint ihr Glück perfekt. Doch dann findet Emma heraus, dass sie bereits verheiratet ist...mit einem Mann, den sie weder persönlich kennt, noch hat sie dessen Namen jemals gehört. Emma setzt alles daran, Mister Unbekannt aufzuspüren, um die Ehe umgehend zu annullieren!",
+    "mediathek_desc": "Eine erfolgreiche Beziehungsexpertin rutscht in ein romantisches Chaos, als eine spontane Heirat ungeahnte Folgen auslöst und sie erkennt, dass sich wahre Liebe nicht rational planen lässt.",
+    "director": "Griffin Dunne",
+    "actors": [
+      "Uma Thurman",
+      "Jeffrey Dean Morgan",
+      "Colin Firth"
+    ],
+    "rating": "5.6",
+    "thumb": "https://image.tmdb.org/t/p/w342/tsomrWJDqZZA7K1eS0MRJc4sZDZ.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1798404720,
+    "isNew": true,
+    "tmdb_id": 13401,
+    "tmdb_type": "movie"
   },
   {
     "title": "Zulu - Blutiges Erbe",
