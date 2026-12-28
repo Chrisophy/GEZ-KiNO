@@ -523,6 +523,35 @@
     "url_website": "https://www.3sat.de/film/spielfilm/aftersun-100.html"
   },
   {
+    "title": "Alice im Weihnachtsland",
+    "search": "Alice im Weihnachtsland",
+    "original_title": "Alice im Weihnachtsland",
+    "year": "2021",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/none/zdf/21/12/211212_2015_sendung_sof/4/211212_2015_sendung_sof_a1a2_3360k_p36v15.mp4",
+    "url_website": "https://www.zdf.de/filme/alice-im-weihnachtsland-movie-100",
+    "plot": "Alice Cordes soll Weihnachten bei der Familie ihres Freundes Nicolas Huber in Oberbayern verbringen. Obwohl die Hamburger Köchin selbst keine Eltern mehr hat, reagiert sie zunächst zögerlich auf die Einladung: ein Familienfest? Dabei kennen sie sich doch noch gar nicht so lange. Aus der gemeinsamen Anreise wird leider nichts: Nicolas wird durch die Arbeit aufgehalten und muss nachkommen. Das erfährt Alice allerdings erst am Bahnhof im winterlich verschneiten Bayern.",
+    "mediathek_desc": "Weihnachten verbringt die Hamburger Köchin Alice bei der Familie ihres Freundes in Bayern, doch dessen Bruder Jakob macht ihr das Ankommen in der fremden Umgebung alles andere als leicht.",
+    "director": "Petra Katharina Wagner",
+    "actors": [
+      "Aybi Era",
+      "Jochen Matschke",
+      "Daniel Gawlowski"
+    ],
+    "rating": "4.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/28TdKwlThPSg90l9xqDhNamagrk.jpg",
+    "genres_list": [
+      "Romanze",
+      "Komödie",
+      "TV-Film",
+      "Drama"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1797774617,
+    "isNew": true,
+    "tmdb_id": 820800,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Alle Kinder brauchen Liebe",
     "search": "Alle Kinder brauchen Liebe",
     "original_title": "Alle Kinder brauchen Liebe",
@@ -1705,8 +1734,8 @@
     "search": "Arthur Weihnachtsmann",
     "original_title": "Arthur Weihnachtsmann",
     "year": "2011",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a3a4_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/animation/arthur-weihnachtsmann-movie-100/arthur-weihnachtsmann-100",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/animation/arthur-weihnachtsmann-movie-100",
     "plot": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
     "mediathek_desc": "Der Weihnachtsmann ist inzwischen recht betagt und es fällt ihm immer schwerer, alle Geschenke an nur einem Abend in der ganzen Welt zu verteilen. Seine Söhne wollen das Geschäft übernehmen.",
     "director": "Sarah Smith",
@@ -1724,7 +1753,7 @@
       "Komödie"
     ],
     "channel": "ZDFneo",
-    "timestamp": 1671822900,
+    "timestamp": 1796647304,
     "isNew": false,
     "tmdb_id": 51052,
     "tmdb_type": "movie"
@@ -1831,6 +1860,33 @@
     "tmdb_id": 570356,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
+  },
+  {
+    "title": "Aufgelegt!",
+    "search": "Aufgelegt!",
+    "original_title": "Aufgelegt!",
+    "year": "2000",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/09/250930_sony_2315_sendung_nsf/1/250930_sony_2315_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/aufgelegt-movie-100/aufgelegt-100",
+    "plot": "Eve  wird täglich tausendfach von ihren beiden Schwestern aber vor allem von ihrem Vater mit Telefonanrufen bombardiert. Als dieser in ein Hopital eingeliefert wird bessert sich die Situation keineswegs...",
+    "mediathek_desc": "Drei ungleiche Schwestern ringen mit unausgesprochenen Konflikten, tief sitzenden Gefühlen und einem kranken Vater, der sie näher zusammenbringt – Familienchaos ist vorprogrammiert.",
+    "director": "Diane Keaton",
+    "actors": [
+      "Meg Ryan",
+      "Diane Keaton",
+      "Lisa Kudrow"
+    ],
+    "rating": "5.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/kngvR8z1vGKO8C06h6oRg8t4R2K.jpg",
+    "genres_list": [
+      "Drama",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1759266900,
+    "isNew": false,
+    "tmdb_id": 10385,
+    "tmdb_type": "movie"
   },
   {
     "title": "Aus lauter Liebe zu dir",
@@ -5253,31 +5309,6 @@
     "title": "Dennstein & Schwarz - Rufmord",
     "search": "Dennstein & Schwarz - Rufmord",
     "year": "2020",
-    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
-    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
-    "director": "Michael Rowitz",
-    "actors": [
-      "Maria Happel",
-      "Martina Ebm",
-      "Manuel Rubey"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1725710400,
-    "isNew": false,
-    "tmdb_id": 679245,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
-  },
-  {
-    "title": "Dennstein & Schwarz - Rufmord",
-    "search": "Dennstein & Schwarz - Rufmord",
-    "year": "2020",
     "video_url": "https://ctv-videos.daserste.de/int/2024/08/23/DEGSM877904/DEGSM877904_3048790sendeton__1280x720-50p-3200kbit.mp4",
     "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
     "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
@@ -5298,6 +5329,31 @@
     "tmdb_id": 679245,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOC0yNF8xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Dennstein & Schwarz - Rufmord",
+    "search": "Dennstein & Schwarz - Rufmord",
+    "year": "2020",
+    "video_url": "https://pd-videos.daserste.de/int/2024/09/06/DEGSM685649/DEGSM685649_3059520_sendeton_1280x720-50p-3200kbit.mp4",
+    "plot": "Therese Schwarz vertritt den mit Paula Dennstein sehr gut befreundeten Politiker Konrad Wagner, der von einer Zeitung an den #MeToo-Pranger gestellt wurde. Deshalb passt der überraschende Besuch ihrer kleinen Schwester Marita auch so gar nicht in ihr Konzept. Noch dazu, wo Marita zusammen mit Ferdinand durch eine Cannabis-Geschichte in heiklen Polizeikontakt kommt. Für Konrads Verteidigung ist es wichtig den Verleumder auszumachen, doch das ist ein Wettlauf gegen die Zeit, da die Landtagswahl vor der Türe steht…",
+    "mediathek_desc": "Spielfilm Deutschland/Österreich 2020\r\n\r\nAuf Frauenpower setzen \"Dennstein & Schwarz\" als Markenzeichen ihrer Anwaltskanzlei. Der neue Fall verspricht viel Publicity, denn sie vertreten den aufstrebenden Politiker, der nun durch eine Zeitungsstory als Grapscher am Pranger steht. \r\n\r\nMit Maria Happel, Martina Ebm, Manuel Rubey, Nele Kiper u.a. | Buch: Konstanze Breitebner | Regie: Michael Rowitz",
+    "director": "Michael Rowitz",
+    "actors": [
+      "Maria Happel",
+      "Martina Ebm",
+      "Manuel Rubey"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/6AP96jy3fR9wc26fb5zlWWdEMS4.jpg",
+    "genres_list": [
+      "Drama"
+    ],
+    "channel": "ARD",
+    "timestamp": 1725710400,
+    "isNew": false,
+    "tmdb_id": 679245,
+    "tmdb_type": "movie",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0wN18xNC0wMC1NRVNa"
   },
   {
     "title": "Dennstein & Schwarz - Schuldenfalle",
@@ -6375,33 +6431,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-patriot-100.html"
   },
   {
-    "title": "Der Pfau",
-    "search": "Der Pfau",
-    "original_title": "Der Pfau",
-    "year": "2023",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/06/250605_2015_sendung_spf/1/250605_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/der-pfau-movie-100",
-    "plot": "Investmentbankerin Linda Bachmann macht sich mit ihrem Team auf den Weg in die schottischen Highlands, um dort gemeinsam an einem Teambuilding-Seminar teilzunehmen. Angesichts der schlechten Jahresbilanz und drohender Umstrukturierungen steht es allerdings schlecht um das entspannte Wochenende. Dazu kommen das wenig gemütliche Anwesen und die eigenwilligen Methoden der Seminarleiterin. Als dann auch noch der Lieblingspfau des Lords verschwindet, nimmt das Geschehen absurde Züge an.",
-    "mediathek_desc": "Eine Gruppe deutscher Investmentbanker macht einen Teambuilding-Workshop in den schottischen Highlands. Viele haben Angst um ihren Job. Und ein Pfau sieht blau.",
-    "director": "Lutz Heineking",
-    "actors": [
-      "Lavinia Wilson",
-      "Svenja Jung",
-      "Serkan Kaya"
-    ],
-    "rating": "4.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/19mX51SCXlLSctngtty4GXFI8zp.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1798263875,
-    "isNew": true,
-    "tmdb_id": 1073045,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der Rausch",
     "search": "Der Rausch",
     "year": "2020",
@@ -7427,6 +7456,90 @@
     "tmdb_id": 34186,
     "tmdb_type": "movie",
     "url_website": "https://www.arte.tv/de/videos/042150-000-A/die-axt/"
+  },
+  {
+    "title": "Die Bestimmung - Allegiant",
+    "search": "Die Bestimmung - Allegiant",
+    "original_title": "Die Bestimmung - Allegiant",
+    "year": "2016",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/05/260523_2220_sendung_nsf/1/260523_2220_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-bestimmung---allegiant-movie-100/die-bestimmung---allegiant-100",
+    "plot": "Nach den erschütternden Ereignissen sind Tris und Four gezwungen zu fliehen und die Mauern, die Chicago umschließen, hinter sich zu lassen. Damit wagen sie den ersten Schritt aus der einzigen ihnen bislang bekannten Stadt und der vertrauten Umgebung ihrer Familie und Freunde. Doch bereits kurz nach ihrer Flucht werden alle bisher gewonnenen Erkenntnisse durch die Entdeckung einer neuen, schockierenden Wahrheit zunichte gemacht. Tris und Four müssen entscheiden, wem sie in einer erbarmungslosen Schlacht, die die Existenz der gesamten Menschheit bedroht, vertrauen können. Um zu überleben, sind sie gezwungen, schier unmögliche Entscheidungen über Mut, Treue, Opfer und Liebe zu treffen.",
+    "mediathek_desc": "Evelyn übernimmt die Kontrolle über Chicago und entfacht mit ihrer harten Führung einen Krieg. Tris und ihre Verbündeten sehen keinen Ausweg und planen die Flucht aus der umzäunten Stadt.",
+    "director": "David Hoberman",
+    "actors": [
+      "Shailene Woodley",
+      "Theo James",
+      "Miles Teller"
+    ],
+    "rating": "6.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/oi5C2R6CySvOeOBnh8JWARnDaW6.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Sci-Fi",
+      "Action"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1779567600,
+    "isNew": false,
+    "tmdb_id": 262504,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Die Bestimmung - Divergent",
+    "search": "Die Bestimmung - Divergent",
+    "original_title": "Die Bestimmung - Divergent",
+    "year": "2014",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/05/260523_2015_sendung_nsf/1/260523_2015_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-bestimmung---divergent-movie-100/die-bestimmung---divergent-100",
+    "plot": "Das zukünftige Chicago ist in fünf Lager aufgeteilt und in jedem herrscht eine andere Tugend vor: Candor (die Ehrlichen), Abnegation (die Selbstlosen), Dauntless (die Mutigen), Amity (die Friedvollen) und Erudite (die Intelligenten). Am Berufungstag, einmal jedes Jahr, müssen sich die 16-Jährigen entscheiden, welchem Lager sie angehören und ihr Leben widmen wollen. Für Beatrice bedeutet die Entscheidung bei ihrer Familie zu bleiben oder sie selbst zu sein. Beides geht nicht. Deshalb trifft sie eine Entscheidung, die jeden überrascht – auch sie selbst...",
+    "mediathek_desc": "In einer Metropole ist die Gesellschaft in fünf Fraktionen gegliedert, die jeweils eine Tugend verkörpern. Ein Test soll die Bestimmung offenlegen. Doch nicht alle passen in das starre System.",
+    "director": "Neil Burger",
+    "actors": [
+      "Shailene Woodley",
+      "Theo James",
+      "Ashley Judd"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/6T6U0VU7PViMfgfApgndCl661Il.jpg",
+    "genres_list": [
+      "Action",
+      "Abenteuer",
+      "Sci-Fi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1779560100,
+    "isNew": false,
+    "tmdb_id": 157350,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Die Bestimmung - Insurgent",
+    "search": "Die Bestimmung - Insurgent",
+    "original_title": "Die Bestimmung - Insurgent",
+    "year": "2015",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261227_2220_sendung_nsf/1/261227_2220_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-bestimmung---insurgent-movie-100/die-bestimmung---insurgent-100",
+    "plot": "In einer alternativen Zukunft ist die Stadt Chicago von der Außenwelt abgeschnitten und die Menschen sind entsprechend ihrer Fähigkeiten in fünf Gruppen eingeteilt: Ferox (die Furchtlosen), Altruan (die Selbstlosen), Candor (die Freimütigen), Ken (die Gelehrten) und Amite (die Friedfertigen). Nach ihrem Konflikt mit der skrupellosen Ken-Anführerin Jeanine Matthews und ihrer Flucht aus Chicago steht die „Unbestimmte“ Beatrice „Tris“ Prior mehr denn je zwischen den Fronten der fünf Fraktionen. Besonders Jeanine hat es auf sie abgesehen. Begleitet von ihrem ehemaligen Trainingsleiter Four wird sie gnadenlos von der Ken-Führerin verfolgt. Es beginnt ein Wettlauf gegen die Zeit, denn um herauszufinden, warum sie überhaupt verfolgt wird, muss Tris sich Klarheit über die undurchsichtige Allianz verschaffen und die Wahrheit über ihre Vergangenheit ans Licht bringen …",
+    "mediathek_desc": "Nach ihrer Flucht aus Chicago suchen Tris und Four Schutz bei verschiedenen Fraktionen, während die Ken-Anführerin Jeanine Matthews unermüdlich nach ihnen fahndet.",
+    "director": "Neil Burger",
+    "actors": [
+      "Shailene Woodley",
+      "Theo James",
+      "Miles Teller"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/aAgBWkv7dSX8kzBea4A6INISiUz.jpg",
+    "genres_list": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1798406400,
+    "isNew": true,
+    "tmdb_id": 262500,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Blechtrommel",
@@ -9296,6 +9409,33 @@
     "tmdb_id": 330239,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wOS0yMl8xNC0wMy1NRVNa"
+  },
+  {
+    "title": "Die Schöne und das Biest",
+    "search": "Die Schöne und das Biest",
+    "original_title": "Die Schöne und das Biest",
+    "year": "2014",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/05/260514_1640_sendung_nsf/1/260514_1640_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-schoene-und-das-biest-movie-102/die-schoene-und-das-biest-138",
+    "plot": "1810: Ein Händler steht nach dem Untergang seiner Schiffe vor dem finanziellen Ruin, weswegen er sich mit seinen sechs Kindern aufs Land zurückzieht. Bei einer Handelsreise gerät er in die Nähe eines gefährlichen Ungeheuers - und wird von dem Biest für den Diebstahl einer Rose zum Tode verurteilt. Eine der Töchter des Händlers, die anmutige und lebensfrohe Belle, fühlt sich für das Schicksal ihrer Familie verantwortlich und bietet an, die Strafe anstelle ihres Vaters anzutreten. Auf dem Schloss des Biestes erwartet sie jedoch etwas ganz anderes als vermutet - nicht der Tod, sondern ein Ort voll Magie, Freude und Melancholie. Belle und das Biest kommen sich mit der Zeit näher, wobei auch die Vergangenheit des Monsters kein Geheimnis bleibt. Die wilde und einsame Gestalt war einst ein schöner Prinz…",
+    "mediathek_desc": "Ein Kaufmann zieht mit seinen Kindern aufs Land. Als er eine Rose pflückt, gerät er in die Gewalt eines rätselhaften Wesens. Seine Tochter Belle bietet sich als Ersatz an.",
+    "director": "Christophe Gans",
+    "actors": [
+      "Vincent Cassel",
+      "Léa Seydoux",
+      "André Dussollier"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/c1BupVUPBia4NBcdl5EULrA6ZPe.jpg",
+    "genres_list": [
+      "Fantasy",
+      "Romanze"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1778769600,
+    "isNew": false,
+    "tmdb_id": 197796,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Schöne und die Bestie",
@@ -12583,32 +12723,6 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMC0yNV8xNC0wMC1NRVNa"
   },
   {
-    "title": "Einmal Bauernhof und zurück",
-    "search": "Einmal Bauernhof und zurück",
-    "year": "2014",
-    "video_url": "https://pd-videos.daserste.de/int/2024/03/12/63ab934a-48fe-4fa2-a210-3374934fafe9/JOB_546242__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Hartnäckig und auf sich allein gestellt hat die junge Milchbäuerin Klara jahrelang versucht, den Fortbestand des Hofes ihrer verstorbenen Eltern zu sichern. Da das Geschäft jedoch seit Längerem schlecht läuft, sieht sie sich bald dazu gezwungen, den Besitz zu verkaufen. In ihrer Verzweiflung wendet sich Klara hilfesuchend an ihre Schwester Mika, die in Düsseldorf erfolgreich Karriere als Galeristin gemacht hat. Spannungen sind vorprogrammiert, als die beiden grundverschiedenen Schwestern nach langer Zeit wieder aufeinander treffen. Dennoch möchte Mika die Gelegenheit ergreifen, um ihre Schwester endlich zu einem Leben in der Großstadt zu überreden. Fortan legt sie sich mächtig ins Zeug, um Klara für jenen Zweck fit zu machen. Doch die hat schon bald genug von den aufgeblasenen Bemühungen.",
-    "mediathek_desc": "Spielfilm Deutschland 2014 \r\n\r\nDie Arbeit ist hart, aber erfüllend: Seit dem Tod ihrer Eltern versucht die Milchbäuerin Klara, den familiären Hof in der Eifeler Provinz im Alleingang über Wasser zu halten. Aber die Milchpreise sind im Keller, die Geschäfte laufen schlecht, und einen neuen Kredit bekommt Klara nicht. Der idealistischen jungen Frau bleibt keine Wahl: Sie wird den geliebten Hof verka\n.....",
-    "director": "Olaf Kreinsen",
-    "actors": [
-      "Alwara Höfels",
-      "Sophie Schütt",
-      "Thure Riefenstein"
-    ],
-    "rating": "6.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/dDRflGwweSa5xLPspqAq7jdvKsd.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "ARD",
-    "timestamp": 1711716000,
-    "isNew": false,
-    "tmdb_id": 290311,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wMy0yOV8xMy00MC1NRVo"
-  },
-  {
     "title": "Einmal Dieb, immer Dieb",
     "search": "Einmal Dieb, immer Dieb",
     "year": "2007",
@@ -13459,92 +13573,6 @@
     "tmdb_id": 399733,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0xMi0yOF8xNS0xNS1NRVo"
-  },
-  {
-    "title": "Fantomas",
-    "search": "Fantomas",
-    "original_title": "Fantomas",
-    "year": "1964",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1525_sendung_ftm/1/220604_1525_sendung_ftm_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/video/filme/fantomas-movie-100/fantomas-104",
-    "plot": "Als Mann mit tausend Masken narrt Verbrechergenie Fantomas die französische Öffentlichkeit. Kommissar Juve beruhigt die Bevölkerung in einer TV-Ansprache. Als Journalist Fandor in einem imaginären Interview Fantomas lächerlich macht, reagiert der auf seine Art und begeht in der Maske Juves und Fandors mehrere Verbrechen. Der Kommissar und der Journalist landen hinter Gittern, wo sie Fantomas persönlich befreit. Juve und Fandor drehen den Spieß um und jagen Fantomas, der in einem Flugboot entkommt.",
-    "mediathek_desc": "Der geheimnisvolle und zugleich geniale Verbrecher Fantomas treibt in Paris sein Unwesen. Dicht auf seinen Fersen befindet sich der chaotische, aber hartnäckige Kommissar Juve.",
-    "director": "André Hunebelle",
-    "actors": [
-      "Jean Marais",
-      "Louis de Funès",
-      "Mylène Demongeot"
-    ],
-    "rating": "6.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/7elwq2lR1IqjXNqfZKwki9PJoG0.jpg",
-    "genres_list": [
-      "Komödie",
-      "Krimi",
-      "Abenteuer"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1654349100,
-    "isNew": false,
-    "tmdb_id": 1871,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Fantomas bedroht die Welt",
-    "search": "Fantomas bedroht die Welt",
-    "original_title": "Fantomas bedroht die Welt",
-    "year": "1967",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1840_sendung_ftm/1/220604_1840_sendung_ftm_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/video/filme/fantomas-bedroht-die-welt-movie-100/fantomas-bedroht-die-welt-100",
-    "plot": "Fantomas-Alarm bei Scotland Yard! Fantomas, der Mann mit den tausend Masken, hat sich auf einem Schloss am schottischen Loch Ness niedergelassen, von dem aus er seine kriminellen Machenschaften steuert: Er erpresst von den reichsten Männern der Welt eine \"Sondersteuer\" - Diamanten. Der erste Zahlungsverweigerer wird sogleich eiskalt umgebracht und die Herren von Scotland Yard sind gezwungen, seinen erbittertsten und erfahrensten Gegner - Kommissar Juve und sein Team zu Hilfe zu rufen. Schon am ersten Abend wird der Kriminalist Juve Zeuge eines unglaublichen Vorfalls, der ihn an seinem Verstand zweifeln lässt und ihn wieder mal an den Rand des Wahnsinns treibt ... Diesmal soll ihm Fantomas nicht entkommen!",
-    "mediathek_desc": "Fantomas-Alarm bei Scotland Yard! Fantomas, der Mann mit den tausend Masken, hat sich auf einem schottischen Schloss niedergelassen, von dem aus er seine kriminellen Machenschaften steuert.",
-    "director": "André Hunebelle",
-    "actors": [
-      "Jean Marais",
-      "Louis de Funès",
-      "Mylène Demongeot"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/dyKn3VcnLQn61HfF26JOZ7qGgw4.jpg",
-    "genres_list": [
-      "Komödie",
-      "Krimi",
-      "Abenteuer",
-      "Fantasy"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1654360800,
-    "isNew": false,
-    "tmdb_id": 1875,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Fantomas gegen Interpol",
-    "search": "Fantomas gegen Interpol",
-    "original_title": "Fantomas gegen Interpol",
-    "year": "1965",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/06/220604_1705_sendung_ftm/1/220604_1705_sendung_ftm_3360k_p36v15.mp4",
-    "url_website": "https://www.zdf.de/video/filme/fantomas-gegen-interpol-movie-100/fantomas-gegen-interpol-100",
-    "plot": "Ein Jahr nachdem Kommissar Juve dafür sorgte, dass Fantomas die Welt nicht mehr in Angst und Schrecken versetzt, wird er zum Ritter der Ehrenlegion geschlagen. Der Ruhm ist jedoch nur von kurzer Dauer, denn Fantomas schlägt nämlich wieder zu. Er entführt einen hochrangigen Wissenschaftler um die Weltmacht an sich zu reißen. Allerdings braucht er dazu auch Professor Lefèbvre, der den Journalisten Fandor auf eine Idee bringt. Er verkleidet sich als Lefèbvre um Fantomas in eine Falle zu locken. Anfangs wusste Juve jedoch nicht Bescheid, und so kommt es zu einigen Komplikationen, vor allem als alle Beteiligten plötzlich die Gefangenen von Fantomas sind.",
-    "mediathek_desc": "Noch immer ist Fantomas, der wahnsinnige Meister der Verwandlung, auf freiem Fuß und plant rücksichtslos, die alleinige Weltherrschaft an sich zu reißen.",
-    "director": "André Hunebelle",
-    "actors": [
-      "Jean Marais",
-      "Louis de Funès",
-      "Mylène Demongeot"
-    ],
-    "rating": "6.7",
-    "thumb": "https://image.tmdb.org/t/p/w342/gSgf9LrNG0G8kZSMU9rhu2gYOJy.jpg",
-    "genres_list": [
-      "Komödie",
-      "Krimi",
-      "Abenteuer",
-      "Fantasy"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1654355100,
-    "isNew": false,
-    "tmdb_id": 1870,
-    "tmdb_type": "movie"
   },
   {
     "title": "Fast perfekte Weihnachten",
@@ -16216,8 +16244,8 @@
       "Familie"
     ],
     "channel": "ARD",
-    "timestamp": 1791764700,
-    "isNew": false,
+    "timestamp": 1798972200,
+    "isNew": true,
     "tmdb_id": 286803,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzBiNTdmNjdjLTM1MmItNGQyYy1hZTgzLTRjYmM1NTVkYzYyYl9nYW56ZVNlbmR1bmc"
@@ -16547,6 +16575,34 @@
     "tmdb_id": 347866,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/hot-summer-nights-100.html"
+  },
+  {
+    "title": "Hugo Cabret",
+    "search": "Hugo Cabret",
+    "original_title": "Hugo Cabret",
+    "year": "2011",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/05/260514_1505_sendung_nsf/1/260514_1505_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/hugo-cabret-movie-100/hugo-cabret-100",
+    "plot": "Der 12-jährige Waisenjunge Hugo lebt alleine in den Gemäuern eines gigantischen Pariser Bahnhofs. Seit sein Vater, ein talentierter Uhrenmacher, bei einem Brand ums Leben gekommen ist, versteckt sich Hugo auf dem Dachboden hinter einer großen Bahnhofsuhr. Statt zur Schule zu gehen, muss er die Arbeit seines Onkels übernehmen: Täglich macht er einen Kontrollweg durch die großen Hallen, um alle Bahnhofsuhren in Schuss zu halten und aufzuziehen. Dabei muss er sich vor dem strengen Stationsvorsteher in Acht nehmen, der keine Chance auslässt, seinem Geheimnis auf die Spur zu kommen.",
+    "mediathek_desc": "Der zwölfjährige, verwaiste Hugo hält am Pariser Bahnhof die Uhren instand und arbeitet heimlich an einer geheimnisvollen Maschine seines Vaters, die mehr verbirgt, als es scheint.",
+    "director": "Martin Scorsese",
+    "actors": [
+      "Asa Butterfield",
+      "Ben Kingsley",
+      "Chloë Grace Moretz"
+    ],
+    "rating": "7.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/d0VXQNpvxJqwoTauTF3DeP5bsjC.jpg",
+    "genres_list": [
+      "Abenteuer",
+      "Drama",
+      "Familie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1778762700,
+    "isNew": false,
+    "tmdb_id": 44826,
+    "tmdb_type": "movie"
   },
   {
     "title": "Hüftkreisen mit Nancy",
@@ -17964,6 +18020,35 @@
     "url_website": "https://www.3sat.de/film/spielfilm/jagd-vor-gibraltar-100.html"
   },
   {
+    "title": "Jagdfieber",
+    "search": "Jagdfieber",
+    "original_title": "Jagdfieber",
+    "year": "2006",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/04/250418_sony_1350_sendung_nsf/1/250418_sony_1350_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/jagdfieber-movie-100/jagdfieber-116",
+    "plot": "Der 900 Pfund schwere, handzahme Grizzly Boog und der schmächtige Hirsch Elliott verirren sich ausgerechnet zum Beginn der Jagdsaison im Wald. In der Not beschließt das ungleiche Duo, gemeinsame Sache zu machen. Denn nur zusammen sind sie stark! Mit Hilfe anderer tierischer Waldbewohner wollen sie nun versuchen, den Wald von den Jägern zurückzuerobern.",
+    "mediathek_desc": "Der zahme Grizzlybär Boog, ohne Erfahrung in der Wildnis, und der chaotische Hirsch Elliot schließen sich zusammen, um die Tiere des Waldes vor den Jägern zu retten.",
+    "director": "Roger Allers",
+    "actors": [
+      "Martin Lawrence",
+      "Ashton Kutcher",
+      "Gary Sinise"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/nkxlYMT1EWVCSdUn3ZVow2W89sK.jpg",
+    "genres_list": [
+      "Animation",
+      "Familie",
+      "Abenteuer",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1744977000,
+    "isNew": false,
+    "tmdb_id": 7484,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Jagdzeit",
     "search": "Jagdzeit",
     "year": "2019",
@@ -19255,6 +19340,33 @@
     "tmdb_id": 793718,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOS0yMF8xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Kuck mal, wer da spricht!",
+    "search": "Kuck mal, wer da spricht!",
+    "original_title": "Kuck mal, wer da spricht!",
+    "year": "1989",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251228_sony_0710_sendung_nsf/1/251228_sony_0710_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/kuck-mal-wer-da-spricht-movie-100/kuck-mal-wer-da-spricht-100",
+    "plot": "Taxifahrer James bringt eines Tages die hochschwangere Mollie zur Entbindung ins Krankenhaus. Aus Sympathie und Neugierde bleibt er während der Geburt in Mollies Nähe. Die spezielle Verbundenheit zu dem Baby läßt den Taxifahrer in den folgenden Monaten immer wieder Kontakt zu der alleinerziehenden Mutter aufnehmen, die ihn gerne als Babysitter engagiert. James Liebeswerben um Mollie bleibt jedoch zunächst ohne Resonanz. Erst als die Versuche der Buchhalterin fehlschlagen, einen standesgemäßen und finanzkräftigen Ersatzvater zu finden, bekommt James mit dem Einverständnis des Babys seine Chance.",
+    "mediathek_desc": "Der Taxifahrer James hilft der hochschwangeren Mollie bei der Entbindung. Er schließt den kleinen Mickey gleich in sein Herz und macht sich fortan als Babysitter nützlich.",
+    "director": "Amy Heckerling",
+    "actors": [
+      "John Travolta",
+      "Kirstie Alley",
+      "Olympia Dukakis"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/x6FWITmMb8aGNUxWKUipkzqMip6.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1608676200,
+    "isNew": false,
+    "tmdb_id": 9494,
+    "tmdb_type": "movie"
   },
   {
     "title": "Kurhotel Alpenglück",
@@ -20554,34 +20666,6 @@
     "tmdb_id": 11235,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/local-hero-100.html"
-  },
-  {
-    "title": "Looper",
-    "search": "Looper",
-    "original_title": "Looper",
-    "year": "2012",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261220_0035_sendung_nsf/1/261220_0035_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/looper-movie-100/looper-100",
-    "plot": "Man befindet sich im Jahre 2040: In der zukünftigen Welt von \"Looper\" sind Zeitreisen kein Problem. Allerdings sind sie gesetzlich verboten. Nichtsdestotrotz macht sich ein Verbrecher-Syndikat die Technologie zunutze und schickt ihre Auftragskiller in die Vergangenheit, um die unvorbereiteten Zielpersonen dort zu töten und die Spuren in der Vergangenheit auch gleich zu beseitigen. Einer dieser Killer ist Joe. Der junge Mann ist einer der besten seines Fachs, eiskalt und effizient. Auf seinen neuen Auftrag ist er allerdings nicht vorbereitet. Was sich zunächst nach Routine anhört, entpuppt sich als Selbstmordkommando, als er der Zielperson gegenübersteht und feststellt: das Opfer ist sein 30 Jahre älteres Ich.  Joe zögert einen kurzen Augenblick. Zu lang! Es beginnt eine Jagd auf Leben und Tod...",
-    "mediathek_desc": "Im Jahr 2074 sind Zeitreisen verboten, werden aber illegal von Syndikaten genutzt: Sie schicken Opfer ins Jahr 2044, wo \"Looper\" als Auftragsmörder auf sie warten und sie sofort töten.",
-    "director": "Joseph Gordon-Levitt",
-    "actors": [
-      "Joseph Gordon-Levitt",
-      "Bruce Willis",
-      "Emily Blunt"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/tUnwVfAfEM63UbdNSEj2D3Sz9ct.jpg",
-    "genres_list": [
-      "Action",
-      "Thriller",
-      "Sci-Fi"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797723300,
-    "isNew": true,
-    "tmdb_id": 59967,
-    "tmdb_type": "movie"
   },
   {
     "title": "Lottoschein ins Glück",
@@ -22571,6 +22655,36 @@
     "url_website": "https://www.3sat.de/film/spielfilm/mittsommerlust-100.html"
   },
   {
+    "title": "Momo",
+    "search": "Momo",
+    "original_title": "Momo",
+    "year": "1986",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/05/250501_0540_sendung_nsf/1/250501_0540_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/momo-movie-100/momo-100",
+    "plot": "Die kleine Momo lebt außerhalb eines Städtchens in einem Amphitheater. Sie ist bei all ihren Freunden sehr beliebt. Sie besitzt nämlich die Gabe, den Menschen zuzuhören und sie ihre Sorgen vergessen zu lassen. Eines Tages wird diese Idylle jedoch durch das Auftauchen von grau gekleideten Herren zerstört, die die Menschen zum Zeitsparen überreden wollen. Bald sind auch Momos Freunde von dieser Idee begeistert und haben keine Zeit mehr für Muße und Freizeit, weil sie nun wie besessen arbeiten. Nur Momo durchschaut das falsche Spiel der grauen Herren und wird dadurch zu einer großen Gefahr für deren Plan, den Menschen alle Zeit zu stehlen. Da ihre Freunde ihr nicht mehr zuhören, macht sich Momo auf den Weg zu Meister Hora, dem Wächter der Zeit. Dort hofft sie Hilfe zu finden. Doch die Zeitdiebe folgen Momo heimlich ...",
+    "mediathek_desc": "In einer Stadt, in der Zeit plötzlich zur kostbarsten Währung wird, kämpft das Waisenmädchen Momo gegen die geheimnisvollen grauen Herren, die den Menschen ihre Lebenszeit stehlen.",
+    "director": "Johannes Schaaf",
+    "actors": [
+      "Radost Bokel",
+      "Mario Adorf",
+      "Armin Mueller-Stahl"
+    ],
+    "rating": "7.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/wth0MTgrfuekyrXxM0d6DjoTV7X.jpg",
+    "genres_list": [
+      "Komödie",
+      "Fantasy",
+      "Sci-Fi",
+      "Familie",
+      "Mystery"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1746070500,
+    "isNew": false,
+    "tmdb_id": 2265,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Momê",
     "search": "Momê",
     "year": "2019",
@@ -23322,7 +23436,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054239,
-    "isNew": false,
+    "isNew": true,
     "tmdb_id": 408828,
     "tmdb_type": "movie"
   },
@@ -28968,34 +29082,6 @@
     "url_website": "https://www.3sat.de/film/spielfilm/the-rider-100.html"
   },
   {
-    "title": "The Shallows - Gefahr aus der Tiefe",
-    "search": "The Shallows - Gefahr aus der Tiefe",
-    "original_title": "The Shallows - Gefahr aus der Tiefe",
-    "year": "2016",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261219_sony_2315_sendung_nsf/1/261219_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/the-shallows---gefahr-aus-der-tiefe-movie-100",
-    "plot": "Für die junge Nancy gibt es nichts Schöneres als auf einem Surfbrett im Wasser zu sein und die Wellen des Meeres zu erobern. Als sie sich eines Tages alleine an einem verlassenen Strand auf ihr Brett schwingt, scheint alles wie immer zu sein. Doch im Meer lauern tödliche Gefahren und plötzlich wird sie von einem Weißen Hai angegriffen. Nancy gelingt es, sich gerade noch rechtzeitig auf einem einsamen Felsen im Meer in Sicherheit zu bringen. Dort muss sie schnell feststellen, dass sie auf diesem bis auf Weiteres festsitzt: Zwar ist das rettende Ufer nur wenige hundert Meter von ihr entfernt, doch der große Weiße wartet noch immer auf seine Gelegenheit, nach ihr zu schnappen. Für Nancy wird der Weg zurück ans Festland zu einem enormen Willenstest. Wird sie das Risiko auf sich nehmen?",
-    "mediathek_desc": "Bei einem Surftrip an einem abgelegenen Strand Mexikos wird Nancy Adams von einem weißen Hai angegriffen. Verletzt und auf einem Felsen gestrandet, kämpft sie um ihr Leben.",
-    "director": "Jaume Collet-Serra",
-    "actors": [
-      "Blake Lively",
-      "Óscar Jaenada",
-      "Brett Cullen"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/bZ35CTpiexGj5NQS6mFF8NMpG3F.jpg",
-    "genres_list": [
-      "Horror",
-      "Drama",
-      "Thriller"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1797719700,
-    "isNew": true,
-    "tmdb_id": 332567,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "The Straight Story - Eine wahre Geschichte",
     "search": "The Straight Story - Eine wahre Geschichte",
     "year": "1999",
@@ -31487,34 +31573,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Weihnachten in Conway",
-    "search": "Weihnachten in Conway",
-    "original_title": "Weihnachten in Conway",
-    "year": "2013",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251210_sony_2315_sendung_nsf/1/251210_sony_2315_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/filme/weihnachten-in-conway-movie-100",
-    "plot": "Weihnachten steht vor der Tür und gerade rechtzeitig wird Suzy aus dem Krankenhaus entlassen. Damit sie auch zu Hause unterstützt wird, greift ihr Krankenschwester Natalie unter die Arme. Suzys Mann Duncan ist von der Hilfskraft nicht gerade begeistert und ignoriert sie weitestgehend. Er hält es für die beste Medizin, Suzy ein perfektes Weihnachtsfest zu bereiten, inklusive passendem Geschenk: eine Fahrt mit einem Riesenrad im eigenen Garten. Auf einem solchen hatte Duncan ihr vor vielen Jahren einen Heiratsantrag gemacht. Seine Suche nach einem Riesenrad führt ihn zu einem stillgelegten Vergnügungspark, wo er auf Henry trifft, einem ehemaligen Mitarbeiter des Parks und Schüler von Suzy. Henry beschließt, Duncan bei seinem Vorhaben zu unterstützen und hilft ihm beim Aufbau des Gefährts. Die Nachbarn können sich mit dem überdimensionalen Geschenk nicht so recht anfreunden...",
-    "mediathek_desc": "Pünktlich zu Weihnachten wird Suzy aus dem Krankenhaus entlassen. Ihr Mann Duncan möchte ihr ein unvergessliches Fest bescheren und hat dafür auch schon das perfekte Geschenk.",
-    "director": "Shawn McClaren",
-    "actors": [
-      "Andy Garcia",
-      "Mary-Louise Parker",
-      "Mandy Moore"
-    ],
-    "rating": "5.8",
-    "thumb": "https://image.tmdb.org/t/p/w342/wF0jcqPfIz0Se5LNFVpu7dkb6Go.jpg",
-    "genres_list": [
-      "Drama",
-      "Romanze",
-      "TV-Film"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1797256294,
-    "isNew": true,
-    "tmdb_id": 240820,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Weihnachts-Männer",
     "search": "Weihnachts-Männer",
     "original_title": "Weihnachts-Männer",
@@ -32827,6 +32885,62 @@
     "tmdb_id": 313283,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzk2YTIxZDMzLTA4ZjctNDZmYi04ODkzLTgwNTZlNDVhMWY1OF9nYW56ZVNlbmR1bmc"
+  },
+  {
+    "title": "Wolkig mit Aussicht auf Fleischbällchen",
+    "search": "Wolkig mit Aussicht auf Fleischbällchen",
+    "original_title": "Wolkig mit Aussicht auf Fleischbällchen",
+    "year": "2009",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/23/12/231217_sony_0840_sendung_nsf/1/231217_sony_0840_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/wolkig-mit-aussicht-auf-fleischbaellchen-movie-100/wolkig-mit-aussicht-auf-fleischbaellchen-100",
+    "plot": "Nachdem seine neueste Kreation versehentlich das Stadtzentrum zerstört undanschließend Richtung Himmel schießt, fürchtet Flint Lockwood zunächst, dass seine Erfinderkarriere hiermit beendet sei. Doch dann geschieht das Unglaubliche: Es regnet köstliche Cheeseburger - seine Maschine funktioniert! Aber die Menschen können von den Leckereien einfach nicht genug bekommen, bis der Apparat durchdreht und gigantische Spaghetti-Tornados mit riesigen Fleischbällchen auf die Erde loslässt. Mit Hilfe der Wetterreporterin Sam Sparks und seinem Assistenten Steve, einem sprechenden Affen, muss Flint eine Möglichkeit finden, die wildgewordene Maschine abzuschalten, bevor die Welt unter den megagroßen Fleischklößen begraben wird.",
+    "mediathek_desc": "Nach einigen Fehlschlägen fürchtet Flint Lockwood, dass seine Erfinderkarriere beendet ist. Doch dann geschieht das Unglaubliche: Es regnet köstliche Cheeseburger vom Himmel.",
+    "director": "Phil Lord",
+    "actors": [
+      "Bill Hader",
+      "Anna Faris",
+      "James Caan"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/spgRKedpT0vcBtc7kB7ZXA4dDrF.jpg",
+    "genres_list": [
+      "Animation",
+      "Komödie",
+      "Familie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1702799100,
+    "isNew": false,
+    "tmdb_id": 22794,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Wolkig mit Aussicht auf Fleischbällchen 2",
+    "search": "Wolkig mit Aussicht auf Fleischbällchen 2",
+    "original_title": "Wolkig mit Aussicht auf Fleischbällchen 2",
+    "year": "2013",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/24/03/240329_sony_1245_sendung_nsf/1/240329_sony_1245_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/animation/wolkig-mit-aussicht-auf-fleischbaellchen-2-movie-100/wolkig-mit-aussicht-auf-fleischbaellchen-2-100",
+    "plot": "Erfinder Flint Lockwood wird endlich wahrgenommen, als er von seinem Idol Chester V eingeladen wird, in \"The Live Corp Company\" zu arbeiten. Dort sind die schlauesten und besten Erfinder am Werk, die neue Technologien für eine bessere Menschheit herstellen. Zwar war es immer Flints Traum, als großer Erfinder erkannt zu werden, doch alles ändert sich, als Flint herausfindet, dass seine berüchtigte Maschine - die aus Wasser Lebensmittel erstellt - weiter aktiv ist und jetzt mutierte Nahrungsmonster erschafft.",
+    "mediathek_desc": "Flint Lockwood verlässt seine Position bei der Live-Corp-Company, als er erfährt, dass seine berüchtigte Maschine lebendige Essens-Tier-Hybride, sogenannte \"Foodimals\", erschafft.",
+    "director": "Kris Pearn",
+    "actors": [
+      "Bill Hader",
+      "Anna Faris",
+      "James Caan"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/fbr611r14xbuWU9eUMgEfkf2Bpa.jpg",
+    "genres_list": [
+      "Animation",
+      "Familie",
+      "Komödie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1711713300,
+    "isNew": false,
+    "tmdb_id": 109451,
+    "tmdb_type": "movie"
   },
   {
     "title": "Wunschkind",
