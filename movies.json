@@ -574,7 +574,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797119400,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 331467,
     "tmdb_type": "movie"
   },
@@ -1103,7 +1103,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797120900,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 377338,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wNS0wN18xNC0wMy1NRVNa"
@@ -1734,7 +1734,7 @@
     "search": "Arthur Weihnachtsmann",
     "original_title": "Arthur Weihnachtsmann",
     "year": "2011",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/22/12/221223_sony_2015_sendung_spf/1/221223_sony_2015_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/animation/arthur-weihnachtsmann-movie-100",
     "plot": "Arthur, der gutmütige, aber tollpatschige jüngere Sohn von Santa, liebt alles, was mit Weihnachten zu tun hat. Genauer gesagt, ist er der Einzige in seiner Familie, auf den der Zauber von Weihnachten noch immer seine volle Wirkung entfaltet. Sein älterer Bruder Steve hingegen, der eines Tages die Zügel in die Hand nehmen soll, ist ein mit kühlem Verstand kalkulierender, cleverer Geschäftsmann, der effizientes Hightech und militärische Präzision am Nordpol eingeführt hat.",
     "mediathek_desc": "Der Weihnachtsmann ist inzwischen recht betagt und es fällt ihm immer schwerer, alle Geschenke an nur einem Abend in der ganzen Welt zu verteilen. Seine Söhne wollen das Geschäft übernehmen.",
@@ -2487,7 +2487,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797067500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 263628,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMi0wOS0wM18xMy0wMC1NRVNa"
@@ -3962,6 +3962,32 @@
     "timestamp": 1644703260,
     "isNew": false,
     "url_website": "https://www.3sat.de/film/spielfilm/le-milieu-de-lhorizon-100.html"
+  },
+  {
+    "title": "Das Geheimnis der fünf Gräber",
+    "search": "Das Geheimnis der fünf Gräber",
+    "original_title": "Das Geheimnis der fünf Gräber",
+    "year": "1956",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261229_das_geheimnis_der_fuenf_graeber_spielfilm/1/261229_das_geheimnis_der_fuenf_graeber_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/das-geheimnis-der-fuenf-graeber-100.html",
+    "plot": "Mitten im Gebiet der Apachen liegen fünf weiße Männer massakriert in der Wüste, die scheinbar einem Indianerangriff zum Opfer gefallen sind. Ein sechster Mann ist verschwunden - und mit ihm ein Goldschatz. Jim Slater und Karyl Orton machen sich gemeinsam auf die Suche nach dem Gold und dem Überlebenden. Die Suche wird für beide zu einer Reise in die Abgründe von Gier und Verrat.",
+    "mediathek_desc": "Auf der Spur eines alten Verbrechens ermittelt ein Mann die Umstände, die zum Tod seines Vaters führten. Dabei stößt er auf Geheimnisse und Verrat.",
+    "director": "John Sturges",
+    "actors": [
+      "Richard Widmark",
+      "Donna Reed",
+      "William Campbell"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/8UpH6x9CoAYSw9jww6YyZmR21J0.jpg",
+    "genres_list": [
+      "Western"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1798547280,
+    "isNew": true,
+    "tmdb_id": 62648,
+    "tmdb_type": "movie"
   },
   {
     "title": "Das Geheimnis des gelben Zimmers",
@@ -9623,7 +9649,7 @@
       "Thriller"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1797944700,
+    "timestamp": 1797944594,
     "isNew": true,
     "tmdb_id": 4999,
     "tmdb_type": "movie"
@@ -9737,7 +9763,7 @@
     "title": "Die Unbestechlichen",
     "search": "Die Unbestechlichen",
     "year": "1976",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/09/15/4182/4182_26955_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/28/DEGSM330161/DEGSM330161_3940508_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Zwei junge Reporter verfolgen eine Spur und lösen damit eine Kette von Ereignissen und Enthüllungen aus, die schließlich dem Präsidenten der USA das Amt kosten. In der Nacht vom 17. Juni 1972 schleichen sich fünf Männer in das Hauptquartier der Demokratischen Partei in Washington und beginnen, Wanzen anzubringen und Dokumente zu fotografieren. Das Licht geht an, Revolver werden gezogen und eines der dramatischsten und folgeschwersten Kapitel in der Geschichte der USA beginnt...",
     "mediathek_desc": "Spielfilm, USA 1987 (The Untouchables) Al Capone kann niemand aufhalten, er hält die Stadt Chicago zur Zeit der Prohibition fest im Griff. Seine Fangarme reichen bis in die höchsten Kreise. Der Finanzministeriums-Agent Eliot Ness hat es sich dennoch zur Aufgabe gemacht, den Mafioso ins Gefängnis zu bringen. Seine ersten Versuche sind jedoch niederschmetternde Misserfolge und er handelt sich viel Gelächter und Häme ein....",
     "director": "Alan J. Pakula",
@@ -9754,8 +9780,8 @@
       "Thriller"
     ],
     "channel": "ARD",
-    "timestamp": 1791579000,
-    "isNew": false,
+    "timestamp": 1798502100,
+    "isNew": true,
     "tmdb_id": 891,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzllNzM5YjZhLWNmYjEtNDI0NC05MDVjLWMzNDAzMzQxY2IwN19nYW56ZVNlbmR1bmc"
@@ -12858,6 +12884,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNi0yNl8xNS0zMC1NRVNa"
   },
   {
+    "title": "Elisabeth",
+    "search": "Elisabeth",
+    "original_title": "Elisabeth",
+    "year": "2005",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/ca3f80d8-828e-483a-817c-680921894a5a/VA-STA/XQ+KS+CHEV1/073011-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/073011-000-A/elisabeth/",
+    "plot": "Das erfolgreichste deutschsprachige Musical zeigt die große Liebesgeschichte zwischen Elisabeth, der Kaiserin von Österreich, und dem Tod. Die Handlung spielt zwischen 1852 und 1898 (sowie hundert Jahre später in den Katakomben der Geschichte), in Possenhofen, Wien und Genf sowie auf verschiedenen historischen und imaginären Schauplätzen. Die Darstellung Elisabeths als moderne Frau am Ende der Habsburger-Ära, ihres Kampfes um Bewahrung und Entfaltung ihrer Persönlichkeit und Freiheit, hat die verkitschte \"Sisi\"-Legende des Films gründlich zurechtgerückt. Der Tod, ihr faszinierender heimlicher Geliebter, wird zeitgemäß von einem attraktiven jungen Mann verkörpert. Aufgeblättert und zynisch kommentiert wird diese Love-Story von Luigi Lucheni, Elisabeths Mörder: Wie ein anderer Mephisto führt er durch dieses Panorama der Jahrhundertwende. Ein Walzertraum des Todes, extrem, grotesk und witzig ist dieses Musical, auch sentimental und zart, ein Totentanz \"auf dem Deck der sinkenden Welt\".",
+    "mediathek_desc": "\"Elizabeth\" erzählt vom Aufstieg einer jungen Frau zur Königin in einer von Männern beherrschten Machtwelt. Zwischen politischer Polarisierung, religiösen Konflikten und Intrigen wirkt Shekhar Kapurs Historienepos erstaunlich aktuell. Cate Blanchett brilliert als Elisabeth I., die lernt, ihre eigene Stimme zu finden und ein gespaltenes Land zu führen.",
+    "director": "Sven Offen",
+    "actors": [
+      "Maya Hakvoort",
+      "Máté Kamarás",
+      "André Bauer"
+    ],
+    "rating": "7.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/hz2QSImh1CSt056tWt77ycQY628.jpg",
+    "genres_list": [
+      "Drama",
+      "Musik"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1798658100,
+    "isNew": true,
+    "tmdb_id": 145464,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Ellas Baby",
     "search": "Ellas Baby",
     "original_title": "Ellas Baby",
@@ -13502,7 +13555,7 @@
     "title": "Familie ist kein Wunschkonzert",
     "search": "Familie ist kein Wunschkonzert",
     "year": "2017",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/int/2024/03/31/DEGSM868741/DEGSM868741_2915457_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/int/2024/03/31/DEGSM868741/DEGSM868741_2915457_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Die 22-jährige Philomena fragt sich schon immer, warum sie als Einzige in der Familie Marzipan mag und irgendwie \"anders\" ist. Ausgerechnet kurz vor der Silberhochzeit ihrer Eltern erfährt Philomena den Grund: Der geliebte Papa Joos ist nicht ihr leiblicher Vater! Das kam bei einem DNA-Test heraus, den sie zu Übungszwecken bei ihrem Polizeipraktikum durchgeführt hat.  Nun möchte das \"Schwarze Schaf\" bei der Familienfeier reinen Tisch machen. Ihre älteren Schwestern, mit denen Philomena von München an die Ostsee reist, ahnen nicht, dass sie mit einer tickenden Zeitbombe unterwegs sind. Beide sind wie immer mit sich selbst beschäftigt.  Das Leben ist bekanntlich kein Ponyhof - selbst wenn es dort begonnen hat. Das erleben drei ungleiche Schwestern: Sie erfahren kurz vor der Silberhochzeit ihrer Eltern, dass es in deren Bilderbuchehe ein dunkles Kapitel gibt.",
     "mediathek_desc": "Spielfilm Deutschland 2017 Die 22-jährige Philomena (Gro Swantje Kohlhof) fragt sich schon immer, warum sie als Einzige in der Familie Marzipan mag und irgendwie „anders“ ist. Ausgerechnet kurz vor der Silberhochzeit ihrer Eltern erfährt Philomena den Grund: Der geliebte Papa Joos (Steffen Münster) ist nicht ihr leiblicher Vater! Das kam bei einem DNA-Test heraus, den sie zu Übungszwecken bei ihrem Polizeipraktikum durchgeführt hat....",
     "director": "Sebastian Hilger",
@@ -13518,8 +13571,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1711971900,
-    "isNew": false,
+    "timestamp": 1799067780,
+    "isNew": true,
     "tmdb_id": 456230,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNC0wMV8xMy00NS1NRVNa"
@@ -13631,7 +13684,7 @@
     "title": "Feinde - Hostiles",
     "search": "Feinde - Hostiles",
     "year": "2017",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/23/12/231215_feinde_hostiles_spielfilm/1/231215_feinde_hostiles_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/23/12/231215_feinde_hostiles_spielfilm/1/231215_feinde_hostiles_spielfilm_3360k_p36v17.mp4",
     "plot": "New Mexico, 1892: Der verdiente Offizier Joseph Blocker erhält den Auftrag, den kranken Cheyenne-Häuptling Yellow Hawk der die vergangenen sieben Jahre im Gefängnis verbrachte, in dessen Stammesland nach Montana zu begleiten. Der letzte Wunsch des als unerbittlich bekannten Indianers ist es, zu Hause zu sterben. Blocker und Yellow Hawk haben eine gemeinsame Vergangenheit, weswegen Blocker den Auftrag nur äußerst widerwillig annimmt. Gemeinsam mit einigen Soldaten und der Familie des Häuptlings bricht die Truppe auf. Unterwegs stoßen sie auf die junge Witwe Rosalie Quaid, deren gesamte Familie kaltblütig von Komantschen umgebracht wurde. Die traumatisierte Frau schließt sich ihnen an und die Gruppe setzt ihren gefährlichen Weg quer durch das unwegsame Land und eine extrem feindselige Umgebung fort. Schon bald wird klar, dass sie nur als Gemeinschaft im Kampf ums Überleben eine Chance haben …",
     "mediathek_desc": "1892 muss ein Captain der US-Army einen alten Feind, den seit Jahren inhaftierten, todkranken Cheyenne-Häuptling und dessen Familie von New Mexico nach Montana ins Land seiner Väter bringen.",
     "director": "Scott Cooper",
@@ -14837,34 +14890,6 @@
     "tmdb_id": 620,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/ghostbusters---die-geisterjaeger-100.html"
-  },
-  {
-    "title": "Ghostbusters - Frozen Empire",
-    "search": "Ghostbusters - Frozen Empire",
-    "original_title": "Ghostbusters - Frozen Empire",
-    "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261221_sony_2215_sendung_spf/1/261221_sony_2215_sendung_spf_a1a2_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/ghostbusters---frozen-empire-movie-100/ghostbusters-frozen-empire-100",
-    "plot": "Die Spengler-Familie kehrt dahin zurück, wo alles begann: in die ikonische New Yorker Feuerwache. Dort tun sie sich mit den originalen Ghostbusters zusammen, die ein streng geheimes Forschungslabor eingerichtet haben, um die Geisterjagd auf das nächste Level zu heben. Doch als die Entdeckung eines antiken Artefakts eine böse Macht freisetzt, müssen die alten und die neuen Ghostbusters gemeinsame Sache machen, um ihr Zuhause zu beschützen und die ganze Welt vor einer zweiten Eiszeit zu bewahren.",
-    "mediathek_desc": "Familie Spengler ist wieder in New York, lebt in der alten Feuerwache. Es ist Sommer. Doch Todeskälte bedroht die Stadt und ihre Menschen. Ein Dämon der Vergangenheit will Rache.",
-    "director": "JoAnn Perritano",
-    "actors": [
-      "Mckenna Grace",
-      "Paul Rudd",
-      "Carrie Coon"
-    ],
-    "rating": "6.4",
-    "thumb": "https://image.tmdb.org/t/p/w342/3u26Yv7zcBCIz09DRtytwO8lsGw.jpg",
-    "genres_list": [
-      "Fantasy",
-      "Abenteuer",
-      "Komödie"
-    ],
-    "channel": "ZDF",
-    "timestamp": 1797887700,
-    "isNew": true,
-    "tmdb_id": 967847,
-    "tmdb_type": "movie"
   },
   {
     "title": "Ghostbusters II",
@@ -16685,32 +16710,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Ich fühl mich Disco",
-    "search": "Ich fühl mich Disco",
-    "year": "2013",
-    "video_url": "https://arteptweb-a.akamaihd.net/am/ptweb/047000/047800/047881-000-A_EQ_0_VOA_11266288_MP4-1500_AMM-PTWEB-80702894355400_mjlDy.mp4",
-    "plot": "Turmspringtrainer Hanno Herbst hat kein Verständnis für seinen Sohn – denn Florian ist dick, ein Tagräumer, hört Schlager und kann mit Mädchen nicht viel anfangen. Am glücklichsten ist er, wenn Hanno nicht da ist und er mit Mama im Disco-Outfit durch die Wohnung tanzen kann. Aber als eines schrecklichen Morgens plötzlich niemand mehr da ist, der die beiden Männer voreinander schützt, müssen Hanno und Florian lernen, allein miteinander auszukommen. Mit der Hilfe von Schlageridol Christian Steiffen und Sexualtherapeut Rosa von Praunheim entwickelt sich zwischen Sprungbecken und Tanzboden ein neues Vater-Sohn-Verhältnis mit Disco-Gefühl.",
-    "mediathek_desc": "Flori ist 15, moppelig und liebt es, verkleidet durch die Wohnung zu tanzen. Mit seinem Vater Hanno, einem ehemals renomierten Turmspringtrainer, hat er wenig gemein. Doch Mutter Monika vermittelt zwischen den beiden, bis sie einen Schlaganfall hat. Plötzlich ist niemand mehr da, der Vater und Sohn voreinander schützt...Inspiriert von Drehbuchautor Axel Ranischs eigener Jugend.",
-    "director": "Axel Ranisch",
-    "actors": [
-      "Heiko Pinkowski",
-      "Christina Große",
-      "Rosa von Praunheim"
-    ],
-    "rating": "5.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/ceezGJibrbk5Xmw7YS2dIKGyzsJ.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1432318504,
-    "isNew": false,
-    "tmdb_id": 241066,
-    "tmdb_type": "movie",
-    "url_website": "https://www.arte.tv/de/videos/047881-000-A/ich-fuehl-mich-disco/"
-  },
-  {
     "title": "Ich heirate meine Frau",
     "search": "Ich heirate meine Frau",
     "year": "2007",
@@ -18273,7 +18272,7 @@
     "search": "James Bond 007 - Stirb an einem anderen Tag",
     "original_title": "James Bond 007 - Stirb an einem anderen Tag",
     "year": "2002",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_stirb_an_einem_anderen_tag_spf/1/261201_1000_007_stirb_an_einem_anderen_tag_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261201_1000_007_stirb_an_einem_anderen_tag_spf/5/261201_1000_007_stirb_an_einem_anderen_tag_spf_a1a2_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/james-bond-007---stirb-an-einem-anderen-tag-movie-100/james-bond-007---stirb-an-einem-anderen-tag-102",
     "plot": "Auf der Jagd nach dem größenwahnsinnigen Schurken Gustav Graves und seinem gnadenlosen Erfüllungsgehilfen Zao reist Bond in die Höhle des Löwen bis nach Island. In einem fantastischen, vollkommen aus Eis erbauten Palast muss er am eigenen Leib die durchschlagende Wirkung einer neuen Superwaffe kennen lernen. Das Geschehen spitzt sich zu, bis es schließlich, wieder am Ausgangsort Korea angelangt, zu einem explosiven Showdown – und einem unvergesslichen Schlussakt – kommt.",
     "mediathek_desc": "In Nordkorea tötet James Bond Oberst Moon, der Waffen gegen afrikanische Blutdiamanten tauscht, und verletzt dessen Handlanger Zao schwer.",
@@ -18504,6 +18503,33 @@
     "tmdb_id": 329899,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wMi0xNV8wMy0wMC1NRVo"
+  },
+  {
+    "title": "Julie & Julia",
+    "search": "Julie & Julia",
+    "original_title": "Julie & Julia",
+    "year": "2009",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/06/260602_sony_2245_sendung_nsf/1/260602_sony_2245_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/julie--julia-movie-100/julie--julia-100",
+    "plot": "Kurz vor ihrem 30. Geburtstag fühlt sich Julie Powell ziemlich niedergeschlagen. Auf der Suche nach einer anderen Richtung, die sie ihrem Leben geben könnte, oder zumindest etwas Zerstreuung, entdeckt Julie eine neue Leidenschaft: Akribisch kocht sie innerhalb von einem Jahr alle 524 Rezepte in Julia Childs' berühmtem Kochbuch-Klassiker \"Mastering the Art of French Cooking\" nach und stellt anschließend ihre Erfahrungsberichte ins Internet - zur großen Freude einer zunehmend wachsenden Fangemeinde im Cyberspace.",
+    "mediathek_desc": "Zwei Frauen, zwei Zeiten: Die eine findet 1949 eher aus Langeweile Gefallen am Kochen. Die andere versucht im Jahr 2002, ihrem festgefahrenen Leben am Kochtopf neuen Schwung zu geben.",
+    "director": "Nora Ephron",
+    "actors": [
+      "Meryl Streep",
+      "Amy Adams",
+      "Stanley Tucci"
+    ],
+    "rating": "6.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/aMWwHNZ4zM1WXG6XkfA7XCyAUxb.jpg",
+    "genres_list": [
+      "Romanze",
+      "Drama"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1662066000,
+    "isNew": false,
+    "tmdb_id": 24803,
+    "tmdb_type": "movie"
   },
   {
     "title": "Julie - Eine Frau gibt nicht auf",
@@ -19340,6 +19366,34 @@
     "tmdb_id": 793718,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0wOS0yMF8xNC0wMC1NRVNa"
+  },
+  {
+    "title": "Kuck mal, wer da jetzt spricht",
+    "search": "Kuck mal, wer da jetzt spricht",
+    "original_title": "Kuck mal, wer da jetzt spricht",
+    "year": "1993",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251228_sony_0955_sendung_nsf/1/251228_sony_0955_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/kuck-mal-wer-da-jetzt-spricht-movie-100/kuck-mal-wer-da-jetzt-spricht-100",
+    "plot": "Die Familie Ubriacco hat erneut Zuwachs bekommen: Neben den zwei Kindern toben jetzt auch die feine Pudeldame Daphne und der Straßenköter Rocks durchs Haus. Das Familienoberhaupt James ist die Karriereleiter weit hinaufgestiegen und arbeitet inzwischen als Pilot. Aber der Traumjob hat auch Schattenseiten: Seine attraktive, eiskalte und berechnende Chefin will ihm an die Wäsche. Dies läßt sich Gattin Mollie aber nicht so einfach bieten ...",
+    "mediathek_desc": "Gerade als James Ubriacco einen Job als Pilot findet, wird seine Frau Mollie gefeuert. Während sich die beiden sortieren, wünschen sich Sohn Mikey und Tochter Julie sehnlichst einen Hund.",
+    "director": "Tom Ropelewski",
+    "actors": [
+      "John Travolta",
+      "Kirstie Alley",
+      "Olympia Dukakis"
+    ],
+    "rating": "5.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/txumDuSQ4Xw0qDDFbfCvSp42EdB.jpg",
+    "genres_list": [
+      "Romanze",
+      "Komödie",
+      "Familie"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1640417700,
+    "isNew": false,
+    "tmdb_id": 11982,
+    "tmdb_type": "movie"
   },
   {
     "title": "Kuck mal, wer da spricht!",
@@ -21170,6 +21224,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNi0wMS0wMl8xNS0zMC1NRVo"
   },
   {
+    "title": "Manhattan Love Story",
+    "search": "Manhattan Love Story",
+    "original_title": "Manhattan Love Story",
+    "year": "2002",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/16/04/160408_sony_2015_sendung_nsf/1/160408_sony_2015_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/manhattan-love-story-movie-100/manhattan-love-story-100",
+    "plot": "Marisa lebt als allein erziehende Mutter in der Bronx und arbeitet in Manhattan als Zimmermädchen in einem Luxushotel. Durch Zufall trifft sie dort auf Christopher Marshall. Der attraktive Erbe einer Politdynastie und Anwärter auf einen Senatoren-Posten ist einer der begehrtesten Junggesellen New Yorks - und hält Marisa aufgrund einer Verwechslung für einen Hotelgast. Das Schicksal nimmt seinen Lauf und führt das ungleiche Paar für eine Nacht zusammen. Als Marisas wahre Identität enthüllt wird, müssen beide feststellen, dass Welten zwischen ihnen liegen - obwohl sie eigentlich nur eine kurze U-Bahnfahrt voneinander trennt.",
+    "mediathek_desc": "Jennifer Lopez und Ralph Fiennes bezaubern in den Hauptrollen dieser romantischen Komödie nach dem Aschenputtel-Motiv. Sie als Zimmermädchen, er als prominenter Politiker.",
+    "director": "Wayne Wang",
+    "actors": [
+      "Jennifer Lopez",
+      "Ralph Fiennes",
+      "Natasha Richardson"
+    ],
+    "rating": "6.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/blc2trbfHPstvH213Et0D55yfWS.jpg",
+    "genres_list": [
+      "Komödie",
+      "Drama",
+      "Romanze"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1734471000,
+    "isNew": false,
+    "tmdb_id": 7303,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Mankells Wallander - Eiskalt wie der Tod",
     "search": "Mankells Wallander - Eiskalt wie der Tod",
     "year": "2005",
@@ -22184,6 +22266,34 @@
     "tmdb_id": 758330,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/meine-stunden-mit-leo-102.html"
+  },
+  {
+    "title": "Meine Tochter und der Millionär",
+    "search": "Meine Tochter und der Millionär",
+    "original_title": "Meine Tochter und der Millionär",
+    "year": "2009",
+    "video_url": "https://ctv-videos.daserste.de/int/2019/01/03/f9fdb51b-b56d-4efa-9542-8d0dc8dea4c9/JOB_527367__sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wMS0xMl8xNC0zMC1NRVo",
+    "plot": "Hannes Schmitz ist Müllmann in Hamburg. Er ist ehemaliger Fußballspieler vom HSV, trainiert nun jedoch aufgrund einer Sportverletzung die Jugendmannschaft eines Hamburger Vorortes. Hannes Tochter Annika, die er allein aufgezogen hat, arbeitet in einem Hotel und ist mit ihrem Arbeitskollegen, dem Koch Alexander, liiert. Nachdem Alexander Hannes und Annika seine Eltern vorstellt und Annika gleichzeitig einen Heiratsantrag macht, staunen diese nicht schlecht, als sie erfahren, dass Alexander der Sohn der Multi-Millionäre Verena und Moritz von Wrede ist. Da Alexander Annika seine wahre Identität verschwiegen hat, ist diese empört und flüchtet mit ihrem Vater Hannes aus Alexanders Familienhaus in Hamburg-Blankenese. Es kommt zum Bruch der Beziehung, jedoch merkt Hannes schnell, dass sich Annika und Alexander immer noch lieben und diese ihre Beziehung neu auffrischen wollen.",
+    "mediathek_desc": "Spielfilm Deutschland 2009 Müllmann Hannes begleitet seine attraktive Tochter Annika nach Hamburg-Blankenese, wo er seinen künftigen Schwiegersohn Alexander kennenlernen soll. Der junge Koch, in den sie sich während der gemeinsamen Lehre verliebte, erweist sich jedoch als millionenschwerer Erbe einer Hotelkette. Seine verdutzten Eltern sind „not amused\", als sie erfahren, dass ihr Sohn die Tochter eines Müllkutschers heiraten will....",
+    "director": "Stephan Meyer",
+    "actors": [
+      "Jan Fedder",
+      "Anja Knauer",
+      "Mareike Carrière"
+    ],
+    "rating": "6.0",
+    "thumb": "https://image.tmdb.org/t/p/w342/nF8nRUHykdkKR8018Syn9vYFbys.jpg",
+    "genres_list": [
+      "Komödie",
+      "Romanze",
+      "Familie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1742641500,
+    "isNew": false,
+    "tmdb_id": 73224,
+    "tmdb_type": "movie"
   },
   {
     "title": "Meine Tochter, Kreta und ich",
@@ -23436,7 +23546,7 @@
     ],
     "channel": "ZDF",
     "timestamp": 1797054239,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 408828,
     "tmdb_type": "movie"
   },
@@ -25275,7 +25385,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1797099300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 58232,
     "tmdb_type": "movie"
   },
@@ -25728,6 +25838,32 @@
     "timestamp": 1793222366,
     "isNew": false,
     "tmdb_id": 2671,
+    "tmdb_type": "movie"
+  },
+  {
+    "title": "Rio Lobo",
+    "search": "Rio Lobo",
+    "original_title": "Rio Lobo",
+    "year": "1970",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/26/12/261229_rio_lobo_spielfilm/1/261229_rio_lobo_spielfilm_3360k_p36v17.mp4",
+    "url_website": "https://www.3sat.de/film/spielfilm/rio-lobo-100.html",
+    "plot": "Während des amerikanischen Bürgerkriegs gelingt Yankee Colonel Cord McNally die Festnahme von zwei konföderierten Soldaten, die zuvor einen Goldzug der Union erfolgreich überfallen haben. Es stellt sich heraus, dass der Transport verraten wurde. McNally versucht Informationen über die Hintergründe zu erhalten, da beim Überfall einer seiner besten jungen Offiziere getötet wurde. Da beide Gefangenen den Namen des Verräters nicht kennen, versprechen sie, sollten sie ihn erfahren, McNally zu informieren. Einige Zeit später, kurz nach dem Bürgerkrieg, erhält McNally, inzwischen aus der Armee ausgeschieden, eine Nachricht aus Rio Lobo über den Verbleib eines Verräters. Zusammen mit dem einstigen Südstaaten Captain Pierre Cordona und der jungen Shaster Delaney macht sich McNally auf den Weg nach Rio Lobo, wo sie den zweiten Ex-Gefangenen, Tuscarora Phillips treffen wollen. Hier trifft McNally schließlich auf den Hintermann, der während des Krieges für den Verrat verantwortlich war.",
+    "mediathek_desc": "Nach dem Bürgerkrieg jagt ein ehemaliger Unionsoffizier die Verantwortlichen eines Goldraubs. Die Spur führt nach Rio Lobo, wo er mit Verbündeten gegen Korruption und Unrecht kämpft.",
+    "director": "Howard Hawks",
+    "actors": [
+      "John Wayne",
+      "Jorge Rivero",
+      "Jennifer O'Neill"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/fd8LIFd2FFkxVJLOMp86p0UOt3M.jpg",
+    "genres_list": [
+      "Western"
+    ],
+    "channel": "3Sat",
+    "timestamp": 1798557600,
+    "isNew": true,
+    "tmdb_id": 26593,
     "tmdb_type": "movie"
   },
   {
@@ -26889,7 +27025,7 @@
       "Drama"
     ],
     "channel": "ARTE.DE",
-    "timestamp": 1798226100,
+    "timestamp": 1798226056,
     "isNew": true,
     "tmdb_id": 1934,
     "tmdb_type": "movie"
@@ -27150,7 +27286,7 @@
       "Drama"
     ],
     "channel": "3Sat",
-    "timestamp": 1546382700,
+    "timestamp": 1591994220,
     "isNew": false,
     "tmdb_id": 11509,
     "tmdb_type": "movie",
@@ -28099,6 +28235,36 @@
     "tmdb_id": 93485,
     "tmdb_type": "tv",
     "url_website": "https://www.3sat.de/film/spielfilm/stiller-verdacht-100.html"
+  },
+  {
+    "title": "Stockholm Bloodbath",
+    "search": "Stockholm Bloodbath",
+    "original_title": "Stockholm Bloodbath",
+    "year": "2024",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261228_2255_sendung_spf/1/261228_2255_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/stockholm-bloodbath-movie-100/stockholm-bloodbath-100",
+    "plot": "Schweden, 1520: Die Schwestern Freja und Anne schwören blutige Rache an den Männern, die ihre Familie kaltblütig ermordet haben. Diese brutalen Söldner gehören allerdings zum Gefolge des tyrannischen Königs Christian II., der wild entschlossen ist, die schwedische Krone an sich zu reißen. Alles spitzt sich im Herzen Stockholms zu, wo die Schwestern in eine rücksichtslose Machtübernahme hineingezogen werden, welche in einer Massenexekution gipfelt, die als Stockholmer Blutbad in die Geschichte eingehen soll...",
+    "mediathek_desc": "Als im Jahr 1520 die Familie der schwedischen Schwestern Anne und Freja von dänischen Söldnern ermordet wird, führt sie ihr Rachefeldzug bis zu dem tyrannischen Dänenkönig Christian II.",
+    "director": "Mikael Håfström",
+    "actors": [
+      "Sophie Cookson",
+      "Claes Bang",
+      "Alba August"
+    ],
+    "rating": "6.4",
+    "thumb": "https://image.tmdb.org/t/p/w342/rKrvzSIiJk2lzjdDfhWzWhYjHKo.jpg",
+    "genres_list": [
+      "Historie",
+      "Drama",
+      "Action",
+      "Abenteuer",
+      "Krieg"
+    ],
+    "channel": "ZDF",
+    "timestamp": 1798495500,
+    "isNew": true,
+    "tmdb_id": 1051486,
+    "tmdb_type": "movie"
   },
   {
     "title": "Stolz und Vorurteil",
@@ -29499,7 +29665,7 @@
     "isNew": false,
     "tmdb_id": 5176,
     "tmdb_type": "movie",
-    "url_website": "https://www.3sat.de/film/spielfilm/todeszug-nach-yuma-100.html"
+    "url_website": "https://www.zdf.de/filme/spielfilme/todeszug-nach-yuma-102.html"
   },
   {
     "title": "Tokio bebt",
@@ -30642,8 +30808,8 @@
       "Komödie"
     ],
     "channel": "ARD",
-    "timestamp": 1714514460,
-    "isNew": false,
+    "timestamp": 1799073000,
+    "isNew": true,
     "tmdb_id": 433263,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNS0wMV8xNy0wMC1NRVNa"
@@ -32887,6 +33053,34 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzk2YTIxZDMzLTA4ZjctNDZmYi04ODkzLTgwNTZlNDVhMWY1OF9nYW56ZVNlbmR1bmc"
   },
   {
+    "title": "Wolf - Das Tier im Manne",
+    "search": "Wolf - Das Tier im Manne",
+    "original_title": "Wolf - Das Tier im Manne",
+    "year": "1994",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251230_sony_0210_sendung_nsf/1/251230_sony_0210_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/wolf---das-tier-im-manne-movie-100/wolf---das-tier-im-manne-100",
+    "plot": "Lektor Will Randall wird von einem Werwolf gebissen. Von da an verwandelt sich der Leisetreter in einem ehrgeizigen Mann. Er gibt seiner untreuen Ehefrau den Laufpass und bootet seinen Konkurrenten aus. Als dieser ebenfalls zum Werwolf wird, kommt es zum erbarmungslosen Kampf auf Leben und Tod.",
+    "mediathek_desc": "Will Randall fährt nachts auf einer Landstraße, als plötzlich ein Wolf mitten auf der Straße liegt. Der Mann wird beim Nachschauen gebissen. Einige Tage später beginnt Will sich zu verändern.",
+    "director": "Mike Nichols",
+    "actors": [
+      "Jack Nicholson",
+      "Michelle Pfeiffer",
+      "James Spader"
+    ],
+    "rating": "6.1",
+    "thumb": "https://image.tmdb.org/t/p/w342/itfb9DhJrUUyGFk63HDdmWenlzw.jpg",
+    "genres_list": [
+      "Horror",
+      "Drama",
+      "Romanze"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1643405400,
+    "isNew": false,
+    "tmdb_id": 10395,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Wolkig mit Aussicht auf Fleischbällchen",
     "search": "Wolkig mit Aussicht auf Fleischbällchen",
     "original_title": "Wolkig mit Aussicht auf Fleischbällchen",
@@ -33180,7 +33374,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797113700,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 297052,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNS0xMi0wN18xMy0zMC1NRVo"
@@ -33761,7 +33955,7 @@
     "title": "Zwei ritten zusammen",
     "search": "Zwei ritten zusammen",
     "year": "1961",
-    "video_url": "https://rodlzdf-a.akamaihd.net/dach/3sat/24/12/241229_sony_zwei_ritten_zusammen_spielfilm/1/241229_sony_zwei_ritten_zusammen_spielfilm_2360k_p35v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/dach/3sat/24/12/241229_sony_zwei_ritten_zusammen_spielfilm/1/241229_sony_zwei_ritten_zusammen_spielfilm_3360k_p36v17.mp4",
     "plot": "Die straff erzählte, fesselnde Geschichte handelt von zwei Gesetzeshütern, die sich ins Comanchengebiet wagen, um weiße Gefangene freizukaufen. Ein U.S. Marschall, soll bei den Comanchen Waffen gegen Geiseln eintauschen. Gemeinsam mit einem anderen macht er die Geiseln ausfindig, ist jedoch dagegen, sie nach Hause zu bringen, weil ihm bewusst ist, dass sie sich nicht wieder in das Siedlerleben einfinden können.",
     "mediathek_desc": "Ein US-Marshall und ein Lieutenant machen sich auf ins Comanchen-Gebiet, um einige von Indianern entführte Weiße freizukaufen. Doch sie stellen fest, dass nicht alle zurückwollen.",
     "director": "John Ford",
@@ -33776,7 +33970,7 @@
       "Western"
     ],
     "channel": "ZDF",
-    "timestamp": 1552175700,
+    "timestamp": 1626567000,
     "isNew": false,
     "tmdb_id": 32634,
     "tmdb_type": "movie",
