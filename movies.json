@@ -1858,7 +1858,7 @@
     "isNew": true,
     "tmdb_id": 570356,
     "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVovYXVkaW9kZXNrcmlwdGlvbg"
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0yN18xNC0zMC1NRVo"
   },
   {
     "title": "Aufgelegt!",
@@ -2302,7 +2302,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797213000,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 492452,
     "tmdb_type": "movie"
   },
@@ -2488,7 +2488,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1797202800,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 406994,
     "tmdb_type": "movie"
   },
@@ -3814,7 +3814,7 @@
     "title": "Das Blaue vom Himmel",
     "search": "Das Blaue vom Himmel",
     "year": "2011",
-    "video_url": "https://ctv-videos.daserste.de/de/2026/03/16/DEGSM201883/DEGSM201883_3681106_sendeton_1280x720-50p-3200kbit.mp4",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/02/2116/2116_33583_sendeton_1280x720-50p-3200kbit.mp4",
     "plot": "Die Beziehung zwischen Sofia und ihrer Mutter Marga war und ist nicht besonders gut. Als die unter Amnesie leidende Marga hochgradig verwirrt und aggressiv in die Psychiatrie eingeliefert wird, versucht Sofia ihrer Mutter zu helfen, indem sie sie auf eine Reise nach Riga begleitet. Dort hatte Marga ihre Jugend verbracht und Juris geheiratet, der ihr untreu war. Es ist 1991, und eine russische Invasion droht dem kleinen baltischen Land.",
     "mediathek_desc": "Spielfilm Deutschland 2012\n\nSofias Mutter ist an Alzheimer erkrankt. Und nur widerwillig findet sich Sofia damit ab, sich intensiver um ihre Mutter Marga zu kümmern. Aber es scheint da ein großes Geheimnis zu geben, das Marga quält. Erst die gemeinsame Reise von Mutter und Tochter in die eigene Vergangenheit und in Margas Geburtsstadt Riga wird Mutter und Tochter am Ende erlösen.\n\nMit Juliane Köhl\n.....",
     "director": "Hans Steinbichler",
@@ -3829,8 +3829,8 @@
       "Drama"
     ],
     "channel": "ARD",
-    "timestamp": 1773621000,
-    "isNew": false,
+    "timestamp": 1798669800,
+    "isNew": true,
     "tmdb_id": 70839,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzM2ZGQzMThiLWMxMjktNGNmMi1hYjhiLWMzODY2ZWU5YWFjZV9nYW56ZVNlbmR1bmc"
@@ -4064,7 +4064,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797241200,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 333838,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMy0wOC0yMF8xMS00NS1NRVNa"
@@ -5352,7 +5352,7 @@
       "TV-Film"
     ],
     "channel": "ARD",
-    "timestamp": 1795518300,
+    "timestamp": 1782739800,
     "isNew": false,
     "tmdb_id": 342909,
     "tmdb_type": "movie",
@@ -6322,34 +6322,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "Der Name der Rose",
-    "search": "Der Name der Rose",
-    "original_title": "Der Name der Rose",
-    "year": "1986",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/45fb87f1-1a11-4f15-95c6-5b0bb464b818/VA-STA/XQ+KS+CHEV1/042391-000-C.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/042391-000-A/der-name-der-rose/",
-    "plot": "Anno Domini 1327: Der englische Franziskanermönch William von Baskerville reist mit seinem jungen Schüler Adson im Auftrag des Kaisers zu einer reichen Benediktinerabtei im Apennin. Er soll in einem Treffen zwischen den der Ketzerei verdächtigten Minoriten und den Gesandten des Papstes vermitteln. Der Aufenthalt wird zu einem wahren Alptraum: Eine grauenvolle Mordserie unter den Mönchen erschüttert das Kloster und William macht sich mit detektivischem Spürsinn auf die Suche nach dem Täter. Nicht jeder ist mit seinen Nachforschungen einverstanden, denn als die päpstliche Abordnung eintrifft, wird William selbst der Ketzerei und des Mordes beschuldigt …",
-    "mediathek_desc": "In einer abgelegenen Benediktiner-Abtei trägt sich Merkwürdiges zu: Mönche verschwinden und werden tot aufgefunden. Der Franziskaner William von Baskerville übernimmt gemeinsam mit seinem jungen Novizen Adson von Melk die Untersuchung der Angelegenheit. – Mit Ex-James-Bond Sean Connery",
-    "director": "Jean-Jacques Annaud",
-    "actors": [
-      "Sean Connery",
-      "Christian Slater",
-      "F. Murray Abraham"
-    ],
-    "rating": "7.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/tap7MBIG1sf4aRhBOkzTEqO2kml.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller",
-      "Mystery"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1324235719,
-    "isNew": false,
-    "tmdb_id": 192,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "Der Nebelmann",
     "search": "Der Nebelmann",
     "year": "2017",
@@ -6983,6 +6955,33 @@
     "url_website": "https://www.3sat.de/film/spielfilm/der-wein-und-der-wind-100.html"
   },
   {
+    "title": "Der Wixxer",
+    "search": "Der Wixxer",
+    "original_title": "Der Wixxer",
+    "year": "2004",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261230_2015_sendung_nsf/1/261230_2015_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/der-wixxer-movie-100/der-wixxer-100",
+    "plot": "In die Wälder von Blackwhite Castle haben sich Doris und Dieter Dubinsky aus Ostdeutschland verirrt. Statt London müssen sie sich nun einen Mord ansehen, denn direkt vor ihren Augen wird der „Mönch mit der Peitsche“ überfahren. Chief Inspector Even Longer und sein neuer Kollege Very Long von Scotland Yard treffen bald darauf am Tatort ein und vermuten, dass hier der schon lange gesuchte Wixxer wieder zugeschlagen hat. Der hat nicht nur Even Longers Kollegen Rather Short auf dem Gewissen, sondern auch einige Gangster aus der Unterwelt, denn sein Ziel ist es, Herr derselben zu werden. Die Spur führt direkt nach Blackwhite Castle selbst, wo der Earl of Cockwood residiert.",
+    "mediathek_desc": "Mysteriöse Morde rund um das traditionelle Blackwhite Castle versetzen Londons Unterwelt in Angst und Schrecken. Ein Schurkenmörder geht um - genannt Der Wixxer!",
+    "director": "Tobi Baumann",
+    "actors": [
+      "Oliver Kalkofe",
+      "Bastian Pastewka",
+      "Thomas Fritsch"
+    ],
+    "rating": "6.3",
+    "thumb": "https://image.tmdb.org/t/p/w342/tHcKs8FBYsxxHV3COhBM2EsY0eL.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1798658100,
+    "isNew": true,
+    "tmdb_id": 7281,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der Wunschzettel",
     "search": "Der Wunschzettel",
     "original_title": "Der Wunschzettel",
@@ -7276,6 +7275,33 @@
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAxOS0wMy0xN18xNC01NS1NRVo"
   },
   {
+    "title": "Der letzte Befehl",
+    "search": "Der letzte Befehl",
+    "original_title": "Der letzte Befehl",
+    "year": "1959",
+    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/5584a416-d529-4892-a0f0-782efee23514/VA-STA/XQ+KS+CHEV1/033695-000-B.m3u8",
+    "url_website": "https://www.arte.tv/de/videos/033695-000-A/der-letzte-befehl/",
+    "plot": "Während des amerikanischen Bürgerkriegs erhält Nordstaaten-Colonel Marlowe den Befehl, mit seiner Kavallerie-Brigade Gleisanlagen und Brücken auf dem Gebiet der Konföderierten zu zerstören, um den Südstaatlern den Nachschub abzuschneiden. Bei dem gefährlichen Einsatz kommt es zu wachsenden Spannungen zwischen dem Colonel und dem Arzt der Truppe. Denn der weigert sich, Verwundete im Kriegsgebiet zurückzulassen.",
+    "mediathek_desc": "Amerikanischer Bürgerkrieg: Nordstaaten-Colonel Marlowe erhält den Befehl, mit seiner Kavallerie ins Gebiet der Konföderierten vorzustoßen, um dort den Nachschub des Gegners zu sabotieren. Bei dem gefährlichen Einsatz kommt es zu Spannungen zwischen ihm und dem Arzt der Truppe ... – John Wayne und William Holden spielen die Hauptrollen in John Fords Kavallerie-Western (1959).",
+    "director": "John Ford",
+    "actors": [
+      "John Wayne",
+      "William Holden",
+      "Constance Towers"
+    ],
+    "rating": "6.9",
+    "thumb": "https://image.tmdb.org/t/p/w342/46N96rVeVYU44jDg0PvrKYBqIFD.jpg",
+    "genres_list": [
+      "Western",
+      "Krieg"
+    ],
+    "channel": "ARTE.DE",
+    "timestamp": 1798744500,
+    "isNew": true,
+    "tmdb_id": 17664,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Der letzte Mohikaner",
     "search": "Der letzte Mohikaner",
     "year": "1992",
@@ -7404,6 +7430,33 @@
     "tmdb_id": 300643,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyMS0xMS0wNl8xMy0wMC1NRVo"
+  },
+  {
+    "title": "Dick und Jane",
+    "search": "Dick und Jane",
+    "original_title": "Dick und Jane",
+    "year": "2005",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/12/251216_sony_2330_sendung_nsf/1/251216_sony_2330_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/dick-und-jane-movie-100/dick-und-jane-100",
+    "plot": "Dick Harper ist endlich am Ziel seiner Träume: Es winkt ihm eine satte Beförderung. Also ade Mittelstandsleben und willkommen in der Oberschicht. Seine Frau Jane kann endlich ihren verhassten Job im Reisebüro kündigen und zusammen mit Söhnchen Billy das Haus und den neuen Pool hüten. Nur leider haben die Harpers nicht mit Dicks Chef gerechnet. Der macht sich nämlich mitsamt den Firmengeldern aus den Staub und Dick steht auf der Straße. Jetzt gibt es nur noch einen Ausweg aus der Finanzmisere: Bewaffneter Raubüberfall!",
+    "mediathek_desc": "Einst lebte Dick Harper mit seiner geliebten Ehefrau Jane, Sohn Billy und Haushälterin Blanca in einem adretten Einfamilienhaus ein glückliches Leben. Doch dann kam alles anders.",
+    "director": "Dean Parisot",
+    "actors": [
+      "Jim Carrey",
+      "Téa Leoni",
+      "Alec Baldwin"
+    ],
+    "rating": "6.2",
+    "thumb": "https://image.tmdb.org/t/p/w342/v5NMIUm3M2JAHkQpXjNNUJY6OfF.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1605381300,
+    "isNew": false,
+    "tmdb_id": 7552,
+    "tmdb_type": "movie"
   },
   {
     "title": "Die Abräumer",
@@ -8276,33 +8329,6 @@
     "timestamp": 1777752900,
     "isNew": false,
     "tmdb_id": 65086,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Die Geschichte von Jim",
-    "search": "Die Geschichte von Jim",
-    "original_title": "Die Geschichte von Jim",
-    "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/fdbc018b-e5e7-4e30-88b4-38178532880f/VA-STA/XQ+KS+CHEV1/126143-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/126143-000-A/die-geschichte-von-jim/",
-    "plot": "Aymeric lernt die schwangere Florence kennen. Sie bringt ihren Sohn Jim auf die Welt, Aymeric erzieht ihn wie seinen eigenen und findet darin sein Glück. Bis der leibliche Vater zurückkehrt und Aymeric beschließt zu gehen. Jahre später steht der erwachsene Jim vor Aymerics Tür. Ein Film der Brüder Arnaud und Jean-Marie Larrieu mit Karim Leklou",
-    "mediathek_desc": "Aymeric lernt die schwangere Florence kennen. Sie bringt ihren Sohn Jim auf die Welt, Aymeric erzieht ihn wie seinen eigenen und findet darin sein Glück. Bis der leibliche Vater zurückkehrt und Aymeric beschließt zu gehen. Jahre später steht der erwachsene Jim vor Aymerics Tür. Ein Film der Brüder Arnaud und Jean-Marie Larrieu mit Karim Leklou",
-    "director": "Jean-Marie Larrieu",
-    "actors": [
-      "Karim Leklou",
-      "Laetitia Dosch",
-      "Sara Giraudeau"
-    ],
-    "rating": "6.9",
-    "thumb": "https://image.tmdb.org/t/p/w342/4KKoLrfblH2AydjwI2vJS8tE3P2.jpg",
-    "genres_list": [
-      "Komödie",
-      "Drama"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1795634135,
-    "isNew": false,
-    "tmdb_id": 1102938,
     "tmdb_type": "movie"
   },
   {
@@ -10291,6 +10317,32 @@
     "url_website": "https://www.3sat.de/film/spielfilm/die-letzte-nacht-in-mailand-100.html"
   },
   {
+    "title": "Die letzte Rechnung zahlst du selbst",
+    "search": "Die letzte Rechnung zahlst du selbst",
+    "original_title": "Die letzte Rechnung zahlst du selbst",
+    "year": "1968",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/04/250419_0750_sendung_nsf/1/250419_0750_sendung_nsf_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/video/filme/die-letzte-rechnung-zahlst-du-selbst-movie-100/die-letzte-rechnung-zahlst-du-selbst-100",
+    "plot": "Der Gangster Cudlip zieht mit zwei Gefährten durch den wilden Westen. Nach einem Kutschenüberfall gelangen sie in das Kaff Silver Canyon, wo Cudlip zum Sheriff ernannt wird, weil er die fiesen Burton-Banditen in die Flucht schlägt. Doch seine Gefährten führen auch Böses im Schilde.",
+    "mediathek_desc": "Drei Gauner planen einen raffinierten Raubzug, doch ein unerwarteter Angriff verändert alles – und zwingt sie in eine Rolle, die sie nie spielen wollten.",
+    "director": "Giorgio Stegani",
+    "actors": [
+      "Lee Van Cleef",
+      "Antonio Sabàto",
+      "Gordon Mitchell"
+    ],
+    "rating": "5.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/7Ky4AfkoGlAMTqKySR0ga9Sc5Wo.jpg",
+    "genres_list": [
+      "Western"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1745041800,
+    "isNew": false,
+    "tmdb_id": 12758,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Die letzte Reise",
     "search": "Die letzte Reise",
     "year": "2016",
@@ -11987,33 +12039,6 @@
     "isNew": false,
     "tmdb_id": 1824857,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Ein Vater zum Verlieben",
-    "search": "Ein Vater zum Verlieben",
-    "year": "2001",
-    "video_url": "https://pdvideosdaserste-a.akamaihd.net/int/2024/04/01/DEGSM675697/DEGSM675697_2916503_sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Verheiratet, Vater einer wohlgeratenen Tochter, die Beförderung zum Greifen nah: Für Richard läuft alles rund. Glaubt er. Aber dann geht der Job an einen Rivalen - der sich auch noch als Liebhaber seiner Frau entpuppt. Richard flüchtet nach Mallorca und erlebt die nächste dicke Überraschung: Er hat eine 20-jährige Tochter, \"Folge\" eines Urlaubsflirts mit der Hotelbesitzerin Hanna…",
-    "mediathek_desc": "Spielfilm Deutschland 2001\r\n\r\nRichard Brosche fällt aus allen Wolken, als er erfährt, dass er auf Mallorca eine zweite, uneheliche Tochter im Teenageralter hat. Bei seiner Spurensuche kommt es zu einer Serie von Verwechslungen, die sein Leben vollständig umkrempeln.\r\n\r\nMit Dieter Pfaff, Rita Russek, Johanna Klante, Simone Thomalla, Camilla Renschke u.a. | Buch: Leo P. Ard und Birgit Grosz | Regie:\n.....",
-    "director": "Sigi Rothemund",
-    "actors": [
-      "Dieter Pfaff",
-      "Rita Russek",
-      "Johanna Klante"
-    ],
-    "rating": "5.6",
-    "thumb": "https://image.tmdb.org/t/p/w342/gujft9YUueG4BxES6lYx3SswXr0.jpg",
-    "genres_list": [
-      "Romanze",
-      "TV-Film",
-      "Komödie"
-    ],
-    "channel": "ARD",
-    "timestamp": 1712095800,
-    "isNew": false,
-    "tmdb_id": 268517,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNC0wM18wMC0xMC1NRVNa"
   },
   {
     "title": "Ein Wahnsinnstag",
@@ -14287,6 +14312,33 @@
     "tmdb_id": 9311,
     "tmdb_type": "movie",
     "url_website": "https://www.3sat.de/film/spielfilm/fraeulein-smillas-gespuer-fuer-schnee-100.html"
+  },
+  {
+    "title": "Frühling auf Immenhof",
+    "search": "Frühling auf Immenhof",
+    "original_title": "Frühling auf Immenhof",
+    "year": "1974",
+    "video_url": "https://ctv-videos.daserste.de/de/2026/12/02/5412/5412_33584_sendeton_1280x720-50p-3200kbit.mp4",
+    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzdjNjY1ZDg2LTk4ZTYtNGE4Ny1hYjNhLTNhYWYwOTBjNjU1YV9nYW56ZVNlbmR1bmc",
+    "plot": "Dalli und Alexander wollen bald heiraten, doch erneut ist das Geld knapp. Dalli möchte wieder in ihren alten Beruf, aber ihr alter Chef und Freund will ihr Geld leihen. Das kann Alexander nicht akzeptieren, er will aus dem Immenhof ein Ponyhotel machen, was Dalli jedoch ablehnt. Um Dalli zu zeigen, dass er sie nicht nur heiratet, um an den Immenhof zu kommen, zieht er mit den Zwillingen Billy und Bobby zu seinem Vater, um dort den Hof zu übernehmen und daraus ein Ponyhotel zu machen. Die hübsche Reiseveranstalterin hat ein Auge auf Alexander geworfen und will mehr als nur eine Geschäftsbeziehung, was Dalli gar nicht passt. Enttäuscht will sie Immenhof für immer verlassen, doch da haben die beiden Zwillinge die rettende Idee, sie ...",
+    "mediathek_desc": "Spielfilm Deutschland 1974 Dalli, die Eigentümerin des Immenhofs, und der Pächter Alexander sind ein glückliches Paar geworden. Schon bald wollen die beiden heiraten, sehr zur Freude von Alexanders aufgeweckten Zwillingstöchtern Billy und Bobby. Doch dann brauen sich dunkle Wolken über dem Immenhof zusammen: Ein Kredit muss zurückgezahlt werden....",
+    "director": "Wolfgang Schleif",
+    "actors": [
+      "Heidi Brühl",
+      "Horst Janson",
+      "Birgit Westhausen"
+    ],
+    "rating": "5.7",
+    "thumb": "https://image.tmdb.org/t/p/w342/rcl50ZgwIjljqEWBUfezfp3Pbfv.jpg",
+    "genres_list": [
+      "Drama",
+      "Familie"
+    ],
+    "channel": "ARD",
+    "timestamp": 1798692900,
+    "isNew": true,
+    "tmdb_id": 52625,
+    "tmdb_type": "movie"
   },
   {
     "title": "Frühlingslied",
@@ -17758,34 +17810,6 @@
     "tmdb_type": "movie"
   },
   {
-    "title": "In The Line Of Fire - Die zweite Chance",
-    "search": "In The Line Of Fire - Die zweite Chance",
-    "original_title": "In The Line Of Fire - Die zweite Chance",
-    "year": "1993",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/25/07/250702_sony_2310_sendung_nsf/1/250702_sony_2310_sendung_nsf_3360k_p36v17.mp4",
-    "url_website": "https://www.zdf.de/video/filme/in-the-line-of-fire---die-zweite-chance-movie-100/in-the-line-of-fire---die-zweite-chance-100",
-    "plot": "Secret-Service-Agent Frank Horrigan hat ein Trauma: Dallas. Bis heute fühlt sich Frank als Ex-Sicherheitsbeamter J.F. Kennedys mitschuldig an dessen gewaltsamen Tod. Um so heftiger reagiert Frank, als ihm ein Attentäter telefonisch die Ermordung des gegenwärtigen Präsidenten ankündigt. Das Weiße Haus hält Frank für einen Wichtigtuer. Doch Franks schlimmste Befürchtungen werden wahr. Der Attentäter ist eine menschliche Killer-Maschine, ausgerüstet mit modernster Technik und kaltblütiger Skrupellosigkeit.",
-    "mediathek_desc": "Einst musste Secret-Service-Agent Frank Horrigan zusehen, wie Präsident Kennedy vor seinen Augen erschossen wurde. 30 Jahre später erhält der Sicherheitsmann eine zweite Chance.",
-    "director": "Wolfgang Petersen",
-    "actors": [
-      "Clint Eastwood",
-      "John Malkovich",
-      "Rene Russo"
-    ],
-    "rating": "7.0",
-    "thumb": "https://image.tmdb.org/t/p/w342/AqjVHC6sS3TUQ6V0fleFgV2LHhu.jpg",
-    "genres_list": [
-      "Action",
-      "Thriller",
-      "Krimi"
-    ],
-    "channel": "ZDFneo",
-    "timestamp": 1691271300,
-    "isNew": false,
-    "tmdb_id": 9386,
-    "tmdb_type": "movie"
-  },
-  {
     "title": "In aller Freundschaft - Was wirklich zählt",
     "search": "In aller Freundschaft - Was wirklich zählt",
     "year": "2011",
@@ -21086,7 +21110,7 @@
     ],
     "channel": "ZDFneo",
     "timestamp": 1797192300,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 77930,
     "tmdb_type": "movie"
   },
@@ -23686,6 +23710,33 @@
     "tmdb_type": "movie"
   },
   {
+    "title": "Neues vom Wixxer",
+    "search": "Neues vom Wixxer",
+    "original_title": "Neues vom Wixxer",
+    "year": "2007",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261230_2135_sendung_nsf/1/261230_2135_sendung_nsf_a1a2_3360k_p36v17.mp4",
+    "url_website": "https://www.zdf.de/filme/spielfilme/neues-vom-wixxer-100.html",
+    "plot": "Der Wixxer ist tot, es lebe der neue Wixxer! Offenbar geht ein Nachahmungstäter in London um, und auf der Todesliste steht - Inspektor Very Long! Außerdem - zum Entsetzen von Inspektor Even Longer - der Adelssproß Victoria Dickham, Tochter des legendären Ex-Scotland-Yard-Chefs Lord Dickham und heimliche Geliebte von Even Longer. Nur 24 Stunden Zeit bleiben, um alles gut zu machen und den bösen, bösen Wixxer zu enttarnen; 24 Stunden, die durchs Irrenhaus in ein Kloster und in den Puff an der Themse führen.",
+    "mediathek_desc": "Chief Inspector Even Longer und Inspector Very Long sorgen für Sicherheit auf Londons Straßen. Doch dann erschüttert eine Nachricht die Stadt: Der Wixxer ist zurück!",
+    "director": "Cyrill Boss",
+    "actors": [
+      "Oliver Kalkofe",
+      "Bastian Pastewka",
+      "Joachim Fuchsberger"
+    ],
+    "rating": "6.5",
+    "thumb": "https://image.tmdb.org/t/p/w342/miD6UUIcikgDHWHhS9HxySDcS92.jpg",
+    "genres_list": [
+      "Komödie",
+      "Krimi"
+    ],
+    "channel": "ZDFneo",
+    "timestamp": 1798662900,
+    "isNew": true,
+    "tmdb_id": 1269,
+    "tmdb_type": "movie"
+  },
+  {
     "title": "Neues von uns Kindern aus Bullerbü",
     "search": "Neues von uns Kindern aus Bullerbü",
     "year": "1986",
@@ -24572,7 +24623,7 @@
     ],
     "channel": "ARD",
     "timestamp": 1797160500,
-    "isNew": true,
+    "isNew": false,
     "tmdb_id": 1174931,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJiNmFkY2YzLTUzODItNGE4NC1iMGE0LTIzMWEyM2Q1YzdlNV9nYW56ZVNlbmR1bmc"
@@ -25447,33 +25498,6 @@
     "timestamp": 1344283857,
     "isNew": false,
     "tmdb_id": 9682,
-    "tmdb_type": "movie"
-  },
-  {
-    "title": "Rabia - Der verlorene Traum",
-    "search": "Rabia - Der verlorene Traum",
-    "original_title": "Rabia - Der verlorene Traum",
-    "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/e5b669cc-21c6-48e9-9f14-4b8bbae97f57/VA-STA/XQ+KS+CHEV1/128687-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/128687-000-A/rabia-der-verlorene-traum/",
-    "plot": "Von dem Versprechen eines besseren Lebens gelockt verlassen die 19-jährige Französin Jessica und ihre beste Freundin Laïla ihre Heimat, um sich in Syrien dem Islamischen Staat anzuschließen. In Raqqa angekommen, werden Pässe, Handys, Schmuck und Kleidung konfisziert und die Frauen in eine „Madafa“ geführt, ein Haus, das für zukünftige Ehefrauen von IS-Kämpfern bestimmt ist. Gemeinsam mit Frauen aus verschiedenen Ländern unterwerfen sie sich strengen Regeln",
-    "mediathek_desc": "Erschütterndes Drama über zwei junge Frauen: Sie glaubten, im sogenannten Islamischen Staat Respekt und Anerkennung, vielleicht sogar privates Glück zu finden. Für diesen Irrtum zahlen sie einen hohen Preis. Französisch-deutsch-belgischer Film von Mareike Engelhardt, der 2025 in Deutschland in die Kinos kam. Inspiriert von wahren Begebenheiten",
-    "director": "Mareike Engelhardt",
-    "actors": [
-      "Megan Northam",
-      "Lubna Azabal",
-      "Natacha Krief"
-    ],
-    "rating": "6.3",
-    "thumb": "https://image.tmdb.org/t/p/w342/dEwcEWbaAQ5U3Znva1rXiHXAg73.jpg",
-    "genres_list": [
-      "Drama",
-      "Thriller"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1795812327,
-    "isNew": false,
-    "tmdb_id": 999142,
     "tmdb_type": "movie"
   },
   {
@@ -28189,7 +28213,7 @@
     "search": "Stockholm Bloodbath",
     "original_title": "Stockholm Bloodbath",
     "year": "2024",
-    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261228_2255_sendung_spf/1/261228_2255_sendung_spf_a1a2_3360k_p36v17.mp4",
+    "video_url": "https://nrodlzdf-a.akamaihd.net/de/zdf/26/12/261228_2255_sendung_spf/1/261228_2255_sendung_spf_a3a4_3360k_p36v17.mp4",
     "url_website": "https://www.zdf.de/video/filme/stockholm-bloodbath-movie-100/stockholm-bloodbath-100",
     "plot": "Schweden, 1520: Die Schwestern Freja und Anne schwören blutige Rache an den Männern, die ihre Familie kaltblütig ermordet haben. Diese brutalen Söldner gehören allerdings zum Gefolge des tyrannischen Königs Christian II., der wild entschlossen ist, die schwedische Krone an sich zu reißen. Alles spitzt sich im Herzen Stockholms zu, wo die Schwestern in eine rücksichtslose Machtübernahme hineingezogen werden, welche in einer Massenexekution gipfelt, die als Stockholmer Blutbad in die Geschichte eingehen soll...",
     "mediathek_desc": "Als im Jahr 1520 die Familie der schwedischen Schwestern Anne und Freja von dänischen Söldnern ermordet wird, führt sie ihr Rachefeldzug bis zu dem tyrannischen Dänenkönig Christian II.",
@@ -29299,32 +29323,6 @@
     "isNew": false,
     "tmdb_id": 785084,
     "tmdb_type": "movie"
-  },
-  {
-    "title": "Therapie und Praxis",
-    "search": "Therapie und Praxis",
-    "year": "2002",
-    "video_url": "https://pd-videos.daserste.de/int/2024/03/14/2e3aac13-e124-4095-9e74-9565af1a30ef/JOB_580945__sendeton_1280x720-50p-3200kbit.mp4",
-    "plot": "Der Gesprächstherapeut Roland Arnsberg fällt aus allen Wolken, als ihm seine langjährige Freundin Chris den Laufpass gibt. Eine Affäre mit Regine, gleichsam in akuten Beziehungsnöten, hilft Roland zwar aus seinem Stimmungstief. Als er jedoch erfährt, dass sie die Frau seines anhänglichsten Patienten ist, gerät seine Welt vollends aus den Fugen. Das turbulente Versteckspiel öffnet im schließlich die Augen, welches die richtige Frau für ihn ist. Nur Chris braucht etwas länger, bis ihr dämmert: Es kann nur einen geben.",
-    "mediathek_desc": "Spielfilm Deutschland 2001 Therapeut Roland Arnsberg fällt aus allen Wolken, als ihm seine langjährige Freundin Chris den Laufpass gibt. Bei einer Affäre mit der schönen Regine stellt sich heraus, dass sie die Frau seines Patienten ist. Ein Versteckspiel beginnt. Mit Thomas Heinze, Ann-Kathrin Kramer, Herbert Knaup, Nina Kronjäger u.a. | Buch: Andreas Föhr und Thomas Letocha | Regie: René Heisig",
-    "director": "René Heisig",
-    "actors": [
-      "Thomas Heinze",
-      "Ann-Kathrin Kramer",
-      "Herbert Knaup"
-    ],
-    "rating": "6.5",
-    "thumb": "https://image.tmdb.org/t/p/w342/iKe75De8utaUaDOSAFV3HIQQHB7.jpg",
-    "genres_list": [
-      "Komödie",
-      "TV-Film"
-    ],
-    "channel": "ARD",
-    "timestamp": 1712188200,
-    "isNew": false,
-    "tmdb_id": 380373,
-    "tmdb_type": "movie",
-    "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2Rhc2Vyc3RlLmRlL2Zlcm5zZWhmaWxtZSBpbSBlcnN0ZW4vMjAyNC0wNC0wNF8wMS01MC1NRVNa"
   },
   {
     "title": "Thirteen Days",
@@ -32137,32 +32135,6 @@
     "tmdb_id": 698765,
     "tmdb_type": "movie",
     "url_website": "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9wbGFuQVJEXzJhYzEzZDZjLTJhMDItNGFkNC1iYjkzLTg4YTIwZTk0OTM1MV9nYW56ZVNlbmR1bmc"
-  },
-  {
-    "title": "When We Were Sisters",
-    "search": "When We Were Sisters",
-    "original_title": "When We Were Sisters",
-    "year": "2024",
-    "video_url": "https://manifest-arte.akamaized.net/api/manifest/v1/Generate/356fcf4f-cdef-4b46-81e0-3a16280ff925/VOA-STA/XQ+KS+CHEV1/115124-000-A.m3u8",
-    "url_website": "https://www.arte.tv/de/videos/115124-000-A/when-we-were-sisters/",
-    "plot": "1996: Die fünfzehnjährige Valeska fährt mit ihrer Mutter Monica nach Kreta in die Ferien. Mit dabei ist auch Jacques, der neue Freund der Mutter, und dessen Tochter Lena, mit der Valeska zuerst nichts anfangen kann. Langsam entwickelt sich aber doch eine Freundschaft zwischen den beiden. Während die Mädchen ineinander eine Schwester finden, läuft die Beziehung der Erwachsenen aus dem Ruder. Valeska muss sich von ihrer Mutter emanzipieren und dafür den Traum einer Familie aufgeben.",
-    "mediathek_desc": "1996: Die 15-jährige Valeska fährt mit ihrer Mutter Monica in die Ferien. Mit dabei ist auch Jacques, der neue Freund der Mutter, und dessen Tochter Lena, mit der Valeska nichts anfangen kann. Langsam entwickelt sich jedoch eine Freundschaft zwischen den beiden Mädchen. Aber die Beziehung der Erwachsenen läuft immer mehr aus dem Ruder. Ein Familiendrama von Lisa Brühlmann",
-    "director": "Lisa Brühlmann",
-    "actors": [
-      "Paula Rappaport",
-      "Malou Mösli",
-      "Lisa Brühlmann"
-    ],
-    "rating": "N/A",
-    "thumb": "https://image.tmdb.org/t/p/w342/bHxhLm785FhgNUvIwnxKPfDKsV5.jpg",
-    "genres_list": [
-      "Drama"
-    ],
-    "channel": "ARTE.DE",
-    "timestamp": 1794865367,
-    "isNew": false,
-    "tmdb_id": 1275374,
-    "tmdb_type": "movie"
   },
   {
     "title": "Wie Tag und Nacht",
